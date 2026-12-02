@@ -1,10 +1,4 @@
-const menu = document.querySelector('.menu-toggle');
-const nav = document.querySelector('#navigation');
-function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.innerHTML='Меню <span>☰</span>';}
-menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.innerHTML=open?'Закрыть <span>×</span>':'Меню <span>☰</span>';});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){closeMenu();menu.focus();}});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
-function track(name,properties={}){window.dispatchEvent(new CustomEvent('coffeelux:analytics',{detail:{event:name,...properties}}));}
+import { track } from './ui.js';
 const form=document.querySelector('form');let source='direct',started=false;
 const status=form.querySelector('.form-status');
 function topic(){return form.elements.topic.value;}
@@ -17,3 +11,5 @@ form.addEventListener('input',()=>{if(!started){track('form_start',{topic:topic(
 form.elements.contactMethod.addEventListener('change',()=>{const phone=form.elements.contactMethod.value==='phone';const input=form.elements.contact;input.type=phone?'tel':'email';input.autocomplete=phone?'tel':'email';document.querySelector('#contact-label').textContent=phone?'Телефон':'Электронная почта';clearErrors();});
 form.addEventListener('submit',e=>{e.preventDefault();clearErrors();let first=null;const errors={};if(!form.elements.city.value.trim())errors.city='Укажите город или регион.';if(topic()==='partnership'&&!form.elements.company.value.trim())errors.company='Укажите название компании.';const contact=form.elements.contact.value.trim();if(!contact)errors.contact='Укажите удобный контакт.';else if(form.elements.contactMethod.value==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact))errors.contact='Проверьте адрес электронной почты.';else if(form.elements.contactMethod.value==='phone'&&!/^\+?[\d\s()\-]+$/.test(contact))errors.contact='Используйте цифры и знак + для номера телефона.';else if(form.elements.contactMethod.value==='phone'&&(contact.replace(/\D/g,'').length<10||contact.replace(/\D/g,'').length>15))errors.contact='Введите номер из 10–15 цифр.';Object.entries(errors).forEach(([name,message])=>{const input=form.elements[name];input.setAttribute('aria-invalid','true');const error=form.querySelector(`[data-error="${name}"]`);error.id=`error-${name}`;error.textContent=message;input.setAttribute('aria-describedby',error.id);first??=input;});if(first){status.textContent='Проверьте отмеченные поля.';first.focus();return;}status.textContent='Отправка пока недоступна: система обработки обращений не подключена. Ваши данные не отправлены.';});
 document.querySelector('a[href="#production-detail"]').addEventListener('click',()=>{document.querySelector('#production-detail').open=true;});
+
+if(new URLSearchParams(location.search).get('topic')==='partnership'){form.querySelector('[name="topic"][value="partnership"]').checked=true;source='partner-page';updateTopic();}

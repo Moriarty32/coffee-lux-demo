@@ -1,1 +1,14 @@
-{"name":"coffee-lux","version":"1.0.0","private":true,"scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0"},"devDependencies":{"vite":"^6.4.1"}}
+{
+  "name": "coffee-lux",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/generate-pages.mjs && vite --host 0.0.0.0",
+    "build": "node scripts/generate-pages.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "generate": "node scripts/generate-pages.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
+}
