@@ -1,0 +1,249 @@
+{
+  "results": [
+    {
+      "name": "home",
+      "path": "/",
+      "widths": [
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "textOverflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "textOverflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "textOverflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "textOverflow": []
+        },
+        {
+          "width": 1448,
+          "scrollWidth": 1448,
+          "textOverflow": []
+        }
+      ],
+      "h1": "Профессиональная\nрожковая\nкофемашина\nCoffee Lux.",
+      "broken": [],
+      "reference": "Премиальная страница Coffee Lux.png",
+      "desktopScreenshot": "output/playwright/audit-home-desktop.png",
+      "mobileScreenshot": "output/playwright/audit-home-mobile.png",
+      "visuallyReviewed": true
+    },
+    {
+      "name": "production",
+      "path": "/proizvodstvo/",
+      "widths": [
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "textOverflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "textOverflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "textOverflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "textOverflow": []
+        },
+        {
+          "width": 1448,
+          "scrollWidth": 1448,
+          "textOverflow": []
+        }
+      ],
+      "h1": "Производство\nи компания\nCoffee Lux.",
+      "broken": [],
+      "reference": "Производство Coffee Lux.png",
+      "desktopScreenshot": "output/playwright/audit-production-desktop.png",
+      "mobileScreenshot": "output/playwright/audit-production-mobile.png",
+      "visuallyReviewed": true
+    },
+    {
+      "name": "machine",
+      "path": "/kofemashina/",
+      "widths": [
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "textOverflow": [],
+          "note": "Accessible table caption is clipped using visually-hidden; excluded from visible overflow."
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "textOverflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "textOverflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "textOverflow": []
+        },
+        {
+          "width": 1448,
+          "scrollWidth": 1448,
+          "textOverflow": []
+        }
+      ],
+      "h1": "Coffee Lux CL-2",
+      "broken": [],
+      "reference": "Coffee Lux CL-2_ профессиональная кофемашина.png",
+      "desktopScreenshot": "output/playwright/audit-machine-desktop.png",
+      "mobileScreenshot": "output/playwright/audit-machine-mobile.png",
+      "visuallyReviewed": true
+    },
+    {
+      "name": "service",
+      "path": "/servis/",
+      "widths": [
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "textOverflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "textOverflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "textOverflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "textOverflow": []
+        },
+        {
+          "width": 1448,
+          "scrollWidth": 1448,
+          "textOverflow": []
+        }
+      ],
+      "h1": "Сервис и гарантия\nCoffee Lux.",
+      "broken": [],
+      "reference": "Сервис и гарантия Coffee Lux.png",
+      "desktopScreenshot": "output/playwright/audit-service-desktop.png",
+      "mobileScreenshot": "output/playwright/audit-service-mobile.png",
+      "visuallyReviewed": true
+    },
+    {
+      "name": "partners",
+      "path": "/partneram/",
+      "widths": [
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "textOverflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "textOverflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "textOverflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "textOverflow": []
+        },
+        {
+          "width": 1448,
+          "scrollWidth": 1448,
+          "textOverflow": []
+        }
+      ],
+      "h1": "Дилерам\nи региональным\nпартнёрам\nCoffee Lux.",
+      "broken": [],
+      "reference": "Партнёрство Coffee Lux для региональных дилеров.png",
+      "desktopScreenshot": "output/playwright/audit-partners-desktop.png",
+      "mobileScreenshot": "output/playwright/audit-partners-mobile.png",
+      "visuallyReviewed": true
+    },
+    {
+      "name": "contacts",
+      "path": "/kontakty/",
+      "widths": [
+        {
+          "width": 360,
+          "scrollWidth": 360,
+          "textOverflow": []
+        },
+        {
+          "width": 390,
+          "scrollWidth": 390,
+          "textOverflow": []
+        },
+        {
+          "width": 768,
+          "scrollWidth": 768,
+          "textOverflow": []
+        },
+        {
+          "width": 1024,
+          "scrollWidth": 1024,
+          "textOverflow": []
+        },
+        {
+          "width": 1448,
+          "scrollWidth": 1448,
+          "textOverflow": []
+        }
+      ],
+      "h1": "Контакты\nCoffee Lux.",
+      "broken": [],
+      "reference": "Контакты Coffee Lux_ адреса, карта и связь.png",
+      "desktopScreenshot": "output/playwright/audit-contacts-desktop.png",
+      "mobileScreenshot": "output/playwright/audit-contacts-mobile.png",
+      "visuallyReviewed": true
+    }
+  ],
+  "errors": [],
+  "date": "2026-12-02",
+  "functionalChecks": {
+    "sixForms": true,
+    "requiredFields": true,
+    "emailAndPhone": true,
+    "noFalseSuccess": true,
+    "noNetworkWrites": true,
+    "menuAndEscape": true,
+    "photoZoomAndEscape": true,
+    "privacyDialogs": true,
+    "serviceTopicPreservesInput": true,
+    "localPhotoPreviewAndRemoval": true,
+    "invalidFileRejected": true,
+    "contactTopicsAndMap": true,
+    "internalLinksAndAnchors": true
+  },
+  "newImages": "assets/generated-audit/manifest.json",
+  "limitations": [
+    "Photos are newly generated illustrations, not pixel-identical copies of the reference photographs.",
+    "All commercial data and contacts are placeholders. Forms have no backend. Map is illustrative."
+  ]
+}

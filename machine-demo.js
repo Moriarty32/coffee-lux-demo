@@ -1,6 +1,6 @@
 import { track } from './ui.js';
 const form=document.querySelector('.m-buyer-form');const status=form.querySelector('.form-status');let started=false;
-const emit=event=>track(event,{page:'home-machine-demo',model:'demo-cl2',context:form.elements.requestContext.value});
+const emit=event=>track(event,{page:'kofemashina/',model:'demo-cl2',context:form.elements.requestContext.value});
 document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>{form.elements.requestContext.value=a.dataset.cta;document.querySelector('.m-request-context').textContent=a.dataset.cta==='workload'?'Обсуждение нагрузки и меню':'';emit('buyer_cta_click');}));
 form.addEventListener('input',()=>{if(!started){emit('buyer_form_start');started=true;}status.textContent='';});
 function clearErrors(){form.querySelectorAll('[data-error]').forEach(n=>n.textContent='');form.querySelectorAll('[aria-invalid]').forEach(n=>n.removeAttribute('aria-invalid'));}

@@ -1,7 +1,7 @@
 import { track } from './ui.js';
 const form=document.querySelector('.p-question-form');
 const status=form.querySelector('.form-status');let started=false;
-const emit=event=>track(event,{page:'home-production-demo',topic:'company-question'});
+const emit=event=>track(event,{page:'proizvodstvo/',topic:'company-question'});
 form.addEventListener('input',()=>{if(!started){emit('company_question_start');started=true;}status.textContent='';});
 function clearErrors(){form.querySelectorAll('[data-error]').forEach(n=>n.textContent='');form.querySelectorAll('[aria-invalid]').forEach(n=>n.removeAttribute('aria-invalid'));}
 form.elements.contactMethod.addEventListener('change',()=>{const phone=form.elements.contactMethod.value==='phone';form.elements.contact.type=phone?'tel':'email';form.elements.contact.autocomplete=phone?'tel':'email';document.querySelector('#question-contact-label').textContent=phone?'Телефон':'Электронная почта';clearErrors();});

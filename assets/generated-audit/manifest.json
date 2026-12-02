@@ -1,0 +1,67 @@
+[
+  {
+    "name": "production-hero",
+    "original": "assets/generated-audit/production-hero.png",
+    "webp": "public/images/audit-production-hero.webp",
+    "width": 1440,
+    "height": 960,
+    "generator": "built-in image_gen",
+    "reference": "assets/generated-cl2/cl2-hero.png",
+    "originalWidth": 1536,
+    "originalHeight": 1024,
+    "smallWidth": 720,
+    "smallHeight": 480
+  },
+  {
+    "name": "production-internals",
+    "original": "assets/generated-audit/production-internals.png",
+    "webp": "public/images/audit-production-internals.webp",
+    "width": 1200,
+    "height": 900,
+    "generator": "built-in image_gen",
+    "reference": "assets/generated-cl2/cl2-hero.png",
+    "originalWidth": 1448,
+    "originalHeight": 1086,
+    "smallWidth": 720,
+    "smallHeight": 540
+  },
+  {
+    "name": "production-team",
+    "original": "assets/generated-audit/production-team.png",
+    "webp": "public/images/audit-production-team.webp",
+    "width": 1440,
+    "height": 900,
+    "generator": "built-in image_gen",
+    "reference": "assets/generated-cl2/cl2-hero.png",
+    "originalWidth": 1568,
+    "originalHeight": 1003,
+    "smallWidth": 720,
+    "smallHeight": 450
+  },
+  {
+    "name": "partner-hero",
+    "original": "assets/generated-audit/partner-hero.png",
+    "webp": "public/images/audit-partner-hero.webp",
+    "width": 1440,
+    "height": 960,
+    "generator": "built-in image_gen",
+    "reference": "assets/generated-cl2/cl2-hero.png",
+    "originalWidth": 1536,
+    "originalHeight": 1024,
+    "smallWidth": 720,
+    "smallHeight": 480
+  },
+  {
+    "name": "partner-discussion",
+    "original": "assets/generated-audit/partner-discussion.png",
+    "webp": "public/images/audit-partner-discussion.webp",
+    "width": 1440,
+    "height": 900,
+    "generator": "built-in image_gen",
+    "reference": "assets/generated-cl2/cl2-hero.png",
+    "originalWidth": 1586,
+    "originalHeight": 992,
+    "smallWidth": 720,
+    "smallHeight": 450
+  }
+]
