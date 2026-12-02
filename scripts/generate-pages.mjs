@@ -1,7 +1,6 @@
 import { contactsPage } from './contacts-page.mjs';
 import { channelMarkup } from './contact-data.mjs';
 import { partnersPage } from './partners-page.mjs';
-import { servicePage } from './service-page.mjs';
 import { productionPage } from './production-page.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 const company = JSON.parse(await readFile(new URL('../data/company.json', import.meta.url), 'utf8'));
@@ -45,7 +44,7 @@ const body = `
 await writeFile(new URL('../kofemashina/index.html',import.meta.url), shell(model.title,model.description,body.replace('<span>ДРУГОЙ ВОПРОС?</span>', `${contactBlock('sales')}<span>ДРУГОЙ ВОПРОС?</span>`)));
 // Small, factual destinations keep sales, service and partnership navigation separate.
 header=header.replaceAll('href="#purchase-form"','href="../kofemashina/#purchase-form"');
-await writeFile(new URL('../servis/index.html',import.meta.url),shell('Сервис и гарантия Coffee Lux | Поддержка владельцев','Обслуживание кофемашин Coffee Lux: вопросы о гарантии, территории сервиса и подготовка обращения владельца или покупателя.',servicePage({model, esc, contactsMarkup:contactBlock('service')}),'service.js'));
+await writeFile(new URL('../servis/index.html',import.meta.url),await readFile(new URL('../templates/service-demo.html',import.meta.url),'utf8'));
 await writeFile(new URL('../partneram/index.html',import.meta.url),shell('Партнёрам и дилерам Coffee Lux | Региональное сотрудничество','Сотрудничество с Coffee Lux для региональных продавцов профессиональных кофемашин. Продукт, условия для обсуждения, организация сервиса и запрос на партнёрство.',partnersPage({model, esc, contactsMarkup:contactBlock('partnership')}),'partners.js'));
 
 await writeFile(new URL('../proizvodstvo/index.html',import.meta.url), shell('Производство и компания Coffee Lux | Сборка в Москве', 'Coffee Lux: профессиональная рожковая кофемашина, первая партия московской сборки. Направления работы и форма вопроса о компании.', productionPage({company, model, esc, contactsMarkup:contactBlock('general')}), 'company.js'));

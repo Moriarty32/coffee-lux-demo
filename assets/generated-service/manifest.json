@@ -1,0 +1,20 @@
+{
+  "technician": {
+    "source": "assets/generated-service/service-technician.png",
+    "web": "public/images/service-technician.webp",
+    "small": "public/images/service-technician-720.webp",
+    "width": 1254,
+    "height": 1254,
+    "tool": "built-in image_gen",
+    "demonstrationOnly": true
+  },
+  "panel": {
+    "source": "assets/generated-service/service-panel.png",
+    "web": "public/images/service-panel.webp",
+    "small": "public/images/service-panel-720.webp",
+    "width": 1774,
+    "height": 887,
+    "tool": "built-in image_gen",
+    "demonstrationOnly": true
+  }
+}
