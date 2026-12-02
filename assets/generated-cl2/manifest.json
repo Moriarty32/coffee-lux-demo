@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "source": "assets/generated-cl2/cl2-hero.png",
+    "web": "public/images/cl2-hero.webp",
+    "small": "public/images/cl2-hero-720.webp",
+    "width": 1448,
+    "height": 1086,
+    "generated": true,
+    "demonstrationOnly": true
+  },
+  "espresso": {
+    "source": "assets/generated-cl2/cl2-espresso.png",
+    "web": "public/images/cl2-espresso.webp",
+    "small": "public/images/cl2-espresso-720.webp",
+    "width": 1448,
+    "height": 1086,
+    "generated": true,
+    "demonstrationOnly": true
+  },
+  "controls": {
+    "source": "assets/generated-cl2/cl2-controls.png",
+    "web": "public/images/cl2-controls.webp",
+    "small": "public/images/cl2-controls-720.webp",
+    "width": 1448,
+    "height": 1086,
+    "generated": true,
+    "demonstrationOnly": true
+  },
+  "steam": {
+    "source": "assets/generated-cl2/cl2-steam.png",
+    "web": "public/images/cl2-steam.webp",
+    "small": "public/images/cl2-steam-720.webp",
+    "width": 1448,
+    "height": 1086,
+    "generated": true,
+    "demonstrationOnly": true
+  },
+  "technical": {
+    "source": "assets/generated-cl2/cl2-technical.png",
+    "web": "public/images/cl2-technical.webp",
+    "small": "public/images/cl2-technical-720.webp",
+    "width": 1448,
+    "height": 1086,
+    "generated": true,
+    "demonstrationOnly": true
+  },
+  "service": {
+    "source": "assets/generated-cl2/cl2-service.png",
+    "web": "public/images/cl2-service.webp",
+    "small": "public/images/cl2-service-720.webp",
+    "width": 1672,
+    "height": 941,
+    "generated": true,
+    "demonstrationOnly": true
+  }
+}
