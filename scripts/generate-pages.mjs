@@ -1,3 +1,4 @@
+import { partnersPage } from './partners-page.mjs';
 import { servicePage } from './service-page.mjs';
 import { productionPage } from './production-page.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
@@ -36,8 +37,7 @@ await writeFile(new URL('../kofemashina/index.html',import.meta.url), shell(mode
 // Small, factual destinations keep sales, service and partnership navigation separate.
 header=header.replaceAll('href="#purchase-form"','href="../kofemashina/#purchase-form"');
 await writeFile(new URL('../servis/index.html',import.meta.url),shell('Сервис и гарантия Coffee Lux | Поддержка владельцев','Обслуживание кофемашин Coffee Lux: вопросы о гарантии, территории сервиса и подготовка обращения владельца или покупателя.',servicePage({model, esc}),'service.js'));
-const partners=`<div class="container"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="../">Главная</a><span>/</span><span aria-current="page">Партнёрам</span></nav></div><section class="container section route-content"><p class="eyebrow">СОТРУДНИЧЕСТВО С COFFEE LUX</p><h1>Дилерам и<br><span>сервисным компаниям</span></h1><p class="intro reading">Приглашаем компании, которые продают и обслуживают профессиональное кофейное оборудование, обсудить сотрудничество с Coffee Lux.</p><div class="installation-list"><article><h2>Поставки</h2><p>Коммерческие условия и территории — предмет обсуждения.</p></article><article><h2>Обслуживание</h2><p>Региональное партнёрство развивается. Действующая сеть не заявляется.</p></article><article><h2>Материалы</h2><p>Обсудим технические и коммерческие материалы для работы с оборудованием.</p></article></div><a class="button" href="../?topic=partnership#contact">Обсудить партнёрство</a><p class="sales-note">Форма на главной откроется с выбранной темой сотрудничества. Приём обращений в демоверсии не подключён.</p></section>`;
-await writeFile(new URL('../partneram/index.html',import.meta.url),shell('Партнёрам | Coffee Lux','Сотрудничество Coffee Lux с дилерами и сервисными компаниями.',partners,'ui.js'));
+await writeFile(new URL('../partneram/index.html',import.meta.url),shell('Партнёрам и дилерам Coffee Lux | Региональное сотрудничество','Сотрудничество с Coffee Lux для региональных продавцов профессиональных кофемашин. Продукт, условия для обсуждения, организация сервиса и запрос на партнёрство.',partnersPage({model, esc}),'partners.js'));
 
 await writeFile(new URL('../proizvodstvo/index.html',import.meta.url), shell('Производство и компания Coffee Lux | Сборка в Москве', 'Coffee Lux: профессиональная рожковая кофемашина, первая партия московской сборки. Направления работы и форма вопроса о компании.', productionPage({company, model, esc}), 'company.js'));
 
