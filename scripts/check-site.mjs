@@ -17,6 +17,12 @@ for (const page of pages) {
     failures.push(`${page}: expected one H1`);
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   if (ids.length !== new Set(ids).size) failures.push(`${page}: duplicate IDs`);
+  if (/CL-2|349[ \u00a0]000|hello@coffeelux\.example|ул\. Примерная|11 л|3,2 кВт/.test(html))
+    failures.push(`${page}: obsolete demonstration data`);
+  if (page === "kofemashina/index.html" && !html.includes("240 000 ₽"))
+    failures.push(`${page}: retail price missing`);
+  if (page !== "partneram/index.html" && html.includes("200 000 ₽"))
+    failures.push(`${page}: partner price outside partner context`);
   if (html.includes("{{")) failures.push(`${page}: unresolved data token`);
   if (!html.includes("noindex"))
     failures.push(`${page}: demo indexing protection missing`);

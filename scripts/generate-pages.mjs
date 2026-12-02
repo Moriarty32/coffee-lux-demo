@@ -1,244 +1,528 @@
-import { replaceHero } from "./hero.mjs";
-import "./extra-reference.mjs";
 import { readFile, writeFile } from "node:fs/promises";
-import { header, footer, galleryDialog } from "./site-shell.mjs";
-const readJSON = async (path) =>
-  JSON.parse(await readFile(new URL(path, import.meta.url), "utf8"));
-const imageMeta = await readJSON("../data/demo-images.json");
-const site = await readJSON("../data/site.json");
+const site = JSON.parse(
+  await readFile(new URL("../data/site.json", import.meta.url), "utf8"),
+);
 const pages = [
-  ["home-demo.html", "index.html", "home", false],
-  ["machine-demo.html", "kofemashina/index.html", "kofemashina", true],
-  ["production-demo.html", "proizvodstvo/index.html", "proizvodstvo", true],
-  ["service-demo.html", "servis/index.html", "servis", false],
-  ["partners-demo.html", "partneram/index.html", "partneram", false],
-  ["contacts-demo.html", "kontakty/index.html", "kontakty", false],
-];
-const demoNote =
-  '<p class="data-note">Пример для демонстрации. Параметры, комплект и условия необходимо подтвердить перед заказом.</p>';
-for (const [template, output, page, nested] of pages) {
-  let html = await readFile(
-    new URL(`../templates/${template}`, import.meta.url),
-    "utf8",
-  );
-  const prefix = page === "home" ? "./" : "../";
-  if (nested) {
-    html = html
-      .replaceAll('href="./', 'href="../')
-      .replaceAll('src="./', 'src="../')
-      .replaceAll('srcset="./', 'srcset="../')
-      .replaceAll(", ./images/", ", ../images/");
-    html = html.replace(
-      /(href|src)="((?:home|machine-demo|production-demo)\.(?:css|js))"/g,
-      '$1="../$2"',
-    );
-  }
-  html = html.replace(/\{\{([\w.]+)\}\}/g, (_, path) => {
-    const value = path.split(".").reduce((data, key) => data?.[key], site);
-    if (value === undefined)
-      throw Error(`Unknown data token ${path} in ${template}`);
-    return value;
-  });
-  html = html.replace(/<header>[\s\S]*?<\/header>/, header(page, prefix));
-  html = html.replace(/<footer\b[\s\S]*?<\/footer>/, footer(prefix, site));
-  html = html.replace(
-    /<link rel="icon"[^>]+>/,
-    `<link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">`,
-  );
-  html = html.replace(
-    "</head>",
-    `<script type="module" src="${prefix}experience.js"></script></head>`,
-  );
-  if (!html.includes('property="og:image"'))
-    html = html.replace(
-      "</head>",
-      `<meta property="og:image" content="${prefix}images/cl2-hero.webp"></head>`,
-    );
-  html = html.replace(
-    /(<meta property="og:image" content=")[^"]*(">)/,
-    `$1${site.publicDemoUrl}images/cl2-hero.webp$2`,
-  );
-  html = html.replace(
-    "</head>",
-    `<meta property="og:url" content="${site.publicDemoUrl}${page === "home" ? "" : page + "/"}"></head>`,
-  );
-  // Allow headings and paragraphs to wrap naturally instead of preserving screenshot line breaks.
-  html = html.replace(
-    /<(h1|h2|p)(\b[^>]*)>([\s\S]*?)<\/\1>/g,
-    (_, tag, attrs, content) =>
-      `<${tag}${attrs}>${content.replace(/<br\b[^>]*>/g, " ")}</${tag}>`,
-  );
-  html = html.replace(
-    /<form\b([^>]*)>/g,
-    `<form$1><div class="form-intro"><span class="demo-badge">Демонстрационная форма</span><p>Можно проверить заполнение. Данные не отправляются; используйте примеры.</p></div>`,
-  );
-  html = html.replaceAll(
-    "Согласен на обработку персональных данных",
-    "Пример согласия на обработку данных (необязательно в демо)",
-  );
-  html = html.replace(
-    /<p class="(?:form-disclaimer|s-demo-form-note)">[\s\S]*?<\/p>/g,
+  [
     "",
-  );
-  html = html.replace(
-    /<(dl|div) class="(specs|m-key-specs|r-specs)">/g,
-    `${demoNote}<$1 class="$2">`,
-  );
-  html = html.replace(
-    /(<p class="(?:demo-price|m-price)">[\s\S]*?<\/p>)/g,
-    '$1<p class="price-note">Демонстрационная цена, не публичная оферта.</p>',
-  );
-  html = html.replace(
-    /(<h[23]>12 месяцев[\s\S]*?<\/h[23]>)/g,
-    '<span class="demo-badge">Пример гарантийного срока</span>$1',
-  );
-  html = html.replace(
-    /(<section id="(?:specifications|installation)"[^>]*>)/g,
-    "$1",
-  );
-  html = html.replace(
-    '<table><caption class="visually-hidden">',
-    "<table><caption>",
-  );
-  html = html.replace(
-    /(<(?:div|p) class="(?:demo-contacts|p-demo-contact)">)/g,
-    '<p class="data-note">Контакты приведены для примера и не работают.</p>$1',
-  );
-  html = html.replaceAll("из референса", "демонстрационной модели");
-  html = html.replaceAll(
-    "Собственный сервис в Москве. Поставки и обслуживание в регионах согласуем отдельно.",
-    "Собственное обслуживание в Москве. Формат помощи по конкретному адресу и возможность поставки в регион требуют согласования.",
-  );
-  if (page === "home") {
-    html = html.replace(
-      /<a class="button hero-button"[\s\S]*?<\/a>/,
-      `<a class="button hero-button" href="#contact" data-topic="purchase" data-source="hero">Получить предложение <span aria-hidden="true">↗</span></a><a class="underlined hero-secondary" href="./kofemashina/" data-event="product_view">Посмотреть кофемашину →</a>`,
+    "Главная",
+    "Профессиональная кофемашина МСК",
+    "Российская сборка. Ищем партнёров для продаж и сервиса в регионах. Прямые продажи — в Москве",
+    "Обсудить партнёрство",
+    "partneram/#request",
+    "Кофемашина для кофейни",
+    "kofemashina/",
+    "cl2-hero",
+    "Для дистрибьюторов и кофеен",
+  ],
+  [
+    "kofemashina",
+    "Кофемашина",
+    "Кофемашина МСК для кофейни",
+    "Российская сборка, гарантия 1 год и сервис в Москве. Рассмотрите машину и запросите условия покупки",
+    "Получить предложение",
+    "#request",
+    "Характеристики",
+    "#specifications",
+    "cl2-hero",
+    "Для своей кофейни",
+  ],
+  [
+    "proizvodstvo",
+    "Сборка",
+    "Российская сборка кофемашины МСК",
+    "Собираем машину по собственному проекту. Рассказываем о конструкции и подходе к сборке",
+    "Обсудить поставку",
+    "#request",
+    "О кофемашине",
+    "kofemashina/",
+    "cl2-controls",
+    "Проект и сборка",
+  ],
+  [
+    "servis",
+    "Сервис и гарантия",
+    "Сервис и гарантия МСК",
+    "Гарантия на кофемашину — 1 год. В Москве работают наши техники и сервисный центр",
+    "Обратиться в сервис",
+    "#request",
+    "Гарантия и обслуживание",
+    "#warranty",
+    "cl2-steam",
+    "Поддержка владельцев",
+  ],
+  [
+    "partneram",
+    "Партнёрам",
+    "Партнёрство с МСК в вашем регионе",
+    "Приглашаем компании, готовые продавать кофемашины и организовать их обслуживание. Обсудим регион, объём закупки и условия сотрудничества",
+    "Обсудить партнёрство",
+    "#request",
+    "Изучить кофемашину",
+    "kofemashina/",
+    "cl2-technical",
+    "Дистрибьюторам",
+  ],
+  [
+    "kontakty",
+    "Контакты",
+    "Контакты МСК",
+    "Покупка кофемашины, партнёрство и сервис — выберите тему обращения",
+    "Связаться с нами",
+    "#request",
+    "",
+    "",
+    "",
+    "Начнём с вашего вопроса",
+  ],
+];
+const link = (href, prefix) => (href.startsWith("#") ? href : prefix + href);
+const image = (name, alt, prefix) =>
+  '<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="' +
+  prefix +
+  "images/" +
+  name +
+  '.webp" alt="' +
+  alt +
+  '" width="1448" height="1086" loading="lazy"></button><figcaption>' +
+  alt +
+  ". Визуализация по ранее предоставленным фотографиям.</figcaption></figure>";
+const card = (title, text, href, prefix, cta = "Подробнее →") =>
+  "<article><h3>" +
+  title +
+  "</h3><p>" +
+  text +
+  "</p>" +
+  (href ? '<a href="' + link(href, prefix) + '">' + cta + "</a>" : "") +
+  "</article>";
+const section = (title, content, id = "") =>
+  '<section class="section container"' +
+  (id ? ' id="' + id + '"' : "") +
+  "><h2>" +
+  title +
+  "</h2>" +
+  content +
+  "</section>";
+function content(page, p) {
+  const paths =
+    '<div class="cards two">' +
+    card(
+      "Партнёрам",
+      "Продажа оборудования и организация обслуживания в своём регионе. Обсудим компанию, объём партии и условия поставки.",
+      "partneram/",
+      p,
+      "Условия партнёрства →",
+    ) +
+    card(
+      "Для своей кофейни",
+      "Покупка одной машины для заведения в Москве. Уточним комплектацию, установку и обслуживание.",
+      "kofemashina/",
+      p,
+      "Посмотреть машину →",
+    ) +
+    "</div>";
+  const support =
+    '<div class="cards">' +
+    card(
+      "Российская сборка",
+      "Машина собирается по собственному проекту.",
+      "proizvodstvo/",
+      p,
+    ) +
+    card(
+      "Гарантия " + site.warranty,
+      "Порядок обращения и условия покрытия уточняются перед поставкой.",
+      "servis/#warranty",
+      p,
+    ) +
+    card(
+      "Сервис в Москве",
+      "В Москве работают техники и сервисный центр. Возможность обслуживания в области обсуждается отдельно.",
+      "servis/",
+      p,
+    ) +
+    "</div>";
+  if (page === "")
+    return (
+      section("Ваш путь к МСК", paths) +
+      section(
+        "Одна машина. Два направления работы.",
+        '<div class="split">' +
+          image("cl2-hero", "Общий вид кофемашины со стороны бариста", p) +
+          '<div><p class="eyebrow">Профессиональная кофемашина</p><h3>Познакомьтесь с конструкцией</h3><p>Рабочее название машины — МСК. Рассмотрите корпус, панель управления и рабочую зону.</p><a class="button" href="' +
+          p +
+          'kofemashina/">Изучить кофемашину</a></div></div>',
+      ) +
+      section(
+        "Развиваем региональное партнёрство",
+        '<p class="lead">Ищем компании, которые смогут продавать машины и организовать сервис в своём регионе.</p><a class="button" href="' +
+          p +
+          'partneram/#request">Обсудить свой регион</a>',
+      ) +
+      section("Сборка, гарантия и поддержка", support)
     );
-    html = html.replace(
-      "<h1>Профессиональная рожковая кофемашина <span>Coffee Lux.</span></h1>",
-      "<h1>Кофемашина для тех, кто работает <span>с кофе.</span></h1>",
+  if (page === "kofemashina")
+    return (
+      section(
+        "Рассмотрите машину",
+        '<div class="cards">' +
+          image("cl2-hero", "Вид спереди", p) +
+          image("cl2-technical", "Задняя панель", p) +
+          image("cl2-controls", "Панель управления и манометр", p) +
+          "</div>",
+      ) +
+      section(
+        "Характеристики",
+        '<p class="lead">Подробная техническая спецификация готовится к публикации.</p><p>Бойлер, мощность, габариты, масса и требования к подключению будут указаны после проверки документации машины.</p><a href="#request">Запросить технические данные →</a>',
+        "specifications",
+      ) +
+      section(
+        "Что входит в предложение",
+        '<p class="lead">Состав комплектации, подготовку рабочего места и условия поставки уточним при обращении.</p><p>Рекомендованная розничная цена — <strong>' +
+          site.retailPrice +
+          "</strong>. Доставку и состав предложения необходимо согласовать.</p>",
+        "installation",
+      ) +
+      section("Сборка и обслуживание", support) +
+      section(
+        "Покупка для вашего заведения",
+        "<p>" +
+          site.geography +
+          '</p><a class="button" href="#request">Получить предложение</a><p>Представляете региональную компанию? <a href="' +
+          p +
+          'partneram/">Посмотрите партнёрские условия →</a></p>',
+      )
     );
-    html = html.replace(
-      '<section class="equipment">',
-      '<section class="container home-use"><p class="eyebrow">Ваша рабочая ситуация</p><h2>Начнём с задач заведения</h2><div class="use-grid"><article><span>01 / Кофейня</span><h3>Поток и меню</h3><p>Обсудим нагрузку в часы пик, долю молочных напитков и работу бариста.</p></article><article><span>02 / Ресторан</span><h3>Место и подключение</h3><p>Уточним пространство на стойке, водоподготовку и доступ для обслуживания.</p></article><article><span>03 / Новый проект</span><h3>Поставка и запуск</h3><p>Согласуем комплект, подготовку рабочего места и порядок передачи машины.</p></article></div></section><section class="equipment">',
+  if (page === "proizvodstvo")
+    return (
+      section(
+        "Собственный проект. Российская сборка.",
+        '<div class="split"><div><p class="lead">МСК собирается в России по собственному проекту команды.</p><p>Изготовление связано с Китаем. Подробный состав и происхождение отдельных компонентов уточняются по документации.</p><p>Здесь собраны сведения о проекте и доступные изображения внешних узлов. Подробности технологии сборки будут дополнены материалами команды.</p></div>' +
+          image("cl2-technical", "Задняя панель и корпус машины", p) +
+          "</div>",
+      ) + section("Продолжить знакомство", paths)
     );
-    html = html.replace(
-      '</dl><p class="demo-price">',
-      '</dl><p class="demo-price">',
+  if (page === "servis")
+    return (
+      section(
+        "Гарантия — " + site.warranty,
+        '<p class="lead">Срок гарантии согласован. Условия покрытия и порядок гарантийного обращения необходимо уточнить перед поставкой.</p><p>Опишите вопрос, укажите город и способ связи. Сведения о покупке, серийный номер и изображение помогут, если они у вас есть.</p>',
+        "warranty",
+      ) +
+      section(
+        "Где доступна поддержка",
+        '<div class="cards">' +
+          card("Москва", "Работают техники и сервисный центр.", null, p) +
+          card(
+            "Московская область",
+            "Возможность обслуживания согласовывается индивидуально.",
+            null,
+            p,
+          ) +
+          card(
+            "Другие регионы",
+            "Условия зависят от присутствия партнёра и его сервисных возможностей. Региональное направление развивается.",
+            null,
+            p,
+          ) +
+          "</div>",
+      ) +
+      section(
+        "Как обратиться",
+        '<p class="lead">Достаточно города, контакта и описания ситуации.</p><p>Серийный номер и фото необязательны. Рабочий телефон, часы сервиса и адрес приёма будут добавлены после подтверждения.</p><a class="button" href="#request">Подготовить обращение</a>',
+      )
     );
-    html = html.replace(
-      /(<img class="detail-photo"[^>]+>)/,
-      '$1<p class="image-caption">Иллюстрация демонстрационной модели. Две группы, управление и работа с паром — <a href="./kofemashina/#details">рассмотрите детали →</a></p>',
-    );
-  }
-  if (page === "kofemashina") {
-    html = html.replace(
-      "<h3>Для ежедневной работы за баром</h3>",
-      '<p class="m-subtitle">Для ежедневной работы за баром</p>',
-    );
-    html = html.replace(
-      /(<div class="m-offer">)([\s\S]*?<p class="m-subtitle">[\s\S]*?<\/p>)/,
-      '$1<div class="m-offer-heading">$2</div>',
-    );
-    html = html.replace(
-      '<section class="container m-features">',
-      '<section id="details" class="container m-features">',
-    );
-    html = html.replace(
-      /(<figure>)\s*(<img[^>]+>)/g,
-      '$1<button type="button" class="gallery-trigger" aria-label="Рассмотреть деталь кофемашины" data-gallery>$2</button>',
-    );
-    html = html
-      .replaceAll("Паспорт модели ↗", "Запросить паспорт →")
-      .replaceAll("Схема установки ↗", "Запросить схему →")
-      .replaceAll("Руководство ↗", "Запросить руководство →");
-    html = html.replace(
-      /(<section id="installation"[^>]*>[\s\S]*?<h2>[\s\S]*?<\/h2>)/,
-      "$1" + demoNote,
-    );
-  }
-  if (page === "proizvodstvo") {
-    html = html.replace(
-      /(<h2>За оборудованием[\s\S]*?<\/h2>)/,
-      '$1<p class="image-caption">Сгенерированная сцена. Состав команды и распределение ответственности требуют подтверждения.</p>',
-    );
-    html = html.replace(
-      "Москва. Здесь собрана первая партия Coffee Lux.",
-      "Иллюстрация сборки. Первая партия Coffee Lux собрана в Москве.",
-    );
-    html = html.replace(
-      "<h2>Что делаем в Москве</h2>",
-      '<span class="demo-badge">Иллюстративное описание процесса</span><h2>От сборки к передаче машины</h2>',
-    );
-    html = html.replace("Паспорт модели <span", "Спецификация модели <span");
-    html = html.replace(
-      "<h2>За оборудованием — люди.</h2>",
-      '<h2>За оборудованием — люди.</h2><p class="image-caption">Сцена сгенерирована. Состав команды и распределение ответственности уточняются.</p>',
-    );
-  }
-  if (page === "servis") {
-    html = html.replace(
-      '<p class="s-moscow">Собственный сервис в Москве</p>',
-      `<p class="s-moscow">Собственный сервис в Москве</p><p class="s-direct-contact"><span>Телефон сервиса · пример</span><strong>${site.demo.servicePhone}</strong></p>`,
-    );
-    html = html
-      .replaceAll("Добавить фото", "Предпросмотр фото")
-      .replaceAll("Запросить PDF", "Запросить документ");
-    html = html.replaceAll(
-      '<span class="s-pdf">PDF</span>',
-      '<span class="s-pdf" aria-hidden="true">DOC</span>',
-    );
-  }
   if (page === "partneram")
-    html = html.replace(
-      '<section class="r-terms dark"',
-      '<section class="r-terms dark"',
+    return (
+      section(
+        "Кому подойдёт сотрудничество",
+        '<div class="cards">' +
+          card(
+            "Поставщикам оборудования",
+            "Работаете с профессиональным кофейным оборудованием и помогаете заведениям выбрать машину.",
+            null,
+            p,
+          ) +
+          card(
+            "Региональным компаниям",
+            "Знаете свой рынок и планируете развивать продажи оборудования.",
+            null,
+            p,
+          ) +
+          card(
+            "Сервисным командам",
+            "Обслуживаете кофейное оборудование и хотите обсудить направление продаж.",
+            null,
+            p,
+          ) +
+          "</div>",
+      ) +
+      section(
+        "Что обсудим вместе",
+        '<div class="cards">' +
+          card(
+            "Компания и регион",
+            "Расскажите о деятельности, опыте и территории работы.",
+            null,
+            p,
+          ) +
+          card(
+            "Партия и поставка",
+            "Обсудим предполагаемый объём, цену и коммерческие условия. Минимальный заказ пока не установлен.",
+            null,
+            p,
+          ) +
+          card(
+            "Продажи и обслуживание",
+            "Уточним, как можно организовать техническую поддержку в вашем регионе.",
+            null,
+            p,
+          ) +
+          "</div><p>Обучение, материалы, эксклюзивные условия и отсрочка могут стать предметом переговоров.</p>",
+        "partner-terms",
+      ) +
+      section(
+        "Машина для партнёра",
+        '<div class="split">' +
+          image("cl2-hero", "Кофемашина МСК, общий вид", p) +
+          "<div><h3>Российская сборка по собственному проекту</h3><p>Гарантия — " +
+          site.warranty +
+          '. Подробную комплектацию, спецификацию и условия поставки обсуждаем с партнёром.</p><a class="button" href="' +
+          p +
+          'kofemashina/">Изучить кофемашину</a></div></div>',
+      )
     );
-  if (page === "kontakty") {
-    // DOM and visual order agree: introduction → direct channels → secondary actions.
-    html = html.replace(
-      /(<section class="container ct-hero"><div>[\s\S]*?)(<a class="button" href="#directions">[\s\S]*?<div class="ct-hero-links">[\s\S]*?<\/div>)(<\/div><aside[\s\S]*?<\/aside>)/,
-      '$1$3<div class="ct-actions">$2</div>',
-    );
-    html = html.replace(
-      "Единый телефон</p>",
-      'Единый телефон <span class="inline-demo">пример</span></p>',
-    );
-    html = html.replace(
-      "Электронная почта</p>",
-      'Электронная почта <span class="inline-demo">пример</span></p>',
-    );
-    html = html
-      .replaceAll("Построить маршрут ↗", "Показать на схеме ↓")
-      .replaceAll("Маршрут к офису ↗", "Офис на схеме ↗")
-      .replaceAll("Маршрут к сервису ↗", "Сервис на схеме ↗");
-    html = html
-      .replaceAll("Согласовать визит →", "Подготовить запрос на визит →")
-      .replaceAll("Согласовать приём →", "Подготовить запрос в сервис →");
-    html = html.replaceAll(
-      '<p class="ct-address-contact">',
-      '<p class="address-demo">Демонстрационный адрес и контакт</p><p class="ct-address-contact">',
-    );
-  }
-  html = replaceHero(html, page, prefix, site);
-  html = html.replace(/<img\b[^>]*>/g, (tag) => {
-    const match = tag.match(/src="([^" ]*\/images\/([^"/]+))"/);
-    if (!match || !imageMeta[match[2]]) return tag;
-    const info = imageMeta[match[2]],
-      base = match[1].slice(0, match[1].lastIndexOf("/") + 1);
-    tag = tag.replace(/ (?:width|height|srcset|sizes|loading)="[^"]*"/g, "");
-    const hero = tag.includes('fetchpriority="high"');
-    const columns =
-      page === "kontakty" && !hero
-        ? "(min-width: 1001px) 28vw, (min-width: 601px) 42vw, 90vw"
-        : "(min-width: 1001px) 60vw, 94vw";
-    return tag.replace(
-      ">",
-      ` width="${info.width}" height="${info.height}" loading="${hero ? "eager" : "lazy"}" decoding="async" srcset="${base}${match[2].replace(".webp", "-720.webp")} 720w, ${match[1]} ${info.width}w" sizes="${columns}">`,
-    );
-  });
-  html = html.replace("</body>", galleryDialog + "</body>");
-  if (html.includes("{{")) throw Error(`Unresolved data in ${output}`);
-  await writeFile(new URL(`../${output}`, import.meta.url), html);
+  return (
+    section(
+      "Выберите тему",
+      '<div class="cards">' +
+        card(
+          "Партнёрство",
+          "Продажа оборудования и организация сервиса в регионе.",
+          "partneram/#request",
+          p,
+          "Обсудить партнёрство →",
+        ) +
+        card(
+          "Покупка",
+          "Кофемашина для заведения в Москве.",
+          "kofemashina/#request",
+          p,
+          "Обсудить покупку →",
+        ) +
+        card(
+          "Сервис",
+          "Вопрос по машине, гарантии или обслуживанию.",
+          "servis/#request",
+          p,
+          "Подготовить обращение →",
+        ) +
+        "</div>",
+    ) +
+    section(
+      "Контакты и посещение",
+      '<p class="lead">Рабочие телефон, электронная почта и адрес пока не предоставлены.</p><p>График, способы связи и порядок визита появятся после подтверждения. Для обсуждения прототипа можно проверить форму ниже.</p>',
+    )
+  );
 }
-console.log("Generated six pages with shared components and data/site.json.");
+function form(page) {
+  const topic =
+    page === "partneram" || page === ""
+      ? "partnership"
+      : page === "servis"
+        ? "service"
+        : "purchase";
+  const field = (label, name, required = false, type = "text") =>
+    "<label>" +
+    label +
+    (required ? ' <span aria-hidden="true">*</span>' : "") +
+    '<input name="' +
+    name +
+    '" type="' +
+    type +
+    '" ' +
+    (required ? "required" : "") +
+    '><span class="error" data-error="' +
+    name +
+    '"></span></label>';
+  return (
+    '<section id="request" class="section request"><div class="container split"><div><p class="eyebrow">Обращение в МСК</p><h2>' +
+    ({
+      partneram: "Расскажите о компании и регионе",
+      servis: "Опишите ваш вопрос",
+      kofemashina: "Обсудим покупку",
+    }[page] || "Начнём разговор") +
+    '</h2><p>Рабочие каналы связи готовятся к подключению.</p><p class="data-note form-intro">Прототип для согласования. Форма проверяет заполнение, данные не отправляются. Используйте примеры.</p></div><form novalidate data-page="' +
+    (page || "home") +
+    '"><input type="hidden" name="requestPage" value="' +
+    (page || "home") +
+    '"><label>Тема<select name="topic">' +
+    [
+      ["partnership", "Партнёрство"],
+      ["purchase", "Покупка"],
+      ["service", "Сервис"],
+    ]
+      .map(
+        ([v, t]) =>
+          '<option value="' +
+          v +
+          '"' +
+          (v === topic ? " selected" : "") +
+          ">" +
+          t +
+          "</option>",
+      )
+      .join("") +
+    "</select></label>" +
+    field("Имя", "name") +
+    '<div class="partner-fields">' +
+    field("Компания", "company") +
+    '<label>Сервисные специалисты<select name="serviceSetup"><option value="">Обсудим при обращении</option><option>Есть своя команда</option><option>Работаем со сторонним сервисом</option><option>Планируем организовать сервис</option></select></label>' +
+    field("Предполагаемый объём, машин", "quantity", false, "number") +
+    "</div>" +
+    field("Город или регион", "city", true) +
+    '<label>Способ связи<select name="contactMethod"><option value="phone">Телефон</option><option value="email">Электронная почта</option></select></label>' +
+    field("Контакт", "contact", true, "tel") +
+    '<label>Комментарий<textarea name="message" rows="4"></textarea><span class="error" data-error="message"></span></label><div class="service-fields">' +
+    field("Серийный номер, если известен", "serial") +
+    '<label>Фото, если есть<input type="file" name="photo" accept="image/jpeg,image/png,image/webp"><span class="file-note">Локальный предпросмотр, до 10 МБ.</span></label><img class="upload-preview" alt="Предпросмотр выбранного фото" hidden><button type="button" class="remove-photo" hidden>Убрать фото</button></div><button class="button" type="submit">Проверить обращение</button><p class="form-status" role="status" tabindex="-1"></p></form></div></section>'
+  );
+}
+for (const [
+  page,
+  label,
+  title,
+  intro,
+  cta,
+  target,
+  secondary,
+  secondTarget,
+  photo,
+  eyebrow,
+] of pages) {
+  const p = page ? "../" : "./";
+  const nav = pages
+    .slice(1)
+    .map(
+      ([r, l]) =>
+        '<a href="' +
+        p +
+        r +
+        '/"' +
+        (r === page ? ' aria-current="page"' : "") +
+        ">" +
+        l +
+        "</a>",
+    )
+    .join("");
+  const headerTarget =
+    page === "servis" ||
+    page === "kofemashina" ||
+    page === "partneram" ||
+    page === "kontakty"
+      ? "#request"
+      : p + "partneram/#request";
+  const headerText =
+    page === "servis"
+      ? "Обратиться в сервис"
+      : page === "kofemashina"
+        ? "Получить предложение"
+        : page === "kontakty"
+          ? "Связаться с нами"
+          : "Партнёрам";
+  const pricing =
+    page === "kofemashina"
+      ? '<p class="price">' +
+        site.retailPrice +
+        '</p><p class="hero-note">Рекомендованная розничная цена</p>'
+      : page === "partneram"
+        ? '<p class="price">' +
+          site.partnerPrice +
+          '</p><p class="hero-note">Партнёрский ориентир ' +
+          site.partnerCondition +
+          "</p>"
+        : "";
+  const hero =
+    '<section class="msk-hero ' +
+    (photo ? "has-photo" : "compact") +
+    '">' +
+    (photo
+      ? '<img class="hero-photo" src="' +
+        p +
+        "images/" +
+        photo +
+        '.webp" width="1448" height="1086" alt="" fetchpriority="high">'
+      : "") +
+    '<div class="hero-shade"></div><div class="container"><div class="hero-copy"><p class="eyebrow">' +
+    eyebrow +
+    "</p><h1>" +
+    title +
+    '</h1><p class="lead">' +
+    intro +
+    "</p>" +
+    pricing +
+    '<div class="actions"><a class="button" data-primary href="' +
+    link(target, p) +
+    '">' +
+    cta +
+    "</a>" +
+    (secondary
+      ? '<a href="' + link(secondTarget, p) + '">' + secondary + "</a>"
+      : "") +
+    "</div>" +
+    (page === ""
+      ? '<p class="hero-note">Российская сборка · Гарантия 1 год · Сервис в Москве</p>'
+      : "") +
+    (photo
+      ? '<p class="visual-note">Предметная визуализация по фотографиям</p>'
+      : '<p class="hero-note">Рабочие контакты ожидают подтверждения</p>') +
+    "</div></div></section>";
+  const html =
+    '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
+    title +
+    '</title><meta name="description" content="' +
+    intro +
+    '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
+    title +
+    '"><meta property="og:description" content="' +
+    intro +
+    '"><meta property="og:image" content="' +
+    site.publicDemoUrl +
+    'images/cl2-hero.webp"><meta property="og:url" content="' +
+    site.publicDemoUrl +
+    (page ? page + "/" : "") +
+    '"><link rel="icon" href="' +
+    p +
+    'favicon.svg"><link rel="stylesheet" href="' +
+    p +
+    'msk.css"><script type="module" src="' +
+    p +
+    'prototype.js"></script></head><body data-page="' +
+    page +
+    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" href="' +
+    p +
+    '">МСК<span>.</span></a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
+    nav +
+    '<a class="button" href="' +
+    headerTarget +
+    '">' +
+    headerText +
+    '</a></nav></div></header><main id="main">' +
+    hero +
+    content(page, p) +
+    form(page) +
+    '</main><footer><div class="container"><div class="split"><div><a class="brand" href="' +
+    p +
+    '">МСК<span>.</span></a><p>' +
+    site.origin +
+    ".</p><p>" +
+    site.geography +
+    '</p></div><nav aria-label="Навигация в подвале">' +
+    nav +
+    '</nav></div><p id="demo-info">МСК — рабочее название. Название юридического лица и реквизиты ожидают подтверждения. Предметные изображения — ранее подготовленные визуализации по фотографиям. Цены и срок гарантии указаны по уточнениям клиента. Контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer><dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
+  await writeFile(
+    new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),
+    html,
+  );
+}
+console.log("Generated six МСК pages from client-confirmed positioning.");
