@@ -1,0 +1,25 @@
+{
+  "brand": "Coffee Lux",
+  "legalEntity": null,
+  "brandLegalRelationship": null,
+  "registrationDetails": null,
+  "assemblyAddress": null,
+  "legalAddress": null,
+  "visitorAddress": null,
+  "contacts": [],
+  "operations": [],
+  "checks": [],
+  "team": [],
+  "documents": [],
+  "photos": [],
+  "visits": null,
+  "leadEndpoint": null,
+  "privacy": null,
+  "sources": [
+    {
+      "id": "manufacturer-brief-2026-12-02",
+      "type": "provided_brief",
+      "description": "Бриф страницы «Производство и компания», разделы 1 и 3. Первая небольшая партия собрана в Москве; одна профессиональная рожковая кофемашина; прямые продажи в пределах собственного московского обслуживания; региональное партнёрство — отдельное развивающееся направление."
+    }
+  ]
+}
