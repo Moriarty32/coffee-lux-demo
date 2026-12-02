@@ -146,7 +146,7 @@ if (map) {
 for (const section of document.querySelectorAll("main > section")) {
   if (
     !section.querySelector('img[src*="/images/"][src$=".webp"]') ||
-    section.querySelector(".image-caption,.data-note,figcaption,.s-upload-help")
+    section.querySelector(".image-caption,.data-note,figcaption,.s-upload-help,.hero-disclosure")
   )
     continue;
   const container = section.querySelector(".container") || section;

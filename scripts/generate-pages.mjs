@@ -1,3 +1,4 @@
+import { replaceHero } from "./hero.mjs";
 import "./extra-reference.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { header, footer, galleryDialog } from "./site-shell.mjs";
@@ -219,6 +220,7 @@ for (const [template, output, page, nested] of pages) {
       '<p class="address-demo">Демонстрационный адрес и контакт</p><p class="ct-address-contact">',
     );
   }
+  html = replaceHero(html, page, prefix, site);
   html = html.replace(/<img\b[^>]*>/g, (tag) => {
     const match = tag.match(/src="([^" ]*\/images\/([^"/]+))"/);
     if (!match || !imageMeta[match[2]]) return tag;
