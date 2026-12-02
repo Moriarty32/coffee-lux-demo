@@ -1,0 +1,57 @@
+import { readFile, access } from "node:fs/promises";
+import { resolve, dirname, join } from "node:path";
+const root = resolve(process.argv[2] || "dist");
+const pages = [
+  "index.html",
+  "kofemashina/index.html",
+  "proizvodstvo/index.html",
+  "servis/index.html",
+  "partneram/index.html",
+  "kontakty/index.html",
+];
+const failures = [];
+for (const page of pages) {
+  const file = join(root, page),
+    html = await readFile(file, "utf8");
+  if ((html.match(/<h1\b/g) || []).length !== 1)
+    failures.push(`${page}: expected one H1`);
+  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+  if (ids.length !== new Set(ids).size) failures.push(`${page}: duplicate IDs`);
+  if (html.includes("{{")) failures.push(`${page}: unresolved data token`);
+  if (!html.includes("noindex"))
+    failures.push(`${page}: demo indexing protection missing`);
+  if (!html.includes("form-intro")) failures.push(`${page}: form mode missing`);
+  for (const match of html.matchAll(
+    /<(a|img|script|link)\b[^>]*\b(href|src)="([^"]+)"/g,
+  )) {
+    const [, tag, , value] = match;
+    if (/^(https?:|data:)/.test(value)) continue;
+    if (/^(tel:|mailto:)/.test(value)) {
+      failures.push(`${page}: example contact must not initiate communication`);
+      continue;
+    }
+    const url = new URL(value, "https://audit.local/" + page);
+    let target = join(root, decodeURIComponent(url.pathname));
+    if (url.pathname.endsWith("/")) target = join(target, "index.html");
+    try {
+      await access(target);
+    } catch {
+      failures.push(`${page}: missing ${tag} resource ${value}`);
+      continue;
+    }
+    if (tag === "a" && url.hash) {
+      const destination = await readFile(target, "utf8");
+      if (
+        !destination.includes(`id="${decodeURIComponent(url.hash.slice(1))}"`)
+      )
+        failures.push(`${page}: missing anchor ${value}`);
+    }
+  }
+}
+if (failures.length) {
+  console.error(failures.join("\n"));
+  process.exitCode = 1;
+} else
+  console.log(
+    "Six built pages: headings, IDs, resources, routes, anchors and demo contracts passed.",
+  );

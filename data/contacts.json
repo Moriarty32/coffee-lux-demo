@@ -10,5 +10,6 @@
   "companyCard": null,
   "generalQuestionRecipient": null,
   "leadEndpoint": null,
-  "privacy": null
+  "privacy": null,
+  "_usage": "Архив исходного брифа. Текущие страницы используют только data/site.json; этот файл не подключён к сборке."
 }

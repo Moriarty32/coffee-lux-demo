@@ -6,7 +6,8 @@
     "dev": "node scripts/generate-pages.mjs && vite --host 0.0.0.0",
     "build": "node scripts/generate-pages.mjs && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "generate": "node scripts/generate-pages.mjs"
+    "generate": "node scripts/generate-pages.mjs",
+    "check": "node scripts/check-site.mjs"
   },
   "devDependencies": {
     "vite": "^6.4.1"

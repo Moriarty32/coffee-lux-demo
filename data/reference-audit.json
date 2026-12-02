@@ -1,249 +1,2581 @@
 {
-  "results": [
+  "title": "Coffee Lux — исследование, переработка и проверка",
+  "date": "2026-12-02",
+  "baseline": {
+    "commit": "5261f85cf1a93c4494dc6235bb0c903d5590c284",
+    "branch": "main",
+    "remote": "https://github.com/Moriarty32/coffee-lux-demo.git",
+    "workingChanges": "Изменённых отслеживаемых файлов не было. Шесть пользовательских PNG оставлены нетронутыми и не добавлены в git.",
+    "publication": "GitHub Pages workflow из main; исходный успешный run 46879198978; все шесть опубликованных HTML побайтно совпали с локальным dist до изменений.",
+    "stack": "Vanilla HTML/CSS/JS + Vite 6.4.6; зависимости интерфейса не добавлены."
+  },
+  "direction": "Предметная подача оборудования, тёплый фон, графитовые информационные секции и терракотовые действия. Чёткая геометрия и спокойная типографика, без каталога несуществующих моделей, золота, параллакса и анимации важного текста.",
+  "research": [
     {
-      "name": "home",
-      "path": "/",
-      "widths": [
-        {
-          "width": 360,
-          "scrollWidth": 360,
-          "textOverflow": []
-        },
-        {
-          "width": 390,
-          "scrollWidth": 390,
-          "textOverflow": []
-        },
-        {
-          "width": 768,
-          "scrollWidth": 768,
-          "textOverflow": []
-        },
-        {
-          "width": 1024,
-          "scrollWidth": 1024,
-          "textOverflow": []
-        },
-        {
-          "width": 1448,
-          "scrollWidth": 1448,
-          "textOverflow": []
-        }
-      ],
-      "h1": "Профессиональная\nрожковая\nкофемашина\nCoffee Lux.",
-      "broken": [],
-      "reference": "Премиальная страница Coffee Lux.png",
-      "desktopScreenshot": "output/playwright/audit-home-desktop.png",
-      "mobileScreenshot": "output/playwright/audit-home-mobile.png",
-      "visuallyReviewed": true
+      "brand": "Victoria Arduino",
+      "url": "https://victoriaarduino.com/",
+      "component": "Главная: продуктовые входы и материалы моделей",
+      "observed": "Выделены ключевые машины и отдельный вход к брошюрам.",
+      "benefit": "Позволяет перейти от интереса к конкретному оборудованию и документации.",
+      "application": "Одна основная модель и заметный переход к характеристикам; документы только как честный запрос.",
+      "limits": "Каталог и сравнитель не подходят проекту с одной моделью. Повторный доступ к Eagle One ограничен защитой; поведение этой страницы не заявляется проверенным.",
+      "date": "2026-12-02"
     },
     {
-      "name": "production",
-      "path": "/proizvodstvo/",
-      "widths": [
-        {
-          "width": 360,
-          "scrollWidth": 360,
-          "textOverflow": []
-        },
-        {
-          "width": 390,
-          "scrollWidth": 390,
-          "textOverflow": []
-        },
-        {
-          "width": 768,
-          "scrollWidth": 768,
-          "textOverflow": []
-        },
-        {
-          "width": 1024,
-          "scrollWidth": 1024,
-          "textOverflow": []
-        },
-        {
-          "width": 1448,
-          "scrollWidth": 1448,
-          "textOverflow": []
-        }
-      ],
-      "h1": "Производство\nи компания\nCoffee Lux.",
-      "broken": [],
-      "reference": "Производство Coffee Lux.png",
-      "desktopScreenshot": "output/playwright/audit-production-desktop.png",
-      "mobileScreenshot": "output/playwright/audit-production-mobile.png",
-      "visuallyReviewed": true
+      "brand": "Sanremo",
+      "url": "https://www.sanremomachines.com/prodotti-sanremo/d8/",
+      "component": "D8: предметный кадр, описание базы и опций",
+      "observed": "Крупный полный вид оборудования; базовые особенности и опции перечислены отдельно.",
+      "benefit": "Помогает оценить предмет и не смешать основной комплект с дополнительными позициями.",
+      "application": "Полный вид без случайного обрезания, отдельные списки комплекта, дополнений и подготовки места.",
+      "limits": "Чужие возможности, цифры и фотографии не перенесены. Контакты изучены также на /contatti/.",
+      "date": "2026-12-02"
     },
     {
-      "name": "machine",
-      "path": "/kofemashina/",
-      "widths": [
-        {
-          "width": 360,
-          "scrollWidth": 360,
-          "textOverflow": [],
-          "note": "Accessible table caption is clipped using visually-hidden; excluded from visible overflow."
-        },
-        {
-          "width": 390,
-          "scrollWidth": 390,
-          "textOverflow": []
-        },
-        {
-          "width": 768,
-          "scrollWidth": 768,
-          "textOverflow": []
-        },
-        {
-          "width": 1024,
-          "scrollWidth": 1024,
-          "textOverflow": []
-        },
-        {
-          "width": 1448,
-          "scrollWidth": 1448,
-          "textOverflow": []
-        }
-      ],
-      "h1": "Coffee Lux CL-2",
-      "broken": [],
-      "reference": "Coffee Lux CL-2_ профессиональная кофемашина.png",
-      "desktopScreenshot": "output/playwright/audit-machine-desktop.png",
-      "mobileScreenshot": "output/playwright/audit-machine-mobile.png",
-      "visuallyReviewed": true
+      "brand": "Slayer",
+      "url": "https://slayerespresso.com/product/espresso-v3/",
+      "component": "Espresso V3: предметная подача и таблица Product Specifications",
+      "observed": "Описание, характеристики с единицами и действие запроса наличия/цены разделены.",
+      "benefit": "Технический специалист находит значения, покупатель — следующий шаг.",
+      "application": "Семантическая таблица, подписи единиц, запрос предложения и контекст запроса документа.",
+      "limits": "Отказ от нескольких моделей, кастомизации и чужих заявлений о производительности.",
+      "date": "2026-12-02"
     },
     {
-      "name": "service",
-      "path": "/servis/",
-      "widths": [
-        {
-          "width": 360,
-          "scrollWidth": 360,
-          "textOverflow": []
-        },
-        {
-          "width": 390,
-          "scrollWidth": 390,
-          "textOverflow": []
-        },
-        {
-          "width": 768,
-          "scrollWidth": 768,
-          "textOverflow": []
-        },
-        {
-          "width": 1024,
-          "scrollWidth": 1024,
-          "textOverflow": []
-        },
-        {
-          "width": 1448,
-          "scrollWidth": 1448,
-          "textOverflow": []
-        }
-      ],
-      "h1": "Сервис и гарантия\nCoffee Lux.",
-      "broken": [],
-      "reference": "Сервис и гарантия Coffee Lux.png",
-      "desktopScreenshot": "output/playwright/audit-service-desktop.png",
-      "mobileScreenshot": "output/playwright/audit-service-mobile.png",
-      "visuallyReviewed": true
+      "brand": "Dalla Corte",
+      "url": "https://www.dallacorte.com/xt-machines.html",
+      "component": "XT: детали конструкции и объяснение функции",
+      "observed": "Функции объясняются рядом с отдельными изображениями узлов.",
+      "benefit": "Связывает внешний вид с работой бариста.",
+      "application": "Галерея групп, органов управления и работы с паром; сценарии нагрузки, меню и рабочего места.",
+      "limits": "Не приписываем Coffee Lux технологии и характеристики XT.",
+      "date": "2026-12-02"
     },
     {
-      "name": "partners",
-      "path": "/partneram/",
-      "widths": [
-        {
-          "width": 360,
-          "scrollWidth": 360,
-          "textOverflow": []
-        },
-        {
-          "width": 390,
-          "scrollWidth": 390,
-          "textOverflow": []
-        },
-        {
-          "width": 768,
-          "scrollWidth": 768,
-          "textOverflow": []
-        },
-        {
-          "width": 1024,
-          "scrollWidth": 1024,
-          "textOverflow": []
-        },
-        {
-          "width": 1448,
-          "scrollWidth": 1448,
-          "textOverflow": []
-        }
-      ],
-      "h1": "Дилерам\nи региональным\nпартнёрам\nCoffee Lux.",
-      "broken": [],
-      "reference": "Партнёрство Coffee Lux для региональных дилеров.png",
-      "desktopScreenshot": "output/playwright/audit-partners-desktop.png",
-      "mobileScreenshot": "output/playwright/audit-partners-mobile.png",
-      "visuallyReviewed": true
+      "brand": "Rocket Espresso",
+      "url": "https://rocket-espresso.com/products/commercial-models",
+      "component": "Commercial models: иерархия и геометрия продуктовой сетки",
+      "observed": "Крупное название раздела и строгая сетка предметных областей.",
+      "benefit": "Чёткая предметная иерархия без декоративных карточек.",
+      "application": "Спокойные поверхности, более крупные изображения, единая геометрия и минимум теней.",
+      "limits": "На снятом браузерном экране часть фото не успела отобразиться; качество их загрузки и мобильный UX не оценивались. Каталог не копируется.",
+      "date": "2026-12-02"
     },
     {
-      "name": "contacts",
-      "path": "/kontakty/",
-      "widths": [
-        {
-          "width": 360,
-          "scrollWidth": 360,
-          "textOverflow": []
-        },
-        {
-          "width": 390,
-          "scrollWidth": 390,
-          "textOverflow": []
-        },
-        {
-          "width": 768,
-          "scrollWidth": 768,
-          "textOverflow": []
-        },
-        {
-          "width": 1024,
-          "scrollWidth": 1024,
-          "textOverflow": []
-        },
-        {
-          "width": 1448,
-          "scrollWidth": 1448,
-          "textOverflow": []
-        }
-      ],
-      "h1": "Контакты\nCoffee Lux.",
-      "broken": [],
-      "reference": "Контакты Coffee Lux_ адреса, карта и связь.png",
-      "desktopScreenshot": "output/playwright/audit-contacts-desktop.png",
-      "mobileScreenshot": "output/playwright/audit-contacts-mobile.png",
-      "visuallyReviewed": true
+      "brand": "Synesso",
+      "url": "https://synesso.com/",
+      "component": "Навигация Need Help → Resources and Support",
+      "observed": "Поддержка отделена от продуктовых и корпоративных разделов.",
+      "benefit": "Владелец может сразу искать помощь.",
+      "application": "Сервис сохраняет самостоятельную посадочную; кнопка в шапке ведёт к поддержке именно на этой странице.",
+      "limits": "Раздел /resources/ при повторном обращении показал защитную проверку. Его внутренние формы и документы не считаются проверенными.",
+      "date": "2026-12-02"
+    },
+    {
+      "brand": "La Cimbali",
+      "url": "https://www.cimbali.com/contacts/where",
+      "component": "Контакты: назначения точек и разделение продаж/поддержки",
+      "observed": "В адресном списке явно названы назначения точек и каналы продаж/технической помощи.",
+      "benefit": "Помогает выбрать контакт по задаче и месту.",
+      "application": "Три направления обращений и две явно демонстрационные точки; текстовые карточки сохраняются при отказе схемы.",
+      "limits": "Сеть и реальные адреса La Cimbali не являются доказательством сети Coffee Lux и не перенесены.",
+      "date": "2026-12-02"
     }
   ],
-  "errors": [],
-  "date": "2026-12-02",
-  "functionalChecks": {
-    "sixForms": true,
-    "requiredFields": true,
-    "emailAndPhone": true,
-    "noFalseSuccess": true,
-    "noNetworkWrites": true,
-    "menuAndEscape": true,
-    "photoZoomAndEscape": true,
-    "privacyDialogs": true,
-    "serviceTopicPreservesInput": true,
-    "localPhotoPreviewAndRemoval": true,
-    "invalidFileRejected": true,
-    "contactTopicsAndMap": true,
-    "internalLinksAndAnchors": true
+  "decisions": [
+    "Полный вид предмета и прямое получение предложения; внутренние страницы самостоятельны.",
+    "Отдельные детали в галерее и объяснение задач бариста.",
+    "Семантические технические таблицы с единицами; комплект отделён от дополнений.",
+    "Прямой сервисный путь и собственная CTA в сервисе.",
+    "Короткий первый B2B-контакт; организация сервиса необязательна.",
+    "Прямые каналы контактов перед вторичными действиями; карточки доступны без схемы.",
+    "Единая геометрия, локальный шрифт и минимум декоративных эффектов."
+  ],
+  "designSystem": {
+    "font": "Manrope variable 400–800; Cyrillic, Latin, Latin-ext локально, OFL. Проверены реальные начертания, цифры и ₽ (U+20BD в subset).",
+    "colors": {
+      "paper": "#F7F6F2",
+      "ink": "#191C1B",
+      "soft": "#E9EBE5",
+      "accent": "#93442F"
+    },
+    "typography": "Основной текст 18 px desktop / 16 px mobile; иерархия через rem и clamp; 200% текста поддерживается. Заголовки 650, интерфейс 600–650.",
+    "grid": "Контейнер до 1248 px; максимум 3 содержательные колонки; двухколоночные hero и формы; планшетное/мобильное перестроение.",
+    "spacing": "Шаг 4/8 px; секции 72/56/44 px; формы 20–24 px; общие радиусы 3–4 px.",
+    "motion": "160 ms feedback, без scroll hijacking и входных анимаций текста; prefers-reduced-motion.",
+    "shared": "scripts/site-shell.mjs: шапка, навигация, футер; home.css: токены, формы, таблицы, FAQ, диалоги; ui.js/experience.js/lead-mode.js: общие состояния."
   },
-  "newImages": "assets/generated-audit/manifest.json",
+  "scenarios": [
+    {
+      "role": "Покупатель",
+      "entry": "Главная или /kofemashina/ из рекламы",
+      "questions": "Назначение, применимость, параметры, подключение, комплект и сервис",
+      "evidence": "Общий вид и детали, помеченная демоспецификация, ограничения и документы по запросу",
+      "action": "Получить предложение",
+      "result": "Локально проверенная демонстрационная форма; реальной отправки нет"
+    },
+    {
+      "role": "Владелец",
+      "entry": "/servis/",
+      "questions": "Как обратиться, какую информацию дать, где доступна помощь",
+      "evidence": "Темы, территория и порядок согласования; номер и покупка необязательны",
+      "action": "Обратиться в сервис",
+      "result": "Подготовка обращения с локальным предпросмотром; не имитация ремонта"
+    },
+    {
+      "role": "Партнёр",
+      "entry": "/partneram/",
+      "questions": "Роли, регион, экономика и ответственность",
+      "evidence": "Таблицы условий и задач, без обещаний доходности и эксклюзивности",
+      "action": "Обсудить партнёрство",
+      "result": "Базовые поля проверены; статус партнёра/регион не подтверждаются"
+    },
+    {
+      "role": "Посетитель контактов",
+      "entry": "/kontakty/",
+      "questions": "Канал, направление, адрес, визит",
+      "evidence": "Явно демонстрационные каналы, адресные карточки, связанная схема",
+      "action": "Выбрать направление / подготовить визит / общий вопрос",
+      "result": "Правильная тема формы или выбор иллюстративной точки; реального маршрута нет"
+    }
+  ],
+  "pageChanges": {
+    "home": "Прямая покупательская CTA, задачи заведения, полный вид предмета; сохранены модель, сборка, сервис, партнёрство, FAQ и обращение.",
+    "machine": "Видимая демоспецификация, галерея с переключением, честный запрос документа, комплект/дополнения/подключение и контекст покупательской формы; мобильный заголовок перед фото.",
+    "production": "Сохранены сборка в Москве и одна модель; операции и команда обозначены как иллюстративные, упорядочены этапы, документы и профильные переходы.",
+    "service": "Прямая поддержка в шапке и подписанный демотелефон на первом экране, быстрые темы, единая форма, необязательный номер и сведения о покупке; локальное фото не называется загрузкой; сохранены территория, гарантия-пример, инструкции и FAQ.",
+    "partners": "Строгая предметная подача, таблицы коммерческих вопросов и ответственности, необязательное уточнение сервиса; сохранены регион, профиль и подготовка разговора.",
+    "contacts": "Каналы вверху, мобильный DOM-порядок соответствует чтению, три направления, полные демоадреса, выбор точки и масштаб схемы, запасной текст при её отказе, визит и реквизиты через форму."
+  },
+  "contentMap": [
+    {
+      "page": "/",
+      "block": "home-hero",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "ПрофессиональнаярожковаякофемашинаCoffee Lux."
+      ],
+      "action": [
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "./kofemashina/"
+        },
+        {
+          "label": "Для дилеров и сервисных компаний",
+          "href": "./partneram/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "home-hero"
+    },
+    {
+      "page": "/",
+      "block": "equipment",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "Знакомьтесь. Coffee Lux CL-2.",
+        "Начните с задачивашей кофейни."
+      ],
+      "action": [
+        {
+          "label": "Запросить стоимость",
+          "href": "#contact"
+        },
+        {
+          "label": "Характеристики и комплектация →",
+          "href": "./kofemashina/#specifications"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "equipment"
+    },
+    {
+      "page": "/",
+      "block": "home-production dark",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "Собрано в Москве.Продуманодо деталей.",
+        "01 / Сборка узлов",
+        "02 / Проверка работы",
+        "03 / Подготовка к поставке"
+      ],
+      "action": [
+        {
+          "label": "Посмотреть производство →",
+          "href": "./proizvodstvo/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "home-production dark"
+    },
+    {
+      "page": "/",
+      "block": "home-service",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "После покупкимы остаёмся на связи."
+      ],
+      "action": [
+        {
+          "label": "Сервис и гарантия →",
+          "href": "./servis/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "home-service"
+    },
+    {
+      "page": "/",
+      "block": "home-partners",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "Ваш регион.Наш общийинтерес.",
+        "Приглашаем дилеров и сервисные компании"
+      ],
+      "action": [
+        {
+          "label": "Обсудить партнёрство →",
+          "href": "#contact"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "home-partners"
+    },
+    {
+      "page": "/",
+      "block": "home-faq",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "Коротко о главном."
+      ],
+      "action": [
+        {
+          "label": "Сервис и гарантия",
+          "href": "./servis/"
+        },
+        {
+          "label": "Условия сотрудничества",
+          "href": "./partneram/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "home-faq"
+    },
+    {
+      "page": "/",
+      "block": "contact",
+      "question": "Что предлагается, подходит ли заведению, как получить предложение?",
+      "information": [
+        "Обсудимваш запрос."
+      ],
+      "action": [
+        {
+          "label": "Запросить предложение →",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "contact"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "m-hero",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Coffee Lux CL-2",
+        "Для ежедневной работы за баром"
+      ],
+      "action": [
+        {
+          "label": "",
+          "href": null
+        },
+        {
+          "label": "Получить предложение →",
+          "href": "#purchase-form"
+        },
+        {
+          "label": "Посмотреть характеристики →",
+          "href": "#specifications"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "m-hero"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "container m-section-nav",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Навигация по разделам"
+      ],
+      "action": [
+        {
+          "label": "Характеристики",
+          "href": "#specifications"
+        },
+        {
+          "label": "Комплект и установка",
+          "href": "#installation"
+        },
+        {
+          "label": "Условия покупки",
+          "href": "#purchase"
+        },
+        {
+          "label": "Сервис",
+          "href": "#service"
+        },
+        {
+          "label": "Вопросы",
+          "href": "#questions"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container m-section-nav"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "container m-suitability",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Подойдёт ли Coffee Lux вашему заведению",
+        "Нагрузка в час пик",
+        "Меню и персонал",
+        "Рабочее место"
+      ],
+      "action": [
+        {
+          "label": "Обсудить вашу нагрузку →",
+          "href": "#purchase-form"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container m-suitability"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "container m-features",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Продуманное рабочее место бариста"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container m-features"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "specifications",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Технические характеристики"
+      ],
+      "action": [
+        {
+          "label": "Паспорт модели ↗",
+          "href": null
+        },
+        {
+          "label": "Схема установки ↗",
+          "href": null
+        },
+        {
+          "label": "Руководство ↗",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "specifications"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "installation",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Что входит в поставку и что подготовить",
+        "В комплекте",
+        "Дополнительно",
+        "На объекте"
+      ],
+      "action": [
+        {
+          "label": "Согласовать комплектацию →",
+          "href": "#purchase-form"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "installation"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "purchase",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Как приобрести Coffee Lux",
+        "01 / Оборудование и оплата",
+        "02 / Наличие и получение",
+        "03 / Доставка и запуск"
+      ],
+      "action": [
+        {
+          "label": "Получить предложение →",
+          "href": "#purchase-form"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "purchase"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "service",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Гарантия и обслуживание",
+        "12 месяцев гарантии"
+      ],
+      "action": [
+        {
+          "label": "Подробные условия сервиса →",
+          "href": "../servis/"
+        },
+        {
+          "label": "Как собирается Coffee Lux →",
+          "href": "../proizvodstvo/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "service"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "questions",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Вопросы перед покупкой"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "questions"
+    },
+    {
+      "page": "/kofemashina/",
+      "block": "purchase-form",
+      "question": "Как устроена машина, какие параметры и условия поставки, как запросить предложение?",
+      "information": [
+        "Получите предложение на Coffee Lux CL-2"
+      ],
+      "action": [
+        {
+          "label": "Партнёрам →",
+          "href": "../partneram/"
+        },
+        {
+          "label": "Обслуживание вашей машины →",
+          "href": "../servis/#service-request"
+        },
+        {
+          "label": "Получить предложение →",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "purchase-form"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "container p-hero",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "Производство и компания Coffee Lux."
+      ],
+      "action": [
+        {
+          "label": "Главная",
+          "href": "../"
+        },
+        {
+          "label": "О сборке Coffee Lux →",
+          "href": "#assembly"
+        },
+        {
+          "label": "Кофемашина Coffee Lux",
+          "href": "../kofemashina/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container p-hero"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "assembly",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "Начинаем с одной модели.",
+        "Одна профессиональная кофемашина. Внимание к каждой детали."
+      ],
+      "action": [
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "../kofemashina/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "assembly"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "p-operations",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "Что делаем в Москве",
+        "01 / Сборка узлов",
+        "02 / Подготовка машины",
+        "03 / Подготовка к поставке"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "p-operations"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "p-check dark",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "Проверяем работу в деталях."
+      ],
+      "action": [
+        {
+          "label": "Паспорт модели ↗",
+          "href": "../kofemashina/#specifications"
+        },
+        {
+          "label": "Комплектация ↗",
+          "href": "../kofemashina/#installation"
+        },
+        {
+          "label": "Условия обслуживания ↗",
+          "href": "../servis/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "p-check dark"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "container p-team",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "За оборудованием — люди."
+      ],
+      "action": [
+        {
+          "label": "Как организован сервис →",
+          "href": "../servis/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container p-team"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "p-directions",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "От знакомства к вашему вопросу.",
+        "Оборудование",
+        "Обслуживание после поставки",
+        "Региональное сотрудничество"
+      ],
+      "action": [
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "../kofemashina/"
+        },
+        {
+          "label": "Сервис и гарантия →",
+          "href": "../servis/"
+        },
+        {
+          "label": "Условия партнёрства →",
+          "href": "../partneram/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "p-directions"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "container p-invitation",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "Хотите узнать больше о Coffee Lux?"
+      ],
+      "action": [
+        {
+          "label": "Задать вопрос команде →",
+          "href": "#company-question"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container p-invitation"
+    },
+    {
+      "page": "/proizvodstvo/",
+      "block": "company-question",
+      "question": "Что собирают в Москве, как проверяют и кто отвечает после передачи?",
+      "information": [
+        "Обсудите свой вопрос с Coffee Lux"
+      ],
+      "action": [
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "../kofemashina/"
+        },
+        {
+          "label": "Условия партнёрства →",
+          "href": "../partneram/"
+        },
+        {
+          "label": "Отправить вопрос →",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "company-question"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-breadcrumbs",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Навигация по разделам"
+      ],
+      "action": [
+        {
+          "label": "Главная",
+          "href": "../"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-breadcrumbs"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-hero",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Сервис и гарантия Coffee Lux.",
+        "Выберите свою задачу"
+      ],
+      "action": [
+        {
+          "label": "Обратиться в сервис →",
+          "href": "#service-request"
+        },
+        {
+          "label": "Есть вопрос о работе машины →",
+          "href": "#service-request"
+        },
+        {
+          "label": "Нужно уточнить запчасть →",
+          "href": "#service-request"
+        },
+        {
+          "label": "Проверяю условия перед покупкой →",
+          "href": "#service-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-hero"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-section-nav",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Навигация по разделам"
+      ],
+      "action": [
+        {
+          "label": "Обратиться в сервис",
+          "href": "#service-request"
+        },
+        {
+          "label": "Условия гарантии",
+          "href": "#warranty"
+        },
+        {
+          "label": "Где доступен сервис",
+          "href": "#coverage"
+        },
+        {
+          "label": "Инструкции",
+          "href": "#instructions"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-section-nav"
+    },
+    {
+      "page": "/servis/",
+      "block": "service-request",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Расскажите, в чём вопрос.",
+        "Достаточно описания"
+      ],
+      "action": [
+        {
+          "label": "",
+          "href": null
+        },
+        {
+          "label": "Предложить партнёрство →",
+          "href": "../partneram/"
+        },
+        {
+          "label": "Удалить фото",
+          "href": null
+        },
+        {
+          "label": "Отправить обращение →",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "service-request"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-preparation",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Что важно уточнить заранее",
+        "01 / Ситуация и способ помощи",
+        "02 / Работы, расходы и сроки",
+        "03 / Гарантийный статус"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-preparation"
+    },
+    {
+      "page": "/servis/",
+      "block": "coverage",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Сервис по вашему адресу",
+        "Москва",
+        "Другие регионы"
+      ],
+      "action": [
+        {
+          "label": "Уточнить обслуживание в моём городе →",
+          "href": "#service-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "coverage"
+    },
+    {
+      "page": "/servis/",
+      "block": "warranty",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "12 месяцев",
+        "Что проверить в документе"
+      ],
+      "action": [
+        {
+          "label": "",
+          "href": null
+        },
+        {
+          "label": "Уточнить условия перед покупкой →",
+          "href": "#service-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "warranty"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-parts",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Подготовьте вопрос по существу",
+        "Плановое обслуживание",
+        "Диагностика и ремонт",
+        "Запчасти"
+      ],
+      "action": [
+        {
+          "label": "Обратиться в сервис →",
+          "href": "#service-request"
+        },
+        {
+          "label": "Описать ситуацию →",
+          "href": "#service-request"
+        },
+        {
+          "label": "Уточнить запчасть →",
+          "href": "#service-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-parts"
+    },
+    {
+      "page": "/servis/",
+      "block": "instructions",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Инструкции для вашей CL-2"
+      ],
+      "action": [
+        {
+          "label": "PDFРуководство пользователяЗапросить PDF ↗",
+          "href": null
+        },
+        {
+          "label": "PDFПодключение и подготовкаЗапросить PDF ↗",
+          "href": null
+        },
+        {
+          "label": "PDFУход и обслуживаниеЗапросить PDF ↗",
+          "href": null
+        },
+        {
+          "label": "Уточнить инструкцию →",
+          "href": "#service-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "instructions"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-faq",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Короткие ответы"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-faq"
+    },
+    {
+      "page": "/servis/",
+      "block": "container s-final",
+      "question": "Как обратиться, что подготовить, где доступна помощь и что с гарантией?",
+      "information": [
+        "Начните с обращения"
+      ],
+      "action": [
+        {
+          "label": "Обратиться в сервис →",
+          "href": "#service-request"
+        },
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "../kofemashina/"
+        },
+        {
+          "label": "Предложить сотрудничество →",
+          "href": "../partneram/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container s-final"
+    },
+    {
+      "page": "/partneram/",
+      "block": "container ref-breadcrumbs",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Навигация по разделам"
+      ],
+      "action": [
+        {
+          "label": "Главная",
+          "href": "../"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container ref-breadcrumbs"
+    },
+    {
+      "page": "/partneram/",
+      "block": "container r-hero",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Дилерами региональнымпартнёрамCoffee Lux."
+      ],
+      "action": [
+        {
+          "label": "Обсудить партнёрство →",
+          "href": "#partner-request"
+        },
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "../kofemashina/"
+        },
+        {
+          "label": "",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container r-hero"
+    },
+    {
+      "page": "/partneram/",
+      "block": "container r-nav",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Навигация по разделам"
+      ],
+      "action": [
+        {
+          "label": "Кого ищем",
+          "href": "#partner-profiles"
+        },
+        {
+          "label": "Условия",
+          "href": "#partner-terms"
+        },
+        {
+          "label": "Сервис",
+          "href": "#partner-service"
+        },
+        {
+          "label": "Оставить заявку",
+          "href": "#partner-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container r-nav"
+    },
+    {
+      "page": "/partneram/",
+      "block": "partner-profiles",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Продажи оборудования. Работа в регионе.",
+        "Поставщики оборудования",
+        "Продажи и сервис",
+        "Обжарщики и поставщики кофе"
+      ],
+      "action": [
+        {
+          "label": "Кофемашина для вашего заведения →",
+          "href": "../kofemashina/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "partner-profiles"
+    },
+    {
+      "page": "/partneram/",
+      "block": "r-product",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Профессиональнаякофемашина Coffee Lux CL-2"
+      ],
+      "action": [
+        {
+          "label": "Посмотреть кофемашину →",
+          "href": "../kofemashina/"
+        },
+        {
+          "label": "Характеристики и материалы →",
+          "href": "../kofemashina/#specifications"
+        },
+        {
+          "label": "Производство и компания →",
+          "href": "../proizvodstvo/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "r-product"
+    },
+    {
+      "page": "/partneram/",
+      "block": "partner-terms",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Что согласуем перед началом работы",
+        "Оцените полный состав расходов"
+      ],
+      "action": [
+        {
+          "label": "Обсудить условия для моего региона →",
+          "href": "#partner-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "partner-terms"
+    },
+    {
+      "page": "/partneram/",
+      "block": "partner-service",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Распределим задачи до начала работы"
+      ],
+      "action": [
+        {
+          "label": "Сервис и гарантия для владельцев →",
+          "href": "../servis/"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "partner-service"
+    },
+    {
+      "page": "/partneram/",
+      "block": "r-start",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Расскажите, как вы работаете",
+        "Компания и регион",
+        "Клиенты и оборудование",
+        "Организация сервиса"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "r-start"
+    },
+    {
+      "page": "/partneram/",
+      "block": "partner-request",
+      "question": "Кому подходит сотрудничество, как разделяются задачи и как обсудить регион?",
+      "information": [
+        "Обсудимсотрудничествов вашем регионе",
+        "Запрос — начало разговора",
+        "Вопрос о вашей машине?"
+      ],
+      "action": [
+        {
+          "label": "Обратиться в сервис →",
+          "href": "../servis/#service-request"
+        },
+        {
+          "label": "",
+          "href": null
+        },
+        {
+          "label": "Отправить запрос →",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "partner-request"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "container ref-breadcrumbs",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "Навигация по разделам"
+      ],
+      "action": [
+        {
+          "label": "Главная",
+          "href": "../"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container ref-breadcrumbs"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "container ct-hero",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "КонтактыCoffee Lux."
+      ],
+      "action": [
+        {
+          "label": "Выбрать направление →",
+          "href": "#directions"
+        },
+        {
+          "label": "Адреса и карта ↓",
+          "href": "#addresses"
+        },
+        {
+          "label": "Написать общий вопрос ↓",
+          "href": "#general-question"
+        },
+        {
+          "label": "Позвонить ↗",
+          "href": null
+        },
+        {
+          "label": "Написать ↗",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container ct-hero"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "container ct-messengers",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "Напишите удобным способом"
+      ],
+      "action": [
+        {
+          "label": "Telegram",
+          "href": null
+        },
+        {
+          "label": "WhatsApp",
+          "href": null
+        },
+        {
+          "label": "MAX",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container ct-messengers"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "directions",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "Сразу к нужной теме",
+        "Покупкакофемашины",
+        "Сервис и гарантия",
+        "Региональноепартнёрство"
+      ],
+      "action": [
+        {
+          "label": "Получить предложение →",
+          "href": "../kofemashina/?from=contacts#purchase-form"
+        },
+        {
+          "label": "Обратиться в сервис →",
+          "href": "../servis/?from=contacts#service-request"
+        },
+        {
+          "label": "Обсудить партнёрство →",
+          "href": "../partneram/?from=contacts#partner-request"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "directions"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "addresses",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "Два адреса для разных задач",
+        "Москва, ул. Примерная,д. 12, стр. 1, офис 204",
+        "Москва, Учебный проезд,д. 8, стр. 2"
+      ],
+      "action": [
+        {
+          "label": "Согласовать визит →",
+          "href": "#general-question"
+        },
+        {
+          "label": "Построить маршрут ↗",
+          "href": "#map"
+        },
+        {
+          "label": "Согласовать приём →",
+          "href": "#general-question"
+        },
+        {
+          "label": "Построить маршрут ↗",
+          "href": "#map"
+        },
+        {
+          "label": "+",
+          "href": null
+        },
+        {
+          "label": "−",
+          "href": null
+        },
+        {
+          "label": "↗",
+          "href": null
+        },
+        {
+          "label": "Маршрут к офису ↗",
+          "href": "#map"
+        },
+        {
+          "label": "Маршрут к сервису ↗",
+          "href": "#map"
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "addresses"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "container ct-visit",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "Планируетеприехать?"
+      ],
+      "action": [],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "container ct-visit"
+    },
+    {
+      "page": "/kontakty/",
+      "block": "general-question",
+      "question": "Как связаться, куда обратиться, как согласовать визит?",
+      "information": [
+        "НаписатьCoffee Lux",
+        "Реквизиты компании"
+      ],
+      "action": [
+        {
+          "label": "Перейти к направлениямобращения ↑",
+          "href": "#directions"
+        },
+        {
+          "label": "Запросить реквизиты →",
+          "href": null
+        },
+        {
+          "label": "Отправить сообщение →",
+          "href": null
+        }
+      ],
+      "decision": "Переработать оформление, сохранить содержание и адреса действий",
+      "preservedAt": "general-question"
+    }
+  ],
+  "issues": [
+    {
+      "id": "UX-01",
+      "priority": "P1",
+      "page": "Все",
+      "component": "Цена, гарантия, контакты",
+      "screen": "Desktop/mobile",
+      "state": "обычное / указанное состояние",
+      "steps": "Исходная версия: прочитать значения до футера",
+      "problem": "Демозначения выглядят как действующие условия",
+      "impact": "Достоверность и ожидания посетителя",
+      "cause": "Статус в основном в общей мелкой подписи",
+      "fix": "Глобальная пометка и локальные подписи, данные в site.json",
+      "type": "Проверяемое нарушение достоверности",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-02",
+      "priority": "P1",
+      "page": "Все",
+      "component": "Источник данных",
+      "screen": "Build",
+      "state": "обычное / указанное состояние",
+      "steps": "Сопоставить data/*.json и HTML",
+      "problem": "Неактивные брифы и HTML содержат разные режимы/значения",
+      "impact": "Риск рассинхронизации при замене данных",
+      "cause": "Дублирование значений в шаблонах",
+      "fix": "Один активный data/site.json и токены; старые брифы помечены архивом",
+      "type": "Подтверждённый структурный риск",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-03",
+      "priority": "P2",
+      "page": "Все",
+      "component": "Типографика и формы",
+      "screen": "1440/390",
+      "state": "обычное / указанное состояние",
+      "steps": "Сопоставить размеры и формы разных страниц",
+      "problem": "Разные масштабы текста, ручные переносы и плотный интерлиньяж",
+      "impact": "Труднее сканировать длинные страницы",
+      "cause": "Пять наборов стилистических переопределений",
+      "fix": "Общие токены, Manrope, rem и единая форма",
+      "type": "Экспертная оценка дизайна",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-04",
+      "priority": "P2",
+      "page": "Все",
+      "component": "Шапка и подвал",
+      "screen": "Все",
+      "state": "обычное / указанное состояние",
+      "steps": "Сравнить разметку шести шаблонов",
+      "problem": "Повторяющиеся компоненты реализованы отдельно",
+      "impact": "Риск разных переходов, размеров и подписей",
+      "cause": "Копии HTML и CSS",
+      "fix": "Общие server-side компоненты site-shell.mjs",
+      "type": "Подтверждённый структурный риск",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-05",
+      "priority": "P2",
+      "page": "Сервис",
+      "component": "CTA шапки",
+      "screen": "1440",
+      "state": "обычное / указанное состояние",
+      "steps": "Открыть сервис и выбрать главное действие шапки",
+      "problem": "Главная кнопка уводит к покупке",
+      "impact": "Путь владельца менее очевиден",
+      "cause": "Одинаковая покупательская CTA для всех разделов",
+      "fix": "Сервисная CTA ведёт к #service-request",
+      "type": "Экспертная оценка сценария",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-06",
+      "priority": "P2",
+      "page": "Главная",
+      "component": "Первый экран",
+      "screen": "1440/390",
+      "state": "обычное / указанное состояние",
+      "steps": "Открыть главную",
+      "problem": "Основное действие ведёт только к просмотру машины",
+      "impact": "Для запроса предложения нужен дополнительный шаг",
+      "cause": "Презентационная CTA вместо коммерческой",
+      "fix": "Получить предложение + вторичный просмотр; добавлены задачи заведения",
+      "type": "Экспертная оценка сценария",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-07",
+      "priority": "P2",
+      "page": "Кофемашина/сервис/производство",
+      "component": "Документы",
+      "screen": "Desktop/mobile",
+      "state": "обычное / указанное состояние",
+      "steps": "Нажать Паспорт/руководство",
+      "problem": "Названия со стрелкой выглядят как переход к готовым файлам",
+      "impact": "Неясно, что документа пока нет",
+      "cause": "Презентационная подпись без файла",
+      "fix": "Честные запросы и передача темы в форму; DOC вместо обещания файла",
+      "type": "Экспертная оценка достоверности действия",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-08",
+      "priority": "P2",
+      "page": "Производство",
+      "component": "Иллюстрации и процессы",
+      "screen": "1440/390",
+      "state": "обычное / указанное состояние",
+      "steps": "Прочитать подпись к сцене и заголовки сборки",
+      "problem": "Сгенерированные сцены могут восприниматься как свидетельство цеха/команды",
+      "impact": "Риск неподтверждённого доверия",
+      "cause": "Общий статус внизу страницы",
+      "fix": "Подписи рядом со сценами; явный иллюстративный статус процесса и команды",
+      "type": "Экспертная оценка достоверности",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-09",
+      "priority": "P2",
+      "page": "Партнёрам",
+      "component": "Форма",
+      "screen": "Desktop/mobile",
+      "state": "обычное / указанное состояние",
+      "steps": "Отправить базовый запрос без выбора организации сервиса",
+      "problem": "Первый контакт блокируется дополнительным уточнением",
+      "impact": "Избыточное требование на первом шаге",
+      "cause": "Обязательное serviceSetup",
+      "fix": "Сервис необязателен; компания, регион, формат и контакт остаются базой",
+      "type": "Экспертная оценка сценария",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "UX-10",
+      "priority": "P1",
+      "page": "Все формы",
+      "component": "Рекламный контекст",
+      "screen": "Прямой вход",
+      "state": "обычное / указанное состояние",
+      "steps": "Открыть внутреннюю страницу с utm_source и перейти дальше",
+      "problem": "Атрибуция исходно сохраняется только в отдельной партнёрской форме",
+      "impact": "Теряется контекст рекламного входа",
+      "cause": "Раздельные обработчики без общего слоя",
+      "fix": "Общая локальная атрибуция; click ID не включается в аналитику",
+      "type": "Подтверждённая функциональная неполнота",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "QA-01",
+      "priority": "P2",
+      "page": "Главная",
+      "component": "Полный вид машины",
+      "screen": "1440",
+      "state": "обычное / указанное состояние",
+      "steps": "Первый вариант переработки hero",
+      "problem": "Предмет обрезан по краю",
+      "impact": "Сложнее рассмотреть полный вид",
+      "cause": "object-fit:cover в изменённой рамке",
+      "fix": "object-fit:contain и пропорция 4:3",
+      "type": "Выявлено при внедрении",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "QA-02",
+      "priority": "P1",
+      "page": "Сервис",
+      "component": "Подпись фото",
+      "screen": "390 / текст 200%",
+      "state": "обычное / указанное состояние",
+      "steps": "Увеличить корневой текст до 200%",
+      "problem": "Ширина страницы 413 px при окне 390 px",
+      "impact": "Нарушение reflow",
+      "cause": "Строка attachment без переноса",
+      "fix": "flex-wrap; повторная проверка 200%",
+      "type": "Воспроизводимый дефект при внедрении",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "QA-03",
+      "priority": "P2",
+      "page": "Кофемашина",
+      "component": "Иерархия заголовков",
+      "screen": "1440/390",
+      "state": "обычное / указанное состояние",
+      "steps": "axe heading-order",
+      "problem": "H1 сразу переходит к H3-подзаголовку",
+      "impact": "Неясная структура для навигации по заголовкам",
+      "cause": "Декоративная строка размечена H3",
+      "fix": "Описательная строка стала абзацем",
+      "type": "Автоматически подтверждённая рекомендация",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "QA-04",
+      "priority": "P2",
+      "page": "Все",
+      "component": "Демонстрационная плашка",
+      "screen": "1440/390",
+      "state": "обычное / указанное состояние",
+      "steps": "axe region",
+      "problem": "Текст вне ориентиров страницы",
+      "impact": "Менее понятная структура документа",
+      "cause": "Плашка div вне landmarks",
+      "fix": "Именованный aside",
+      "type": "Выявлено автоматическим аудитом при внедрении",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "QA-05",
+      "priority": "P1",
+      "page": "Все",
+      "component": "Модальные окна",
+      "screen": "390×320 / Tab",
+      "state": "обычное / указанное состояние",
+      "steps": "Открыть диалог и пройти Tab по всем кнопкам",
+      "problem": "Нативный цикл мог переходить в chrome браузера",
+      "impact": "Не выдерживается ожидаемый цикл внутри модального окна",
+      "cause": "Нативный dialog без дополнительного управления крайними Tab",
+      "fix": "Общий обработчик циклического Tab; Escape и возврат сохранены",
+      "type": "Подтверждено клавиатурным тестом",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    },
+    {
+      "id": "QA-06",
+      "priority": "P2",
+      "page": "Контакты",
+      "component": "Порядок фокуса",
+      "screen": "390",
+      "state": "обычное / указанное состояние",
+      "steps": "Сопоставить мобильное визуальное и DOM-положение действий",
+      "problem": "CSS-перенос контактов менял порядок интерактивных групп",
+      "impact": "Клавиатурный маршрут не совпадал с чтением",
+      "cause": "Визуальный order без перестройки DOM",
+      "fix": "DOM: вводный блок → каналы → вторичные действия",
+      "type": "Выявлено при анализе внедрения",
+      "status": "исправлено",
+      "evidence": "Снимки after и результаты visual / functional / states / axe; для структуры — исходники генератора"
+    }
+  ],
+  "imageInventory": [
+    {
+      "file": "public/images/cl2-hero.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086,
+        "small": true
+      },
+      "pages": [
+        "index.html",
+        "kofemashina/index.html",
+        "proizvodstvo/index.html",
+        "partneram/index.html",
+        "kontakty/index.html"
+      ],
+      "purposes": [
+        "Демонстрационное изображение кофемашины демонстрационной модели",
+        "Сгенерированный демонстрационный вид Coffee Lux CL-2",
+        "Увеличенное демонстрационное изображение машины",
+        "Иллюстрация кофемашины из демонстрационного референса",
+        "Демонстрационная иллюстрация готовой машины",
+        "Сгенерированная демонстрационная модель Coffee Lux CL-2",
+        "Демонстрационная иллюстрация направления 1"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/cl2-espresso.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086,
+        "small": true
+      },
+      "pages": [
+        "index.html",
+        "kofemashina/index.html"
+      ],
+      "purposes": [
+        "Иллюстрация демонстрационной модели: приготовление эспрессо",
+        "Сгенерированная иллюстрация двух рабочих групп и приготовления эспрессо"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/audit-production-hero.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1440,
+        "height": 960,
+        "small": true
+      },
+      "pages": [
+        "index.html",
+        "proizvodstvo/index.html"
+      ],
+      "purposes": [
+        "Демонстрационная иллюстрация сборки демонстрационной модели",
+        "Демонстрационное изображение сборки кофемашины демонстрационной модели"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/service-technician.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254,
+        "small": true
+      },
+      "pages": [
+        "index.html",
+        "proizvodstvo/index.html",
+        "servis/index.html",
+        "kontakty/index.html"
+      ],
+      "purposes": [
+        "Демонстрационная иллюстрация обслуживания демонстрационной модели",
+        "Демонстрационная иллюстрация подготовки рабочей зоны",
+        "Демонстрационная иллюстрация проверки кофемашины демонстрационной модели",
+        "Сгенерированная демонстрационная сцена обслуживания Coffee Lux CL-2",
+        "Демонстрационная иллюстрация направления 2"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/cl2-controls.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086,
+        "small": true
+      },
+      "pages": [
+        "kofemashina/index.html"
+      ],
+      "purposes": [
+        "Сгенерированный крупный план управления и манометра"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/cl2-steam.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086,
+        "small": true
+      },
+      "pages": [
+        "kofemashina/index.html"
+      ],
+      "purposes": [
+        "Сгенерированная иллюстрация работы с паром и молочным питчером"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/cl2-technical.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1448,
+        "height": 1086,
+        "small": true
+      },
+      "pages": [
+        "kofemashina/index.html"
+      ],
+      "purposes": [
+        "Сгенерированный фронтальный вид демонстрационной модели"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/cl2-service.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1672,
+        "height": 941,
+        "small": true
+      },
+      "pages": [
+        "kofemashina/index.html"
+      ],
+      "purposes": [
+        "Сгенерированная демонстрационная сцена обслуживания машины"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/audit-production-internals.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1200,
+        "height": 900,
+        "small": true
+      },
+      "pages": [
+        "proizvodstvo/index.html"
+      ],
+      "purposes": [
+        "Демонстрационная иллюстрация монтажа компонентов"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/audit-production-team.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1440,
+        "height": 900,
+        "small": true
+      },
+      "pages": [
+        "proizvodstvo/index.html"
+      ],
+      "purposes": [
+        "Демонстрационное изображение команды за обсуждением оборудования"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/service-panel.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1774,
+        "height": 887,
+        "small": true
+      },
+      "pages": [
+        "servis/index.html"
+      ],
+      "purposes": [
+        "Сгенерированный крупный план управления и манометра демонстрационной кофемашины"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/audit-partner-hero.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1440,
+        "height": 960,
+        "small": true
+      },
+      "pages": [
+        "partneram/index.html",
+        "kontakty/index.html"
+      ],
+      "purposes": [
+        "Сгенерированная демонстрационная встреча у кофемашины",
+        "Демонстрационная иллюстрация направления 3"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    },
+    {
+      "file": "public/images/audit-partner-discussion.webp",
+      "source": "built-in image_gen in previous project iterations",
+      "status": "generated demo illustration",
+      "dimensions": {
+        "width": 1440,
+        "height": 900,
+        "small": true
+      },
+      "pages": [
+        "partneram/index.html"
+      ],
+      "purposes": [
+        "Сгенерированная демонстрационная беседа о партнёрстве"
+      ],
+      "change": "Adjusted frame proportions and focal position; descriptive captions; original image retained; responsive WebP with lazy below-fold loading."
+    }
+  ],
+  "verification": {
+    "visual": {
+      "results": [
+        {
+          "name": "home",
+          "path": "/",
+          "widths": [
+            {
+              "width": 320,
+              "scrollWidth": 320,
+              "textOverflow": []
+            },
+            {
+              "width": 390,
+              "scrollWidth": 390,
+              "textOverflow": []
+            },
+            {
+              "width": 768,
+              "scrollWidth": 768,
+              "textOverflow": []
+            },
+            {
+              "width": 1000,
+              "scrollWidth": 1000,
+              "textOverflow": []
+            },
+            {
+              "width": 1001,
+              "scrollWidth": 1001,
+              "textOverflow": []
+            },
+            {
+              "width": 1024,
+              "scrollWidth": 1024,
+              "textOverflow": []
+            },
+            {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "textOverflow": []
+            },
+            {
+              "width": 1920,
+              "scrollWidth": 1920,
+              "textOverflow": []
+            }
+          ],
+          "h1": "Кофемашина для тех, кто работает с кофе.",
+          "broken": []
+        },
+        {
+          "name": "production",
+          "path": "/proizvodstvo/",
+          "widths": [
+            {
+              "width": 320,
+              "scrollWidth": 320,
+              "textOverflow": []
+            },
+            {
+              "width": 390,
+              "scrollWidth": 390,
+              "textOverflow": []
+            },
+            {
+              "width": 768,
+              "scrollWidth": 768,
+              "textOverflow": []
+            },
+            {
+              "width": 1000,
+              "scrollWidth": 1000,
+              "textOverflow": []
+            },
+            {
+              "width": 1001,
+              "scrollWidth": 1001,
+              "textOverflow": []
+            },
+            {
+              "width": 1024,
+              "scrollWidth": 1024,
+              "textOverflow": []
+            },
+            {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "textOverflow": []
+            },
+            {
+              "width": 1920,
+              "scrollWidth": 1920,
+              "textOverflow": []
+            }
+          ],
+          "h1": "Производство и компания Coffee Lux.",
+          "broken": []
+        },
+        {
+          "name": "machine",
+          "path": "/kofemashina/",
+          "widths": [
+            {
+              "width": 320,
+              "scrollWidth": 320,
+              "textOverflow": []
+            },
+            {
+              "width": 390,
+              "scrollWidth": 390,
+              "textOverflow": []
+            },
+            {
+              "width": 768,
+              "scrollWidth": 768,
+              "textOverflow": []
+            },
+            {
+              "width": 1000,
+              "scrollWidth": 1000,
+              "textOverflow": []
+            },
+            {
+              "width": 1001,
+              "scrollWidth": 1001,
+              "textOverflow": []
+            },
+            {
+              "width": 1024,
+              "scrollWidth": 1024,
+              "textOverflow": []
+            },
+            {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "textOverflow": []
+            },
+            {
+              "width": 1920,
+              "scrollWidth": 1920,
+              "textOverflow": []
+            }
+          ],
+          "h1": "Coffee Lux CL-2",
+          "broken": []
+        },
+        {
+          "name": "service",
+          "path": "/servis/",
+          "widths": [
+            {
+              "width": 320,
+              "scrollWidth": 320,
+              "textOverflow": []
+            },
+            {
+              "width": 390,
+              "scrollWidth": 390,
+              "textOverflow": []
+            },
+            {
+              "width": 768,
+              "scrollWidth": 768,
+              "textOverflow": []
+            },
+            {
+              "width": 1000,
+              "scrollWidth": 1000,
+              "textOverflow": []
+            },
+            {
+              "width": 1001,
+              "scrollWidth": 1001,
+              "textOverflow": []
+            },
+            {
+              "width": 1024,
+              "scrollWidth": 1024,
+              "textOverflow": []
+            },
+            {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "textOverflow": []
+            },
+            {
+              "width": 1920,
+              "scrollWidth": 1920,
+              "textOverflow": []
+            }
+          ],
+          "h1": "Сервис и гарантия Coffee Lux.",
+          "broken": []
+        },
+        {
+          "name": "partners",
+          "path": "/partneram/",
+          "widths": [
+            {
+              "width": 320,
+              "scrollWidth": 320,
+              "textOverflow": []
+            },
+            {
+              "width": 390,
+              "scrollWidth": 390,
+              "textOverflow": []
+            },
+            {
+              "width": 768,
+              "scrollWidth": 768,
+              "textOverflow": []
+            },
+            {
+              "width": 1000,
+              "scrollWidth": 1000,
+              "textOverflow": []
+            },
+            {
+              "width": 1001,
+              "scrollWidth": 1001,
+              "textOverflow": []
+            },
+            {
+              "width": 1024,
+              "scrollWidth": 1024,
+              "textOverflow": []
+            },
+            {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "textOverflow": []
+            },
+            {
+              "width": 1920,
+              "scrollWidth": 1920,
+              "textOverflow": []
+            }
+          ],
+          "h1": "Дилерам и региональным партнёрам Coffee Lux.",
+          "broken": []
+        },
+        {
+          "name": "contacts",
+          "path": "/kontakty/",
+          "widths": [
+            {
+              "width": 320,
+              "scrollWidth": 320,
+              "textOverflow": []
+            },
+            {
+              "width": 390,
+              "scrollWidth": 390,
+              "textOverflow": []
+            },
+            {
+              "width": 768,
+              "scrollWidth": 768,
+              "textOverflow": []
+            },
+            {
+              "width": 1000,
+              "scrollWidth": 1000,
+              "textOverflow": []
+            },
+            {
+              "width": 1001,
+              "scrollWidth": 1001,
+              "textOverflow": []
+            },
+            {
+              "width": 1024,
+              "scrollWidth": 1024,
+              "textOverflow": []
+            },
+            {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "textOverflow": []
+            },
+            {
+              "width": 1920,
+              "scrollWidth": 1920,
+              "textOverflow": []
+            }
+          ],
+          "h1": "Контакты Coffee Lux.",
+          "broken": []
+        }
+      ],
+      "errors": []
+    },
+    "functional": {
+      "results": [
+        {
+          "name": "home",
+          "passed": true
+        },
+        {
+          "name": "production",
+          "passed": true
+        },
+        {
+          "name": "machine",
+          "passed": true
+        },
+        {
+          "name": "service",
+          "passed": true
+        },
+        {
+          "name": "partners",
+          "passed": true
+        },
+        {
+          "name": "contacts",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "writes": []
+    },
+    "states": {
+      "results": [
+        {
+          "name": "home",
+          "keyboard": true,
+          "text200": true,
+          "shortScreen": true
+        },
+        {
+          "name": "machine",
+          "keyboard": true,
+          "text200": true,
+          "shortScreen": true
+        },
+        {
+          "name": "production",
+          "keyboard": true,
+          "text200": true,
+          "shortScreen": true
+        },
+        {
+          "name": "service",
+          "keyboard": true,
+          "text200": true,
+          "shortScreen": true
+        },
+        {
+          "name": "partners",
+          "keyboard": true,
+          "text200": true,
+          "shortScreen": true
+        },
+        {
+          "name": "contacts",
+          "keyboard": true,
+          "text200": true,
+          "shortScreen": true
+        }
+      ],
+      "errors": [],
+      "browser": "159.0.8154.6",
+      "attribution": true,
+      "mapFailure": true,
+      "physicalDevice": false
+    },
+    "firefox": {
+      "browser": "153.0",
+      "functional": {
+        "results": [
+          {
+            "name": "home",
+            "passed": true
+          },
+          {
+            "name": "production",
+            "passed": true
+          },
+          {
+            "name": "machine",
+            "passed": true
+          },
+          {
+            "name": "service",
+            "passed": true
+          },
+          {
+            "name": "partners",
+            "passed": true
+          },
+          {
+            "name": "contacts",
+            "passed": true
+          }
+        ],
+        "errors": [],
+        "writes": []
+      },
+      "screens": [
+        {
+          "name": "home",
+          "overflow": false
+        },
+        {
+          "name": "machine",
+          "overflow": false
+        },
+        {
+          "name": "production",
+          "overflow": false
+        },
+        {
+          "name": "service",
+          "overflow": false
+        },
+        {
+          "name": "partners",
+          "overflow": false
+        },
+        {
+          "name": "contacts",
+          "overflow": false
+        }
+      ]
+    },
+    "axe": [
+      {
+        "path": "/",
+        "width": 1440,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "path": "/",
+        "width": 390,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "path": "/kofemashina/",
+        "width": 1440,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "path": "/kofemashina/",
+        "width": 390,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "path": "/proizvodstvo/",
+        "width": 1440,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "path": "/proizvodstvo/",
+        "width": 390,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "path": "/servis/",
+        "width": 1440,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "path": "/servis/",
+        "width": 390,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "path": "/partneram/",
+        "width": 1440,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "path": "/partneram/",
+        "width": 390,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "path": "/kontakty/",
+        "width": 1440,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 3
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "path": "/kontakty/",
+        "width": 390,
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "count": 4
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "static": {
+      "errors": [],
+      "pages": 6
+    },
+    "reflow": "320 CSS px проверены на всех страницах; это эквивалент 400% при исходной ширине 1280 CSS px по WCAG. Отдельная GUI-проверка масштаба браузера не заявляется.",
+    "keyboard": "Skip-link, меню/Escape/брейкпоинт, фокус диалога, Tab-цикл, возврат фокуса; короткое окно 390×320 и ориентация 844×390.",
+    "screenKeyboard": "Физическая экранная клавиатура и safe-area устройства не проверены; проверены сокращённая высота и фокусируемые поля в эмуляции. Нет нижних закреплённых панелей, перекрывающих формы.",
+    "coverage": "Chromium 159.0.8154.6: все сценарии и состояния; Firefox 153.0: шесть форм, галереи/диалоги, фото, размеры 320/390/768/1440 и полные снимки. Firefox CLI столкнулся с несовместимостью протокола; использован установленный совместимый Playwright Core 1.62.1. Safari/WebKit и физические устройства не проверены.",
+    "accessibilityLimit": "axe-core 4.14.1: 0 нарушений выбранных WCAG A/AA и best-practice правил в 12 запусках. Это не заявление полного соответствия WCAG. Incomplete contrast относится преимущественно к декоративным стрелкам; их цвета и цвета контролов проверены отдельно."
+  },
+  "contrast": [
+    {
+      "role": "Текст",
+      "foreground": "#191C1B",
+      "background": "#F7F6F2",
+      "ratio": 15.875
+    },
+    {
+      "role": "Вторичный текст",
+      "foreground": "#555C56",
+      "background": "#F7F6F2",
+      "ratio": 6.364
+    },
+    {
+      "role": "Белый на акценте",
+      "foreground": "#FFFFFF",
+      "background": "#93442F",
+      "ratio": 6.756
+    },
+    {
+      "role": "Текст тёмной секции",
+      "foreground": "#F7F6F2",
+      "background": "#191C1B",
+      "ratio": 15.875
+    },
+    {
+      "role": "Вторичный текст тёмной секции",
+      "foreground": "#C0C6BE",
+      "background": "#191C1B",
+      "ratio": 9.861
+    },
+    {
+      "role": "Граница поля",
+      "foreground": "#787F76",
+      "background": "#FAF9F5",
+      "ratio": 3.912
+    },
+    {
+      "role": "Фокус на светлом",
+      "foreground": "#B76B4E",
+      "background": "#F7F6F2",
+      "ratio": 3.716
+    },
+    {
+      "role": "Контролы карты",
+      "foreground": "#737F6A",
+      "background": "#FFFFFF",
+      "ratio": 4.223
+    }
+  ],
+  "performance": {
+    "method": "Lighthouse 13.6.0; production build; headless Chromium; локальный HTTP, отдельная неизменяемая копия before на 4180 и after на 4174; один холодный мобильный лабораторный запуск на страницу и версию; стандартное simulated throttling. Одно измерение не подтверждает устойчивый прирост.",
+    "settings": {
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "screenEmulation": {
+        "mobile": true,
+        "width": 412,
+        "height": 823,
+        "deviceScaleFactor": 1.75,
+        "disabled": false
+      }
+    },
+    "pages": [
+      {
+        "page": "machine",
+        "before": {
+          "LCP_ms": 2929.7,
+          "CLS": 0,
+          "TBT_ms": 81,
+          "performance": 95,
+          "accessibility": 98
+        },
+        "after": {
+          "LCP_ms": 1861.6,
+          "CLS": 0.00209,
+          "TBT_ms": 81.0,
+          "performance": 99,
+          "accessibility": 100
+        }
+      },
+      {
+        "page": "service",
+        "before": {
+          "LCP_ms": 1204.2,
+          "CLS": 0,
+          "TBT_ms": 30,
+          "performance": 100,
+          "accessibility": 100
+        },
+        "after": {
+          "LCP_ms": 905.0,
+          "CLS": 0.00213,
+          "TBT_ms": 36,
+          "performance": 100,
+          "accessibility": 100
+        }
+      },
+      {
+        "page": "contacts",
+        "before": {
+          "LCP_ms": 1203.1,
+          "CLS": 0,
+          "TBT_ms": 0,
+          "performance": 100,
+          "accessibility": 100
+        },
+        "after": {
+          "LCP_ms": 904.5,
+          "CLS": 0.00285,
+          "TBT_ms": 36.3,
+          "performance": 100,
+          "accessibility": 100
+        }
+      }
+    ],
+    "fieldData": "Полевых данных / CrUX нет. Полевой INP и 75-й процентиль не измерены. TBT — лабораторный показатель, не INP.",
+    "resourceChanges": "Удалены старые конфликтующие CSS и текстура фона; below-fold фотографии ленивые; hero eager/high priority; локальные WOFF2 ~54 KB; корректные размеры и srcset."
+  },
+  "dataStatus": {
+    "mode": "demo",
+    "brand": "Coffee Lux",
+    "confirmed": {
+      "category": "Профессиональная рожковая кофемашина",
+      "assembly": "Первая небольшая партия собрана в Москве",
+      "geography": "Прямые продажи в Москве в пределах собственного обслуживания. Региональное партнёрство развивается отдельно.",
+      "source": "Предоставленный бриф страницы «Производство и компания», раздел 1, 02.12.2026"
+    },
+    "demo": {
+      "model": "CL-2",
+      "price": "349 000 ₽",
+      "groups": "2",
+      "boiler": "11 л",
+      "voltage": "220 В",
+      "power": "3,2 кВт",
+      "dimensions": "780 × 545 × 500 мм",
+      "weight": "58 кг",
+      "connection": "Водопровод и слив",
+      "warranty": "12 месяцев",
+      "phone": "+7 (495) 000-00-00",
+      "servicePhone": "+7 (495) 000-00-01",
+      "partnerPhone": "+7 (495) 000-00-02",
+      "email": "hello@coffeelux.example",
+      "serviceEmail": "service@coffeelux.example",
+      "partnerEmail": "partner@coffeelux.example",
+      "officeAddress": "Москва, ул. Примерная,<br>д. 12, стр. 1, офис 204",
+      "serviceAddress": "Москва, Учебный проезд,<br>д. 8, стр. 2",
+      "hours": "Пн–Пт: 10:00–18:00 МСК",
+      "source": "Примеры прежних графических макетов; пользователь разрешил демонстрационные значения. Не являются спецификацией или предложением."
+    },
+    "unknown": [
+      "Юридическое лицо и реквизиты",
+      "Утверждённое название модели и спецификация",
+      "Цена, комплектация, сроки и наличие",
+      "Гарантийные обязательства",
+      "Рабочие контакты и ссылки каналов",
+      "Реальные адреса, координаты и график",
+      "Фотографии и документы производителя",
+      "Обработчик обращений и юридические тексты"
+    ],
+    "leadEndpoint": null,
+    "privacyDocument": null,
+    "analyticsProvider": null,
+    "publicDemoUrl": "https://moriarty32.github.io/coffee-lux-demo/"
+  },
   "limitations": [
-    "Photos are newly generated illustrations, not pixel-identical copies of the reference photographs.",
-    "All commercial data and contacts are placeholders. Forms have no backend. Map is illustrative."
+    "Нет действующего endpoint и утверждённой политики: формы не отправляют данные; успех, сетевые состояния и загрузка вложения на сервер не имитируются. Проверены локальная валидация, исправление ошибки и повторная попытка.",
+    "Рабочие контакты, реальные адреса и юридические данные не подтверждены. Фиктивные звонки, письма и внешние маршруты не выполняются.",
+    "Характеристики, цена, CL-2 и гарантия остаются демопримерами; региональная сеть не заявлена.",
+    "Фото сгенерированы ранее; в этой итерации исправлены рамки, фокус, подписи и доставка изображений. Новая генерация не потребовалась."
+  ],
+  "evidenceFolder": "output/playwright/redesign/",
+  "artifactSafety": "Отчёт, журналы и снимки находятся вне public и не включаются в dist. Пользовательские референсы не изменены.",
+  "sources": [
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://web.dev/articles/vitals",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "reviewed": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/google/fonts/tree/main/ofl/manrope",
+      "reviewed": "2026-12-02"
+    }
   ]
 }
