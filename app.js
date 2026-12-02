@@ -2,7 +2,7 @@ import { track } from './ui.js';
 const form=document.querySelector('form');let source='direct',started=false;
 const status=form.querySelector('.form-status');
 function topic(){return form.elements.topic.value;}
-function updateTopic(){const partner=topic()==='partnership';form.querySelector('.partner-field').hidden=!partner;form.elements.company.required=partner;document.querySelector('#city-label').textContent=partner?'Город или регион':'Город';document.querySelector('#message-label').textContent=partner?'Профиль деятельности и комментарий':'Описание задачи';form.querySelector('.submit').textContent=partner?'Отправить запрос на сотрудничество':'Запросить предложение';status.textContent='';clearErrors();}
+function updateTopic(){const partner=topic()==='partnership';form.querySelector('.partner-field').hidden=!partner;form.elements.company.required=partner;document.querySelector('#city-label').textContent=partner?'Город или регион':'Город';document.querySelector('#message-label').textContent=partner?'Профиль деятельности и комментарий':'Описание задачи';form.querySelector('.submit').innerHTML=(partner?'Отправить запрос на сотрудничество':'Запросить предложение')+' <span aria-hidden="true">→</span>';status.textContent='';clearErrors();}
 function clearErrors(){form.querySelectorAll('[data-error]').forEach(n=>n.textContent='');form.querySelectorAll('[aria-invalid]').forEach(n=>n.removeAttribute('aria-invalid'));}
 form.querySelectorAll('[name="topic"]').forEach(r=>r.addEventListener('change',updateTopic));
 document.querySelectorAll('[data-topic]').forEach(a=>a.addEventListener('click',()=>{form.querySelector(`[name="topic"][value="${a.dataset.topic}"]`).checked=true;source=a.dataset.source;updateTopic();track(a.dataset.topic==='partnership'?'partner_view':'offer_view',{source});}));
@@ -13,3 +13,8 @@ form.addEventListener('submit',e=>{e.preventDefault();clearErrors();let first=nu
 document.querySelector('a[href="#production-detail"]')?.addEventListener('click',()=>{document.querySelector('#production-detail').open=true;});
 
 if(new URLSearchParams(location.search).get('topic')==='partnership'){form.querySelector('[name="topic"][value="partnership"]').checked=true;source='partner-page';updateTopic();}
+const privacyDialog=document.querySelector('.privacy-dialog');
+const privacyTrigger=document.querySelector('.privacy-link');
+privacyTrigger?.addEventListener('click',()=>privacyDialog.showModal());
+privacyDialog?.querySelectorAll('.close-dialog,.dismiss-dialog').forEach(button=>button.addEventListener('click',()=>privacyDialog.close()));
+privacyDialog?.addEventListener('close',()=>privacyTrigger.focus());

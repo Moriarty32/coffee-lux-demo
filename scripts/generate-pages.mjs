@@ -15,9 +15,11 @@ home = home.replace(/<!-- shared-contacts:start -->.*?<!-- shared-contacts:end -
 await writeFile(new URL('../index.html', import.meta.url), home);
 const fact = key => esc(model.facts.find(f => f.key === key).value);
 // Reuse the home shell; all nested routes remain relative for GitHub Pages subpath hosting.
+let sharedShell = await readFile(new URL('./shared-shell.html', import.meta.url), 'utf8');
+sharedShell = sharedShell.replace(/<!-- shared-contacts:start -->.*?<!-- shared-contacts:end -->/s, `<!-- shared-contacts:start -->${footerChannels ? `<div class="container shared-footer-contacts">${footerChannels}</div>` : ''}<!-- shared-contacts:end -->`);
 const adjust = html => html.replaceAll('href="#"', 'href="../"').replaceAll('href="./', 'href="../').replaceAll('href="#production"', 'href="../proizvodstvo/"').replaceAll('href="#main"', 'href="#main"');
-let header = adjust(home.match(/<header>.*?<\/header>/s)[0]).replace(/ data-topic="purchase"/g, ' data-context="header"').replaceAll('href="#contact"', 'href="#purchase-form"');
-let footer = adjust(home.match(/<footer>.*?<\/footer>/s)[0]).replaceAll('href="#contact"','href="../#contact"');
+let header = adjust(sharedShell.match(/<header>.*?<\/header>/s)[0]).replace(/ data-topic="purchase"/g, ' data-context="header"').replaceAll('href="#contact"', 'href="#purchase-form"');
+let footer = adjust(sharedShell.match(/<footer>.*?<\/footer>/s)[0]).replaceAll('href="#contact"','href="../#contact"');
 function shell(title, description, body, script='product.js') {
  return `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta name="theme-color" content="#191c1b"><link rel="icon" href="data:,"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../product.css"><script type="module" src="../${script}"></script></head><body class="model-page"><a class="skip" href="#main">Перейти к содержанию</a>${header}<main id="main">${body}</main>${footer}</body></html>`;
 }
