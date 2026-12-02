@@ -1,8 +1,9 @@
 import { track } from './ui.js';
 const model = JSON.parse(document.querySelector('#model-data').textContent);
 const form = document.querySelector('.buyer-form');
-const state = { context: 'direct', started: false, submitting: false };
+const state = { context: new URLSearchParams(location.search).get('from')==='contacts'?'contacts':'direct', started: false, submitting: false };
 const status = form.querySelector('.form-status');
+form.elements.requestContext.value=state.context;
 const contextLabels = { workload: 'Вопрос о нагрузке и меню', 'technical-passport': 'Технические характеристики и предложение', installation: 'Комплектация и подготовка к установке' };
 function emit(event, properties = {}) { track(event, { model: model.id, context: state.context, ...properties }); }
 document.querySelectorAll('[data-context]').forEach(a => a.addEventListener('click', () => {

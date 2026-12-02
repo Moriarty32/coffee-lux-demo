@@ -19,3 +19,5 @@ document.addEventListener('keydown', e => {
 });
 nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 matchMedia('(min-width: 851px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
+
+document.querySelectorAll('[data-contact-channel]').forEach(a=>a.addEventListener('click',()=>track('contact_channel_click',{channel:a.dataset.contactChannel,type:a.dataset.contactType})));

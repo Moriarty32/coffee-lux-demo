@@ -37,3 +37,5 @@ form.addEventListener('submit',event=>{
  status.textContent='Приём партнёрских запросов пока не подключён. Ваши данные не отправлены.';
  status.tabIndex=-1;status.focus({preventScroll:true});
 });
+
+if(new URLSearchParams(location.search).get('from')==='contacts')form.elements.requestPlacement.value='contacts';

@@ -7,11 +7,11 @@
   "partsProcess": null,
   "supportProgram": null,
   "demonstration": null,
-  "contacts": [],
   "requestProcess": null,
   "qualificationCriteria": null,
   "activationCriterion": null,
   "leadEndpoint": null,
   "privacy": null,
-  "source": "Бриф страницы «Партнёрам», 02.12.2026. Приглашение региональных компаний к обсуждению продаж, деталей и организации сервиса. Действующие коммерческие условия и распределение обязанностей не предоставлены."
+  "source": "Бриф страницы «Партнёрам», 02.12.2026. Приглашение региональных компаний к обсуждению продаж, деталей и организации сервиса. Действующие коммерческие условия и распределение обязанностей не предоставлены.",
+  "contactDataSource": "data/contacts.json"
 }

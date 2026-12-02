@@ -49,3 +49,5 @@ form.addEventListener('submit',event=>{
 });
 const initialTopic=new URLSearchParams(location.search).get('topic');
 if(topics.has(initialTopic)){form.elements.topic.value=initialTopic;updateTopic();}
+
+if(new URLSearchParams(location.search).get('from')==='contacts')form.elements.requestSource.value='contacts';

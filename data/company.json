@@ -6,7 +6,6 @@
   "assemblyAddress": null,
   "legalAddress": null,
   "visitorAddress": null,
-  "contacts": [],
   "operations": [],
   "checks": [],
   "team": [],
@@ -21,5 +20,6 @@
       "type": "provided_brief",
       "description": "Бриф страницы «Производство и компания», разделы 1 и 3. Первая небольшая партия собрана в Москве; одна профессиональная рожковая кофемашина; прямые продажи в пределах собственного московского обслуживания; региональное партнёрство — отдельное развивающееся направление."
     }
-  ]
+  ],
+  "contactDataSource": "data/contacts.json"
 }
