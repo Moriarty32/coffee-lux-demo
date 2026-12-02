@@ -74,7 +74,32 @@ form.addEventListener("submit", (event) => {
 });
 const imageDialog = document.querySelector(".m-lightbox");
 const imageTrigger = document.querySelector(".m-photo-zoom");
-imageTrigger.addEventListener("click", () => imageDialog.showModal());
+const heroImage = imageTrigger.querySelector("img");
+const rearImage = document.querySelector(".m-technical-grid img");
+const viewControls = document.querySelector(".m-views");
+const views = new Map([
+  ["front", heroImage.cloneNode()],
+  ["rear", rearImage],
+]);
+viewControls.hidden = false;
+for (const button of viewControls.querySelectorAll("button")) {
+  button.addEventListener("click", () => {
+    const view = views.get(button.dataset.view);
+    heroImage.srcset = view.srcset;
+    heroImage.src = view.src;
+    heroImage.alt = view.alt;
+    for (const option of viewControls.querySelectorAll("button")) {
+      option.setAttribute("aria-pressed", String(option === button));
+    }
+  });
+}
+imageTrigger.addEventListener("click", () => {
+  const fullImage = imageDialog.querySelector("img");
+  fullImage.removeAttribute("srcset");
+  fullImage.src = heroImage.src;
+  fullImage.alt = heroImage.alt;
+  imageDialog.showModal();
+});
 imageDialog
   .querySelector(".m-close")
   .addEventListener("click", () => imageDialog.close());

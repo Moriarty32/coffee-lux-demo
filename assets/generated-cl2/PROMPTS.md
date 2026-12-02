@@ -1,53 +1,35 @@
-# Coffee Lux CL-2: generated demonstration assets
+# Coffee Lux product visualizations
 
-Built-in `image_gen` tool, 02.12.2026. Images are fictional demonstration visuals, not photographs or evidence of Coffee Lux equipment. No CLI/API fallback was used.
+Built-in ImageGen. The two customer photographs supplied in the conversation define the exterior. The generated hero is the shared reference for detail, service, production and showroom scenes. The latter scenes illustrate the demonstration website.
 
-Reference: user-provided `Coffee Lux CL-2_ профессиональная кофемашина.png`. Only the photographic machine identity and intended image compositions were used; page text/UI was rebuilt in HTML.
+## Front and rear reference instructions
 
-## Shared product identity
-
-Two-group commercial espresso machine: brushed stainless lower body and drip tray, matte charcoal upper front panel, a centered circular pressure gauge, two banks of four black cup-symbol buttons, walnut portafilter handles and round walnut steam knobs, stainless steam wands on both sides, slightly rounded side panels and two white cups on warming tray. Natural warm light, sharp steel and wood detail. No UI, captions, watermarks or unrelated lettering. Tiny COFFEE LUX logo only when correctly spelled. All secondary scenes reference the generated hero to maintain visual identity.
-
-## Prompt set
+Two supplied real photographs are the sole identity reference for one and the same machine. Photo 1 = working side, photo 2 = rear (clutter in mirror is reflections, the neighboring appliances are not part of this device). Premium photoreal editorial equipment photography, horizontal 4:3 frame, subject centered, occupies 80% of width, whole unit with tray and feet in frame. Keep the actual squat rectangular black box side cheeks, thin rim on upper perforated cup deck, brushed stainless body and polished metal rear; no fancy redesign, brand logo overlays, invented colorful controls, decals or oversized brew heads. Warm neutral stone counter, putty plaster backdrop, soft broad window light, subtle shadows, clean design suited to warm ivory and graphite website. No people, spare appliances or typography.
 
 ### cl2-hero.png
 
-Use case: product-mockup. Generate one standalone premium product photograph, not a webpage/collage. Front three-quarter view from slightly left; full machine entirely inside the frame; approximately 85% image width. Light beige stone counter, warm offwhite plaster wall and small white espresso cup at lower left. Gentle natural side light, coherent hardware, realistic reflections and fine brushed-metal detail. No people/hands. Landscape 4:3, high resolution, no text overlay.
+Match the front-right slightly elevated viewing angle of the FIRST image closely; exact silhouette and front components. Two small cylindrical black steam knobs at outer ends, three small light rectangular rocker switches and a small dim blue readout on narrow glossy black fascia; small round analog gauge low left, two recessed groups WITHOUT installed portafilter handles, stainless wands down both sides, long perforated drip tray with bright raised rim. Centered unobstructed, camera not too high.
 
-Final targeted edit: change ONLY the face inside the round pressure gauge. Preserve the machine, crop, lighting, cups, logo and background. Warm white face, simple evenly spaced dark ticks in a 270-degree arc, one orange indicator needle and central hub. Remove all numerals/letters, leave lower quarter blank, no clock numerals or extra hand. Keep the original rim and placement.
+### cl2-technical.png (rear)
+
+Use SECOND photograph as primary reference, produce three-quarter view from the REAR. Back face is a wide smooth flat MIRROR POLISHED one-piece stainless rectangle, reflecting the quiet neutral studio interior as broad gradients, no graphics, no controls or wands visible through the back. Narrow matte black end panels, open thin wire rail around dark shallow perforated deck, short silver feet. Preserve dimensions/proportions of the object in first image. No extra shelves or meters. Clear distinction between black side cheek and silver rear; natural restrained studio reflections.
+
+## Shared instructions for secondary shots
+
+Use the supplied product photograph as a strict visual identity lock. This exact commercial two-group machine in a refined yet real warm neutral coffee workshop, restrained limestone, graphite, soft side daylight, realistic brushed steel. Keep exact matte black slab sides with stepped opening, shallow flush brew groups, black fascia with black cylindrical end knobs, three ivory rocker switches, central tiny blue readout, gauge on lower left steel backsplash, two slim stainless wands, single perforated metal tray. No substituted vintage machine, wood knobs, oversized logo, artificial lettering or extra controls. Camera photograph, editorial naturalism, real proportions, subtle grain. No text overlays. Human subjects IF requested must be convincing real adults, candid natural expressions, accurate gaze and anatomy, realistic fingers at an easy resting pose; give all faces and hands clear space away from edges, no complex gestures.
 
 ### cl2-espresso.png
 
-Use case: product-mockup. One high-resolution 4:3 detail photograph of the exact reference machine. Tight view of both group heads brewing two thin natural amber espresso streams into two entirely visible white cups on the steel drip tray. Walnut handles, convincing geometry, warm soft cafe light and clear fine detail. No people, hands, UI, overlay text or collage.
-
-Final targeted edit: the same pressure-gauge-only correction as the hero; preserve cups, espresso streams, machine hardware, crop and light.
+Landscape 4:3 product detail, front of both working groups, two black-handled portafilters locked into bayonets and two fresh espressos in little ivory cups, one cup under each group, little crema. No human. Show both stations, switches partly visible along upper frame. Plausible extraction.
 
 ### cl2-controls.png
 
-Use case: product-mockup. One high-resolution 4:3 macro product photograph of the exact machine. Tight crop on matte charcoal control panel: four round black cup-icon buttons at left, centered gauge to their right, partial steel group below and walnut knob at far right. Clean aligned symbols, sharp focus across buttons/gauge, soft neutral reflections. No page UI or random lettering.
-
-Final targeted edit: the same pressure-gauge-only correction as the hero; preserve the rim, button symbols, panel, group, wood, crop and light.
+Landscape 4:3 close product photo focused tightly on left two ivory switches, small blue readout and adjacent left black rotary knob, include round gauge on lower steel wall. Orthogonal gentle perspective, original spacing. No human.
 
 ### cl2-steam.png
 
-Use case: photorealistic-natural. One high-resolution 4:3 close-up of milk steaming on the exact machine. Right stainless wand below walnut steam knob, tip naturally inside an open steel milk pitcher. One adult hand naturally grips the pitcher handle; normal anatomy, no extra hands/fingers. Subtle natural vapor, intact bent steel wand with black grip. Pitcher lip, handle and hand fully inside the frame. Soft warm cafe blur, sharp steel reflections, no overlay text or watermark.
-
-Final targeted edit: change only the visible pressure-gauge face, including a partially cropped face, to a simple warm-white industrial dial with orderly dark ticks, one orange needle and blank lower quarter; remove all numerals and letters. Preserve hand anatomy, pitcher, milk, wand, crop, background and light.
-
-### cl2-technical.png
-
-Use case: product-mockup. One clean front three-quarter product image of the exact machine, including feet, both groups and handles, both steam wands and cups. Whole product with clean padding. Flat dark graphite background #191f1c, no transparency/chroma key fringe, no floor/horizon or extra cup outside machine. Bright readable metal and clean edges, no diagram or measurements. White gauge face with simple orderly dark ticks and one orange needle, no numerals/letters. Landscape 4:3, high resolution.
-
-A transparent trial was rejected because of colored edge artifacts. The selected asset uses the solid dark background.
+Landscape 4:3 close crop of the RIGHT slender articulated stainless steam wand and lower right portion of machine, black ribbed rubber grip, single brushed stainless milk pitcher resting on perforated tray under angled wand. No pouring streams, no human or hands. Quiet bar between orders.
 
 ### cl2-service.png
 
-Use case: photorealistic-natural. One high-resolution 16:9 service photograph of the exact machine. Right panel removed, orderly copper pipes and valve fittings visible only inside right side. Machine front/left remains visible. Adult technician at right in black work shirt, face in profile, natural two hands: one holds screwdriver against fitting, the other steadies part. Warm blurred workshop, soft daylight, clear metal detail. No sparks, smoke, dramatic action, exposed mains, overlay text or collage.
-
-Final targeted edit: gauge-face-only correction as above. Preserve technician anatomy, screwdriver contact, machine, pipes, cup, crop and all lighting.
-
-## Deliverables and review
-
-Selected full-resolution PNGs are saved here. Website WebP variants are in `public/images/cl2-*.webp`; native pixel dimensions are recorded in `manifest.json`. Native images are not upscaled. Smaller 720px alternatives support responsive loading.
-
-All six compositions were inspected in full resolution. Rejected issues included scrambled/clock-like gauge numerals and colored transparency fringes. The gauge edits remove false digits; the technical asset uses a clean dark backdrop. Visuals are illustrative: they must not be used as technical documentation or proof of the real machine's construction.
+Wide landscape 16:9 horizontal magazine reportage. A single adult field service engineer in gray workwear at right inspecting the exact machine on a workbench at left; open tool roll on surface, straightforward side profile looking at machine, arms relaxed, naturally lit skin. Medium shot, include entire face and product, allow wide crop. No one touching complex mechanisms.
