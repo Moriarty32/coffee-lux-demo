@@ -17,6 +17,7 @@ function updateTopic() {
   form.querySelector(".service-fields").hidden = topic !== "service";
   form.elements.company.required = topic === "partnership";
   form.elements.message.required = topic === "service";
+  form.querySelector("[data-service-required]").hidden = topic !== "service";
   for (const group of form.querySelectorAll(
     ".partner-fields,.service-fields",
   )) {
@@ -225,3 +226,13 @@ const aliases = {
 };
 if (aliases[location.hash])
   document.getElementById(aliases[location.hash])?.scrollIntoView();
+document.querySelectorAll("[data-topic-choice]").forEach((link) => {
+  link.addEventListener("click", () => {
+    form.elements.topic.value = link.dataset.topicChoice;
+    updateTopic();
+    if (link.dataset.inquiry && !form.elements.message.value.trim()) {
+      form.elements.message.value = link.dataset.inquiry + ". ";
+    }
+    track("inquiry_topic_select", { page, topic: form.elements.topic.value });
+  });
+});
