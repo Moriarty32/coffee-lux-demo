@@ -493,15 +493,17 @@ for (const [
     (page ? page + "/" : "") +
     '"><link rel="icon" href="' +
     p +
-    'favicon.svg"><link rel="stylesheet" href="' +
+    'brand/msk-icon.png"><link rel="stylesheet" href="' +
     p +
     'msk.css"><script type="module" src="' +
     p +
     'prototype.js"></script></head><body data-page="' +
     page +
-    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" href="' +
+    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
     p +
-    '">МСК<span>.</span></a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
+    '"><img src="' +
+    p +
+    'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
     nav +
     '<a class="button" href="' +
     headerTarget +
@@ -511,9 +513,11 @@ for (const [
     hero +
     content(page, p) +
     form(page) +
-    '</main><footer><div class="container"><div class="split"><div><a class="brand" href="' +
+    '</main><footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
     p +
-    '">МСК<span>.</span></a><p>' +
+    '"><img src="' +
+    p +
+    'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
     site.origin +
     ".</p><p>" +
     site.geography +

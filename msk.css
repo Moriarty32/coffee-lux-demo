@@ -556,3 +556,42 @@ body[data-page="servis"] .msk-hero > .container {
 .photo-button img {
   height: auto;
 }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  min-height: 48px;
+}
+.brand img {
+  display: block;
+  width: 190px;
+  height: auto;
+}
+footer .brand img {
+  width: 230px;
+}
+@media (max-width: 1100px) and (min-width: 1001px) {
+  .header-inner {
+    gap: 12px;
+  }
+  .header-inner .brand img {
+    width: 150px;
+  }
+  .header-inner nav {
+    gap: 12px;
+  }
+  .header-inner nav a {
+    font-size: 0.8rem;
+  }
+  .header-inner nav .button {
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 600px) {
+  .header-inner .brand img {
+    width: 170px;
+  }
+  footer .brand img {
+    width: 210px;
+  }
+}
