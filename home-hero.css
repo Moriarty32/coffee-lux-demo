@@ -531,3 +531,21 @@ body[data-page=""] .hp-ref-partners h2 {
     padding-block: 16px;
   }
 }
+/* The wide scene is generated for the broad stage; it fills it edge to edge. */
+.hp-ref-picture.hp-ref-wide img {
+  object-fit: cover;
+  object-position: right center;
+  mask-image: none;
+}
+@media (min-width: 1101px) {
+  .hp-ref-picture:not(.hp-ref-standard) img {
+    object-fit: cover;
+    object-position: right center;
+    mask-image: none;
+  }
+}
+@media (min-width: 901px) {
+  .hp-ref-stage {
+    min-height: calc(100vw / 3.5);
+  }
+}

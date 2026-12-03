@@ -1,5 +1,18 @@
 import { track } from "./ui.js";
 const hero = document.querySelector(".hp-hero");
+const backdropStage = hero.querySelector(".hp-ref-stage");
+const backdrop = hero.querySelector(".hp-ref-picture");
+const wideBackdrop = backdrop.querySelector("[data-home-wide-backdrop]");
+function fitBackdropToStage() {
+  const { width, height } = backdropStage.getBoundingClientRect();
+  // The standard photo fills the width of tall stages. A separately generated
+  // wider scene replaces it wherever contain would otherwise leave a side bar.
+  const useWide = innerWidth > 900 && width / height > 1852 / 849;
+  backdrop.classList.toggle("hp-ref-wide", useWide);
+  backdrop.classList.toggle("hp-ref-standard", !useWide);
+  const media = useWide ? "all" : "not all";
+  if (wideBackdrop.media !== media) wideBackdrop.media = media;
+}
 const chromeElements = [
   document.querySelector(".site-header"),
   document.querySelector(".prototype-note"),
@@ -10,11 +23,14 @@ function fitHeroToWindow() {
     0,
   );
   hero.style.setProperty("--hp-chrome-height", `${height}px`);
+  fitBackdropToStage();
 }
 fitHeroToWindow();
 if (typeof ResizeObserver !== "undefined") {
   const observer = new ResizeObserver(fitHeroToWindow);
   chromeElements.filter(Boolean).forEach((el) => observer.observe(el));
+  const backdropObserver = new ResizeObserver(fitBackdropToStage);
+  backdropObserver.observe(backdropStage);
 }
 window.addEventListener("resize", fitHeroToWindow);
 const gallery = document.querySelector(".hp-gallery");

@@ -292,7 +292,7 @@ for (const [
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
     (page === ""
-      ? "images/home-hero-reference/hero.webp"
+      ? "images/home-hero-reference/hero-wide-v2.webp"
       : page === "proizvodstvo"
         ? "images/assembly-reference/hero.webp"
         : page === "servis"

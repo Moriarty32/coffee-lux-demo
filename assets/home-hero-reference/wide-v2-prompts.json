@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "date": "2026-12-03",
+  "reference": "assets/home-hero-reference/hero.png",
+  "purpose": "Новая широкая композиция на весь фон первого экрана без боковой полосы; старый файл не увеличивался",
+  "nativeSize": "2079x756",
+  "webSizes": [
+    "2079x756",
+    "1280x465"
+  ],
+  "prompt": "Use case: precise-object-edit. Asset type: ultrawide full-bleed photographic website hero background. Reference image is the approved scene and exact immutable MSK machine. Generate a NEW WIDER PHOTOGRAPH by naturally extending the scene to the LEFT, rather than enlarging or zooming the machine. Target 3300x1200, aspect ratio exactly 11:4 (2.75:1), high detail. Preserve the same machine design, perspective, warm reflections, polished metal, black right side, three ivory square switches and blue timer, both black end knobs, left round gauge, two steam wands, both group heads without portafilter handles, complete perforated drip tray and every visible foot. Match machine's original apparent HEIGHT: bounds approximately x=58%-96%, y=13%-89% of the NEW wide canvas. Entire machine stays in the RIGHT 42%, with 4% right and 11% bottom safety margin, not larger. Fill the ENTIRE left 58% with one continuous naturally photographed dark warm graphite-green wall and the same continuous oak counter, extending all the way to x=0. Counter occupies approximately bottom 36%, consistent grain, perspective, edge and lighting across full canvas. Rich organic soft low-contrast wall texture with gentle diffuse light, no hard-edged beams or architectural joints in left 58%. Walnut slats and small out-of-focus plant remain at extreme right. CRITICAL: no solid-color panel, no vertical stripe, no flat dark rectangle, no inset photographic border, no hard seam, no black bars or pillarboxing, no collage. The whole canvas is the same uninterrupted scene, every edge filled with actual photographic wall/counter texture. Left text area dark enough for white HTML text, but do not paint an opaque rectangle. No webpage, text overlays, buttons, price, people, hands, cups, tools or extra equipment. Do not change machine identity or crop any machine part. This is a wider newly rendered composition, not an upscaled image."
+}
