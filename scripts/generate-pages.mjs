@@ -1,6 +1,11 @@
 import { partnerHero, partnerForm, partnerFooter } from "./partner-page.mjs";
 import { buyerForm, buyerHero, buyerFooter } from "./buyer-page.mjs";
 import { homeHero, homeForm, homeFooter } from "./home-page.mjs";
+import {
+  assemblyHero,
+  assemblyForm,
+  assemblyFooter,
+} from "./assembly-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
@@ -34,8 +39,8 @@ const pages = [
   [
     "proizvodstvo",
     "Сборка",
-    "Российская сборка кофемашины МСК",
-    "Собираем машину по собственному проекту. Рассказываем о конструкции и подходе к сборке",
+    "Сборка кофемашин МСК — конструкция и поддержка",
+    "Сборка в России из комплектующих китайского производства. Конструкция кофемашины МСК, документы для обсуждения поставки, гарантия и поддержка кофеен и дистрибьюторов.",
     "Обсудить поставку",
     "#request",
     "О кофемашине",
@@ -185,7 +190,8 @@ for (const [
     page === "servis" ||
     page === "kofemashina" ||
     page === "partneram" ||
-    page === "kontakty"
+    page === "kontakty" ||
+    page === "proizvodstvo"
       ? "#request"
       : p + "partneram/#request";
   const headerText =
@@ -199,7 +205,9 @@ for (const [
             ? "Связаться с нами"
             : page === "partneram"
               ? "Обсудить партнёрство"
-              : "Партнёрам";
+              : page === "proizvodstvo"
+                ? "Обсудить задачу"
+                : "Партнёрам";
   const pricing =
     page === "kofemashina"
       ? '<p class="price">' +
@@ -273,7 +281,11 @@ for (const [
       : intro) +
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
-    (page === "" ? "images/home-reference/hero.webp" : "images/cl2-hero.webp") +
+    (page === ""
+      ? "images/home-reference/hero.webp"
+      : page === "proizvodstvo"
+        ? "images/hero-home-desktop.webp"
+        : "images/cl2-hero.webp") +
     '"><meta property="og:url" content="' +
     site.publicDemoUrl +
     (page ? page + "/" : "") +
@@ -292,6 +304,9 @@ for (const [
       : "") +
     (page === ""
       ? '<link rel="stylesheet" href="./home.css"><script type="module" src="./home.js"></script>'
+      : "") +
+    (page === "proizvodstvo"
+      ? '<link rel="stylesheet" href="../assembly.css"><script type="module" src="../assembly.js"></script>'
       : "") +
     '</head><body data-page="' +
     page +
@@ -316,7 +331,9 @@ for (const [
         ? buyerHero(p)
         : page === "partneram"
           ? partnerHero(p)
-          : hero) +
+          : page === "proizvodstvo"
+            ? assemblyHero(p)
+            : hero) +
     content(page, p, site) +
     (page === ""
       ? homeForm(p, site)
@@ -324,7 +341,9 @@ for (const [
         ? buyerForm()
         : page === "partneram"
           ? partnerForm(site)
-          : form(page)) +
+          : page === "proizvodstvo"
+            ? assemblyForm(p, site)
+            : form(page)) +
     "</main>" +
     (page === ""
       ? homeFooter(p, nav)
@@ -332,17 +351,19 @@ for (const [
         ? buyerFooter(p, nav)
         : page === "partneram"
           ? partnerFooter(p, nav)
-          : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
-            p +
-            '"><img src="' +
-            p +
-            'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
-            site.origin +
-            ".</p><p>" +
-            site.geography +
-            '</p></div><nav aria-label="Навигация в подвале">' +
-            nav +
-            '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+          : page === "proizvodstvo"
+            ? assemblyFooter(p, nav)
+            : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
+              p +
+              '"><img src="' +
+              p +
+              'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
+              site.origin +
+              ".</p><p>" +
+              site.geography +
+              '</p></div><nav aria-label="Навигация в подвале">' +
+              nav +
+              '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
     '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
   await writeFile(
     new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),

@@ -1,6 +1,7 @@
 import { partnerContent } from "./partner-page.mjs";
 import { buyerContent } from "./buyer-page.mjs";
 import { homeContent } from "./home-page.mjs";
+import { assemblyContent } from "./assembly-page.mjs";
 import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
   `<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Предметная визуализация по фотографиям.</figcaption></figure>`;
@@ -34,22 +35,6 @@ function baseContent(page, p, site) {
         "support-editorial paper",
         `<div class="editorial-layout"><div>${heading("Сборка и сопровождение", "От проекта до работы за стойкой")}<p>Одна машина и понятные направления обращения.</p></div><div>${row("Российская сборка", "Машина собирается по собственному проекту.", p + "proizvodstvo/")}${row("Гарантия — 1 год", "Условия покрытия и порядок обращения уточняются перед поставкой.", p + "servis/#warranty")}${row("Сервис в Москве", "Поддержка техники и сервисного центра.", p + "servis/")}</div></div>`,
       )
-    );
-  if (page === "proizvodstvo")
-    return (
-      wrap(
-        "origin paper",
-        `<div class="editorial-layout">${heading("Роль команды", "Свой проект. Российская сборка.")}<div><p class="lead">МСК собирается в России по собственному проекту команды.</p><p>Кофемашина собирается в России из комплектующих китайского производства. Комплектацию и состав поставки согласуем для конкретной машины.</p></div></div>`,
-      ) +
-      wrap(
-        "construction mineral",
-        `<div class="construction-layout">${media("cl2-technical", "Корпус и задняя панель", p)}<div>${heading("Внешние узлы", "Конструкция крупным планом")}<p>Рассмотрите корпус, рабочую зону и расположение органов управления в галерее машины.</p><a href="${p}kofemashina/">К ракурсам и характеристикам →</a></div></div>`,
-      ) +
-      wrap(
-        "documents paper",
-        `<div class="compact-split">${heading("Перед поставкой", "Документы и комплект")}<div><p>Техническую спецификацию, состав поставки и гарантийный порядок уточняем при обсуждении машины.</p><a href="#request">Задать вопрос команде →</a></div></div>`,
-      ) +
-      paths(p)
     );
   if (page === "servis")
     return (
@@ -159,5 +144,7 @@ export function content(page, p, site) {
       ? buyerContent(p, site)
       : page === "partneram"
         ? partnerContent(p, site)
-        : restoreReferenceSections(baseContent(page, p, site), page, p);
+        : page === "proizvodstvo"
+          ? assemblyContent(p, site)
+          : restoreReferenceSections(baseContent(page, p, site), page, p);
 }

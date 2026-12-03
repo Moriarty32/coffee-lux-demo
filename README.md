@@ -1,5 +1,7 @@
 # МСК — прототип для согласования
 
+Страница «Сборка» переработана по заданию от 03.12.2026: `scripts/assembly-page.mjs`, `assembly.css`, `assembly.js`. Проверки, фоторепортаж и библиотека документов подготовлены к наполнению через `data/assembly-evidence.json`, но не публикуются без собственных подтверждений МСК. [Отчёт и снимки](docs/assembly-review.md), [реестр фактов](docs/assembly-facts.md), [недостающие материалы](docs/assembly-materials.md).
+
 Шесть страниц на существующем стеке HTML/CSS/JavaScript и Vite. Репозиторий и адрес GitHub Pages сохраняют техническое имя coffee-lux-demo.
 
 ## Работа с проектом

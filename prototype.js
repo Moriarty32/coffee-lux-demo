@@ -5,6 +5,7 @@ const page = form.dataset.page;
 const isBuyer = page === "kofemashina";
 const isPartner = page === "partneram";
 const isHome = page === "home";
+const isAssembly = page === "proizvodstvo";
 const events = {
   home: ["form_start", "form_submit"],
   kofemashina: ["buyer_form_start", "buyer_form_submit"],
@@ -15,7 +16,7 @@ const events = {
 };
 let started = false;
 function updateTopic() {
-  if (isBuyer || isPartner || isHome) return;
+  if (isBuyer || isPartner || isHome || isAssembly) return;
   const topic = form.elements.topic.value;
   form.querySelector(".partner-fields").hidden = topic !== "partnership";
   form.querySelector(".service-fields").hidden = topic !== "service";
@@ -87,7 +88,7 @@ for (const [name, value] of Object.entries({
   requestCampaign: attribution.utm_campaign || "",
   requestClickId: attribution.yclid || "",
   requestEntryPage: entryPage,
-  requestSelectedPath: isHome ? "" : selectedPath,
+  requestSelectedPath: isHome || isAssembly ? "" : selectedPath,
 })) {
   const input = document.createElement("input");
   input.type = "hidden";
@@ -100,6 +101,7 @@ if (
   !isBuyer &&
   !isPartner &&
   !isHome &&
+  !isAssembly &&
   ["partnership", "purchase", "service"].includes(params.get("topic"))
 ) {
   form.elements.topic.value = params.get("topic");
@@ -121,7 +123,7 @@ form.elements.contactMethod.addEventListener("change", () => {
   }
 });
 form.addEventListener("input", (event) => {
-  if (isHome) return;
+  if (isHome || isAssembly) return;
   if (!started) {
     track(events[page][0], { page, topic: form.elements.topic.value });
     started = true;
@@ -132,6 +134,7 @@ form.addEventListener("input", (event) => {
   status.textContent = "";
 });
 form.addEventListener("submit", (event) => {
+  if (isAssembly) return;
   event.preventDefault();
   form.querySelectorAll(".error").forEach((e) => (e.textContent = ""));
   form
@@ -176,7 +179,7 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelectorAll("[data-primary]").forEach((a) =>
   a.addEventListener("click", () => {
-    if (isBuyer || isPartner || isHome) return;
+    if (isBuyer || isPartner || isHome || isAssembly) return;
     const names = {
       home: "partner_view",
       partneram: "partnership_cta_click",

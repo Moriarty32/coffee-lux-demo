@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen",
+  "intent": "compositing",
+  "date": "2026-12-03",
+  "reference": "assets/home-viewport/machine.png",
+  "output": "assets/assembly/hero-mobile.png",
+  "nativeSize": [836, 1881],
+  "prompt": "Use case: compositing. Asset type: mobile website hero background, tall portrait 1024 x 2304. Input: reference image of the client's exact MSK espresso machine, identity must be preserved. Create a premium restrained studio product visualization in a warm charcoal/olive plaster interior with a quiet stone counter. The UPPER 68% of the entire image must be empty dark plaster negative space, nearly uniform graphite #222822, uninterrupted seamless wall, usable for HTML text. Place the ENTIRE machine very low, in the LOWER 30% of the entire image, centered, taking about 85% of image width, with generous side safety margins and feet and top fully inside the frame. Counter at lower edge. Camera machine three-quarter front right exactly like reference. Keep rectangular stainless body, tall black side, glossy black fascia with THREE ivory square switches and small blue timer, black rotary knobs at both ends, TWO recessed brew heads WITHOUT portafilter handles, round gauge left, TWO long steel steam wands with ribbed black grips, perforated tray and cylindrical feet. Do not invent extra switches, handles, people or equipment. Preserve machine proportions. No text overlays, logos added, no graphic UI, no workshop, no engineers, no internal parts. Lighting warm subdued realistic, crisp machining and clean natural steel. Full image is one continuous photographic backdrop, no panels or collage, no vertical dividing line, no gradients baked as visible bands."
+}
