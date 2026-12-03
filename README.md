@@ -36,4 +36,4 @@
 
 Актуальный отчёт о странице кофемашины по последнему референсу: `docs/reference-v2-review.md`.
 
-Партнёрская страница: `scripts/partner-page.mjs`, `partner.css`, `partner.js`. Актуальный отчёт и список бизнес-решений — `docs/partner-page-review.md`. Приём обращений не подключён; настроен только честный предпросмотр и точка интеграции.
+Партнёрская страница: `scripts/partner-page.mjs`, `partner.css`, `partner.js`. Актуальная композиция по корневому референсу и результаты проверки — `docs/partner-reference-review.md`. Новые изображения — `public/images/partners-v2/`, исходники и промпты — `assets/partner-reference/`. Предыдущий отчёт и список бизнес-решений — `docs/partner-page-review.md`. Приём обращений не подключён; настроен только честный предпросмотр и точка интеграции.

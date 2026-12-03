@@ -1,4 +1,4 @@
-import { partnerHero, partnerForm } from "./partner-page.mjs";
+import { partnerHero, partnerForm, partnerFooter } from "./partner-page.mjs";
 import { buyerForm, buyerHero, buyerFooter } from "./buyer-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
@@ -194,7 +194,7 @@ for (const [
         : page === "kontakty"
           ? "Связаться с нами"
           : page === "partneram"
-            ? "Обсудить партнёрские условия"
+            ? "Обсудить партнёрство"
             : "Партнёрам";
   const pricing =
     page === "kofemashina"
@@ -308,17 +308,19 @@ for (const [
     "</main>" +
     (page === "kofemashina"
       ? buyerFooter(p, nav)
-      : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
-        p +
-        '"><img src="' +
-        p +
-        'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
-        site.origin +
-        ".</p><p>" +
-        site.geography +
-        '</p></div><nav aria-label="Навигация в подвале">' +
-        nav +
-        '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+      : page === "partneram"
+        ? partnerFooter(p, nav)
+        : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
+          p +
+          '"><img src="' +
+          p +
+          'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
+          site.origin +
+          ".</p><p>" +
+          site.geography +
+          '</p></div><nav aria-label="Навигация в подвале">' +
+          nav +
+          '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
     '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
   await writeFile(
     new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),

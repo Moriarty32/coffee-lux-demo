@@ -6,6 +6,7 @@ const contexts = {
   partnership: "партнёрские условия",
   batch: "партия и условия закупки",
   service: "сервис в регионе",
+  materials: "технические материалы МСК",
 };
 document
   .querySelectorAll('[data-partner-cta],.site-header a[href="#request"]')
@@ -44,21 +45,26 @@ function show(index) {
   current = (index + thumbs.length) % thumbs.length;
   const b = thumbs[current],
     img = gallery.querySelector(".photo-button img"),
-    base = img.src.slice(0, img.src.lastIndexOf("/") + 1);
-  img.src = base + b.dataset.partnerView + ".webp";
-  img.srcset =
-    base +
-    b.dataset.partnerView +
-    "-800.webp 800w, " +
-    base +
-    b.dataset.partnerView +
-    ".webp 1800w";
+    source = b.querySelector("img");
+  img.src = source.src;
+  img.srcset = source.srcset;
+  img.width = Number(b.dataset.viewWidth);
+  img.height = Number(b.dataset.viewHeight);
   img.alt = b.dataset.viewAlt;
+  gallery.querySelector(".pt-gallery-count").textContent =
+    `${String(current + 1).padStart(2, "0")} / ${String(thumbs.length).padStart(2, "0")}`;
   thumbs.forEach((b, i) =>
     b.setAttribute("aria-pressed", String(i === current)),
   );
 }
 thumbs.forEach((b, i) => b.addEventListener("click", () => show(i)));
+gallery
+  .querySelectorAll("[data-gallery-direction]")
+  .forEach((b) =>
+    b.addEventListener("click", () =>
+      show(current + Number(b.dataset.galleryDirection)),
+    ),
+  );
 gallery.addEventListener("keydown", (e) => {
   if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
     e.preventDefault();
@@ -66,9 +72,21 @@ gallery.addEventListener("keydown", (e) => {
   }
 });
 form.elements.contactMethod.addEventListener("change", () => {
-  form.elements.contact.autocomplete =
-    form.elements.contactMethod.value === "email" ? "email" : "tel";
+  const method = form.elements.contactMethod.value;
+  form.elements.contact.autocomplete = method === "email" ? "email" : "tel";
+  form.elements.contact.type = method === "email" ? "email" : "tel";
+  form
+    .querySelectorAll("[data-contact-type]")
+    .forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.contactType === method)),
+    );
 });
+form.querySelectorAll("[data-contact-type]").forEach((b) =>
+  b.addEventListener("click", () => {
+    form.elements.contactMethod.value = b.dataset.contactType;
+    form.elements.contactMethod.dispatchEvent(new Event("change"));
+  }),
+);
 // Integration contract: an authorized endpoint must confirm { success: true }.
 form.addEventListener(
   "submit",
