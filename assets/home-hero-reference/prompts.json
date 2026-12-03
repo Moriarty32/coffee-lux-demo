@@ -1,0 +1,11 @@
+{
+  "mode": "built-in image_gen",
+  "date": "2026-12-03",
+  "reference": "Референс первого экрана, прикреплённый пользователем в переписке",
+  "nativeSize": "1852x849",
+  "webSizes": [
+    "1852x849",
+    "1280x587"
+  ],
+  "prompt": "Use case: product-mockup. Asset type: premium professional espresso machine website hero photographic background. Use the attached webpage screenshot as reference for EXACT machine identity and exact photographic scene/composition. Generate only the uninterrupted PHOTOGRAPH, removing every UI element, text, prices, menu, badges, cards and buttons. Target 3840x1760 pixels, aspect 24:11, high resolution and crisp realistic metal detail. Warm oak cafe counter extends across the whole bottom, dark warm graphite-green wall and deep soft shadows behind the LEFT 47 percent (empty quiet space for white HTML text); vertical warm walnut slats behind the machine on the right, a small soft out-of-focus green plant only at extreme upper right edge exactly as in reference. Machine fully contained on right, bounding box approximately x=48%-94%, y=12%-90%, preserve ALL four outer corners, both steam wands, both rotary knobs, entire drip tray and every foot, with generous 6% right margin. Camera near frontal slightly from right and above, exact same proportions and perspective as screenshot. Immutable identity: stainless rectangular two-group MSK coffee machine, tall flat black right side, polished steel top cup grid, glossy black fascia with THREE ivory square switches, blue digital timer in middle, one large black rotary knob at EACH end, two recessed group heads WITHOUT projecting portafilter handles, small round pressure gauge on left, TWO curved steel steam wands with ribbed black grips, perforated wide tray, short round steel feet. Subtle existing small MSK maker mark only, no additional labels/text/logos. Controlled natural warm reflections, premium editorial product photograph. Left 47% dark and visually empty: absolutely no machine, cups, furniture, tools or plant intruding there. No people, hands, cups, grinders, duplicated parts, wrong brand, extra machines, CGI plastic surfaces, collage borders, watermark or UI. One continuous coherent real-looking image."
+}

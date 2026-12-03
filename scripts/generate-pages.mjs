@@ -206,7 +206,7 @@ for (const [
       : p + "partneram/#request";
   const headerText =
     page === ""
-      ? "Обсудить задачу"
+      ? "Связаться"
       : page === "servis"
         ? "Обратиться в сервис"
         : page === "kofemashina"
@@ -292,7 +292,7 @@ for (const [
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
     (page === ""
-      ? "images/home-reference/hero.webp"
+      ? "images/home-hero-reference/hero.webp"
       : page === "proizvodstvo"
         ? "images/assembly-reference/hero.webp"
         : page === "servis"
@@ -317,7 +317,7 @@ for (const [
       ? '<link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
       : "") +
     (page === ""
-      ? '<link rel="stylesheet" href="./home.css"><script type="module" src="./home.js"></script>'
+      ? '<link rel="stylesheet" href="./home.css"><link rel="stylesheet" href="./home-hero.css"><script type="module" src="./home.js"></script>'
       : "") +
     (page === "proizvodstvo"
       ? '<link rel="stylesheet" href="../assembly.css"><script type="module" src="../assembly.js"></script>'
@@ -338,7 +338,7 @@ for (const [
     p +
     'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a>' +
     (page === ""
-      ? '<a class="button hp-header-action" href="#request" data-home-request="">Обсудить задачу</a>'
+      ? '<a class="button hp-header-action" href="#request" data-home-request="">Связаться</a>'
       : "") +
     '<button type="button" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
     nav +
