@@ -468,108 +468,6 @@ footer .brand img {
 body {
   font-size: 17px;
 }
-.msk-hero {
-  position: relative;
-  isolation: isolate;
-  background: #e5e3dc;
-  --focus: 70% 54%;
-  --hero-height: 640px;
-}
-.hero-picture,
-.hero-shade {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-}
-.hero-picture img.hero-photo {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  object-position: var(--focus);
-}
-.hero-shade {
-  background: linear-gradient(
-    90deg,
-    rgba(251, 250, 247, 0.94),
-    rgba(251, 250, 247, 0.87) 34%,
-    rgba(251, 250, 247, 0.38) 57%,
-    transparent 77%
-  );
-}
-.msk-hero > .container {
-  display: flex;
-  align-items: center;
-  min-height: var(--hero-height);
-  padding-block: 46px;
-}
-.hero-copy {
-  width: 48%;
-  max-width: 570px;
-}
-.msk-hero h1 {
-  font-size: clamp(2.4rem, 3.8vw, 3.6rem);
-}
-.hero-home {
-  color: #fbfaf7;
-  background: #222822;
-}
-.hero-home .hero-shade {
-  background: linear-gradient(
-    90deg,
-    rgba(34, 40, 34, 0.91),
-    rgba(34, 40, 34, 0.83) 43%,
-    rgba(34, 40, 34, 0.12) 75%,
-    transparent
-  );
-}
-.hero-home .visual-note {
-  color: #fbfaf7;
-}
-.hero-proizvodstvo {
-  --hero-height: 570px;
-}
-.hero-proizvodstvo .hero-shade {
-  background: linear-gradient(
-    90deg,
-    rgba(251, 250, 247, 0.95),
-    rgba(251, 250, 247, 0.88) 43%,
-    rgba(251, 250, 247, 0.15) 74%
-  );
-}
-.hero-servis {
-  --hero-height: 480px;
-}
-.hero-servis .hero-shade {
-  background: linear-gradient(
-    90deg,
-    rgba(251, 250, 247, 0.96),
-    rgba(251, 250, 247, 0.88) 43%,
-    rgba(251, 250, 247, 0.12) 78%
-  );
-}
-.hero-partneram {
-  --hero-height: 620px;
-}
-.hero-partneram .hero-shade {
-  background: linear-gradient(
-    90deg,
-    rgba(251, 250, 247, 0.94),
-    rgba(251, 250, 247, 0.86) 44%,
-    rgba(251, 250, 247, 0.06) 80%
-  );
-}
-.hero-kontakty {
-  --hero-height: 430px;
-}
-.visual-note {
-  font-size: 0.7rem;
-  line-height: 1.6;
-  margin: 22px 0 0;
-  color: #3c453a;
-}
 .chapter {
   padding-block: var(--section-space);
 }
@@ -881,25 +779,8 @@ footer :focus-visible {
   outline-color: #f0bb9d;
 }
 @media (min-width: 1920px) {
-  .hero-home,
-  .hero-kofemashina {
-    --hero-height: min(41.66vw, 1067px);
-  }
 }
 @media (max-width: 1100px) and (min-width: 801px) {
-  .hero-copy {
-    width: 52%;
-  }
-  .msk-hero {
-    --hero-height: 570px;
-  }
-  .hero-picture img.hero-photo {
-    object-position: 75% center;
-  }
-  .hero-servis,
-  .hero-kontakty {
-    --hero-height: 460px;
-  }
 }
 @media (max-width: 1000px) {
   .route-layout {
@@ -930,64 +811,6 @@ footer :focus-visible {
 @media (max-width: 800px) {
   body {
     font-size: 16px;
-  }
-  .msk-hero > .container {
-    min-height: 0;
-    padding-block: 30px 230px;
-  }
-  .hero-copy {
-    width: 100%;
-    max-width: 600px;
-  }
-  .hero-home > .container,
-  .hero-kofemashina > .container {
-    padding-bottom: 160px;
-  }
-  .msk-hero h1 {
-    font-size: clamp(2rem, 5.8vw, 2.65rem);
-  }
-  .hero-picture img.hero-photo {
-    object-position: center bottom;
-  }
-  .hero-shade,
-  .hero-proizvodstvo .hero-shade,
-  .hero-servis .hero-shade,
-  .hero-partneram .hero-shade {
-    background: linear-gradient(
-      180deg,
-      rgba(251, 250, 247, 0.97),
-      rgba(251, 250, 247, 0.93) 58%,
-      rgba(251, 250, 247, 0.3) 76%,
-      transparent
-    );
-  }
-  .hero-home .hero-shade {
-    background: linear-gradient(
-      180deg,
-      rgba(34, 40, 34, 0.93),
-      rgba(34, 40, 34, 0.87) 65%,
-      rgba(34, 40, 34, 0.1) 85%,
-      transparent
-    );
-  }
-  .hero-kontakty > .container,
-  .hero-servis > .container {
-    padding-bottom: 100px;
-  }
-  .hero-kontakty .hero-picture img {
-    object-position: center 72%;
-  }
-  .hero-partneram .hero-picture img {
-    object-position: 75% bottom;
-  }
-  .visual-note {
-    margin-top: 16px;
-    display: inline-block;
-    background: rgba(251, 250, 247, 0.9);
-    padding: 3px 6px;
-  }
-  .hero-home .visual-note {
-    background: rgba(34, 40, 34, 0.85);
   }
   .chapter {
     padding-block: 48px;
@@ -1088,21 +911,201 @@ footer :focus-visible {
   }
 }
 @media (max-width: 480px) {
-  .hero-home .hero-picture img {
-    object-position: 75% bottom;
-  }
 }
 @media (max-width: 380px) {
-  .hero-kofemashina .hero-shade {
-    background: linear-gradient(
-      180deg,
-      rgba(251, 250, 247, 0.97),
-      rgba(251, 250, 247, 0.93) 58%,
-      rgba(251, 250, 247, 0.7) 80%,
-      transparent
-    );
+}
+/* The source photo always retains its complete frame. */
+.msk-hero {
+  position: relative;
+  display: grid;
+  isolation: isolate;
+  background: var(--paper);
+}
+.hero-picture,
+.hero-shade,
+.msk-hero > .container {
+  grid-area: 1/1;
+}
+.hero-picture {
+  align-self: center;
+  display: block;
+  z-index: -2;
+}
+.hero-picture img.hero-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.hero-shade {
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(251, 250, 247, 0.97),
+    rgba(251, 250, 247, 0.9) 34%,
+    rgba(251, 250, 247, 0.2) 68%,
+    transparent
+  );
+}
+.msk-hero > .container {
+  align-self: center;
+  padding-block: 56px;
+}
+.hero-copy {
+  width: 46%;
+  max-width: 570px;
+}
+.msk-hero h1 {
+  font-size: clamp(2.4rem, 3.8vw, 3.6rem);
+}
+.hero-home {
+  color: var(--paper);
+  background: var(--graphite);
+}
+.hero-home .hero-shade {
+  background: linear-gradient(
+    90deg,
+    rgba(34, 40, 34, 0.97),
+    rgba(34, 40, 34, 0.87) 40%,
+    rgba(34, 40, 34, 0.05) 77%,
+    transparent
+  );
+}
+.hero-proizvodstvo .hero-picture,
+.hero-partneram .hero-picture {
+  width: 60%;
+  justify-self: end;
+}
+.visual-note {
+  font-size: 0.72rem;
+  line-height: 1.6;
+  margin: 22px 0 0;
+}
+.reference-rows {
+  margin: 32px 0;
+  max-width: 1050px;
+}
+.reference-rows > div {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 40px;
+  padding: 22px 0;
+  border-top: 1px solid #bec1b5;
+}
+.reference-rows dd {
+  margin: 0;
+}
+.graphite .reference-rows > div {
+  border-color: #687063;
+}
+.document-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 36px;
+}
+.document-links > div {
+  border-top: 2px solid var(--accent);
+  padding-top: 24px;
+}
+.document-links h3 {
+  font-size: 1.2rem;
+}
+.detail-gallery,
+.visit-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.channel-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  font-size: 1.4rem;
+  font-weight: 650;
+  margin: 32px 0;
+}
+.location-note {
+  border-top: 1px solid #bec1b5;
+  margin-top: 40px;
+  padding-top: 32px;
+  max-width: 850px;
+}
+.reference-faq h2 {
+  max-width: 500px;
+}
+@media (max-width: 1100px) and (min-width: 801px) {
+  .hero-copy {
+    width: 49%;
   }
-  .hero-kofemashina > .container {
-    padding-bottom: 75px;
+  .msk-hero > .container {
+    padding-block: 36px;
+  }
+}
+@media (max-width: 800px) {
+  .msk-hero {
+    display: flex;
+    flex-direction: column;
+  }
+  .msk-hero > .container {
+    order: 0;
+    padding-block: 36px 24px;
+  }
+  .hero-copy {
+    width: 100%;
+    max-width: 600px;
+  }
+  .msk-hero h1 {
+    font-size: clamp(2rem, 5.8vw, 2.65rem);
+  }
+  .hero-picture,
+  .hero-proizvodstvo .hero-picture,
+  .hero-partneram .hero-picture {
+    order: 1;
+    width: 100%;
+    z-index: 0;
+  }
+  .hero-shade {
+    display: none;
+  }
+  .reference-rows > div {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .detail-gallery,
+  .visit-layout,
+  .document-links {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .reference-rows {
+    margin-block: 24px;
+  }
+}
+
+.contact-directions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+}
+.contact-directions h3 {
+  margin-top: 24px;
+}
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  padding-block: 22px;
+  border-bottom: 1px solid #bec1b5;
+}
+.section-nav a {
+  font-size: 0.875rem;
+  padding-block: 8px;
+}
+@media (max-width: 800px) {
+  .contact-directions {
+    grid-template-columns: 1fr;
+    gap: 40px;
   }
 }

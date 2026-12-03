@@ -132,12 +132,21 @@ function form(page) {
     field("Компания", "company", true) +
     '<label>Сервисные специалисты<select name="serviceSetup"><option value="">Обсудим при обращении</option><option>Есть своя команда</option><option>Работаем со сторонним сервисом</option><option>Планируем организовать сервис</option></select></label>' +
     field("Предполагаемый объём, машин", "quantity", false, "number") +
+    field("Направление деятельности", "businessActivity") +
+    field("Сайт компании, если есть", "companyWebsite", false, "url") +
     "</div>" +
     field("Город или регион", "city", true) +
     '<label>Способ связи<select name="contactMethod"><option value="phone">Телефон</option><option value="email">Электронная почта</option></select></label>' +
     field("Контакт", "contact", true, "tel") +
     '<label><span>Комментарий <span data-service-required aria-hidden="true">*</span></span><textarea name="message" rows="4"></textarea><span class="error" data-error="message"></span></label><div class="service-fields">' +
     field("Серийный номер, если известен", "serial") +
+    field("Где приобретена машина, если известно", "purchasePlace") +
+    field(
+      "Примерная дата покупки, если известна",
+      "purchaseDate",
+      false,
+      "date",
+    ) +
     '<label>Фото, если есть<input type="file" name="photo" accept="image/jpeg,image/png,image/webp"><span class="file-note">Локальный предпросмотр, до 10 МБ.</span></label><img class="upload-preview" alt="Предпросмотр выбранного фото" hidden><button type="button" class="remove-photo" hidden>Убрать фото</button></div><button class="button" type="submit">Проверить обращение</button><p class="form-status" role="status" tabindex="-1"></p></form></div></section>'
   );
 }
@@ -197,14 +206,11 @@ for (const [
         : "";
   const scene = heroMedia[page];
   const desktopSmall = scene.desktop.startsWith("hero-") ? 1280 : 720;
-  const mobileSmall = scene.mobile.startsWith("hero-") ? 480 : 720;
-  const mobileWidth = scene.mobile.startsWith("hero-") ? 1086 : 1448;
-  const mobileSize = scene.mobile.startsWith("hero-") ? 600 : 1000;
   const hero =
-    `<section class="msk-hero has-photo hero-${page || "home"}" style="--focus:${scene.focus}">
+    `<section class="msk-hero has-photo hero-${page || "home"}">
     <picture class="hero-picture">
-      <source media="(max-width:800px)" srcset="${p}images/${scene.mobile}-${mobileSmall}.webp ${mobileSmall}w, ${p}images/${scene.mobile}.webp ${mobileWidth}w" sizes="(max-width:480px) ${mobileSize}px, 100vw">
-      <img class="hero-photo" src="${p}images/${scene.desktop}.webp" srcset="${p}images/${scene.desktop}-${desktopSmall}.webp ${desktopSmall}w, ${p}images/${scene.desktop}.webp ${scene.width}w" sizes="100vw" width="${scene.width}" height="${scene.height}" alt="" fetchpriority="high" decoding="async">
+      <source media="(max-width:800px)" srcset="${p}images/${scene.mobile}-720.webp 720w, ${p}images/${scene.mobile}.webp 1448w" sizes="100vw" width="1448" height="1086">
+      <img class="hero-photo" src="${p}images/${scene.desktop}.webp" srcset="${p}images/${scene.desktop}-${desktopSmall}.webp ${desktopSmall}w, ${p}images/${scene.desktop}.webp ${scene.width}w" sizes="(max-width:800px) 100vw, ${scene.width === 1448 ? "60vw" : "100vw"}" width="${scene.width}" height="${scene.height}" alt="${scene.caption}" fetchpriority="high" decoding="async">
     </picture>` +
     '<div class="hero-shade"></div><div class="container"><div class="hero-copy"><p class="eyebrow">' +
     eyebrow +

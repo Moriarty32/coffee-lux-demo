@@ -1,3 +1,4 @@
+import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
   `<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Предметная визуализация по фотографиям.</figcaption></figure>`;
 const wrap = (kind, body, id = "") =>
@@ -22,13 +23,13 @@ const roles = (p, full = false) =>
     heading("Региональное партнёрство", "Продажи и сервис в вашем регионе") +
       `<div class="role-table"><div class="role-head"><span>МСК</span><span>Региональный партнёр</span></div><div><p>Обсуждаем продукт, объём партии и условия поставки.</p><p>Представляете компанию и регион, определяете задачи продаж.</p></div><div><p>Согласуем доступный формат технического взаимодействия.</p><p>Обсуждаете организацию обслуживания на своей территории.</p></div></div><a class="button" href="${full ? "#request" : p + "partneram/#request"}">Обсудить свой регион</a>`,
   );
-export function content(page, p, site) {
+function baseContent(page, p, site) {
   if (page === "")
     return (
       paths(p) +
       wrap(
         "product-story mineral",
-        `<div class="product-story-layout">${media("cl2-hero", "Машина со стороны бариста", p)}<div>${heading("Конструкция", "Рассмотрите рабочую зону")}<dl class="detail-list"><div><dt>Панель управления</dt><dd>Клавиши и дисплей на передней панели.</dd></div><div><dt>Манометр</dt><dd>Прибор расположен слева под панелью.</dd></div><div><dt>Корпус</dt><dd>Стальные поверхности и чёрные боковины.</dd></div></dl><a href="${p}kofemashina/">Изучить кофемашину →</a></div></div>`,
+        `<div class="product-story-layout">${media("cl2-hero", "Машина со стороны бариста", p)}<div>${heading("Конструкция", "Рассмотрите рабочую зону")}<dl class="detail-list"><div><dt>Панель управления</dt><dd>Клавиши и дисплей на передней панели.</dd></div><div><dt>Манометр</dt><dd>Прибор расположен слева под панелью.</dd></div><div><dt>Корпус</dt><dd>Стальные поверхности и чёрные боковины.</dd></div></dl><p class="price">${site.retailPrice}</p><p class="small-note">Рекомендованная розничная цена. Комплектацию и условия поставки согласуем в предложении.</p><a href="${p}kofemashina/">Изучить кофемашину →</a></div></div>`,
       ) +
       roles(p) +
       wrap(
@@ -111,7 +112,7 @@ export function content(page, p, site) {
       roles(p, true) +
       wrap(
         "commercial paper",
-        `<div class="editorial-layout">${heading("Коммерческие вопросы", "Условия определяем вместе")}<dl class="terms"><div><dt>Объём партии</dt><dd>Минимальный заказ и объём партии обсуждаем отдельно.</dd></div><div><dt>Цена машины</dt><dd>${site.partnerPrice} ${site.partnerCondition}</dd></div><div><dt>Поставка и оплата</dt><dd>Согласуются для конкретной партии.</dd></div><div><dt>Сервис</dt><dd>Обсуждаем возможности команды в регионе.</dd></div></dl></div>`,
+        `<div class="editorial-layout">${heading("Коммерческие вопросы", "Условия определяем вместе")}<dl class="terms"><div><dt>Объём партии</dt><dd>Минимальный заказ и объём партии обсуждаем отдельно.</dd></div><div><dt>Цена машины</dt><dd>${site.partnerPrice} ${site.partnerCondition}</dd></div><div><dt>Оплата</dt><dd>Порядок расчётов и налоговые условия согласуются для партии.</dd></div><div><dt>Сроки и доставка</dt><dd>Наличие, срок поставки, перевозка и распределение расходов требуют согласования.</dd></div><div><dt>Знакомство с машиной</dt><dd>Формат демонстрации и возможность предоставления машины обсуждаем отдельно.</dd></div><div><dt>Регион и обращения клиентов</dt><dd>Территория, работа с запросами и сопровождение поставки определяются соглашением.</dd></div><div><dt>Сервис</dt><dd>Обсуждаем возможности команды в регионе.</dd></div></dl></div>`,
         "partner-terms",
       ) +
       wrap(
@@ -148,16 +149,14 @@ export function content(page, p, site) {
 export const heroMedia = {
   "": {
     desktop: "hero-home-desktop",
-    mobile: "hero-home-mobile",
-    focus: "72% 54%",
+    mobile: "cl2-hero",
     width: 1942,
     height: 809,
     caption: "Кофемашина в интерьере. Визуализация.",
   },
   kofemashina: {
     desktop: "hero-product-desktop",
-    mobile: "hero-product-mobile",
-    focus: "70% 54%",
+    mobile: "cl2-hero",
     width: 1942,
     height: 809,
     caption: "Предметная визуализация по фотографиям.",
@@ -165,7 +164,6 @@ export const heroMedia = {
   proizvodstvo: {
     desktop: "cl2-controls",
     mobile: "cl2-controls",
-    focus: "70% 52%",
     width: 1448,
     height: 1086,
     caption: "Панель управления. Предметная визуализация.",
@@ -173,7 +171,6 @@ export const heroMedia = {
   servis: {
     desktop: "service-panel",
     mobile: "cl2-steam",
-    focus: "75% 55%",
     width: 1774,
     height: 887,
     caption: "Внешние узлы машины. Предметная визуализация.",
@@ -181,17 +178,19 @@ export const heroMedia = {
   partneram: {
     desktop: "cl2-technical",
     mobile: "cl2-technical",
-    focus: "65% 48%",
     width: 1448,
     height: 1086,
     caption: "Задняя панель машины. Предметная визуализация.",
   },
   kontakty: {
     desktop: "hero-product-desktop",
-    mobile: "hero-product-mobile",
-    focus: "right 64%",
+    mobile: "cl2-hero",
     width: 1942,
     height: 809,
     caption: "Кофемашина МСК. Предметная визуализация.",
   },
 };
+
+export function content(page, p, site) {
+  return restoreReferenceSections(baseContent(page, p, site), page, p);
+}
