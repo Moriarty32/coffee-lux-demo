@@ -1,3 +1,4 @@
+import { partnerContent } from "./partner-page.mjs";
 import { buyerContent } from "./buyer-page.mjs";
 import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
@@ -76,24 +77,6 @@ function baseContent(page, p, site) {
         "warranty",
       )
     );
-  if (page === "partneram")
-    return (
-      wrap(
-        "partner-audience paper",
-        `<div class="editorial-layout">${heading("Кому подойдёт", "Знание рынка. Возможность обслуживания.")}<div>${row("Поставщики оборудования", "Помогаете заведениям выбирать профессиональное кофейное оборудование.")}${row("Региональные компании", "Планируете развивать продажи в своём регионе.")}${row("Сервисные команды", "Обслуживаете оборудование и хотите обсудить направление продаж.")}</div></div>`,
-      ) +
-      roles(p, true) +
-      wrap(
-        "commercial paper",
-        `<div class="editorial-layout">${heading("Коммерческие вопросы", "Условия определяем вместе")}<dl class="terms"><div><dt>Объём партии</dt><dd>Минимальный заказ и объём партии обсуждаем отдельно.</dd></div><div><dt>Цена машины</dt><dd>${site.partnerPrice} ${site.partnerCondition}</dd></div><div><dt>Оплата</dt><dd>Порядок расчётов и налоговые условия согласуются для партии.</dd></div><div><dt>Сроки и доставка</dt><dd>Наличие, срок поставки, перевозка и распределение расходов требуют согласования.</dd></div><div><dt>Знакомство с машиной</dt><dd>Формат демонстрации и возможность предоставления машины обсуждаем отдельно.</dd></div><div><dt>Регион и обращения клиентов</dt><dd>Территория, работа с запросами и сопровождение поставки определяются соглашением.</dd></div><div><dt>Сервис</dt><dd>Обсуждаем возможности команды в регионе.</dd></div></dl></div>`,
-        "partner-terms",
-      ) +
-      wrap(
-        "partner-start mineral",
-        heading("Начало сотрудничества", "От знакомства к условиям") +
-          `<ol class="steps horizontal"><li><h3>Компания и регион</h3><p>Расскажите о своей работе и планах.</p></li><li><h3>Продукт и сервис</h3><p>Изучите машину и обсудите обслуживание.</p></li><li><h3>Партия и поставка</h3><p>Согласуем объём и коммерческие условия.</p></li></ol><a href="${p}kofemashina/">Изучить кофемашину →</a><p class="small-note">Обучение, материалы, эксклюзив и отсрочка могут стать предметом переговоров.</p>`,
-      )
-    );
   return (
     wrap(
       "contact-topics paper",
@@ -167,5 +150,7 @@ export const heroMedia = {
 export function content(page, p, site) {
   return page === "kofemashina"
     ? buyerContent(p, site)
-    : restoreReferenceSections(baseContent(page, p, site), page, p);
+    : page === "partneram"
+      ? partnerContent(p, site)
+      : restoreReferenceSections(baseContent(page, p, site), page, p);
 }

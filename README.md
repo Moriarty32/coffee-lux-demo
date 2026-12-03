@@ -35,3 +35,5 @@
 Результаты проверки и снимки находятся в `output/playwright/restored/`; карта восстановленных блоков — `docs/reference-restoration.md`.
 
 Актуальный отчёт о странице кофемашины по последнему референсу: `docs/reference-v2-review.md`.
+
+Партнёрская страница: `scripts/partner-page.mjs`, `partner.css`, `partner.js`. Актуальный отчёт и список бизнес-решений — `docs/partner-page-review.md`. Приём обращений не подключён; настроен только честный предпросмотр и точка интеграции.

@@ -1,3 +1,4 @@
+import { partnerHero, partnerForm } from "./partner-page.mjs";
 import { buyerForm, buyerHero, buyerFooter } from "./buyer-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
@@ -192,7 +193,9 @@ for (const [
         ? "Получить предложение"
         : page === "kontakty"
           ? "Связаться с нами"
-          : "Партнёрам";
+          : page === "partneram"
+            ? "Обсудить партнёрские условия"
+            : "Партнёрам";
   const pricing =
     page === "kofemashina"
       ? '<p class="price">' +
@@ -243,15 +246,23 @@ for (const [
     '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
     (page === "kofemashina"
       ? "Кофемашина МСК для кофейни — 240 000 ₽"
-      : title) +
+      : page === "partneram"
+        ? "Дистрибуция кофемашин МСК — партнёрские условия от 200 000 ₽"
+        : title) +
     '</title><meta name="description" content="' +
     (page === "kofemashina"
       ? "Кофемашина МСК — 240 000 ₽. Российская сборка, гарантия 1 год, продажи и сервис в Москве. Запросите комплектацию и условия поставки."
-      : intro) +
+      : page === "partneram"
+        ? "Приглашаем региональных дистрибьюторов кофемашин МСК. Цена от 200 000 ₽ за единицу в партии. Индивидуально обсудим закупку, поставку и сервис."
+        : intro) +
     '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
-    title +
+    (page === "partneram"
+      ? "Дистрибуция кофемашин МСК — партнёрские условия"
+      : title) +
     '"><meta property="og:description" content="' +
-    intro +
+    (page === "partneram"
+      ? "От 200 000 ₽ за кофемашину в партии. Цена зависит от объёма; условия согласуются индивидуально."
+      : intro) +
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
     'images/cl2-hero.webp"><meta property="og:url" content="' +
@@ -267,6 +278,9 @@ for (const [
     (page === "kofemashina"
       ? '<link rel="stylesheet" href="../buyer.css"><script type="module" src="../buyer.js"></script>'
       : "") +
+    (page === "partneram"
+      ? '<link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
+      : "") +
     '</head><body data-page="' +
     page +
     '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
@@ -280,9 +294,17 @@ for (const [
     '">' +
     headerText +
     '</a></nav></div></header><main id="main">' +
-    (page === "kofemashina" ? buyerHero(p) : hero) +
+    (page === "kofemashina"
+      ? buyerHero(p)
+      : page === "partneram"
+        ? partnerHero(p)
+        : hero) +
     content(page, p, site) +
-    (page === "kofemashina" ? buyerForm() : form(page)) +
+    (page === "kofemashina"
+      ? buyerForm()
+      : page === "partneram"
+        ? partnerForm(site)
+        : form(page)) +
     "</main>" +
     (page === "kofemashina"
       ? buyerFooter(p, nav)

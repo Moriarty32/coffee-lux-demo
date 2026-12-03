@@ -3,6 +3,7 @@ const form = document.querySelector("form");
 const status = form.querySelector(".form-status");
 const page = form.dataset.page;
 const isBuyer = page === "kofemashina";
+const isPartner = page === "partneram";
 const events = {
   home: ["form_start", "form_submit"],
   kofemashina: ["buyer_form_start", "buyer_form_submit"],
@@ -13,7 +14,7 @@ const events = {
 };
 let started = false;
 function updateTopic() {
-  if (isBuyer) return;
+  if (isBuyer || isPartner) return;
   const topic = form.elements.topic.value;
   form.querySelector(".partner-fields").hidden = topic !== "partnership";
   form.querySelector(".service-fields").hidden = topic !== "service";
@@ -74,6 +75,7 @@ for (const [name, value] of Object.entries({
 
 if (
   !isBuyer &&
+  !isPartner &&
   ["partnership", "purchase", "service"].includes(params.get("topic"))
 ) {
   form.elements.topic.value = params.get("topic");
@@ -149,7 +151,7 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelectorAll("[data-primary]").forEach((a) =>
   a.addEventListener("click", () => {
-    if (isBuyer) return;
+    if (isBuyer || isPartner) return;
     const names = {
       home: "partner_view",
       partneram: "partnership_cta_click",
@@ -239,7 +241,7 @@ const aliases = {
   "#general-question": "request",
   "#assembly": "main",
   "#assembly-process": "main",
-  "#partner-profiles": "partner-terms",
+  "#partner-profiles": "profiles",
   "#coverage": "warranty",
 };
 if (aliases[location.hash])
