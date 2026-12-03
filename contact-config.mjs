@@ -91,7 +91,8 @@ export function channels(config = data) {
     /^[a-z0-9_-]{1,48}$/.test(id || "") && !out.some((c) => c.id === id);
   addPhone(c.phone, "phone");
   addEmail(c.email, "email");
-  for (const m of c.messengers || []) if (validId(m.id)) addMessenger(m);
+  for (const m of c.messengers || [])
+    if (validId(m.id) && !["phone", "email"].includes(m.id)) addMessenger(m);
   for (const v of config.extraChannels || []) {
     if (!validId(v.id) || ["phone", "email"].includes(v.id)) continue;
     if (v.kind === "phone") addPhone(v, v.id);

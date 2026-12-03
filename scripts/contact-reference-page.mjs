@@ -54,7 +54,8 @@ const copy = (id, kind, label, demo = false) =>
   `<button type="button" class="ct-copy" disabled data-ct-copy="${id}" data-ct-copy-kind="${kind}"${demo ? ' data-ct-copy-demo="true"' : ""} aria-label="${label}">${icon("copy")}</button>`;
 const feedback =
   '<span class="ct-copy-feedback" role="status" aria-live="polite"></span>';
-const publicUrl = (value, p) => (/^https:/.test(value) ? value : p + value);
+const publicUrl = (value, p) =>
+  /^(https:|\/)/.test(value) ? value : p + value;
 
 export function contactsHero(p, site, config = data) {
   const proto = site.mode === "prototype",
