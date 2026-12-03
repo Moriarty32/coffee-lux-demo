@@ -18,6 +18,11 @@ body[data-page="proizvodstvo"] .container {
   font-weight: 600;
   letter-spacing: -0.025em;
 }
+.ap-hero :focus-visible,
+.ap-construction :focus-visible,
+.ap-checks :focus-visible {
+  outline-color: #f0c4b5;
+}
 .ap-section p {
   font-size: 1rem;
   text-wrap: pretty;
