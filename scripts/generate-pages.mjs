@@ -1,5 +1,6 @@
 import { partnerHero, partnerForm, partnerFooter } from "./partner-page.mjs";
 import { buyerForm, buyerHero, buyerFooter } from "./buyer-page.mjs";
+import { homeHero, homeForm, homeFooter } from "./home-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
@@ -10,7 +11,7 @@ const pages = [
     "",
     "Главная",
     "Профессиональная кофемашина МСК",
-    "Российская сборка. Ищем партнёров для продаж и сервиса в регионах. Прямые продажи — в Москве",
+    "Профессиональная кофемашина МСК российской сборки. Продажи кофейням Москвы и Московской области. Партнёрские условия для дистрибьюторов по России.",
     "Обсудить партнёрство",
     "partneram/#request",
     "Кофемашина для кофейни",
@@ -44,7 +45,7 @@ const pages = [
   ],
   [
     "servis",
-    "Сервис и гарантия",
+    "Сервис",
     "Сервис и гарантия МСК",
     "Гарантия на кофемашину — 1 год. В Москве работают наши техники и сервисный центр",
     "Обратиться в сервис",
@@ -180,6 +181,7 @@ for (const [
     )
     .join("");
   const headerTarget =
+    page === "" ||
     page === "servis" ||
     page === "kofemashina" ||
     page === "partneram" ||
@@ -187,15 +189,17 @@ for (const [
       ? "#request"
       : p + "partneram/#request";
   const headerText =
-    page === "servis"
-      ? "Обратиться в сервис"
-      : page === "kofemashina"
-        ? "Получить предложение"
-        : page === "kontakty"
-          ? "Связаться с нами"
-          : page === "partneram"
-            ? "Обсудить партнёрство"
-            : "Партнёрам";
+    page === ""
+      ? "Обсудить задачу"
+      : page === "servis"
+        ? "Обратиться в сервис"
+        : page === "kofemashina"
+          ? "Получить предложение"
+          : page === "kontakty"
+            ? "Связаться с нами"
+            : page === "partneram"
+              ? "Обсудить партнёрство"
+              : "Партнёрам";
   const pricing =
     page === "kofemashina"
       ? '<p class="price">' +
@@ -244,28 +248,33 @@ for (const [
     "</div></div></section>";
   const html =
     '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
-    (page === "kofemashina"
-      ? "Кофемашина МСК для кофейни — 240 000 ₽"
-      : page === "partneram"
-        ? "Дистрибуция кофемашин МСК — партнёрские условия от 200 000 ₽"
-        : title) +
+    (page === ""
+      ? "Кофемашины МСК — покупка для кофейни и партнёрство"
+      : page === "kofemashina"
+        ? "Кофемашина МСК для кофейни — 240 000 ₽"
+        : page === "partneram"
+          ? "Дистрибуция кофемашин МСК — партнёрские условия от 200 000 ₽"
+          : title) +
     '</title><meta name="description" content="' +
     (page === "kofemashina"
-      ? "Кофемашина МСК — 240 000 ₽. Российская сборка, гарантия 1 год, продажи и сервис в Москве. Запросите комплектацию и условия поставки."
+      ? "Кофемашина МСК — 240 000 ₽. Российская сборка, гарантия 1 год, продажи в Москве и Московской области. Условия установки и сервиса согласуются для адреса."
       : page === "partneram"
         ? "Приглашаем региональных дистрибьюторов кофемашин МСК. Цена от 200 000 ₽ за единицу в партии. Индивидуально обсудим закупку, поставку и сервис."
         : intro) +
     '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
-    (page === "partneram"
-      ? "Дистрибуция кофемашин МСК — партнёрские условия"
-      : title) +
+    (page === ""
+      ? "Кофемашины МСК — покупка для кофейни и партнёрство"
+      : page === "partneram"
+        ? "Дистрибуция кофемашин МСК — партнёрские условия"
+        : title) +
     '"><meta property="og:description" content="' +
     (page === "partneram"
       ? "От 200 000 ₽ за кофемашину в партии. Цена зависит от объёма; условия согласуются индивидуально."
       : intro) +
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
-    'images/cl2-hero.webp"><meta property="og:url" content="' +
+    (page === "" ? "images/partners-v2/hero.webp" : "images/cl2-hero.webp") +
+    '"><meta property="og:url" content="' +
     site.publicDemoUrl +
     (page ? page + "/" : "") +
     '"><link rel="icon" href="' +
@@ -281,46 +290,59 @@ for (const [
     (page === "partneram"
       ? '<link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
       : "") +
+    (page === ""
+      ? '<link rel="stylesheet" href="./home.css"><script type="module" src="./home.js"></script>'
+      : "") +
     '</head><body data-page="' +
     page +
     '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
     p +
     '"><img src="' +
     p +
-    'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
+    'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a>' +
+    (page === ""
+      ? '<a class="button hp-header-action" href="#request" data-home-request="">Обсудить задачу</a>'
+      : "") +
+    '<button type="button" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
     nav +
     '<a class="button" href="' +
     headerTarget +
     '">' +
     headerText +
     '</a></nav></div></header><main id="main">' +
-    (page === "kofemashina"
-      ? buyerHero(p)
-      : page === "partneram"
-        ? partnerHero(p)
-        : hero) +
+    (page === ""
+      ? homeHero(p, site)
+      : page === "kofemashina"
+        ? buyerHero(p)
+        : page === "partneram"
+          ? partnerHero(p)
+          : hero) +
     content(page, p, site) +
-    (page === "kofemashina"
-      ? buyerForm()
-      : page === "partneram"
-        ? partnerForm(site)
-        : form(page)) +
+    (page === ""
+      ? homeForm(p, site)
+      : page === "kofemashina"
+        ? buyerForm()
+        : page === "partneram"
+          ? partnerForm(site)
+          : form(page)) +
     "</main>" +
-    (page === "kofemashina"
-      ? buyerFooter(p, nav)
-      : page === "partneram"
-        ? partnerFooter(p, nav)
-        : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
-          p +
-          '"><img src="' +
-          p +
-          'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
-          site.origin +
-          ".</p><p>" +
-          site.geography +
-          '</p></div><nav aria-label="Навигация в подвале">' +
-          nav +
-          '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+    (page === ""
+      ? homeFooter(p, nav)
+      : page === "kofemashina"
+        ? buyerFooter(p, nav)
+        : page === "partneram"
+          ? partnerFooter(p, nav)
+          : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
+            p +
+            '"><img src="' +
+            p +
+            'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
+            site.origin +
+            ".</p><p>" +
+            site.geography +
+            '</p></div><nav aria-label="Навигация в подвале">' +
+            nav +
+            '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
     '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
   await writeFile(
     new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),

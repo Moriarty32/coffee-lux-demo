@@ -1,0 +1,55 @@
+const section = (kind, id, html) =>
+  `<section class="hp-section hp-${kind}" id="${id}"><div class="container">${html}</div></section>`;
+const request = (label, topic, kind = "hp-text-link") =>
+  `<a class="${kind}" href="#request" data-home-request="${topic}">${label}</a>`;
+const path = (p, route, label, topic, source, kind = "hp-text-link") =>
+  `<a class="${kind}" href="${p}${route}/" data-home-path="${topic}" data-home-source="${source}">${label}</a>`;
+const picture = (p, name, alt) =>
+  `<img src="${p}images/partners-v2/${name}.webp" srcset="${p}images/partners-v2/${name}-800.webp 800w, ${p}images/partners-v2/${name}.webp ${name === "machine-front" ? 1600 : 1448}w" sizes="(max-width:800px) 90vw, 55vw" width="${name === "machine-front" ? 1600 : 1448}" height="${name === "machine-front" ? 1000 : 1086}" alt="${alt}" loading="lazy">`;
+export function homeHero(p, site) {
+  return `<section class="hp-hero"><picture class="hp-hero-picture"><source media="(max-width:1000px)" srcset="${p}images/partners-v2/machine-front-800.webp 800w, ${p}images/partners-v2/machine-front.webp 1600w" width="1600" height="1000"><img src="${p}images/partners-v2/hero.webp" srcset="${p}images/partners-v2/hero-1280.webp 1280w, ${p}images/partners-v2/hero.webp 2400w" sizes="100vw" width="2400" height="1150" alt="Кофемашина МСК: стальной корпус, чёрная панель и боковины — визуализация по фото клиента" fetchpriority="high"></picture><div class="container hp-hero-layout"><div class="hp-hero-copy"><p class="eyebrow">Российская сборка</p><h1>Профессиональная<br>кофемашина МСК</h1><p class="hp-intro">Для кофеен Москвы и Московской области.<br>Для дистрибьюторов в регионах России.</p><p class="hp-key-facts">Две высокие группы · Бойлер 10 л · Гарантия 1 год</p></div><div class="hp-offers" aria-label="Два способа сотрудничества"><article data-home-offer="purchase"><div><h2>Для своей кофейни</h2><p class="hp-offer-region">Москва и Московская область</p></div><div class="hp-offer-price"><strong>${site.retailPrice}</strong><span>за машину</span></div><p class="hp-offer-note">Комплектация и условия покупки — в предложении.</p>${path(p, "kofemashina", "Характеристики и покупка →", "purchase", "hero", "button")}</article><article data-home-offer="partnership"><div><h2>Для продаж в регионе</h2><p class="hp-offer-region">Партнёрство по России</p></div><div class="hp-offer-price"><strong>От 200 000 ₽</strong><span>за единицу<br>в партии</span></div><p class="hp-offer-note">Цена зависит от партии. Условия согласуем индивидуально.</p>${path(p, "partneram", "Условия партнёрства →", "partnership", "hero", "button")}</article></div></div></section>`;
+}
+export function homeContent(p, site) {
+  const s = site.specifications;
+  return (
+    section(
+      "product",
+      "product",
+      `<div class="hp-heading"><p class="eyebrow">Одна представленная модель</p><h2>Познакомьтесь с кофемашиной МСК</h2></div><div class="hp-product-layout"><figure><button class="photo-button" type="button" aria-label="Увеличить изображение кофемашины МСК">${picture(p, "machine-front", "Рабочая сторона кофемашины МСК — визуализация")}</button><figcaption>Рабочая сторона МСК · визуализация по фотографии аппарата</figcaption></figure><div class="hp-product-copy"><ul class="hp-product-facts"><li>Две высокие группы</li><li>Бойлер из нержавеющей стали, 10 л</li><li>Таймеры экстракции</li></ul><p>Перед покупкой обсудим меню, пиковую нагрузку и условия подключения в вашей кофейне.</p><p class="hp-secondary">Комплектацию, поставку и необходимые работы согласуем для вашего объекта.</p><details><summary>Краткие характеристики</summary><dl><div><dt>Экономайзер</dt><dd>Есть</dd></div><div><dt>Мощность ТЭНа</dt><dd>${s.heatingElementWatts} Вт</dd></div><div><dt>Габариты</dt><dd>${s.dimensionsMm.join(" × ")} мм</dd></div><div><dt>Масса</dt><dd>${s.weightKg} кг</dd></div></dl><p>Указана мощность ТЭНа. Порядок осей габаритов необходимо подтвердить по паспорту.</p></details><div class="hp-links">${path(p, "kofemashina", "Все характеристики и комплектация →", "purchase", "product")}${request("Обсудить покупку →", "purchase")}</div><p class="hp-demo-caption">Форма обращения — предпросмотр без отправки.</p></div></div>`,
+    ) +
+    section(
+      "distribution",
+      "distribution",
+      `<div class="hp-distribution-layout"><div><p class="eyebrow">Для региональных дистрибьюторов</p><h2>Развивайте продажи МСК<br>в своём регионе</h2><p>Приглашаем поставщиков кофейного оборудования, сервисные компании и поставщиков кофе с клиентами среди заведений.</p><p>Добавьте МСК в свой ассортимент. Обсудим первую партию, региональные продажи и организацию обслуживания.</p></div><div class="hp-distribution-terms"><p class="hp-distribution-price"><strong>От 200 000 ₽</strong><span>за машину в партии</span></p><p class="hp-price-note">Цена зависит от партии; условия согласуются индивидуально.</p><ul><li>Партия, цена и оплата</li><li>Регион и работа с клиентами</li><li>Запуск оборудования и сервис</li></ul></div></div><div class="hp-distribution-actions">${path(p, "partneram", "Партнёрская программа →", "partnership", "distribution", "button")}${request("Обсудить партнёрство →", "partnership")}<span class="hp-demo-caption">Форма — предпросмотр</span></div>`,
+    ) +
+    section(
+      "service",
+      "warranty",
+      `<div class="hp-service-heading"><h2>Гарантия 1 год.<br>Обслуживание — по понятной схеме</h2><div class="hp-warranty-value"><strong>1 год</strong><span>Гарантия на машину</span></div></div><div class="hp-service-scenarios"><div><h3>Кофейням Москвы и области</h3><p>Сервисная команда МСК находится в Москве. Условия установки, выезда и обслуживания согласуем для вашего адреса.</p></div><div><h3>Региональным партнёрам</h3><p>До первой поставки определим, кто выполняет запуск, принимает обращения и организует местное обслуживание.</p></div></div><p class="hp-service-note">Порядок гарантийного обращения, работы с деталями и распределение расходов фиксируются в условиях сотрудничества.</p><div class="hp-links"><a href="${p}servis/">Гарантия и обслуживание →</a><a href="${p}servis/#request" data-home-service>Обратиться в сервис →</a></div>`,
+    ) +
+    section(
+      "assembly",
+      "assembly",
+      `<div class="hp-assembly-layout"><div><p class="eyebrow">Сборка и происхождение</p><h2>Сборка МСК в России</h2><p>Кофемашина собирается в России из комплектующих китайского производства.</p><p>Технические данные и состав поставки обсуждаем для конкретной машины.</p><a class="hp-text-link" href="${p}proizvodstvo/">Подробнее о сборке МСК →</a></div><figure><button class="photo-button" type="button" aria-label="Увеличить изображение панели управления">${picture(p, "machine-controls", "Панель управления МСК, переключатели, индикатор и манометр — визуализация")}</button><figcaption>Панель управления МСК · визуализация по фотографии аппарата</figcaption></figure></div>`,
+    )
+  );
+}
+const field = (label, name, auto, type = "text") =>
+  `<label class="hp-field-${name}"><span ${name === "city" ? "data-home-city-label" : ""}>${label}</span><input name="${name}" type="${type}" autocomplete="${auto}" ${["city", "contact"].includes(name) ? "required" : ""} aria-describedby="hp-error-${name}"><span class="error" id="hp-error-${name}" data-error="${name}"></span></label>`;
+export function homeForm(p, site) {
+  return (
+    section(
+      "request",
+      "request",
+      `<div class="hp-request-layout"><div><p class="eyebrow">Предпросмотр обращения</p><h2 id="request-title" tabindex="-1">Обсудим вашу задачу</h2><p>Выберите направление: покупка машины для заведения или закупка для региональных продаж.</p><aside class="form-intro hp-preview-notice"><strong>Приём заявок не подключён</strong><p>Рабочие контакты пока не подтверждены. Здесь можно проверить форму на примерах. Введённые данные не отправляются.</p></aside><p class="hp-service-entry">У вас уже есть машина?<br><a href="${p}servis/#request" data-home-service>Перейти к сервисному обращению →</a></p></div><form data-page="home" data-endpoint="${site.leadEndpoint || ""}" novalidate aria-labelledby="request-title"><input type="hidden" name="topic" value=""><input type="hidden" name="requestPage" value="home"><fieldset class="hp-scenarios" aria-describedby="hp-error-scenario"><legend>Что вас интересует?</legend><label><input type="radio" name="scenario" value="purchase"><span>Кофемашина для своей кофейни</span></label><label><input type="radio" name="scenario" value="partnership"><span>Продажи МСК в своём регионе</span></label><span class="error" id="hp-error-scenario" data-error="scenario"></span></fieldset><p class="hp-form-description" aria-live="polite">Выберите задачу — уточним поля и тему обращения.</p>${field("Имя — необязательно", "name", "name")}${field("Компания *", "company", "organization")}${field("Город или населённый пункт *", "city", "address-level2")}<div class="hp-contact-method"><span id="hp-contact-method-label">Способ связи</span><div role="group" aria-labelledby="hp-contact-method-label"><button type="button" data-home-contact="phone" aria-pressed="true">Телефон</button><button type="button" data-home-contact="email" aria-pressed="false">Email</button></div><select name="contactMethod" hidden aria-label="Способ связи"><option value="phone">Телефон</option><option value="email">Email</option></select></div>${field("Контакт *", "contact", "tel", "tel")}<label class="hp-field-message">Комментарий — необязательно<textarea name="message" rows="3" placeholder="Расскажите о вашей задаче" aria-describedby="hp-message-hint"></textarea><span id="hp-message-hint">Можно оставить вопрос до уточнения всех условий.</span></label><p class="hp-form-data">Данные не передаются. <button type="button" data-privacy>О данных формы</button></p><button class="button" type="submit">Проверить пример обращения</button><p class="form-status" role="status" tabindex="-1"></p></form></div>`,
+    ) +
+    section(
+      "contacts",
+      "contacts",
+      `<div class="hp-contacts-layout"><div><p class="eyebrow">Связь с МСК</p><h2>Контакты</h2></div><div><p>Подтверждённые телефон, Email, мессенджеры, адрес и часы приёма пока не опубликованы.</p><p>На странице контактов собраны темы обращений и сведения, которые нужны для разговора.</p><a class="hp-text-link" href="${p}kontakty/">Все контакты и схема проезда →</a><span class="hp-contact-note">Адрес и схема появятся после подтверждения.</span></div></div>`,
+    )
+  );
+}
+export function homeFooter(p, nav) {
+  return `<footer class="hp-footer"><div class="container"><div class="hp-footer-top"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav}</nav></div><div class="hp-footer-bottom"><span>© МСК, 2026</span><button type="button" data-privacy>О данных формы</button><p id="demo-info">Демонстрационный сайт. Изображения — визуализации по фотографии МСК. Рабочие контакты и приём обращений готовятся к подключению.</p></div></div></footer>`;
+}

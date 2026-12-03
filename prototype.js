@@ -4,6 +4,7 @@ const status = form.querySelector(".form-status");
 const page = form.dataset.page;
 const isBuyer = page === "kofemashina";
 const isPartner = page === "partneram";
+const isHome = page === "home";
 const events = {
   home: ["form_start", "form_submit"],
   kofemashina: ["buyer_form_start", "buyer_form_submit"],
@@ -14,7 +15,7 @@ const events = {
 };
 let started = false;
 function updateTopic() {
-  if (isBuyer || isPartner) return;
+  if (isBuyer || isPartner || isHome) return;
   const topic = form.elements.topic.value;
   form.querySelector(".partner-fields").hidden = topic !== "partnership";
   form.querySelector(".service-fields").hidden = topic !== "service";
@@ -58,6 +59,26 @@ try {
   /* Forms remain usable without storage. */
 }
 
+const knownPages = [
+  "home",
+  "kofemashina",
+  "proizvodstvo",
+  "servis",
+  "partneram",
+  "kontakty",
+];
+let entryPage = page,
+  selectedPath = "";
+try {
+  const saved = sessionStorage.getItem("coffeelux:entryPage");
+  if (knownPages.includes(saved)) entryPage = saved;
+  else sessionStorage.setItem("coffeelux:entryPage", page);
+  const selected = sessionStorage.getItem("coffeelux:selectedPath");
+  if (["purchase", "partnership"].includes(selected)) selectedPath = selected;
+} catch {
+  /* Preserve operation when browser storage is unavailable. */
+}
+
 for (const [name, value] of Object.entries({
   requestSource:
     params.get("from") === "contacts"
@@ -65,6 +86,8 @@ for (const [name, value] of Object.entries({
       : attribution.source || "direct",
   requestCampaign: attribution.utm_campaign || "",
   requestClickId: attribution.yclid || "",
+  requestEntryPage: entryPage,
+  requestSelectedPath: isHome ? "" : selectedPath,
 })) {
   const input = document.createElement("input");
   input.type = "hidden";
@@ -76,6 +99,7 @@ for (const [name, value] of Object.entries({
 if (
   !isBuyer &&
   !isPartner &&
+  !isHome &&
   ["partnership", "purchase", "service"].includes(params.get("topic"))
 ) {
   form.elements.topic.value = params.get("topic");
@@ -97,6 +121,7 @@ form.elements.contactMethod.addEventListener("change", () => {
   }
 });
 form.addEventListener("input", (event) => {
+  if (isHome) return;
   if (!started) {
     track(events[page][0], { page, topic: form.elements.topic.value });
     started = true;
@@ -151,7 +176,7 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelectorAll("[data-primary]").forEach((a) =>
   a.addEventListener("click", () => {
-    if (isBuyer || isPartner) return;
+    if (isBuyer || isPartner || isHome) return;
     const names = {
       home: "partner_view",
       partneram: "partnership_cta_click",
@@ -244,7 +269,7 @@ const aliases = {
   "#partner-profiles": "profiles",
   "#coverage": "warranty",
 };
-if (aliases[location.hash])
+if (aliases[location.hash] && !document.getElementById(location.hash.slice(1)))
   document.getElementById(aliases[location.hash])?.scrollIntoView();
 document.querySelectorAll("[data-topic-choice]").forEach((link) => {
   link.addEventListener("click", () => {

@@ -1,5 +1,6 @@
 import { partnerContent } from "./partner-page.mjs";
 import { buyerContent } from "./buyer-page.mjs";
+import { homeContent } from "./home-page.mjs";
 import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
   `<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Предметная визуализация по фотографиям.</figcaption></figure>`;
@@ -12,7 +13,7 @@ const row = (title, text, href, cta = "Подробнее") =>
 const paths = (p) =>
   wrap(
     "route-choice paper",
-    `<div class="route-layout"><div><p class="eyebrow">Ваш следующий шаг</p><h2>Работать с МСК</h2></div><a class="route-main" href="${p}partneram/"><h3>Развивать продажи в регионе</h3><p>Для компаний, готовых продавать оборудование и организовать обслуживание.</p><span>Партнёрские условия ↗</span></a><a href="${p}kofemashina/" class="route-secondary"><h3>Выбрать машину для кофейни</h3><p>Прямая покупка и сервис в Москве.</p><span>Кофемашина МСК ↗</span></a></div>`,
+    `<div class="route-layout"><div><p class="eyebrow">Ваш следующий шаг</p><h2>Работать с МСК</h2></div><a class="route-main" href="${p}partneram/"><h3>Развивать продажи в регионе</h3><p>Для компаний, готовых продавать оборудование и организовать обслуживание.</p><span>Партнёрские условия ↗</span></a><a href="${p}kofemashina/" class="route-secondary"><h3>Выбрать машину для кофейни</h3><p>Покупка в Москве и области. Сервис — по согласованному адресу.</p><span>Кофемашина МСК ↗</span></a></div>`,
   );
 const roles = (p, full = false) =>
   wrap(
@@ -38,7 +39,7 @@ function baseContent(page, p, site) {
     return (
       wrap(
         "origin paper",
-        `<div class="editorial-layout">${heading("Роль команды", "Свой проект. Российская сборка.")}<div><p class="lead">МСК собирается в России по собственному проекту команды.</p><p>Изготовление связано с Китаем. Подробный состав и происхождение отдельных компонентов уточняются по документации.</p></div></div>`,
+        `<div class="editorial-layout">${heading("Роль команды", "Свой проект. Российская сборка.")}<div><p class="lead">МСК собирается в России по собственному проекту команды.</p><p>Кофемашина собирается в России из комплектующих китайского производства. Комплектацию и состав поставки согласуем для конкретной машины.</p></div></div>`,
       ) +
       wrap(
         "construction mineral",
@@ -87,7 +88,11 @@ function baseContent(page, p, site) {
             "Партнёрство",
             "Регион, партия и организация сервиса.",
           ],
-          ["purchase", "Покупка", "Кофемашина для заведения в Москве."],
+          [
+            "purchase",
+            "Покупка",
+            "Кофемашина для заведения в Москве и области.",
+          ],
           ["service", "Сервис", "Работа машины, гарантия и обслуживание."],
         ]
           .map(
@@ -148,9 +153,11 @@ export const heroMedia = {
 };
 
 export function content(page, p, site) {
-  return page === "kofemashina"
-    ? buyerContent(p, site)
-    : page === "partneram"
-      ? partnerContent(p, site)
-      : restoreReferenceSections(baseContent(page, p, site), page, p);
+  return page === ""
+    ? homeContent(p, site)
+    : page === "kofemashina"
+      ? buyerContent(p, site)
+      : page === "partneram"
+        ? partnerContent(p, site)
+        : restoreReferenceSections(baseContent(page, p, site), page, p);
 }
