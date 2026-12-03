@@ -1,0 +1,22 @@
+{
+  "mode": "built-in image_gen",
+  "date": "2026-12-03",
+  "references": [
+    "assets/home-viewport/machine.png",
+    "Сборка кофемашин МСК.png"
+  ],
+  "hero": {
+    "prompt": "Use case: product-mockup. Generate one premium website HERO PHOTOGRAPH, not a webpage screenshot. Target landscape 3840 x 1536 (aspect 2.5:1). Image 1 is immutable identity of client's exact machine. Image 2 supplies ONLY top hero's photographic composition and warm palette; IGNORE all typography, buttons, page sections and drawings. Build a single continuous warm beige plaster wall and natural oak counter, soft window light and shadow, same as the reference top banner. Place the ENTIRE machine ON THE RIGHT, bounding box x=52%-96%, y=10%-93%, ALL feet and all corners inside frame, generous safety margin. Machine should be clearly visible, near frontal view slightly from right and above. LEFT 49% must be empty light warm wall for real HTML text; calm low contrast shadows there, no objects. Counter horizon near lower 77%. Preserve precise machine construction: rectangular stainless front, tall black side, glossy black fascia with THREE ivory square switches and small blue timer, black rotary knobs at BOTH ends, TWO recessed brew heads WITHOUT portafilter handles, round manometer on left, TWO long steel steam wands with ribbed black grips, perforated wide tray and short cylindrical steel feet. Match proportions in image 1 exactly. Photorealistic clean machined metal, realistic controlled reflections, no glossy CGI distortions, no blur, no overly sharpened halos. No people, cups, grinders, plants, posters, UI, words, fake documents, watermarks or extra equipment. The machine is a product visualization, NOT a factory. One uninterrupted photograph across canvas, no separate panels.",
+    "nativeSize": [
+      1983,
+      793
+    ]
+  },
+  "mobile": {
+    "prompt": "Use case: product-mockup. Mobile website hero photograph, tall portrait aspect 1:2.3, target 1280 x 2944. Reference image 1 defines the exact customer's espresso machine. Reference image 2 supplies ONLY top hero's WARM BEIGE wall and oak counter palette. Create a seamless continuous warm ivory beige plaster wall, subtle gentle window daylight, and a natural oak counter at bottom. The UPPER 68% of image is EMPTY very light warm beige wall for dark HTML text, almost uniform low contrast, no props, no strong shadows. Place the ENTIRE machine centered very low in bottom 30%, about 88% image width, all corners and feet visible with safe margin, on its own feet on counter. Preserve machine identity: stainless rectangular front, tall black side, glossy black fascia with THREE ivory square switches and small blue timer, big black knobs at BOTH ends, TWO recessed brew heads WITHOUT portafilter handles, left analog gauge, TWO steel steam wands with ribbed black grips, perforated tray, cylindrical feet. Three-quarter front right as in image 1, accurate proportions and clean realistic metal. No people, grinders, cups, plants, extra accessories, UI, text overlays or watermarks. One photograph from top to bottom, no panels, no seams, no factory or fake production evidence.",
+    "nativeSize": [
+      740,
+      2126
+    ]
+  }
+}

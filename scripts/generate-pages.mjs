@@ -284,7 +284,7 @@ for (const [
     (page === ""
       ? "images/home-reference/hero.webp"
       : page === "proizvodstvo"
-        ? "images/hero-home-desktop.webp"
+        ? "images/assembly-reference/hero.webp"
         : "images/cl2-hero.webp") +
     '"><meta property="og:url" content="' +
     site.publicDemoUrl +

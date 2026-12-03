@@ -11,7 +11,7 @@ const esc = (s) =>
 const section = (kind, id, body) =>
   `<section class="ap-section ap-${kind}" id="${id}"><div class="container">${body}</div></section>`;
 const ask = (label, scenario = "", block = "", subject = "") =>
-  `<a class="ap-action" href="#request" data-assembly-request="${scenario}" data-assembly-block="${block}"${subject ? ` data-assembly-subject="${subject}"` : ""}>${label}<span aria-hidden="true">↗</span></a>`;
+  `<a class="ap-action" href="#request" data-assembly-request="${scenario}" data-assembly-block="${block}"${subject ? ` data-assembly-subject="${subject}"` : ""}>${label}<span aria-hidden="true">→</span></a>`;
 const route = (p, slug, label, scenario, block) =>
   `<a class="ap-link" href="${p}${slug}/" data-assembly-path="${scenario}" data-assembly-block="${block}">${label} →</a>`;
 const approved = (item) =>
@@ -50,89 +50,114 @@ function documents(p) {
     : "";
 }
 
+import { lineArt, documentMockup } from "./assembly-art.mjs";
+const refImage = (p, name, alt, cls = "") => {
+  const [w, h] = {
+    front: [1600, 1000],
+    controls: [1600, 900],
+    groups: [1200, 1000],
+  }[name];
+  return `<img class="${cls}" src="${p}images/home-reference/${name}.webp" srcset="${p}images/home-reference/${name}-800.webp 800w, ${p}images/home-reference/${name}.webp ${w}w" sizes="(max-width:800px) 92vw, ${name === "front" ? "46vw" : "30vw"}" width="${w}" height="${h}" alt="${alt}" loading="lazy">`;
+};
+const refPhoto = (p, name, alt, extra = "") =>
+  `<button class="photo-button ar-photo" type="button" aria-label="Увеличить: ${alt}">${refImage(p, name, alt)}${extra}<span class="ap-expand" aria-hidden="true">⌕</span></button>`;
+const mockBadge = (text) => `<span class="ar-mock-badge">${text}</span>`;
+function preparationMockup() {
+  return section(
+    "preparation",
+    "checks",
+    `<div class="ar-preparation-grid"><div><div class="ar-title-row"><h2>Подготовка к передаче</h2>${mockBadge("Макет блока проверок")}</div><p class="ar-preparation-intro">Состав проверок и их подтверждение добавим по данным команды.</p><div class="ar-table-wrap"><table><thead><tr><th>Что уточняем</th><th>Описание процедуры</th><th>Подтверждение</th></tr></thead><tbody><tr><th scope="row">Соединения и подача воды</th><td>Метод и критерии проверки</td><td>Фото или запись результата</td></tr><tr><th scope="row">Нагрев и управление</th><td>Режимы и порядок проверки</td><td>Фото или запись результата</td></tr><tr><th scope="row">Комплектность</th><td>Для конкретной поставки</td><td>Состав поставки</td></tr></tbody></table></div>${ask("Уточнить подготовку к поставке", "", "checks", "Подготовка машины к поставке")}</div><div class="ar-sample-sheet" aria-label="Образец структуры, не протокол проверки"><span class="ar-paper-clip" aria-hidden="true"></span><strong>ОБРАЗЕЦ<br>СТРУКТУРЫ</strong><dl><div><dt>Модель</dt><dd></dd></div><div><dt>Дата</dt><dd></dd></div><div><dt>Проверка</dt><dd></dd></div></dl></div></div><p class="ar-evidence-note">Реальные процедуры и результаты требуют подтверждения.</p>`,
+  );
+}
+function processMockup(p) {
+  const steps = [
+    ["parts", "Комплектующие", "Происхождение<br>и состав узлов"],
+    ["tools", "Сборочные операции", "Работы на площадке МСК"],
+    ["gauge", "Подготовка", "Проверки<br>и настройка"],
+    ["box", "Передача", "Комплект, документы<br>и упаковка"],
+  ];
+  return section(
+    "process",
+    "assembly-process",
+    `<div class="ar-title-row"><h2>Как собирается машина</h2>${mockBadge("Схема для макета. Этапы уточняются с командой")}</div><ol class="ar-process-grid">${steps.map(([icon, title, text], i) => `<li>${lineArt(icon, "ar-process-art")}<div><span class="ar-step-number">0${i + 1}</span><h3>${title}</h3><p>${text}</p></div></li>`).join("")}</ol><div class="ar-video-placeholder" aria-label="Иллюстрация места для будущего видео, видео пока не предоставлено"><span class="ar-video-image">${refImage(p, "controls", "Деталь корпуса — предметная визуализация")}<span aria-hidden="true">▶</span></span><p>Место для реального видео сборки</p></div>`,
+  );
+}
 export function assemblyHero(p) {
-  return `<section class="ap-hero"><picture class="ap-hero-picture"><source media="(max-width:800px)" srcset="${p}images/assembly/hero-mobile-480.webp 480w, ${p}images/assembly/hero-mobile.webp 836w" sizes="100vw" width="836" height="1881"><source media="(max-width:1100px)" srcset="${p}images/home-reference/hero-1280.webp 1280w, ${p}images/home-reference/hero.webp 2400w" sizes="100vw" width="2400" height="1530"><img src="${p}images/hero-home-desktop.webp" srcset="${p}images/hero-home-desktop.webp 1942w" sizes="100vw" width="1942" height="809" alt="Кофемашина МСК в интерьере — предметная визуализация" fetchpriority="high"></picture><div class="container ap-hero-inner"><nav class="ap-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Сборка</span></nav><div class="ap-hero-copy"><p class="eyebrow">Собственный проект. Сборка в России</p><h1>Сборка<br>кофемашин МСК</h1><p class="ap-intro">Собираем профессиональную кофемашину по собственному проекту из комплектующих китайского производства. Для кофеен Москвы и области и дистрибьюторов по России.</p><div class="ap-hero-actions">${ask("Обсудить покупку", "purchase", "hero")}${ask("Обсудить партнёрство", "partnership", "hero")}</div><p class="ap-hero-facts"><span>2 высокие группы</span><span>Бойлер 10 л</span><span>Гарантия 1 год</span></p></div></div></section><div class="ap-source-note"><p class="container">Предметная визуализация по фотографии аппарата. Не фото места сборки.</p></div>`;
+  return `<section class="ap-hero ar-reference-hero"><picture class="ap-hero-picture"><source media="(max-width:800px)" srcset="${p}images/assembly-reference/hero-mobile-480.webp 480w, ${p}images/assembly-reference/hero-mobile.webp 740w" sizes="100vw" width="740" height="2126"><source media="(max-width:1100px)" srcset="${p}images/home-reference/hero-1280.webp 1280w, ${p}images/home-reference/hero.webp 2400w" sizes="100vw" width="2400" height="1530"><img src="${p}images/assembly-reference/hero.webp" srcset="${p}images/assembly-reference/hero-1280.webp 1280w, ${p}images/assembly-reference/hero.webp 1983w" sizes="100vw" width="1983" height="793" alt="Кофемашина МСК на дубовой стойке — предметная визуализация по фото аппарата" fetchpriority="high"></picture><div class="container ap-hero-inner"><nav class="ap-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Сборка</span></nav><div class="ap-hero-copy"><p class="eyebrow">Собственный проект. Сборка в России</p><h1>Сборка<br>кофемашин МСК</h1><p class="ap-intro">Собираем в России из комплектующих китайского производства. Для кофеен Москвы и области и дистрибьюторов по России.</p><div class="ap-hero-actions">${ask("Обсудить покупку", "purchase", "hero")}${ask("Обсудить партнёрство", "partnership", "hero")}</div><p class="ap-hero-facts"><span>2 высокие группы</span><span>Бойлер 10 л</span><span>Гарантия 1 год</span></p></div></div></section>`;
 }
 export function assemblyContent(p, site) {
-  const hasChecks = Boolean(
-    approved(evidence.checks) &&
-    evidence.checks.media?.real &&
-    evidence.checks.rows?.length,
-  );
   return (
-    `<nav class="ap-local-nav" aria-label="На странице"><div class="container"><a href="#origin">Происхождение</a>${hasChecks ? '<a href="#checks">Проверки</a>' : ""}<a href="#construction">Конструкция</a><a href="#documents">Документы</a><a href="#support">Поддержка</a></div></nav>` +
+    `<nav class="ap-local-nav" aria-label="На странице"><div class="container"><a href="#origin">Происхождение</a><a href="#checks">Проверки</a><a href="#construction">Конструкция</a><a href="#documents">Документы</a><a href="#support">Поддержка</a></div></nav>` +
     section(
       "origin",
       "origin",
-      `<div class="ap-editorial"><div><p class="eyebrow">Происхождение</p><h2>Что мы делаем<br>в России</h2></div><div><p class="ap-lead">МСК — кофемашина собственного проекта. Сборка выполняется в России, комплектующие поступают из Китая.</p><p>Сейчас собираем одну профессиональную модель. Российская сборка не означает российское происхождение всех деталей.</p><dl class="ap-origin-lines"><div><dt>Проект</dt><dd>Собственный</dd></div><div><dt>Сборка</dt><dd>Россия</dd></div><div><dt>Комплектующие</dt><dd>Китай</dd></div></dl></div></div>`,
+      `<div class="ar-origin-grid"><div><h2>Что мы делаем<br>в России</h2><p>МСК — кофемашина собственного проекта. Сборка выполняется в России, комплектующие поступают из Китая.</p></div><figure class="ar-origin-photo">${refPhoto(p, "controls", "Панель управления МСК — визуализация")}</figure><ol class="ar-origin-facts"><li><span>01</span>Собственный проект</li><li><span>02</span>Сборка в России</li><li><span>03</span>Комплектующие из Китая</li></ol></div>`,
     ) +
-    assemblyChecks(p) +
+    (assemblyChecks(p) || preparationMockup()) +
     section(
       "construction",
       "construction",
-      `<div class="ap-section-heading"><div><p class="eyebrow">Одна модель · известная конструкция</p><h2>Конструкция<br>крупным планом</h2></div><p>Две высокие группы, открытая рабочая зона и управление на передней панели.</p></div><div class="ap-construction-layout"><figure class="ap-machine"><button class="photo-button" type="button" aria-label="Увеличить кофемашину МСК"><img src="${p}images/home-viewport/machine.webp" srcset="${p}images/home-viewport/machine-800.webp 800w, ${p}images/home-viewport/machine-1100.webp 1100w, ${p}images/home-viewport/machine.webp 1536w" sizes="(max-width:800px) 90vw, 58vw" width="1536" height="1024" alt="МСК: две группы, передняя панель, манометр слева и две паровые трубки — визуализация" loading="lazy"><span class="ap-expand" aria-hidden="true">↗</span></button><figcaption>Визуализация внешнего вида по фотографии аппарата. Внутренние узлы не показаны.</figcaption></figure><div><ol class="ap-parts"><li><span>01</span><div><h3>Две высокие группы</h3><p>Расположены в рабочей зоне под передней панелью.</p></div></li><li><span>02</span><div><h3>Таймеры экстракции</h3><p>Для отслеживания времени приготовления.</p></div></li><li><span>03</span><div><h3>Бойлер 10 л</h3><p>Из нержавеющей стали. На внешнем изображении не виден.</p></div></li><li><span>04</span><div><h3>ТЭН 3500 Вт</h3><p>Мощность нагревательного элемента. Суммарная мощность аппарата не подтверждена.</p></div></li></ol><p class="ap-economizer">В машине предусмотрен экономайзер.</p>${route(p, "kofemashina", "Все характеристики кофемашины", "purchase", "construction")}</div></div>`,
+      `<h2>Конструкция крупным планом</h2><div class="ar-construction-grid"><figure class="ar-machine-figure">${refPhoto(p, "front", "Кофемашина МСК целиком — визуализация", '<span class="ar-photo-mark ar-photo-mark-one" aria-hidden="true">1</span><span class="ar-photo-mark ar-photo-mark-two" aria-hidden="true">2</span>')}</figure><div class="ar-detail-photos"><figure>${refPhoto(p, "controls", "Панель с таймером МСК — визуализация")}</figure><figure>${refPhoto(p, "groups", "Группы и манометр МСК — визуализация")}</figure></div><div class="ar-specifications"><ul><li>Две высокие группы</li><li>Бойлер 10 л · нержавеющая сталь</li><li>Таймеры экстракции</li><li>ТЭН 3500 Вт</li><li>Экономайзер</li><li>625 × 425 × 495 мм · 46 кг</li></ul>${route(p, "kofemashina", "Все характеристики кофемашины", "purchase", "construction")}</div></div><p class="ar-construction-note">Предметные визуализации. 1 — панель управления, 2 — рабочая зона. Мощность указана для ТЭНа; порядок осей габаритов — по паспорту.</p>`,
     ) +
-    assemblyStages(p) +
+    (assemblyStages(p) || processMockup(p)) +
     section(
       "documents",
       "documents",
-      `<div class="ap-editorial"><div><p class="eyebrow">До сделки и при передаче</p><h2>Документы<br>на вашу машину</h2><p>Состав документов и комплекта нужно согласовать для конкретной поставки.</p></div><div><div class="ap-document-topic"><span class="ap-number">01</span><div><h3>Модель и эксплуатация</h3><p>Паспорт, руководство и требования к подключению — предмет запроса до покупки.</p></div></div><div class="ap-document-topic"><span class="ap-number">02</span><div><h3>Ваша поставка</h3><p>Комплектация, условия передачи и гарантийный порядок — для одной машины или партии.</p></div></div><div class="ap-document-topic"><span class="ap-number">03</span><div><h3>Конкретный экземпляр</h3><p>Какие сведения идентифицируют вашу машину и какие результаты проверок могут быть переданы.</p></div></div>${documents(p)}${evidence.documents.some((d) => approved(d) && d.file) ? "" : '<p class="ap-doc-note">Публичные файлы пока не предоставлены. Запрос комплекта не означает наличие готового пакета.</p>'}${ask("Уточнить комплект документов", "", "documents", "Комплект документов на машину")}</div></div>`,
+      `<div class="ar-title-row"><h2>Документы на вашу машину</h2>${mockBadge("Место для реальных документов")}</div><div class="ar-documents-grid"><div class="ar-books" aria-label="Иллюстрации для макета, реальные документы пока не предоставлены">${documentMockup(p, "Паспорт", "machine")}${documentMockup(p, "Руководство", "manual")}${documentMockup(p, "Гарантийные<br>условия", "shield")}</div><div class="ar-documents-copy"><ul><li>Модель и исполнение</li><li>Комплект поставки</li><li>Идентификация машины</li></ul>${ask("Уточнить комплект документов", "", "documents", "Комплект документов на машину")}</div></div>${documents(p)}<p class="ar-documents-note">Обложки — иллюстрации для макета. Состав и наличие документов требуют подтверждения.</p>`,
     ) +
     section(
       "support",
       "support",
-      `<div class="ap-support-header"><div><p class="eyebrow">После покупки</p><h2>Гарантия и поддержка</h2></div><p class="ap-warranty"><strong>${site.warranty}</strong><span>гарантия на кофемашину</span></p></div><div class="ap-support-grid"><article><h3>Кофейне в Москве и области</h3><p>Собственный сервис находится в Москве. Условия выезда и обслуживания в Московской области согласуем для конкретного адреса.</p><p>Порядок обращения, покрытие гарантии и распределение расходов нужно уточнить перед поставкой.</p></article><article><h3>Дистрибьютору в регионе</h3><p>Для региональной поставки обсуждаем схему поддержки с партнёром: приём обращений, диагностику на месте, детали, работы и перевозку.</p><p>Ответственность сторон и начало гарантийного срока для партии согласуются отдельно.</p></article></div><div class="ap-support-links"><a href="${p}servis/" class="ap-link" data-assembly-service="conditions">Условия гарантии и сервиса →</a><a href="${p}servis/#request" class="ap-link" data-assembly-service="owner">Уже пользуетесь машиной? Обратиться в сервис →</a></div>`,
+      `<div class="ar-support-grid"><div><h2>Гарантия<br>и поддержка</h2><p class="ap-warranty">${site.warranty}</p></div><div class="ar-support-content"><div class="ar-support-audiences"><article><h3>Кофейне</h3><p>Сервисная команда находится в Москве. Выезд и обслуживание в Московской области — для вашего адреса.</p></article><article><h3>Дистрибьютору</h3><p>Обсудим диагностику на месте, запчасти и распределение сервисных работ.</p></article></div><p class="ar-support-note">Порядок обращения и расходы фиксируются в условиях сотрудничества.</p><div class="ap-support-links"><a href="${p}servis/" class="ap-link" data-assembly-service="conditions">Условия гарантии и сервиса →</a><a href="${p}servis/#request" class="ap-link" data-assembly-service="owner">Уже пользуетесь машиной? В сервис →</a></div></div></div>`,
     ) +
     section(
       "faq",
       "questions",
-      `<div class="ap-editorial"><div><p class="eyebrow">Перед решением</p><h2>Что ещё<br>важно знать</h2></div><div class="ap-faq">${[
+      `<div class="ar-faq-grid"><h2>Что ещё важно<br>перед покупкой</h2><div class="ap-faq">${[
         [
-          "Как оценить машину под нагрузку кофейни?",
-          "В обращении опишите меню и ожидаемый пик заказов. Известны две высокие группы, бойлер 10 л и таймеры экстракции. Подтверждённой производительности в чашках в час нет — на её основе нельзя рассчитывать пропускную способность точки.",
+          "Где можно купить машину?",
+          "Прямые продажи — в Москве и Московской области. Для продаж в других регионах приглашаем дистрибьюторов.",
         ],
         [
-          "Что известно о подключении?",
-          "ТЭН — 3500 Вт. Это мощность нагревательного элемента, а не подтверждённая суммарная мощность машины. Параметры электролинии, воды и слива нужны из технической документации именно вашего исполнения.",
+          "Можно ли посмотреть машину до заказа?",
+          "Возможность и формат показа нужно согласовать до покупки. Доступные на странице изображения — предметные визуализации аппарата; подтверждённого графика демонстраций пока нет.",
         ],
         [
-          "Что входит в указанную цену?",
-          "240 000 ₽ — цена машины для кофейни Москвы и Московской области. От 200 000 ₽ за единицу — ориентир при закупке партии для перепродажи. Комплектация, налоговый состав, доставка и установка требуют отдельного согласования.",
+          "Какие документы доступны до сделки?",
+          "Можно запросить сведения о модели, требованиях к подключению, комплектации и гарантийных условиях. Публичные файлы пока не предоставлены; обложки выше показывают оформление будущего блока.",
         ],
         [
-          "Чем подтверждается готовность конкретной машины?",
-          "Характеристики модели описывают конструкцию. Проверка образца, контроль партии и проверка передаваемого экземпляра имеют разный охват. Результаты проверок МСК пока не предоставлены для публикации; тему технической подготовки можно включить в обращение.",
+          "Что входит в комплект поставки?",
+          "Точный состав согласуется в предложении для одной машины или партии. Доставка, установка, обучение и налоговый состав цены не считаются включёнными автоматически.",
         ],
         [
-          "Какие условия зафиксировать для повторной партии?",
-          "В запросе можно перечислить исполнение, состав поставки, объём, логистику и сервис. Минимальная партия и порядок согласования изменений пока не подтверждены. Партнёрский статус и условия поставок определяются отдельно.",
+          "Как согласовать повторную партию?",
+          "Укажите компанию, регион, предполагаемый объём и пожелания к исполнению. Условия цены, логистики и поддержки обсуждаются индивидуально; минимальная партия пока не подтверждена.",
         ],
       ]
         .map(
-          ([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`,
+          ([q, a], i) =>
+            `<details${i === 0 ? " open" : ""}><summary>${q}</summary><p>${a}</p></details>`,
         )
-        .join(
-          "",
-        )} ${ask("Задать вопрос о технической подготовке", "", "questions", "Техническая подготовка машины")}</div></div>`,
+        .join("")}</div></div>`,
     ) +
     section(
       "offers",
       "offers",
-      `<p class="eyebrow">Следующий шаг</p><h2>МСК для вашей задачи</h2><div class="ap-offers-grid"><article><p class="ap-offer-region">Москва и Московская область</p><h3>Для своей кофейни</h3><p class="ap-price"><strong>${site.retailPrice}</strong><span>за кофемашину</span></p><p>Обсудим комплектацию, поставку и условия обслуживания по адресу.</p>${ask("Обсудить покупку", "purchase", "offers")}${route(p, "kofemashina", "Подробнее о кофемашине", "purchase", "offers")}</article><article><p class="ap-offer-region">Дистрибуция по России</p><h3>Для продаж в регионе</h3><p class="ap-price"><strong>От 200 000 ₽</strong><span>за единицу в партии для перепродажи</span></p><p>Цена зависит от партии. Условия сотрудничества согласуем индивидуально.</p>${ask("Обсудить партнёрство", "partnership", "offers")}${route(p, "partneram", "Условия для дистрибьюторов", "partnership", "offers")}</article></div>`,
+      `<div class="ar-offers-grid"><h2>Выберите свой<br>следующий шаг</h2><article><h3>Для своей кофейни</h3><p class="ap-offer-region">Москва и Московская область</p><p class="ap-price"><strong>${site.retailPrice}</strong></p><p>Комплектация и условия<br>поставки — в предложении</p>${ask("Обсудить покупку", "purchase", "offers")}${route(p, "kofemashina", "О кофемашине", "purchase", "offers")}</article><article><h3>Для продаж в регионе</h3><p class="ap-offer-region">Дистрибуция по России</p><p class="ap-price"><strong>От 200 000 ₽</strong><span>за единицу<br>в партии</span></p><p>Для перепродажи. Цена зависит от партии.<br>Условия согласуем индивидуально.</p>${ask("Обсудить партнёрство", "partnership", "offers")}${route(p, "partneram", "Партнёрская программа", "partnership", "offers")}</article></div>`,
     )
   );
 }
-
 const field = (label, name, autocomplete, type = "text", required = false) =>
-  `<label class="ap-field ap-field-${name}"><span${name === "city" ? " data-assembly-city-label" : ""}>${label}</span><input name="${name}" type="${type}" autocomplete="${autocomplete}"${required ? " required" : ""} aria-describedby="ap-error-${name}"><span class="error" id="ap-error-${name}" data-error="${name}"></span></label>`;
+  `<label class="ap-field ap-field-${name}"><span${name === "city" ? " data-assembly-city-label" : ""}>${label}</span><input name="${name}" type="${type}" autocomplete="${autocomplete}"${required ? " required" : ""} aria-describedby="ap-error-${name}"${name === "city" ? ' placeholder="Например, Москва"' : ""}><span class="error" id="ap-error-${name}" data-error="${name}"></span></label>`;
 export function assemblyForm(p, site) {
   const working = Boolean(site.leadEndpoint);
   return section(
     "request",
     "request",
-    `<div class="ap-editorial"><div><p class="eyebrow">Обращение в МСК</p><h2 id="request-title" tabindex="-1">Обсудим<br>вашу задачу</h2><p>Покупка для кофейни или поставка партии для продаж в регионе — выберите подходящий вариант.</p><aside class="form-intro ap-demo-notice"><strong>${working ? "Условия согласуются отдельно" : "Демонстрационная форма"}</strong><p>${working ? "Отправка обращения не подтверждает заказ, наличие или статус партнёра." : "Приём обращений не подключён. Данные не отправляются. Используйте примеры."}</p></aside><a class="ap-link" href="${p}servis/#request" data-assembly-service="form">По действующей машине — в сервис →</a></div><form data-page="proizvodstvo" data-endpoint="${esc(site.leadEndpoint || "")}" novalidate aria-labelledby="request-title"><input type="hidden" name="requestPage" value="proizvodstvo"><input type="hidden" name="topic" value=""><input type="hidden" name="requestBlock" value="form"><fieldset class="ap-scenarios" aria-describedby="ap-error-scenario"><legend>Цель обращения *</legend><label><input type="radio" name="scenario" value="purchase"><span>Для моей кофейни</span></label><label><input type="radio" name="scenario" value="partnership"><span>Для дистрибуции</span></label><span class="error" id="ap-error-scenario" data-error="scenario"></span></fieldset><p class="ap-form-description" aria-live="polite">Выберите цель — уточним поля обращения.</p>${field("Компания *", "company", "organization")}${field("Населённый пункт *", "city", "address-level2", "text", true)}<fieldset class="ap-contact-method"><legend>Один контакт *</legend><div><button type="button" data-assembly-contact="phone" aria-pressed="true">Телефон</button><button type="button" data-assembly-contact="email" aria-pressed="false">Email</button></div><select hidden name="contactMethod" aria-label="Способ связи"><option value="phone">Телефон</option><option value="email">Email</option></select></fieldset>${field("Телефон *", "contact", "tel", "tel", true)}${field("Имя — необязательно", "name", "name")}<label class="ap-field">Тема — можно изменить<input name="requestSubject" value="" placeholder="Например, комплектация машины" maxlength="200"></label><label class="ap-field">Комментарий — необязательно<textarea name="message" rows="3" placeholder="Расскажите о вашей задаче"></textarea></label><p class="ap-form-data">${working ? "Данные передаются при отправке обращения." : "Предпросмотр без передачи данных."} <button type="button" data-privacy>О данных формы</button></p><button class="button" type="submit">${working ? "Выберите цель обращения" : "Проверить заполнение"}</button><p class="form-status" role="status" tabindex="-1"></p></form></div>`,
+    `<div class="ar-request-grid"><div><h2 id="request-title" tabindex="-1">Обсудим<br>вашу задачу</h2><p>Покупка для кофейни или поставка партии. Выберите подходящий вариант.</p><div class="ar-request-links"><a class="ap-link" href="${p}servis/#request" data-assembly-service="form">Нужен сервис? Перейти →</a><a class="ap-link" href="${p}kontakty/">Все контакты →</a></div></div><form data-page="proizvodstvo" data-endpoint="${esc(site.leadEndpoint || "")}" novalidate aria-labelledby="request-title"><input type="hidden" name="requestPage" value="proizvodstvo"><input type="hidden" name="topic" value=""><input type="hidden" name="requestBlock" value="form"><fieldset class="ap-scenarios" aria-describedby="ap-error-scenario"><legend class="ar-visually-hidden">Цель обращения *</legend><label><input type="radio" name="scenario" value="purchase"><span>Для моей кофейни</span></label><label><input type="radio" name="scenario" value="partnership"><span>Для дистрибуции</span></label><span class="error" id="ap-error-scenario" data-error="scenario"></span></fieldset><p class="ap-form-description" aria-live="polite">Выберите цель — уточним поля обращения.</p>${field("Компания *", "company", "organization")}${field("Город или населённый пункт *", "city", "address-level2", "text", true)}<fieldset class="ap-contact-method"><legend class="ar-visually-hidden">Один контакт *</legend><div><button type="button" data-assembly-contact="phone" aria-pressed="true">Телефон</button><button type="button" data-assembly-contact="email" aria-pressed="false">Email</button></div><select hidden name="contactMethod" aria-label="Способ связи"><option value="phone">Телефон</option><option value="email">Email</option></select></fieldset>${field("Контакт *", "contact", "tel", "tel", true)}${field("Имя — необязательно", "name", "name")}<label class="ap-field ap-field-subject" hidden>Тема — можно изменить<input name="requestSubject" value="" maxlength="200"></label><label class="ap-field">Комментарий — необязательно<textarea name="message" rows="2" placeholder="Расскажите о задаче: покупка, предполагаемый объём, условия…"></textarea></label><div class="ar-form-bottom"><p class="form-intro ap-form-data">ⓘ ${working ? "Условия обращения согласуются отдельно." : "Демонстрационная форма · данные не отправляются"} <button type="button" data-privacy>О данных</button></p><button class="button" type="submit">${working ? "Запросить предложение" : "Проверить заполнение"}</button></div><p class="form-status" role="status" tabindex="-1"></p></form></div>`,
   );
 }
 export function assemblyFooter(p, nav) {
-  return `<footer class="ap-footer"><div class="container"><div class="ap-footer-top"><div><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>Сборка в России из комплектующих<br>китайского производства.</p></div><nav aria-label="Навигация в подвале">${nav}</nav></div><div class="ap-footer-bottom"><button type="button" data-privacy>О данных формы</button><p id="demo-info">Демонстрационный сайт. Изображения — предметные визуализации. Рабочие контакты и приём обращений готовятся к подключению.</p></div></div></footer>`;
+  return `<footer class="ap-footer"><div class="container"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav}</nav><p>Сборка в России из комплектующих<br>китайского производства.</p><p id="demo-info">Дизайн-концепция страницы «Сборка». Изображения — предметные визуализации. Макеты проверок и документов не подтверждают реальные процедуры. Форма без отправки.</p></div></footer>`;
 }

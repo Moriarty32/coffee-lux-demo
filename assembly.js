@@ -6,6 +6,8 @@ const submit = form.querySelector('[type="submit"]');
 const scenarios = new Set(["purchase", "partnership"]);
 const blocks = new Set([
   "hero",
+  "checks",
+  "process",
   "construction",
   "documents",
   "support",
@@ -70,7 +72,7 @@ function scenario(topic, source = "form", announce = true) {
   form.elements.company.required = partner;
   form.querySelector("[data-assembly-city-label]").textContent = partner
     ? "Регион *"
-    : "Населённый пункт *";
+    : "Город или населённый пункт *";
   form.querySelector(".ap-form-description").textContent = partner
     ? "Компания и регион — обязательны. Профиль бизнеса, объём и сервис можно описать в комментарии."
     : topic
@@ -103,8 +105,10 @@ document
         scenario(link.dataset.assemblyRequest, source);
       else form.elements.requestBlock.value = source;
       // A separate editable topic preserves every character of the user's comment.
-      if (link.dataset.assemblySubject)
+      if (link.dataset.assemblySubject) {
         form.elements.requestSubject.value = link.dataset.assemblySubject;
+        form.elements.requestSubject.closest("label").hidden = false;
+      }
       const title = document.querySelector("#request-title");
       if (location.hash !== "#request") history.pushState(null, "", "#request");
       title.scrollIntoView({ block: "start" });
