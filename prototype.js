@@ -6,6 +6,7 @@ const isBuyer = page === "kofemashina";
 const isPartner = page === "partneram";
 const isHome = page === "home";
 const isAssembly = page === "proizvodstvo";
+const isService = page === "servis";
 const events = {
   home: ["form_start", "form_submit"],
   kofemashina: ["buyer_form_start", "buyer_form_submit"],
@@ -16,7 +17,7 @@ const events = {
 };
 let started = false;
 function updateTopic() {
-  if (isBuyer || isPartner || isHome || isAssembly) return;
+  if (isBuyer || isPartner || isHome || isAssembly || isService) return;
   const topic = form.elements.topic.value;
   form.querySelector(".partner-fields").hidden = topic !== "partnership";
   form.querySelector(".service-fields").hidden = topic !== "service";
@@ -81,14 +82,17 @@ try {
 }
 
 for (const [name, value] of Object.entries({
-  requestSource:
-    params.get("from") === "contacts"
-      ? "contacts"
-      : attribution.source || "direct",
+  requestSource: ["contacts", "servis"].includes(params.get("from"))
+    ? params.get("from")
+    : attribution.source || "direct",
   requestCampaign: attribution.utm_campaign || "",
   requestClickId: attribution.yclid || "",
   requestEntryPage: entryPage,
-  requestSelectedPath: isHome || isAssembly ? "" : selectedPath,
+  requestSelectedPath: isService
+    ? "service"
+    : isHome || isAssembly
+      ? ""
+      : selectedPath,
 })) {
   const input = document.createElement("input");
   input.type = "hidden";
@@ -102,6 +106,7 @@ if (
   !isPartner &&
   !isHome &&
   !isAssembly &&
+  !isService &&
   ["partnership", "purchase", "service"].includes(params.get("topic"))
 ) {
   form.elements.topic.value = params.get("topic");
@@ -123,7 +128,7 @@ form.elements.contactMethod.addEventListener("change", () => {
   }
 });
 form.addEventListener("input", (event) => {
-  if (isHome || isAssembly) return;
+  if (isHome || isAssembly || isService) return;
   if (!started) {
     track(events[page][0], { page, topic: form.elements.topic.value });
     started = true;
@@ -134,7 +139,7 @@ form.addEventListener("input", (event) => {
   status.textContent = "";
 });
 form.addEventListener("submit", (event) => {
-  if (isAssembly) return;
+  if (isAssembly || isService) return;
   event.preventDefault();
   form.querySelectorAll(".error").forEach((e) => (e.textContent = ""));
   form
@@ -179,7 +184,7 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelectorAll("[data-primary]").forEach((a) =>
   a.addEventListener("click", () => {
-    if (isBuyer || isPartner || isHome || isAssembly) return;
+    if (isBuyer || isPartner || isHome || isAssembly || isService) return;
     const names = {
       home: "partner_view",
       partneram: "partnership_cta_click",
@@ -266,14 +271,22 @@ const aliases = {
   "#purchase-form": "request",
   "#partner-request": "request",
   "#service-request": "request",
+  "#instructions": "documents",
   "#general-question": "request",
   "#assembly": "main",
   "#assembly-process": "main",
   "#partner-profiles": "profiles",
   "#coverage": "warranty",
 };
-if (aliases[location.hash] && !document.getElementById(location.hash.slice(1)))
-  document.getElementById(aliases[location.hash])?.scrollIntoView();
+function scrollLegacyAnchor() {
+  if (
+    aliases[location.hash] &&
+    !document.getElementById(location.hash.slice(1))
+  )
+    document.getElementById(aliases[location.hash])?.scrollIntoView();
+}
+scrollLegacyAnchor();
+window.addEventListener("hashchange", scrollLegacyAnchor);
 document.querySelectorAll("[data-topic-choice]").forEach((link) => {
   link.addEventListener("click", () => {
     form.elements.topic.value = link.dataset.topicChoice;
@@ -291,7 +304,16 @@ if (isBuyer) {
     specifications: "характеристики МСК",
     installation: "подключение и установка",
     warranty: "условия гарантии",
+    "service-installation": "установка и обслуживание",
   };
+  if (
+    params.get("from") === "servis" &&
+    Object.hasOwn(contexts, params.get("context"))
+  ) {
+    form.elements.requestContext.value = params.get("context");
+    form.querySelector(".buyer-context").textContent =
+      "Запрос: " + contexts[params.get("context")];
+  }
   document
     .querySelectorAll('[data-buyer-cta],a[href="#request"]')
     .forEach((link) =>

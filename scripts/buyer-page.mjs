@@ -145,7 +145,7 @@ export function buyerContent(p, site) {
     section(
       "bp-service",
       "warranty",
-      `<div class="bp-service-layout"><div class="bp-service-year"><p class="eyebrow">Гарантия на машину</p><strong>1 год</strong></div><div class="bp-service-description"><h2>Сервис в Москве</h2><p>Вопросы по эксплуатации и обслуживанию — с командой МСК. Московская область — по согласованию.</p><a href="${p}servis/">Условия гарантии →</a>${cta("Запросить регламент ухода →", "warranty", "bp-text-link")}</div><div><ol class="bp-service-steps">${[
+      `<div class="bp-service-layout"><div class="bp-service-year"><p class="eyebrow">Гарантия на машину</p><strong>1 год</strong></div><div class="bp-service-description"><h2>Сервис в Москве</h2><p>Вопросы по эксплуатации и обслуживанию — с командой МСК. Московская область — по согласованию.</p><a href="${p}servis/#warranty">Условия гарантии →</a><a class="bp-text-link" href="${p}servis/#care">Подготовка и уход →</a></div><div><ol class="bp-service-steps">${[
         ["Обращение", "Сообщите модель и опишите вопрос."],
         ["Диагностика", "Согласуем проверку и дальнейшие действия."],
         ["Обслуживание", "Работы — по условиям гарантии и договорённости."],

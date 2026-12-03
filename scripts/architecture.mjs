@@ -2,6 +2,7 @@ import { partnerContent } from "./partner-page.mjs";
 import { buyerContent } from "./buyer-page.mjs";
 import { homeContent } from "./home-page.mjs";
 import { assemblyContent } from "./assembly-page.mjs";
+import { serviceContent } from "./service-reference-page.mjs";
 import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
   `<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Предметная визуализация по фотографиям.</figcaption></figure>`;
@@ -34,33 +35,6 @@ function baseContent(page, p, site) {
       wrap(
         "support-editorial paper",
         `<div class="editorial-layout"><div>${heading("Сборка и сопровождение", "От проекта до работы за стойкой")}<p>Одна машина и понятные направления обращения.</p></div><div>${row("Российская сборка", "Машина собирается по собственному проекту.", p + "proizvodstvo/")}${row("Гарантия — 1 год", "Условия покрытия и порядок обращения уточняются перед поставкой.", p + "servis/#warranty")}${row("Сервис в Москве", "Поддержка техники и сервисного центра.", p + "servis/")}</div></div>`,
-      )
-    );
-  if (page === "servis")
-    return (
-      wrap(
-        "inquiry-list paper",
-        heading("С чего начать", "Выберите свой вопрос") +
-          ["Работа машины", "Гарантийное обращение", "Обслуживание"]
-            .map(
-              (t, i) =>
-                `<a class="inquiry-row" href="#request" data-topic-choice="service" data-inquiry="${t}"><h3>${t}</h3><p>${["Опишите, что происходит при использовании.", "Укажите вопрос и сведения о покупке, если они есть.", "Расскажите о ситуации и месте установки."][i]}</p><span aria-hidden="true">↗</span></a>`,
-            )
-            .join(""),
-      ) +
-      wrap(
-        "help-process mineral",
-        `<div class="editorial-layout">${heading("Как получить помощь", "Начните с описания")}<ol class="steps"><li><h3>Опишите ситуацию</h3><p>Что происходит с машиной и когда возник вопрос.</p></li><li><h3>Укажите город и контакт</h3><p>Это поможет обсудить доступный способ поддержки.</p></li><li><h3>Уточните дальнейшие действия</h3><p>После подключения рабочего канала команда сможет согласовать порядок обращения. Серийный номер и фото — при наличии.</p></li></ol></div>`,
-      ) +
-      wrap(
-        "coverage paper",
-        `<div class="editorial-layout">${heading("География", "Москва и регионы")}<div>${row("Москва", "Работают техники и сервисный центр. Московская область обсуждается отдельно.")}${row("Другие регионы", "Поддержка зависит от присутствия партнёра и его сервисных возможностей. Региональное направление развивается.")}</div></div>`,
-        "coverage",
-      ) +
-      wrap(
-        "service-warranty graphite",
-        `<div class="warranty-layout"><div><p class="eyebrow">Срок гарантии</p><p class="warranty-value">1 год</p></div><div><h2>Порядок обращения</h2><p>Условия покрытия и гарантийного обращения необходимо уточнить перед поставкой. Сведения о покупке помогут при обсуждении.</p><a href="#request" data-topic-choice="service" data-inquiry="Гарантийное обращение">Задать вопрос о гарантии →</a></div></div>`,
-        "warranty",
       )
     );
   return (
@@ -146,5 +120,7 @@ export function content(page, p, site) {
         ? partnerContent(p, site)
         : page === "proizvodstvo"
           ? assemblyContent(p, site)
-          : restoreReferenceSections(baseContent(page, p, site), page, p);
+          : page === "servis"
+            ? serviceContent(p, site)
+            : restoreReferenceSections(baseContent(page, p, site), page, p);
 }

@@ -26,9 +26,12 @@ for (const page of pages) {
   if (page === "kofemashina/index.html" && !html.includes("240 000 ₽"))
     failures.push(`${page}: retail price missing`);
   if (
-    !["index.html", "partneram/index.html", "proizvodstvo/index.html"].includes(
-      page,
-    ) &&
+    ![
+      "index.html",
+      "partneram/index.html",
+      "proizvodstvo/index.html",
+      "servis/index.html",
+    ].includes(page) &&
     html.includes("200 000 ₽")
   )
     failures.push(`${page}: partner price outside partner context`);

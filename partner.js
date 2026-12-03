@@ -8,6 +8,15 @@ const contexts = {
   service: "сервис в регионе",
   materials: "технические материалы МСК",
 };
+const incomingContext = new URLSearchParams(location.search);
+if (
+  incomingContext.get("from") === "servis" &&
+  Object.hasOwn(contexts, incomingContext.get("context"))
+) {
+  form.elements.requestContext.value = incomingContext.get("context");
+  form.querySelector(".pt-form-context").textContent =
+    "Тема: " + contexts[incomingContext.get("context")];
+}
 document
   .querySelectorAll('[data-partner-cta],.site-header a[href="#request"]')
   .forEach((link) =>

@@ -1,0 +1,18 @@
+{
+  "source": "Согласованное задание и исследование страницы «Сервис», предоставлены клиентом 03.12.2026. Общие факты берутся из data/site.json; операционные условия не подтверждены.",
+  "topics": [
+    { "value": "operation", "label": "Помощь с машиной" },
+    { "value": "warranty", "label": "Гарантия" },
+    { "value": "maintenance", "label": "Обслуживание" },
+    { "value": "parts", "label": "Запчасти" },
+    { "value": "documents", "label": "Документы" },
+    { "value": "coverage", "label": "Обслуживание по адресу" }
+  ],
+  "documentRequests": [
+    { "value": "operation", "label": "Руководство по эксплуатации" },
+    { "value": "installation", "label": "Подготовка места и подключение" },
+    { "value": "care", "label": "Уход и техническое обслуживание" },
+    { "value": "warranty", "label": "Условия гарантии" }
+  ],
+  "documents": []
+}

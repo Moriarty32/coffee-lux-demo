@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen",
+  "date": "2026-12-03",
+  "references": [
+    "assets/home-viewport/machine.png",
+    "Сервис и гарантия кофемашин МСК.png"
+  ],
+  "hero": {
+    "prompt": "Use case: product-mockup. Generate ONE clean wide product photograph for a website hero, NOT a webpage screenshot. Target aspect 2.5:1, 2400x960. Reference 1 is immutable identity of client's exact machine. Reference 2 supplies ONLY top hero photographic composition and colors. Continuous warm charcoal/olive plaster wall with gentle window shadows, natural oak counter at bottom. The ENTIRE machine stands on right, bounding box x=53%-96%, y=10%-92%, all corners and feet safely within frame. LEFT 49% is empty dark graphite wall for white HTML text, low contrast subtle plaster, no objects. Camera near frontal slightly from right and above. Preserve exact rectangular stainless machine with tall plain black side, glossy black fascia with THREE ivory square switches and small blue timer, big black rotary knobs at BOTH ends, TWO recessed brew heads WITHOUT portafilter handles, left round manometer, TWO thin steel steam wands with ribbed black grips, perforated wide tray and short cylindrical steel feet. Match proportions in image 1, accurate clean metal joins, sharp realistic steel grain, natural controlled reflections. No people, hands, tools, grinders, cups, plants, extra equipment, factory, text overlays, buttons, page sections or watermarks. One uninterrupted photograph, no panels, no hard background seam.",
+    "nativeSize": [1983, 793]
+  },
+  "care": {
+    "prompt": "Use case: product-mockup. Make ONE high-resolution deliberate close-up photograph of the external front working area of the exact espresso machine in reference 1. Reference 2 supplies ONLY the photographic framing and brown/graphite palette of the large image in section 'Подготовьте кофейню к работе машины'. Target 1600x800, aspect 2:1. Camera near frontal slightly from right and above. Frame the FULL width of the long glossy black control fascia, brushed steel rim and perforated top tray, BOTH black rotary end knobs fully inside frame, exactly THREE ivory square switches and small blue timer. Beneath the fascia show the real brushed steel front, round manometer on left and upper parts of TWO steel steam wands with ribbed black grips. This is intentionally a macro/detail photograph; lower tray/feet need not appear. Keep exact machine proportions, clean fine steel grain, natural realistic reflections, crisp legible original small blue digits. Dark warm charcoal wall softly reflected, oak counter environment consistent with reference. No installed portafilter handles, no people, hands, engineer, tools, grinders, cups, internal machinery, no UI, diagrams, extra switches, text overlays or watermarks. This is a clearly labelled product visualization, not documentary repair evidence.",
+    "nativeSize": [1774, 887]
+  }
+}

@@ -6,6 +6,11 @@ import {
   assemblyForm,
   assemblyFooter,
 } from "./assembly-page.mjs";
+import {
+  serviceHero,
+  serviceForm,
+  serviceFooter,
+} from "./service-reference-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
@@ -51,8 +56,8 @@ const pages = [
   [
     "servis",
     "Сервис",
-    "Сервис и гарантия МСК",
-    "Гарантия на кофемашину — 1 год. В Москве работают наши техники и сервисный центр",
+    "Сервис и гарантия МСК — для кофеен и партнёров",
+    "Гарантия 1 год. Сервис МСК в Москве, условия обслуживания в области и регионах, подготовка к запуску, запрос инструкций и вопросы по запчастям.",
     "Обратиться в сервис",
     "#request",
     "Гарантия и обслуживание",
@@ -285,7 +290,9 @@ for (const [
       ? "images/home-reference/hero.webp"
       : page === "proizvodstvo"
         ? "images/assembly-reference/hero.webp"
-        : "images/cl2-hero.webp") +
+        : page === "servis"
+          ? "images/service-reference/hero.webp"
+          : "images/cl2-hero.webp") +
     '"><meta property="og:url" content="' +
     site.publicDemoUrl +
     (page ? page + "/" : "") +
@@ -307,6 +314,9 @@ for (const [
       : "") +
     (page === "proizvodstvo"
       ? '<link rel="stylesheet" href="../assembly.css"><script type="module" src="../assembly.js"></script>'
+      : "") +
+    (page === "servis"
+      ? '<link rel="stylesheet" href="../service-reference.css"><script type="module" src="../service-reference.js"></script>'
       : "") +
     '</head><body data-page="' +
     page +
@@ -333,7 +343,9 @@ for (const [
           ? partnerHero(p)
           : page === "proizvodstvo"
             ? assemblyHero(p)
-            : hero) +
+            : page === "servis"
+              ? serviceHero(p, site)
+              : hero) +
     content(page, p, site) +
     (page === ""
       ? homeForm(p, site)
@@ -343,7 +355,9 @@ for (const [
           ? partnerForm(site)
           : page === "proizvodstvo"
             ? assemblyForm(p, site)
-            : form(page)) +
+            : page === "servis"
+              ? serviceForm(p, site)
+              : form(page)) +
     "</main>" +
     (page === ""
       ? homeFooter(p, nav)
@@ -353,17 +367,19 @@ for (const [
           ? partnerFooter(p, nav)
           : page === "proizvodstvo"
             ? assemblyFooter(p, nav)
-            : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
-              p +
-              '"><img src="' +
-              p +
-              'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
-              site.origin +
-              ".</p><p>" +
-              site.geography +
-              '</p></div><nav aria-label="Навигация в подвале">' +
-              nav +
-              '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+            : page === "servis"
+              ? serviceFooter(p, nav, site)
+              : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
+                p +
+                '"><img src="' +
+                p +
+                'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
+                site.origin +
+                ".</p><p>" +
+                site.geography +
+                '</p></div><nav aria-label="Навигация в подвале">' +
+                nav +
+                '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
     '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
   await writeFile(
     new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),
