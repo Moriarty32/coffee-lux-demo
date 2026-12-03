@@ -49,89 +49,123 @@ body[data-page=""] .prototype-note {
 .hp-section p {
   font-size: 1.125rem;
 }
+/* The scene does not determine the height of the first screen. */
 .hp-hero {
+  --hp-chrome-height: 109px;
   position: relative;
   isolation: isolate;
   display: grid;
+  min-height: calc(100svh - var(--hp-chrome-height));
   background: #d8b48e;
 }
-.hp-hero-picture,
-.hp-hero-layout {
-  grid-area: 1/1;
-}
-.hp-hero-picture {
+.hp-hero-background {
+  position: absolute;
+  inset: 0;
   z-index: -2;
-  align-self: stretch;
 }
-.hp-hero-picture img {
+.hp-hero-background img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 80% top;
+  object-position: center bottom;
 }
-.hp-hero-layout {
+.hp-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #fbfaf78c, #fbfaf74d 40%, transparent 58%);
+}
+body[data-page=""] .hp-hero-layout {
+  width: min(1720px, 92%);
+  min-height: inherit;
   display: grid;
-  grid-template-rows: 1fr auto;
-  align-self: stretch;
+  grid-template-rows: minmax(min-content, 1fr) auto;
+  gap: clamp(12px, 2svh, 24px);
+  padding-block: clamp(16px, 2.4svh, 32px);
+}
+.hp-hero-upper {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48% 52%;
+  min-width: 0;
 }
 .hp-hero-copy {
-  min-height: 550px;
-  padding: 40px 0 28px;
-  width: 48%;
-  max-width: 700px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
+  grid-area: 1/1;
+  min-width: 0;
+  align-self: center;
+  padding: 0 20px 0 0;
+}
+.hp-hero .eyebrow {
+  font-size: clamp(0.75rem, 1.5svh, 1rem);
+  margin-bottom: clamp(10px, 2svh, 24px);
 }
 .hp-hero h1 {
-  font-size: clamp(2.6rem, 4.4vw, 4rem);
+  font-size: clamp(2rem, min(4.5vw, 7.2svh), 4.25rem);
   line-height: 1.04;
   letter-spacing: -0.045em;
-  margin: 0 0 28px;
+  margin: 0 0 clamp(16px, 2.6svh, 28px);
   overflow-wrap: anywhere;
 }
 .hp-intro {
-  font-size: 1.5rem;
-  margin: 0 0 28px;
+  font-size: clamp(1rem, min(1.6vw, 2.4svh), 1.5rem);
+  margin: 0 0 clamp(16px, 2.6svh, 28px);
 }
 .hp-key-facts {
-  font-size: 1.0625rem;
+  font-size: clamp(0.8125rem, 1.7svh, 1.0625rem);
   margin: 0;
 }
 .hp-key-facts span {
-  margin-inline: 8px;
+  margin-inline: 6px;
+}
+.hp-hero-picture {
+  grid-area: 1/2;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+.hp-hero-picture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: right center;
+  filter: drop-shadow(0 8px 8px #301e0f38);
 }
 .hp-offers {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  padding: 0 0 40px;
+  gap: clamp(18px, 2vw, 32px);
+  padding: 0;
 }
 .hp-offers article {
   display: grid;
   align-content: start;
-  background: #fbfaf7ed;
-  padding: 24px 28px;
+  background: #fbfaf7f2;
+  padding: clamp(16px, 2.2svh, 24px) clamp(18px, 2vw, 30px);
   border: 1px solid #e8dfd3;
   border-radius: 12px;
   container-type: inline-size;
 }
 body[data-page=""] .hp-offers h2 {
-  font-size: clamp(1.7rem, 3vw, 2.65rem);
-  margin: 0 0 6px;
+  font-size: clamp(1.375rem, min(2.4vw, 3.8svh), 2.25rem);
+  line-height: 1.12;
+  margin: 0 0 5px;
 }
 .hp-offer-region {
-  font-size: 1.125rem;
-  margin: 0 0 18px;
+  font-size: clamp(0.875rem, 1.8svh, 1.125rem);
+  margin: 0 0 clamp(10px, 1.6svh, 18px);
 }
 .hp-offer-price {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 20px;
+  gap: clamp(12px, 1.4vw, 20px);
 }
 .hp-offer-price strong {
-  font-size: min(4rem, 11cqw);
+  font-size: min(clamp(2rem, 5.8svh, 3.5rem), 10cqw);
   line-height: 1.1;
   white-space: nowrap;
   letter-spacing: -0.055em;
@@ -139,19 +173,22 @@ body[data-page=""] .hp-offers h2 {
 .hp-offer-price span {
   max-width: 100%;
   overflow-wrap: anywhere;
-  font-size: 1rem;
+  font-size: clamp(0.8125rem, 1.65svh, 1rem);
   line-height: 1.25;
   border-left: 1px solid #aeb0a4;
-  padding-left: 20px;
+  padding-left: clamp(12px, 1.4vw, 20px);
 }
 .hp-offer-note {
-  margin: 16px 0 20px;
-  font-size: 1.0625rem;
+  margin: clamp(10px, 1.5svh, 16px) 0 clamp(12px, 1.8svh, 20px);
+  font-size: clamp(0.875rem, 1.7svh, 1.0625rem);
   min-height: 2.9em;
 }
-.hp-offers .button {
+body[data-page=""] .hp-offers .button {
   width: 100%;
   margin-top: auto;
+  font-size: clamp(0.875rem, 1.9svh, 1.125rem);
+  min-height: 46px;
+  padding: 10px 14px;
 }
 .hp-product-layout {
   display: grid;
@@ -842,75 +879,32 @@ body[data-page=""] .hp-offers h2 {
   margin: 0 0 0 auto;
 }
 @media (min-width: 1001px) {
-  .hp-offers {
-    transform: translateY(18px);
+  body[data-page=""] .site-header .container,
+  body[data-page=""] .prototype-note .container {
+    width: min(1720px, 92%);
   }
 }
-@media (min-width: 1600px) {
-  .hp-hero-copy {
-    min-height: 580px;
-  }
-}
-@media (min-width: 1001px) and (max-width: 1440px) {
-  .hp-hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background: linear-gradient(
-      90deg,
-      #fbfaf775,
-      #fbfaf775 42%,
-      transparent 50%
-    );
-  }
-}
-@media (min-width: 1001px) and (max-width: 1400px) {
-  .hp-hero-copy {
-    min-height: 550px;
-    padding-block: 30px;
-  }
-  .hp-hero h1 {
-    font-size: 4vw;
+@media (min-width: 1001px) and (max-height: 700px) {
+  body[data-page=""] .hp-hero-layout {
+    gap: 12px;
+    padding-block: 12px;
   }
   .hp-hero .eyebrow {
-    font-size: 0.8125rem;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
   }
-  .hp-intro {
-    font-size: 1.0625rem;
-  }
-  .hp-key-facts {
-    font-size: 0.875rem;
-  }
-  .hp-offers {
-    gap: 22px;
-    padding-bottom: 30px;
-  }
-  .hp-offers article {
-    padding: 20px;
-  }
-  body[data-page=""] .hp-offers h2 {
-    font-size: 1.8rem;
-  }
-  .hp-offer-region {
-    font-size: 1rem;
+  .hp-hero h1 {
+    font-size: clamp(2rem, 6.6svh, 2.7rem);
     margin-bottom: 14px;
   }
-  .hp-offer-price {
-    gap: 14px;
+  .hp-intro {
+    margin-bottom: 14px;
   }
-  .hp-offer-price span {
-    padding-left: 14px;
-    font-size: 0.8125rem;
+  .hp-offers article {
+    padding: 14px 18px;
   }
   .hp-offer-note {
-    font-size: 0.875rem;
-    margin-block: 14px;
-  }
-  .hp-offers .button {
-    font-size: 0.9375rem !important;
+    min-height: 1.45em;
+    margin-block: 10px 12px;
   }
 }
 @media (max-width: 1100px) {
@@ -984,32 +978,29 @@ body[data-page=""] .hp-offers h2 {
     display: none;
   }
 }
-@media (max-width: 1250px) {
+@media (max-width: 1000px) {
   .hp-hero {
-    display: flex;
-    flex-direction: column;
+    min-height: 0;
     background: #e9d8c3;
   }
-  .hp-hero-picture {
-    position: relative;
-    order: 2;
-    width: 100%;
-    z-index: 0;
+  .hp-hero-background,
+  .hp-hero::before {
+    display: none;
   }
-  .hp-hero-picture img {
-    height: auto;
-    object-fit: contain;
+  body[data-page=""] .hp-hero-layout {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    gap: 0;
+    padding: 0;
   }
-  .hp-hero-picture::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto;
-    height: 60px;
-    background: linear-gradient(#e9d8c3, transparent);
+  .hp-hero-upper {
+    display: contents;
   }
   .hp-hero-copy {
+    order: 0;
     padding: 32px 0 28px;
-    min-height: 0;
     width: 100%;
     max-width: 680px;
   }
@@ -1027,6 +1018,7 @@ body[data-page=""] .hp-offers h2 {
     font-size: 0.875rem;
   }
   .hp-offers {
+    order: 1;
     padding-bottom: 24px;
     gap: 20px;
   }
@@ -1039,15 +1031,31 @@ body[data-page=""] .hp-offers h2 {
   .hp-offer-region {
     font-size: 0.9375rem;
   }
+  .hp-offer-price strong {
+    font-size: min(3.2rem, 11cqw);
+  }
   .hp-offer-price span {
     font-size: 0.8125rem;
   }
   .hp-offer-note {
     font-size: 0.875rem;
   }
-  .hp-offers .button {
-    font-size: 0.875rem !important;
-    padding-inline: 12px !important;
+  .hp-hero-picture {
+    order: 2;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+  }
+  .hp-hero-picture img {
+    position: static;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: none;
+  }
+  body[data-page=""] .hp-offers .button {
+    font-size: 0.9375rem;
   }
 }
 @media (max-width: 800px) {
@@ -1069,6 +1077,9 @@ body[data-page=""] .hp-offers h2 {
   }
   .hp-section p {
     font-size: 1rem;
+  }
+  body[data-page=""] .hp-hero-layout {
+    width: calc(100% - 40px);
   }
   .hp-hero h1 {
     font-size: clamp(1.8rem, 7.1vw, 2.6rem);

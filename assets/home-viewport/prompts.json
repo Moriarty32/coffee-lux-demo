@@ -1,0 +1,12 @@
+{
+  "tool": "Built-in image_gen",
+  "mode": "Background removal/edit and transparent product generation",
+  "references": [
+    "assets/home-reference/hero.png",
+    "assets/msk-reference-v2/machine-front.png"
+  ],
+  "prompts": {
+    "background": "Edit the supplied photograph into a premium high resolution EMPTY photographic set for the same MSK website hero. Remove the entire espresso machine and reconstruct the warm beige plaster wall and oak counter naturally. Preserve the existing soft window shadows, lighting direction, warm photographic colors, camera angle and realistic wood grain. Output target native 3840x2160, landscape 16:9, as much actual fine detail as possible, no compression blur. Wall in upper 43%, oak counter lower 57%. Continuous natural photographic image across the full width; no seams, joins, borders, rectangular overlays, text, logo, icons, UI or objects. No machine, people, cups, grinders, plinths or accessories. This image will be the scene behind an independently positioned product photograph.",
+    "machine": "Generate a meticulously detailed premium product photograph of the EXACT customer's MSK espresso machine, using reference 1 for immutable construction and reference 2 ONLY for warm lighting and camera direction. Output target native 2400x1600, maximum actual fine detail and sharp clean product edges, not oversharpening. Transparent background with genuine alpha, no opaque rectangle or checkerboard. Whole machine at 90% of canvas width, all corners, wands, drip tray and every foot fully inside safe margins. Three-quarter near-frontal view slightly from above and right, matching ref 2. Brushed stainless rectangular front, tall plain matte-black right side, glossy black fascia, exactly three ivory square switches and small blue timer, black circular controls at both ends, analog gauge on left, two recessed brew heads WITHOUT portafilter handles, original two steel steam wands with ribbed black grips, perforated stainless drip tray, short cylindrical steel feet. Match proportions in ref 1 exactly. Plausible precise steel grain, accurate reflections and natural warm light, no blurry or melted joins. Clean antialiased alpha boundaries including spaces around the wands and under feet; no colored fringes or leftover background. Very subtle transparent contact shadow under feet, no floor, counter, board or plinth included. No people, cups, accessories, extra controls, invented features, captions or graphical text."
+  }
+}

@@ -1,4 +1,22 @@
 import { track } from "./ui.js";
+const hero = document.querySelector(".hp-hero");
+const chromeElements = [
+  document.querySelector(".site-header"),
+  document.querySelector(".prototype-note"),
+];
+function fitHeroToWindow() {
+  const height = chromeElements.reduce(
+    (sum, el) => sum + (el?.getBoundingClientRect().height || 0),
+    0,
+  );
+  hero.style.setProperty("--hp-chrome-height", `${height}px`);
+}
+fitHeroToWindow();
+if (typeof ResizeObserver !== "undefined") {
+  const observer = new ResizeObserver(fitHeroToWindow);
+  chromeElements.filter(Boolean).forEach((el) => observer.observe(el));
+}
+window.addEventListener("resize", fitHeroToWindow);
 const gallery = document.querySelector(".hp-gallery");
 const views = [...gallery.querySelectorAll("[data-home-view]")];
 let currentView = 0;
