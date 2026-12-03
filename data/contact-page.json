@@ -1,0 +1,88 @@
+{
+  "source": "Задание и референс страницы «Контакты», предоставлены клиентом 03.12.2026. Реальные контакты, адреса и контрагент не подтверждены.",
+  "common": {
+    "phone": {
+      "display": null,
+      "uri": null,
+      "confirmed": false,
+      "source": null,
+      "confirmedAt": null,
+      "purpose": null,
+      "owner": null,
+      "hours": null
+    },
+    "email": {
+      "value": null,
+      "confirmed": false,
+      "source": null,
+      "confirmedAt": null,
+      "purpose": null,
+      "owner": null,
+      "hours": null
+    },
+    "schedule": {
+      "label": null,
+      "timeZone": null,
+      "confirmed": false,
+      "source": null,
+      "confirmedAt": null
+    },
+    "messengers": []
+  },
+  "directions": {
+    "purchase": {
+      "channelIds": []
+    },
+    "partnership": {
+      "channelIds": []
+    },
+    "service": {
+      "channelIds": []
+    },
+    "general": {
+      "channelIds": []
+    }
+  },
+  "places": [],
+  "company": {
+    "confirmed": false,
+    "source": null,
+    "confirmedAt": null,
+    "legalName": null,
+    "entityType": null,
+    "brandRelation": null,
+    "inn": null,
+    "ogrn": null,
+    "ogrnip": null,
+    "kpp": null,
+    "legalAddress": null,
+    "postalAddress": null,
+    "documentContact": null,
+    "bankDetails": null,
+    "card": null
+  },
+  "form": {
+    "endpoint": null,
+    "confirmed": false,
+    "source": null,
+    "routing": {
+      "mode": "topic",
+      "recipientByTopic": {
+        "purchase": null,
+        "partnership": null,
+        "service": null,
+        "general": null
+      }
+    },
+    "privacy": {
+      "url": null,
+      "confirmed": false,
+      "source": null
+    }
+  },
+  "prototypeExamples": {
+    "phone": "+7 (000) 000-00-00",
+    "email": "contact@msk.example"
+  },
+  "extraChannels": []
+}

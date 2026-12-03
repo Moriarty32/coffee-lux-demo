@@ -1,5 +1,7 @@
 import { readFile, access } from "node:fs/promises";
 import { resolve, dirname, join } from "node:path";
+import { channels } from "../contact-config.mjs";
+const confirmedContactUrls = new Set(channels().map((c) => c.href));
 const root = resolve(process.argv[2] || "dist");
 const pages = [
   "index.html",
@@ -45,7 +47,10 @@ for (const page of pages) {
     const [, tag, , value] = match;
     if (/^(https?:|data:)/.test(value)) continue;
     if (/^(tel:|mailto:)/.test(value)) {
-      failures.push(`${page}: example contact must not initiate communication`);
+      if (!confirmedContactUrls.has(value))
+        failures.push(
+          `${page}: unconfirmed contact must not initiate communication`,
+        );
       continue;
     }
     const url = new URL(value, "https://audit.local/" + page);

@@ -3,6 +3,7 @@ import { buyerContent } from "./buyer-page.mjs";
 import { homeContent } from "./home-page.mjs";
 import { assemblyContent } from "./assembly-page.mjs";
 import { serviceContent } from "./service-reference-page.mjs";
+import { contactsContent } from "./contact-reference-page.mjs";
 import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
   `<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Предметная визуализация по фотографиям.</figcaption></figure>`;
@@ -37,34 +38,7 @@ function baseContent(page, p, site) {
         `<div class="editorial-layout"><div>${heading("Сборка и сопровождение", "От проекта до работы за стойкой")}<p>Одна машина и понятные направления обращения.</p></div><div>${row("Российская сборка", "Машина собирается по собственному проекту.", p + "proizvodstvo/")}${row("Гарантия — 1 год", "Условия покрытия и порядок обращения уточняются перед поставкой.", p + "servis/#warranty")}${row("Сервис в Москве", "Поддержка техники и сервисного центра.", p + "servis/")}</div></div>`,
       )
     );
-  return (
-    wrap(
-      "contact-topics paper",
-      heading("Тема обращения", "К нужному разговору") +
-        [
-          [
-            "partnership",
-            "Партнёрство",
-            "Регион, партия и организация сервиса.",
-          ],
-          [
-            "purchase",
-            "Покупка",
-            "Кофемашина для заведения в Москве и области.",
-          ],
-          ["service", "Сервис", "Работа машины, гарантия и обслуживание."],
-        ]
-          .map(
-            ([v, t, d]) =>
-              `<a class="inquiry-row" href="#request" data-topic-choice="${v}"><h3>${t}</h3><p>${d}</p><span aria-hidden="true">↗</span></a>`,
-          )
-          .join(""),
-    ) +
-    wrap(
-      "contact-location mineral",
-      `<div class="compact-split">${heading("Связь и посещение", "Сначала согласуем обращение")}<div><p>Рабочие контакты и адрес приёма будут опубликованы после подтверждения.</p><p>В прототипе можно выбрать тему и проверить заполнение формы.</p><a href="#request">Подготовить вопрос →</a></div></div>`,
-    )
-  );
+  return "";
 }
 export const heroMedia = {
   "": {
@@ -122,5 +96,7 @@ export function content(page, p, site) {
           ? assemblyContent(p, site)
           : page === "servis"
             ? serviceContent(p, site)
-            : restoreReferenceSections(baseContent(page, p, site), page, p);
+            : page === "kontakty"
+              ? contactsContent(p, site)
+              : restoreReferenceSections(baseContent(page, p, site), page, p);
 }

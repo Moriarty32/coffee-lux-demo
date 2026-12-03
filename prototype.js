@@ -7,6 +7,7 @@ const isPartner = page === "partneram";
 const isHome = page === "home";
 const isAssembly = page === "proizvodstvo";
 const isService = page === "servis";
+const isContacts = page === "kontakty";
 const events = {
   home: ["form_start", "form_submit"],
   kofemashina: ["buyer_form_start", "buyer_form_submit"],
@@ -17,7 +18,8 @@ const events = {
 };
 let started = false;
 function updateTopic() {
-  if (isBuyer || isPartner || isHome || isAssembly || isService) return;
+  if (isBuyer || isPartner || isHome || isAssembly || isService || isContacts)
+    return;
   const topic = form.elements.topic.value;
   form.querySelector(".partner-fields").hidden = topic !== "partnership";
   form.querySelector(".service-fields").hidden = topic !== "service";
@@ -90,7 +92,7 @@ for (const [name, value] of Object.entries({
   requestEntryPage: entryPage,
   requestSelectedPath: isService
     ? "service"
-    : isHome || isAssembly
+    : isHome || isAssembly || isContacts
       ? ""
       : selectedPath,
 })) {
@@ -107,6 +109,7 @@ if (
   !isHome &&
   !isAssembly &&
   !isService &&
+  !isContacts &&
   ["partnership", "purchase", "service"].includes(params.get("topic"))
 ) {
   form.elements.topic.value = params.get("topic");
@@ -128,7 +131,7 @@ form.elements.contactMethod.addEventListener("change", () => {
   }
 });
 form.addEventListener("input", (event) => {
-  if (isHome || isAssembly || isService) return;
+  if (isHome || isAssembly || isService || isContacts) return;
   if (!started) {
     track(events[page][0], { page, topic: form.elements.topic.value });
     started = true;
@@ -139,7 +142,7 @@ form.addEventListener("input", (event) => {
   status.textContent = "";
 });
 form.addEventListener("submit", (event) => {
-  if (isAssembly || isService) return;
+  if (isAssembly || isService || isContacts) return;
   event.preventDefault();
   form.querySelectorAll(".error").forEach((e) => (e.textContent = ""));
   form
@@ -184,7 +187,8 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelectorAll("[data-primary]").forEach((a) =>
   a.addEventListener("click", () => {
-    if (isBuyer || isPartner || isHome || isAssembly || isService) return;
+    if (isBuyer || isPartner || isHome || isAssembly || isService || isContacts)
+      return;
     const names = {
       home: "partner_view",
       partneram: "partnership_cta_click",

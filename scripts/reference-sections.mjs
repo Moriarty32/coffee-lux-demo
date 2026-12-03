@@ -15,12 +15,6 @@ const documents = () =>
     `<p>Перед использованием нужно сверить исполнение машины и версию документа. Доступные файлы уточняются при обращении.</p><div class="document-links">${["Руководство пользователя", "Подключение и подготовка", "Уход и обслуживание"].map((t) => `<div><h3>${t}</h3>${ask("Запросить: " + t, "service")}</div>`).join("")}</div>`,
     "instructions",
   );
-const business = section(
-  "reference-business paper",
-  "Реквизиты компании",
-  `<div class="compact-split"><p>Карточку компании для договора или счёта нужно запросить у команды. Реквизиты готовятся к публикации.</p>${ask("Запросить реквизиты")}</div>`,
-  "company-details",
-);
 export function restoreReferenceSections(html, page, p) {
   const before = (className, extra) => {
     html = html.replace(
@@ -56,63 +50,6 @@ export function restoreReferenceSections(html, page, p) {
       ],
     ]);
   }
-  if (page === "kontakty") {
-    const topics = section(
-      "contact-topics paper",
-      "Сразу к нужной теме",
-      `<div class="contact-directions">${[
-        [
-          "purchase",
-          "Покупка кофемашины",
-          "cl2-hero",
-          "Цена, комплектация, поставка и рабочее место.",
-        ],
-        [
-          "service",
-          "Сервис и гарантия",
-          "cl2-steam",
-          "Работа машины, обслуживание и запчасти.",
-        ],
-        [
-          "partnership",
-          "Региональное партнёрство",
-          "cl2-technical",
-          "Продажи и организация сервиса в регионе.",
-        ],
-      ]
-        .map(
-          ([topic, title, img, desc]) =>
-            `<article>${photo(img, title, p)}<h3>${title}</h3><p>${desc}</p>${ask("Обсудить: " + title, topic)}</article>`,
-        )
-        .join("")}</div>`,
-    );
-    html = html.replace(
-      /<section class="chapter contact-topics[\s\S]*?<\/section>/,
-      topics,
-    );
-
-    before(
-      "contact-topics",
-      section(
-        "reference-channels mineral",
-        "Напишите удобным способом",
-        `<div class="channel-list"><span>Telegram</span><span>WhatsApp</span><span>MAX</span></div><p>Рабочие ссылки на мессенджеры, телефон, электронная почта и график появятся после подтверждения. Сейчас можно подготовить пример обращения ниже.</p>`,
-      ),
-    );
-    html +=
-      section(
-        "reference-visits paper",
-        "Два повода для визита",
-        `<div class="visit-layout"><div><h3>Знакомство с машиной</h3><p>Продукт, комплектация и условия покупки или сотрудничества.</p>${ask("Согласовать знакомство с машиной")}</div><div><h3>Приём оборудования</h3><p>Передачу машины на обслуживание и доставку курьером нужно согласовать с сервисом.</p>${ask("Согласовать приём оборудования", "service")}</div></div><div class="location-note"><h3>Адрес и маршрут</h3><p>Подтверждённые адреса не предоставлены. Точки на карте и маршруты будут добавлены после согласования мест посещения.</p></div>`,
-        "visits",
-      ) +
-      section(
-        "reference-visit-plan mineral",
-        "Планируете приехать?",
-        `<div class="compact-split"><p>Укажите цель визита и удобное время. До поездки нужно согласовать дату, адрес, график и порядок посещения.</p>${ask("Обсудить визит")}</div>`,
-      ) +
-      business;
-  }
   const nav = {
     kofemashina: [
       ["suitability", "Для вашей кофейни"],
@@ -131,11 +68,6 @@ export function restoreReferenceSections(html, page, p) {
     partneram: [
       ["partner-terms", "Условия"],
       ["request", "Обсудить регион"],
-    ],
-    kontakty: [
-      ["visits", "Посещение"],
-      ["company-details", "Реквизиты"],
-      ["request", "Обращение"],
     ],
   }[page];
   if (nav)
