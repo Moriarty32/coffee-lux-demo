@@ -1512,7 +1512,7 @@ body[data-page="servis"] .site-header .button {
     width: 100%;
   }
   .sv-care-grid figure {
-    aspect-ratio: 1.7;
+    aspect-ratio: 2;
   }
   .sv-care-roles {
     grid-template-columns: 1fr;
