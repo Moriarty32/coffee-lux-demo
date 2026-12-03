@@ -1,4 +1,37 @@
 import { track } from "./ui.js";
+const gallery = document.querySelector(".hp-gallery");
+const views = [...gallery.querySelectorAll("[data-home-view]")];
+let currentView = 0;
+function showView(index) {
+  currentView = (index + views.length) % views.length;
+  const source = views[currentView].querySelector("img");
+  const target = gallery.querySelector(".photo-button img");
+  for (const attr of ["src", "srcset", "width", "height", "alt"])
+    target.setAttribute(attr, source.getAttribute(attr));
+  views.forEach((v, i) =>
+    v.setAttribute("aria-pressed", String(i === currentView)),
+  );
+  gallery.querySelector(".hp-gallery-count").textContent =
+    `${String(currentView + 1).padStart(2, "0")} / ${String(views.length).padStart(2, "0")}`;
+  track("home_gallery_view", {
+    page: "home",
+    view: views[currentView].dataset.homeView,
+  });
+}
+views.forEach((v, i) => v.addEventListener("click", () => showView(i)));
+gallery
+  .querySelectorAll("[data-home-gallery-step]")
+  .forEach((b) =>
+    b.addEventListener("click", () =>
+      showView(currentView + Number(b.dataset.homeGalleryStep)),
+    ),
+  );
+gallery.addEventListener("keydown", (event) => {
+  if (["ArrowLeft", "ArrowRight"].includes(event.key)) {
+    event.preventDefault();
+    showView(currentView + (event.key === "ArrowRight" ? 1 : -1));
+  }
+});
 const form = document.querySelector('form[data-page="home"]');
 const status = form.querySelector(".form-status");
 const submit = form.querySelector('[type="submit"]');

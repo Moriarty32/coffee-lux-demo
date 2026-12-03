@@ -273,7 +273,7 @@ for (const [
       : intro) +
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
-    (page === "" ? "images/partners-v2/hero.webp" : "images/cl2-hero.webp") +
+    (page === "" ? "images/home-reference/hero.webp" : "images/cl2-hero.webp") +
     '"><meta property="og:url" content="' +
     site.publicDemoUrl +
     (page ? page + "/" : "") +
