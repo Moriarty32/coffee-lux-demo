@@ -1,5 +1,7 @@
 # Страница кофемашины МСК для покупателя
 
+Исторический отчёт об этапе переработки. Актуальная версия по новому референсу описана в [reference-v2-review.md](reference-v2-review.md).
+
 Подготовленный прототип: https://moriarty32.github.io/coffee-lux-demo/kofemashina/
 
 ## Что изменено
