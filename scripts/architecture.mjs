@@ -166,6 +166,6 @@ export const heroMedia = {
 
 export function content(page, p, site) {
   return page === "kofemashina"
-    ? buyerContent(p)
+    ? buyerContent(p, site)
     : restoreReferenceSections(baseContent(page, p, site), page, p);
 }

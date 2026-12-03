@@ -9,7 +9,19 @@
   "origin": "Российская сборка по собственному проекту",
   "geography": "Прямые продажи и сервис в Москве. Московская область — по отдельному согласованию.",
   "contacts": null,
-  "specifications": null,
+  "specifications": {
+    "source": "Описание машины «Современная классика» на изображении, предоставленном клиентом в переписке",
+    "groups": 2,
+    "groupType": "Высокие",
+    "boilerLitres": 10,
+    "boilerMaterial": "Нержавеющая сталь",
+    "extractionTimer": true,
+    "economizer": true,
+    "heatingElementWatts": 3500,
+    "dimensionsMm": [625, 425, 495],
+    "dimensionsOrder": null,
+    "weightKg": 46
+  },
   "leadEndpoint": null,
   "publicDemoUrl": "https://moriarty32.github.io/coffee-lux-demo/",
   "source": "Уточнения клиента в задании от 02.12.2026. Рабочее название и логотип. Изготовление связано с Китаем, происхождение отдельных узлов требует документов."

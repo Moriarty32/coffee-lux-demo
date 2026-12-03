@@ -10,7 +10,18 @@ const section = (kind, id, body) =>
   `<section class="chapter buyer-${kind}" id="${id}"><div class="container">${body}</div></section>`;
 const rows = (items) =>
   `<dl class="buyer-rows">${items.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>`;
-export function buyerContent(p) {
+export function buyerContent(p, site) {
+  const spec = site.specifications;
+  const dimensions = spec.dimensionsMm.join(" × ");
+  const specifications = [
+    ["Рабочие группы", `${spec.groups}, высокие`],
+    ["Бойлер", `${spec.boilerLitres} л, ${spec.boilerMaterial.toLowerCase()}`],
+    ["Таймеры экстракции", "Есть"],
+    ["Экономайзер", "Есть"],
+    ["Мощность ТЭНа", `${spec.heatingElementWatts.toLocaleString("ru-RU")} Вт`],
+    ["Габариты", `${dimensions} мм`],
+    ["Масса", `${spec.weightKg} кг`],
+  ];
   return (
     section(
       "fit paper",
@@ -38,15 +49,15 @@ export function buyerContent(p) {
       `<div class="buyer-work-heading"><div><p class="eyebrow">Устройство и рабочая зона</p><h2>МСК в работе и деталях</h2></div><p>Одна машина в разных ракурсах. Рассмотрите корпус и рабочую зону вместе с бариста: фотографии открываются в полном размере.</p></div><div class="buyer-gallery">${photo("cl2-hero", "Общий вид со стороны бариста", p)}<div>${photo("cl2-controls", "Клавиши, дисплей и манометр", p)}${photo("cl2-steam", "Паровая трубка и поддон", p)}</div></div><div class="buyer-work-notes">${rows(
         [
           [
-            "Управление",
-            "На передней панели видны клавиши, дисплей и манометр. Их расположение помогает оценить доступ к управлению; функции и порядок работы нужно сверить с руководством.",
+            "Контроль экстракции",
+            "Таймеры экстракции позволяют следить за временем приготовления. Расположение клавиш, дисплея и манометра можно рассмотреть на фотографиях.",
           ],
           [
-            "Рабочая зона",
-            "Ракурсы показывают пространство под передней панелью и расположение паровой трубки. Высоту под вашу чашку и порядок ухода важно проверить при знакомстве с машиной.",
+            "Две высокие группы",
+            "В машине предусмотрены две высокие рабочие группы. Совместимость с вашей посудой оцените при знакомстве: точная высота под чашку в описании не указана.",
           ],
         ],
-      )}<div><p>Спецификация и руководство пока не опубликованы. Дозирование, регулировки и совместная работа кофе и пара должны быть подтверждены для конкретной машины.</p>${cta("Запросить спецификацию", "specifications", true)}<p><a href="${p}proizvodstvo/">Подробнее о сборке →</a></p></div></div>`,
+      )}<div class="buyer-specification"><table class="buyer-spec-table"><caption>Характеристики МСК</caption><tbody>${specifications.map(([name, value]) => `<tr><th scope="row">${name}</th><td>${value}</td></tr>`).join("")}</tbody></table><p class="small-note">По предоставленному описанию машины. Мощность указана для нагревательного элемента; порядок сторон габаритов в исходнике не подписан.</p>${cta("Запросить паспорт машины", "specifications", true)}<p><a href="${p}proizvodstvo/">Подробнее о сборке →</a></p></div></div>`,
     ) +
     section(
       "installation mineral",
@@ -55,11 +66,11 @@ export function buyerContent(p) {
         [
           [
             "Место",
-            "Подготовьте размеры свободной зоны на стойке и доступ для обслуживания.",
+            `Габариты машины — ${dimensions} мм, масса — ${spec.weightKg} кг. Проверьте свободное место и допустимую нагрузку на стойку; необходимые зазоры согласуйте по документации.`,
           ],
           [
             "Электропитание",
-            "Зафиксируйте доступное питание; совместимость проверяется по документации МСК.",
+            `Мощность ТЭНа — ${spec.heatingElementWatts.toLocaleString("ru-RU")} Вт. Напряжение, фазы и требования к линии питания нужно сверить с паспортом конкретной машины.`,
           ],
           [
             "Вода и слив",
