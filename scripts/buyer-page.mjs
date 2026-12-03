@@ -1,111 +1,168 @@
+const icon = (name) => {
+  const paths = {
+    cube: '<path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/>',
+    bolt: '<path d="m14 2-9 12h7l-2 8 9-13h-7z"/>',
+    water: '<path d="M12 2S4 12 4 16a8 8 0 0 0 16 0c0-4-8-14-8-14Z"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/>',
+    download: '<path d="M12 2v14m-6-6 6 6 6-6M3 20h18"/>',
+    file: '<path d="M5 2h10l4 4v16H5zM14 2v6h5M8 12h8M8 16h8"/>',
+    arrow: '<path d="M4 12h16m-6-6 6 6-6 6"/>',
+    play: '<path d="m8 4 13 8-13 8z"/>',
+    expand: '<path d="M14 3h7v7m0-7-8 8M10 21H3v-7m0 7 8-8"/>',
+  };
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.arrow}</svg>`;
+};
 const cta = (
   text = "Получить предложение",
   context = "purchase",
-  secondary = false,
+  kind = "button",
 ) =>
-  `<a ${secondary ? "" : 'class="button"'} href="#request" data-buyer-cta="${context}">${text}${secondary ? " →" : ""}</a>`;
-const photo = (name, alt, p) =>
-  `<figure><button class="photo-button" type="button" aria-label="Увеличить: ${alt}"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Визуализация по фотографиям МСК.</figcaption></figure>`;
-const section = (kind, id, body) =>
-  `<section class="chapter buyer-${kind}" id="${id}"><div class="container">${body}</div></section>`;
-const rows = (items) =>
-  `<dl class="buyer-rows">${items.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>`;
+  `<a class="${kind}" href="#request" data-buyer-cta="${context}">${text}</a>`;
+const image = (name, p, alt, extra = "") =>
+  `<img src="${p}images/msk-v2/${name}.webp" srcset="${p}images/msk-v2/${name}-800.webp 800w, ${p}images/msk-v2/${name}.webp 1800w" sizes="(max-width:800px) 90vw, 55vw" width="1800" height="1350" alt="${alt}" loading="lazy" ${extra}>`;
+const section = (cls, id, body) =>
+  `<section class="bp-section ${cls}" id="${id}"><div class="container">${body}</div></section>`;
+const specs = (items) =>
+  `<dl class="bp-specs">${items.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>`;
+export function buyerHero(p) {
+  return `<section class="bp-hero"><picture><source media="(max-width:1000px)" srcset="${p}images/msk-v2/machine-front-800.webp 800w, ${p}images/msk-v2/machine-front.webp 1800w" sizes="100vw" width="1800" height="1350"><img src="${p}images/msk-v2/hero.webp" srcset="${p}images/msk-v2/hero-1280.webp 1280w, ${p}images/msk-v2/hero.webp 2400w" sizes="100vw" width="2400" height="1100" alt="Визуализация кофемашины МСК по фотографии клиента" fetchpriority="high"></picture><div class="container"><div class="bp-hero-copy"><p class="eyebrow">Российская сборка</p><h1>Профессиональная<br>кофемашина МСК<br>для кофейни</h1><p class="bp-key-facts">2 высокие группы · Бойлер 10 л · ТЭН 3500 Вт</p><p class="bp-hero-intro">Обсудим вашу нагрузку,<br>подключение и условия поставки.</p><div class="bp-price-row"><strong>240 000 ₽</strong><span>Гарантия 1 год</span></div><div class="bp-hero-actions">${cta()}<a href="#specifications">Посмотреть характеристики →</a></div><p class="bp-hero-caption">Комплектация и условия покупки для вашего заведения.</p></div></div></section><nav class="bp-subnav" aria-label="Разделы страницы"><div class="container">${[
+    ["suitability", "Для кофейни"],
+    ["work", "Машина в деталях"],
+    ["installation", "Подключение"],
+    ["purchase-steps", "Комплектация"],
+    ["warranty", "Гарантия"],
+  ]
+    .map(([id, t]) => `<a href="#${id}">${t}</a>`)
+    .join("")}</div></nav>`;
+}
+export function dimensionFigure(p) {
+  return `<figure class="bp-dimension-figure"><div class="bp-dimension-canvas">${image("machine-front", p, "МСК: размерная иллюстрация по фото клиента")}<svg class="bp-arrows" viewBox="0 0 760 640" aria-hidden="true"><defs><marker id="dim-arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0 7 3.5 0 7 2 3.5Z" fill="currentColor"/></marker></defs><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M105 110v385" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/><path d="M85 110h95M85 495h65M150 495v70M600 510v55M155 550h440" marker-start="none"/><path d="M160 550h430" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/><path d="m615 545 90-98" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/></g></svg><span class="bp-dim-height">Высота<br><strong>495 мм</strong></span><span class="bp-dim-width">Ширина <strong>625 мм</strong></span><span class="bp-dim-depth">Глубина<br><strong>425 мм</strong></span><span class="bp-dim-mass">Масса 46 кг</span></div></figure>`;
+}
 export function buyerContent(p, site) {
-  const spec = site.specifications;
-  const dimensions = spec.dimensionsMm.join(" × ");
-  const specifications = [
-    ["Рабочие группы", `${spec.groups}, высокие`],
-    ["Бойлер", `${spec.boilerLitres} л, ${spec.boilerMaterial.toLowerCase()}`],
-    ["Таймеры экстракции", "Есть"],
-    ["Экономайзер", "Есть"],
-    ["Мощность ТЭНа", `${spec.heatingElementWatts.toLocaleString("ru-RU")} Вт`],
-    ["Габариты", `${dimensions} мм`],
-    ["Масса", `${spec.weightKg} кг`],
-  ];
+  const s = site.specifications;
   return (
     section(
-      "fit paper",
+      "bp-fit",
       "suitability",
-      `<div class="editorial-layout"><div><p class="eyebrow">Ваша кофейня</p><h2>Подойдёт ли МСК вашей кофейне?</h2><p>Для обсуждения нагрузки укажите пиковое число заказов, долю молочных напитков и количество бариста.</p></div>${rows(
+      `<div class="bp-fit-layout"><div><h2>Подойдёт ли МСК<br>вашей кофейне?</h2><p>Оценим рабочий сценарий по меню, пиковым заказам и организации стойки.</p>${cta("Обсудить нагрузку моей кофейни →", "purchase", "bp-text-link")}</div><ol class="bp-fit-list">${[
         [
-          [
-            "Пиковые заказы",
-            "Сколько напитков нужно приготовить в самый загруженный час и в короткую очередь внутри него.",
-          ],
-          [
-            "Меню",
-            "Доля капучино и латте, объёмы порций и другие напитки в меню.",
-          ],
-          [
-            "Работа за стойкой",
-            "Сколько бариста работает одновременно и какое оборудование уже установлено.",
-          ],
+          "Пиковые заказы",
+          "Сколько напитков нужно приготовить в самый загруженный час.",
         ],
-      )}</div>`,
+        [
+          "Молочное меню",
+          "Доля капучино и латте, объём чашек и последовательность заказов.",
+        ],
+        [
+          "Работа бариста",
+          "Количество сотрудников, кофемолка и свободное место за стойкой.",
+        ],
+      ]
+        .map(
+          ([a, b], i) =>
+            `<li><span>0${i + 1}</span><h3>${a}</h3><p>${b}</p></li>`,
+        )
+        .join("")}</ol></div>`,
     ) +
     section(
-      "work graphite",
-      "specifications",
-      `<div class="buyer-work-heading"><div><p class="eyebrow">Устройство и рабочая зона</p><h2>МСК в работе и деталях</h2></div><p>Одна машина в разных ракурсах. Рассмотрите корпус и рабочую зону вместе с бариста: фотографии открываются в полном размере.</p></div><div class="buyer-gallery">${photo("cl2-hero", "Общий вид со стороны бариста", p)}<div>${photo("cl2-controls", "Клавиши, дисплей и манометр", p)}${photo("cl2-steam", "Паровая трубка и поддон", p)}</div></div><div class="buyer-work-notes">${rows(
+      "bp-work",
+      "work",
+      `<p class="eyebrow">Рассмотрите машину</p><h2>МСК в работе и деталях</h2><div class="bp-work-layout"><div class="bp-carousel" aria-label="Ракурсы одной кофемашины"><div class="bp-main-photo"><button class="photo-button" type="button" aria-label="Увеличить изображение">${image("machine-front", p, "МСК спереди — визуализация")}</button><button type="button" class="bp-expand" data-gallery-expand aria-label="Увеличить выбранный ракурс">${icon("expand")}</button><button type="button" class="bp-prev" data-gallery-step="-1" aria-label="Предыдущий ракурс">←</button><button type="button" class="bp-next" data-gallery-step="1" aria-label="Следующий ракурс">→</button><span class="bp-counter" aria-live="polite">01 / 03</span></div><div class="bp-thumbs">${[
+        ["machine-front", "Вид спереди"],
+        ["machine-side", "Вид сбоку"],
+        ["machine-rear", "Вид сзади"],
+      ]
+        .map(
+          ([n, a], i) =>
+            `<button type="button" data-gallery-image="${n}" data-gallery-alt="${a} — визуализация" aria-label="${a}" aria-pressed="${i === 0}">${image(n, p, a)}</button>`,
+        )
+        .join(
+          "",
+        )}</div><p class="bp-media-note">Визуализации по фотографии вашей МСК. Ракурсы переключаются вручную.</p></div><div class="bp-work-details"><div class="bp-demo-card"><img src="${p}images/cl2-steam.webp" width="1448" height="1086" loading="lazy" alt="Рабочая зона МСК — визуализация"><div><span class="bp-play">${icon("play")}</span>${cta("Запросить демонстрацию →", "specifications", "bp-demo-link")}<small>Видео пока не опубликовано</small></div></div><div class="bp-detail-row"><img src="${p}images/cl2-controls-720.webp" width="720" height="540" loading="lazy" alt="Панель управления МСК — визуализация"><div><h3>Таймеры экстракции</h3><p>Контроль времени приготовления эспрессо.</p></div></div><div class="bp-detail-row">${image("machine-front", p, "Две высокие группы МСК")}<div><h3>Две высокие группы</h3><p>Рабочая зона для приготовления напитков.</p></div></div></div></div><div id="specifications" class="bp-specification"><p class="eyebrow">Характеристики МСК</p><h2>Основные характеристики</h2><div class="bp-spec-columns">${specs(
         [
-          [
-            "Контроль экстракции",
-            "Таймеры экстракции позволяют следить за временем приготовления. Расположение клавиш, дисплея и манометра можно рассмотреть на фотографиях.",
-          ],
-          [
-            "Две высокие группы",
-            "В машине предусмотрены две высокие рабочие группы. Совместимость с вашей посудой оцените при знакомстве: точная высота под чашку в описании не указана.",
-          ],
+          ["Группы", `${s.groups} высокие`],
+          ["Объём бойлера", `${s.boilerLitres} л`],
+          ["Материал бойлера", s.boilerMaterial],
+          ["Таймеры экстракции", "Есть"],
         ],
-      )}<div class="buyer-specification"><table class="buyer-spec-table"><caption>Характеристики МСК</caption><tbody>${specifications.map(([name, value]) => `<tr><th scope="row">${name}</th><td>${value}</td></tr>`).join("")}</tbody></table><p class="small-note">По предоставленному описанию машины. Мощность указана для нагревательного элемента; порядок сторон габаритов в исходнике не подписан.</p>${cta("Запросить паспорт машины", "specifications", true)}<p><a href="${p}proizvodstvo/">Подробнее о сборке →</a></p></div></div>`,
+      )}${specs([
+        ["Экономайзер", "Есть"],
+        ["Мощность ТЭНа", `${s.heatingElementWatts} Вт`],
+        ["Габариты", `${s.dimensionsMm.join(" × ")} мм`],
+        ["Масса", `${s.weightKg} кг`],
+      ])}</div><div class="bp-document-row"><a class="bp-outline" href="${p}documents/msk-specifications.pdf" download>${icon("file")}Характеристики · PDF ${icon("download")}</a>${cta(`${icon("file")}Запросить руководство →`, "specifications", "bp-outline")}</div></div>`,
     ) +
     section(
-      "installation mineral",
+      "bp-installation",
       "installation",
-      `<div class="editorial-layout"><div><p class="eyebrow">До оплаты</p><h2>Подготовьте место для МСК</h2><p>Сопоставьте рабочее место с требованиями конкретного исполнения машины. Фотография стойки и размеры свободного места помогут обсудить установку.</p></div><div>${rows(
+      `<h2>Подготовьте место для МСК</h2><div class="bp-installation-layout">${dimensionFigure(p)}<div class="bp-installation-notes">${[
         [
-          [
-            "Место",
-            `Габариты машины — ${dimensions} мм, масса — ${spec.weightKg} кг. Проверьте свободное место и допустимую нагрузку на стойку; необходимые зазоры согласуйте по документации.`,
-          ],
-          [
-            "Электропитание",
-            `Мощность ТЭНа — ${spec.heatingElementWatts.toLocaleString("ru-RU")} Вт. Напряжение, фазы и требования к линии питания нужно сверить с паспортом конкретной машины.`,
-          ],
-          [
-            "Вода и слив",
-            "Расскажите о подводе воды, сливе и текущей водоподготовке. Её нужно согласовать под исходную воду и требования машины.",
-          ],
+          "cube",
+          "Место на стойке",
+          "Предусмотрите свободный доступ к машине для обслуживания.",
         ],
-      )}${cta("Запросить требования к подключению", "installation", true)}</div></div>`,
+        [
+          "bolt",
+          "Электроподключение",
+          "ТЭН 3500 Вт. Параметры подключения — по паспорту.",
+        ],
+        [
+          "water",
+          "Вода и слив",
+          "Требования к воде и подключению согласуются отдельно.",
+        ],
+      ]
+        .map(
+          ([i, a, b]) =>
+            `<div class="bp-install-row">${icon(i)}<div><h3>${a}</h3><p>${b}</p></div></div>`,
+        )
+        .join(
+          "",
+        )}<div class="bp-install-alert">${icon("info")}<strong>Условия установки уточняются<br>для вашего объекта.</strong></div><a class="bp-outline" href="${p}documents/msk-installation-demo.pdf" download>${icon("download")}Скачать размерную схему</a><p class="bp-installation-contact">${cta("Уточнить подключение →", "installation", "bp-text-link")}</p></div></div><p class="bp-dimension-note">Порядок размеров по осям принят для макета. Требует подтверждения по паспорту. Размерная иллюстрация — не схема электроподключения.</p>`,
     ) +
     section(
-      "purchase paper",
+      "bp-purchase",
       "purchase-steps",
-      `<div class="buyer-offer"><div><p class="eyebrow">Комплектация и условия покупки</p><h2>МСК — <span class="buyer-nowrap">240 000 ₽</span></h2><p>Цена самой кофемашины. Комплектацию, условия оплаты и срок поставки уточним в предложении.</p>${cta()}<p class="small-note">Укажите город и планируемую дату запуска, чтобы обсудить условия поставки.</p></div><div><h3>В предложении для вашей точки</h3>${rows(
+      `<h2>Комплектация и условия покупки</h2><div class="bp-purchase-layout"><div class="bp-purchase-card"><div><strong>240 000 ₽</strong><span class="bp-warranty-badge">Гарантия 1 год</span>${cta()}</div>${image("machine-front", p, "Кофемашина МСК")}</div><div><div class="bp-package-columns"><div><h3>Состав предложения</h3><ul class="bp-check-list"><li>Кофемашина МСК</li><li>Принадлежности — по комплектации</li><li>Документы на поставку</li></ul></div><div><h3>Согласуем отдельно</h3><ul class="bp-plus-list"><li>Кофемолка и водоподготовка</li><li>Доставка и логистика</li><li>Подключение, запуск и обучение</li></ul></div></div><h3 class="bp-purchase-subtitle">Этапы покупки</h3><ol class="bp-purchase-steps">${[
         [
-          [
-            "Состав покупки",
-            "Перечень оборудования и принадлежностей; какие позиции и услуги входят в цену.",
-          ],
-          [
-            "Подготовка объекта",
-            "Кофемолка, водоподготовка, доставка, подъём, подключение, запуск и обучение — вопросы для согласования состава и стоимости.",
-          ],
-          [
-            "Оплата и получение",
-            "Наличие и готовность к отгрузке, порядок оплаты, перевозка и установка — отдельные условия.",
-          ],
+          "Заявка и оферта",
+          "Обсуждаем задачи, меню и особенности вашей точки.",
         ],
-      )}<p class="small-note">Общая стоимость подготовки к работе зависит от согласованного состава. Цена машины не означает, что все работы на объекте включены.</p></div></div>`,
+        [
+          "Комплектация и оплата",
+          "Согласуем состав поставки и условия оплаты.",
+        ],
+        ["Поставка и запуск", "Согласуем получение машины и порядок запуска."],
+      ]
+        .map(
+          ([a, b], i) =>
+            `<li><span>0${i + 1}</span><div><h4>${a}</h4><p>${b}</p></div></li>`,
+        )
+        .join(
+          "",
+        )}</ol><p class="bp-purchase-note">Наличие, срок поставки и состав работ фиксируем в предложении.</p></div></div>`,
     ) +
     section(
+      "bp-service",
       "warranty",
-      "warranty",
-      `<div class="buyer-warranty-layout"><div><p class="eyebrow">После покупки</p><p class="warranty-value">1 год</p></div><div><h2>Гарантия 1 год. Сервис в Москве</h2><p>Условия для Московской области согласуются отдельно. Для других городов доступность обслуживания нужно подтвердить до покупки.</p><p>Вопрос по машине начинается с описания ситуации. Порядок диагностики, дальнейшие работы и расходы согласуются с сервисом по документам поставки.</p><p>Ежедневная чистка и регламентное обслуживание рассматриваются отдельно от гарантийного ремонта. Порядок ухода, расходные материалы и покрытие гарантии нужно сверить с руководством и условиями поставки.</p><div class="buyer-links"><a href="${p}servis/">Сервис и гарантия →</a>${cta("Запросить условия гарантии", "warranty", true)}</div></div></div>`,
+      `<div class="bp-service-layout"><div class="bp-service-year"><p class="eyebrow">Гарантия на машину</p><strong>1 год</strong></div><div class="bp-service-description"><h2>Сервис в Москве</h2><p>Вопросы по эксплуатации и обслуживанию — с командой МСК. Московская область — по согласованию.</p><a href="${p}servis/">Условия гарантии →</a>${cta("Запросить регламент ухода →", "warranty", "bp-text-link")}</div><div><ol class="bp-service-steps">${[
+        ["Обращение", "Сообщите модель и опишите вопрос."],
+        ["Диагностика", "Согласуем проверку и дальнейшие действия."],
+        ["Обслуживание", "Работы — по условиям гарантии и договорённости."],
+      ]
+        .map(
+          ([a, b], i) =>
+            `<li><span>0${i + 1}</span><h3>${a}</h3><p>${b}</p></li>`,
+        )
+        .join(
+          "",
+        )}</ol><p class="bp-service-note">Ежедневный уход и плановое обслуживание — по инструкции.</p></div></div>`,
     )
   );
 }
 export function buyerForm() {
-  return `<section id="request" class="section request buyer-request"><div class="container split"><div><p class="eyebrow">Предложение для вашей точки</p><h2 id="request-title" tabindex="-1">Обсудим МСК для вашей кофейни</h2><p>Запросите комплектацию, условия поставки и подключения для вашей точки.</p><p class="data-note form-intro">Демонстрационный режим: форма проверяет заполнение, обращения не отправляются. Используйте примеры.</p></div><form novalidate data-page="kofemashina" aria-labelledby="request-title"><input type="hidden" name="requestPage" value="kofemashina"><input type="hidden" name="topic" value="purchase"><input type="hidden" name="requestContext" value="purchase"><label>Как с вами связаться<select name="contactMethod"><option value="phone">Телефон</option><option value="email">Email</option></select></label><label><span data-contact-label>Телефон *</span><input name="contact" type="tel" autocomplete="tel" required aria-describedby="contact-hint error-contact"><span id="contact-hint" class="file-note">Обязательное поле. Для примера: +7 999 123-45-67.</span><span class="error" id="error-contact" data-error="contact"></span></label><label>Имя, если удобно<input name="name" autocomplete="given-name"></label><label>Город, необязательно<input name="city" autocomplete="address-level2"></label><label>Комментарий, необязательно<textarea name="message" rows="3" placeholder="Пиковые заказы, молочные напитки, дата открытия или ваш вопрос"></textarea><span class="error" data-error="message"></span></label><p class="buyer-context" aria-live="polite">Запрос: покупка МСК</p><p class="buyer-form-note">Данные не передаются. <button type="button" data-privacy>О данных формы</button></p><button class="button" type="submit">Получить предложение</button><p class="form-status" role="status" tabindex="-1"></p></form></div></section>`;
+  return `<section id="request" class="bp-section bp-request"><div class="container bp-request-layout"><div><h2 id="request-title" tabindex="-1">Обсудим МСК<br>для вашей кофейни</h2><p>Запросите комплектацию, условия<br>поставки и подключения для вашей точки.</p><ul class="bp-check-list"><li>Состав предложения</li><li>Требования к установке</li><li>Условия обслуживания</li></ul><p class="bp-contact-pending">Рабочие контакты готовятся к подключению.</p></div><form novalidate data-page="kofemashina" aria-labelledby="request-title"><input type="hidden" name="requestPage" value="kofemashina"><input type="hidden" name="topic" value="purchase"><input type="hidden" name="requestContext" value="purchase"><div class="bp-contact-tabs" role="group" aria-label="Способ связи"><button type="button" data-contact-type="phone" aria-pressed="true">Телефон</button><button type="button" data-contact-type="email" aria-pressed="false">Email</button></div><label class="bp-hidden">Способ связи<select name="contactMethod"><option value="phone">Телефон</option><option value="email">Email</option></select></label><label class="bp-form-contact"><span data-contact-label>Контакт *</span><input name="contact" type="tel" autocomplete="tel" required aria-describedby="contact-hint error-contact" placeholder="+7 (___) ___-__-__"><span id="contact-hint" class="bp-hidden">Телефон или Email — обязательное поле.</span><span class="error" id="error-contact" data-error="contact"></span></label><label>Имя<input name="name" autocomplete="given-name"></label><label>Город<input name="city" autocomplete="address-level2"></label><label class="bp-form-comment">Комментарий<textarea name="message" rows="3" placeholder="Пиковые заказы, молочные напитки, дата открытия или ваш вопрос"></textarea><span class="error" data-error="message"></span></label><p class="buyer-context" aria-live="polite">Запрос: покупка МСК</p><p class="form-intro bp-form-demo">Демонстрационная форма. Данные не отправляются. <button type="button" data-privacy>О данных формы</button></p><button class="button" type="submit">Получить предложение</button><p class="form-status" role="status" tabindex="-1"></p></form></div></section>`;
+}
+export function buyerFooter(p, nav) {
+  return `<footer class="bp-footer"><div class="container"><div class="bp-footer-top"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav}</nav><div class="bp-footer-contact"><strong>Связаться с МСК</strong><a href="${p}kontakty/">Выбрать тему обращения →</a></div></div><div class="bp-footer-bottom"><span>© МСК, 2026</span><button type="button" data-privacy>О данных формы</button><p id="demo-info">Демонстрационный сайт. Изображения — визуализации. Комплектация и условия поставки согласуются в предложении.</p></div></div></footer>`;
 }

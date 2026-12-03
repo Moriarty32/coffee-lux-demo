@@ -1,4 +1,4 @@
-import { buyerForm } from "./buyer-page.mjs";
+import { buyerForm, buyerHero, buyerFooter } from "./buyer-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
@@ -263,7 +263,11 @@ for (const [
     p +
     'msk.css"><script type="module" src="' +
     p +
-    'prototype.js"></script></head><body data-page="' +
+    'prototype.js"></script>' +
+    (page === "kofemashina"
+      ? '<link rel="stylesheet" href="../buyer.css"><script type="module" src="../buyer.js"></script>'
+      : "") +
+    '</head><body data-page="' +
     page +
     '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
     p +
@@ -276,20 +280,24 @@ for (const [
     '">' +
     headerText +
     '</a></nav></div></header><main id="main">' +
-    hero +
+    (page === "kofemashina" ? buyerHero(p) : hero) +
     content(page, p, site) +
     (page === "kofemashina" ? buyerForm() : form(page)) +
-    '</main><footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
-    p +
-    '"><img src="' +
-    p +
-    'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
-    site.origin +
-    ".</p><p>" +
-    site.geography +
-    '</p></div><nav aria-label="Навигация в подвале">' +
-    nav +
-    '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer><dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
+    "</main>" +
+    (page === "kofemashina"
+      ? buyerFooter(p, nav)
+      : '<footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
+        p +
+        '"><img src="' +
+        p +
+        'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><p>' +
+        site.origin +
+        ".</p><p>" +
+        site.geography +
+        '</p></div><nav aria-label="Навигация в подвале">' +
+        nav +
+        '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+    '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
   await writeFile(
     new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),
     html,
