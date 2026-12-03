@@ -2,6 +2,7 @@ import { track } from "./ui.js";
 const form = document.querySelector("form");
 const status = form.querySelector(".form-status");
 const page = form.dataset.page;
+const isBuyer = page === "kofemashina";
 const events = {
   home: ["form_start", "form_submit"],
   kofemashina: ["buyer_form_start", "buyer_form_submit"],
@@ -12,6 +13,7 @@ const events = {
 };
 let started = false;
 function updateTopic() {
+  if (isBuyer) return;
   const topic = form.elements.topic.value;
   form.querySelector(".partner-fields").hidden = topic !== "partnership";
   form.querySelector(".service-fields").hidden = topic !== "service";
@@ -70,7 +72,10 @@ for (const [name, value] of Object.entries({
   form.append(input);
 }
 
-if (["partnership", "purchase", "service"].includes(params.get("topic"))) {
+if (
+  !isBuyer &&
+  ["partnership", "purchase", "service"].includes(params.get("topic"))
+) {
   form.elements.topic.value = params.get("topic");
   updateTopic();
 }
@@ -78,6 +83,16 @@ form.elements.topic.addEventListener("change", updateTopic);
 form.elements.contactMethod.addEventListener("change", () => {
   form.elements.contact.type =
     form.elements.contactMethod.value === "email" ? "email" : "tel";
+  if (isBuyer) {
+    const email = form.elements.contactMethod.value === "email";
+    form.querySelector("[data-contact-label]").textContent = email
+      ? "Email *"
+      : "Телефон *";
+    form.elements.contact.autocomplete = email ? "email" : "tel";
+    form.querySelector("#contact-hint").textContent = email
+      ? "Обязательное поле. Для примера: demo@example.com."
+      : "Обязательное поле. Для примера: +7 999 123-45-67.";
+  }
 });
 form.addEventListener("input", (event) => {
   if (!started) {
@@ -96,11 +111,11 @@ form.addEventListener("submit", (event) => {
     .querySelectorAll("[aria-invalid]")
     .forEach((e) => e.removeAttribute("aria-invalid"));
   const errors = {};
-  if (!form.elements.city.value.trim())
+  if (form.elements.city.required && !form.elements.city.value.trim())
     errors.city = "Укажите город или регион.";
-  if (form.elements.company.required && !form.elements.company.value.trim())
+  if (form.elements.company?.required && !form.elements.company.value.trim())
     errors.company = "Укажите компанию.";
-  if (form.elements.message.required && !form.elements.message.value.trim())
+  if (form.elements.message?.required && !form.elements.message.value.trim())
     errors.message = "Опишите вопрос по машине.";
   const contact = form.elements.contact.value.trim();
   const valid =
@@ -134,6 +149,7 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelectorAll("[data-primary]").forEach((a) =>
   a.addEventListener("click", () => {
+    if (isBuyer) return;
     const names = {
       home: "partner_view",
       partneram: "partnership_cta_click",
@@ -159,7 +175,7 @@ function clearPhoto() {
   preview.removeAttribute("src");
   remove.hidden = true;
 }
-photo.addEventListener("change", async () => {
+photo?.addEventListener("change", async () => {
   const file = photo.files[0];
   if (!file) return;
   if (
@@ -182,7 +198,7 @@ photo.addEventListener("change", async () => {
     status.textContent = "Не удалось открыть изображение.";
   }
 });
-remove.addEventListener("click", clearPhoto);
+remove?.addEventListener("click", clearPhoto);
 const imageDialog = document.querySelector(".image-dialog");
 const privacyDialog = document.querySelector(".privacy-dialog");
 let opener;
@@ -196,10 +212,12 @@ document.querySelectorAll(".photo-button").forEach((button) =>
     imageDialog.showModal();
   }),
 );
-document.querySelector("[data-privacy]").addEventListener("click", (event) => {
-  opener = event.currentTarget;
-  privacyDialog.showModal();
-});
+document.querySelectorAll("[data-privacy]").forEach((button) =>
+  button.addEventListener("click", (event) => {
+    opener = event.currentTarget;
+    privacyDialog.showModal();
+  }),
+);
 for (const dialog of document.querySelectorAll("dialog")) {
   dialog
     .querySelector("[data-close]")
@@ -236,3 +254,31 @@ document.querySelectorAll("[data-topic-choice]").forEach((link) => {
     track("inquiry_topic_select", { page, topic: form.elements.topic.value });
   });
 });
+
+if (isBuyer) {
+  const contexts = {
+    purchase: "покупка МСК",
+    specifications: "характеристики МСК",
+    installation: "подключение и установка",
+    warranty: "условия гарантии",
+  };
+  document
+    .querySelectorAll('[data-buyer-cta],a[href="#request"]')
+    .forEach((link) =>
+      link.addEventListener("click", (event) => {
+        event.preventDefault();
+        const context = Object.hasOwn(contexts, link.dataset.buyerCta)
+          ? link.dataset.buyerCta
+          : "purchase";
+        form.elements.requestContext.value = context;
+        form.querySelector(".buyer-context").textContent =
+          "Запрос: " + contexts[context];
+        const title = document.querySelector("#request-title");
+        if (location.hash !== "#request")
+          history.pushState(null, "", "#request");
+        title.scrollIntoView({ block: "start" });
+        title.focus({ preventScroll: true });
+        track("buyer_cta_click", { page, source: context, topic: "purchase" });
+      }),
+    );
+}

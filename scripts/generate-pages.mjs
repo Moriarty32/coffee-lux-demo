@@ -1,3 +1,4 @@
+import { buyerForm } from "./buyer-page.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
@@ -19,14 +20,14 @@ const pages = [
   [
     "kofemashina",
     "Кофемашина",
-    "Кофемашина МСК для кофейни",
-    "Российская сборка, гарантия 1 год и сервис в Москве. Рассмотрите машину и запросите условия покупки",
+    "Профессиональная кофемашина МСК для кофейни",
+    "Запросите комплектацию и условия поставки для вашего заведения",
     "Получить предложение",
     "#request",
-    "Характеристики",
+    "Посмотреть характеристики",
     "#specifications",
     "cl2-hero",
-    "Для своей кофейни",
+    "Российская сборка",
   ],
   [
     "proizvodstvo",
@@ -196,7 +197,7 @@ for (const [
     page === "kofemashina"
       ? '<p class="price">' +
         site.retailPrice +
-        '</p><p class="hero-note">Рекомендованная розничная цена</p>'
+        '</p><p class="hero-note">Гарантия 1 год · Продажи и сервис в Москве</p>'
       : page === "partneram"
         ? '<p class="price">' +
           site.partnerPrice +
@@ -216,10 +217,12 @@ for (const [
     eyebrow +
     "</p><h1>" +
     title +
-    '</h1><p class="lead">' +
+    "</h1>" +
+    (page === "kofemashina" ? pricing : "") +
+    '<p class="lead">' +
     intro +
     "</p>" +
-    pricing +
+    (page !== "kofemashina" ? pricing : "") +
     '<div class="actions"><a class="button" data-primary href="' +
     link(target, p) +
     '">' +
@@ -238,9 +241,13 @@ for (const [
     "</div></div></section>";
   const html =
     '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
-    title +
+    (page === "kofemashina"
+      ? "Кофемашина МСК для кофейни — 240 000 ₽"
+      : title) +
     '</title><meta name="description" content="' +
-    intro +
+    (page === "kofemashina"
+      ? "Кофемашина МСК — 240 000 ₽. Российская сборка, гарантия 1 год, продажи и сервис в Москве. Запросите комплектацию и условия поставки."
+      : intro) +
     '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
     title +
     '"><meta property="og:description" content="' +
@@ -271,7 +278,7 @@ for (const [
     '</a></nav></div></header><main id="main">' +
     hero +
     content(page, p, site) +
-    form(page) +
+    (page === "kofemashina" ? buyerForm() : form(page)) +
     '</main><footer><div class="container"><div class="split"><div><a class="brand" aria-label="МСК — главная" href="' +
     p +
     '"><img src="' +

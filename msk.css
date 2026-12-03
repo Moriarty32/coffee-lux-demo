@@ -1109,3 +1109,180 @@ footer :focus-visible {
     gap: 40px;
   }
 }
+/* Buyer page: seven questions in purchase order. */
+body[data-page="kofemashina"] .hero-copy {
+  width: 46%;
+  max-width: 575px;
+}
+body[data-page="kofemashina"] .hero-copy .price {
+  margin-block: 24px 6px;
+  font-size: clamp(2rem, 3.2vw, 3rem);
+}
+body[data-page="kofemashina"] .hero-note {
+  margin-top: 0;
+  font-size: 0.9375rem;
+}
+.buyer-rows {
+  margin: 0;
+}
+.buyer-rows > div {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr;
+  gap: 30px;
+  padding: 22px 0;
+  border-top: 1px solid #bec1b5;
+}
+.buyer-rows dd {
+  margin: 0;
+}
+.buyer-work-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 72px;
+  align-items: end;
+  margin-bottom: 40px;
+}
+.buyer-work-heading p {
+  max-width: 530px;
+}
+.buyer-gallery {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+.buyer-gallery > div {
+  display: grid;
+  gap: 28px;
+}
+.buyer-work figcaption {
+  color: #d1d6ca;
+}
+.buyer-work-notes {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 64px;
+  margin-top: 48px;
+}
+.buyer-work-notes .buyer-rows > div {
+  grid-template-columns: 1fr;
+  gap: 12px;
+  border-color: #687063;
+}
+.buyer-offer {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 80px;
+}
+.buyer-offer h2 {
+  font-size: clamp(2.6rem, 4vw, 4rem);
+}
+.buyer-nowrap {
+  white-space: normal;
+}
+.buyer-offer > .button {
+  margin-top: 24px;
+}
+.buyer-warranty-layout {
+  display: grid;
+  grid-template-columns: 0.6fr 1.4fr;
+  gap: 70px;
+  align-items: start;
+}
+.buyer-warranty .warranty-value {
+  color: #93442f;
+}
+.buyer-warranty h2 {
+  font-size: 2rem;
+}
+.chapter.buyer-warranty {
+  background: #eee5da;
+  padding-block: 64px;
+}
+.buyer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 30px;
+  margin-top: 24px;
+}
+.buyer-request form > label:first-of-type {
+  grid-column: auto;
+}
+.buyer-request form > label:has([name="contact"]) {
+  grid-column: auto;
+}
+.buyer-context,
+.buyer-form-note {
+  grid-column: 1/-1;
+  margin: 0;
+  font-size: 0.8125rem;
+}
+.buyer-form-note button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.buyer-form-note button:focus-visible {
+  outline: 3px solid #93442f;
+}
+#request-title {
+  scroll-margin-top: 125px;
+}
+#request-title:focus {
+  outline: 2px solid #93442f;
+  outline-offset: 8px;
+}
+body[data-page="kofemashina"] .buyer-work a {
+  display: inline-block;
+  padding-block: 10px;
+}
+@media (max-width: 1000px) {
+  .buyer-work-heading,
+  .buyer-offer,
+  .buyer-work-notes {
+    gap: 36px;
+  }
+}
+@media (max-width: 800px) {
+  body[data-page="kofemashina"] .hero-copy {
+    width: 100%;
+    max-width: 600px;
+  }
+  .buyer-work-heading,
+  .buyer-gallery,
+  .buyer-work-notes,
+  .buyer-offer,
+  .buyer-warranty-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .buyer-gallery > div {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .buyer-work-heading {
+    margin-bottom: 28px;
+  }
+  .buyer-rows > div {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .buyer-work-notes {
+    margin-top: 32px;
+  }
+  .buyer-offer h2 {
+    font-size: 2.5rem;
+  }
+  .buyer-warranty .warranty-value {
+    font-size: 4rem;
+  }
+  .chapter.buyer-warranty {
+    padding-block: 48px;
+  }
+  .buyer-form-note button {
+    min-height: 44px;
+  }
+}

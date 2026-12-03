@@ -1,3 +1,4 @@
+import { buyerContent } from "./buyer-page.mjs";
 import { restoreReferenceSections } from "./reference-sections.mjs";
 const media = (name, alt, p) =>
   `<figure><button class="photo-button" type="button" aria-label="Увеличить изображение"><img src="${p}images/${name}.webp" srcset="${p}images/${name}-720.webp 720w, ${p}images/${name}.webp 1448w" sizes="(max-width:800px) 90vw, 55vw" width="1448" height="1086" alt="${alt}" loading="lazy"></button><figcaption>${alt}. Предметная визуализация по фотографиям.</figcaption></figure>`;
@@ -7,11 +8,6 @@ const heading = (label, title) =>
   `<div class="section-heading"><p class="eyebrow">${label}</p><h2>${title}</h2></div>`;
 const row = (title, text, href, cta = "Подробнее") =>
   `<div class="info-row"><h3>${title}</h3><div><p>${text}</p>${href ? `<a href="${href}">${cta} →</a>` : ""}</div></div>`;
-const warranty = (p) =>
-  wrap(
-    "warranty-band graphite",
-    `<div class="warranty-layout"><div><p class="eyebrow">Гарантия на машину</p><p class="warranty-value">1 год</p></div><div><h2>Поддержка рядом с работой</h2><p>В Москве работают наши техники и сервисный центр. Возможность обслуживания в области обсуждается отдельно.</p><a href="${p}servis/#warranty">О гарантии и обслуживании →</a></div></div>`,
-  );
 const paths = (p) =>
   wrap(
     "route-choice paper",
@@ -35,29 +31,6 @@ function baseContent(page, p, site) {
       wrap(
         "support-editorial paper",
         `<div class="editorial-layout"><div>${heading("Сборка и сопровождение", "От проекта до работы за стойкой")}<p>Одна машина и понятные направления обращения.</p></div><div>${row("Российская сборка", "Машина собирается по собственному проекту.", p + "proizvodstvo/")}${row("Гарантия — 1 год", "Условия покрытия и порядок обращения уточняются перед поставкой.", p + "servis/#warranty")}${row("Сервис в Москве", "Поддержка техники и сервисного центра.", p + "servis/")}</div></div>`,
-      )
-    );
-  if (page === "kofemashina")
-    return (
-      wrap(
-        "product-gallery paper",
-        heading("Ракурсы и детали", "Знакомство с машиной") +
-          `<div class="gallery-composition">${media("cl2-hero", "Вид спереди", p)}<div>${media("cl2-technical", "Задняя панель", p)}${media("cl2-controls", "Управление и манометр", p)}</div></div>`,
-      ) +
-      wrap(
-        "spec-request mineral",
-        `<div class="compact-split">${heading("Технические данные", "Параметры для вашего проекта")}<div><p>Подробная спецификация готовится к публикации. Запросите данные для оценки рабочего места и подключения.</p><a class="button" href="#request">Запросить характеристики</a></div></div>`,
-        "specifications",
-      ) +
-      wrap(
-        "installation paper",
-        `<div class="editorial-layout">${heading("Предложение и установка", "Что уточнить до покупки")}<div>${row("Комплектация", "Состав поставки согласуем в предложении.")}${row("Рабочее место", "Уточним требования к подключению и доступное пространство.")}${row("Поставка", "Обсудим доставку и подготовку машины. РРЦ — " + site.retailPrice + ".")}</div></div>`,
-        "installation",
-      ) +
-      warranty(p) +
-      wrap(
-        "purchase-note paper",
-        `<div class="purchase-strip"><div><p class="eyebrow">Рекомендованная розничная цена</p><strong class="price">${site.retailPrice}</strong><p>Прямая покупка в Москве. Область — по согласованию.</p></div><p>Представляете компанию в регионе?<br><a href="${p}partneram/?from=product">Партнёрские условия →</a></p></div>`,
       )
     );
   if (page === "proizvodstvo")
@@ -192,5 +165,7 @@ export const heroMedia = {
 };
 
 export function content(page, p, site) {
-  return restoreReferenceSections(baseContent(page, p, site), page, p);
+  return page === "kofemashina"
+    ? buyerContent(p)
+    : restoreReferenceSections(baseContent(page, p, site), page, p);
 }
