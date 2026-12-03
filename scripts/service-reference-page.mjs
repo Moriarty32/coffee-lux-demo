@@ -231,5 +231,5 @@ export function serviceForm(p, site) {
   );
 }
 export function serviceFooter(p, nav, site) {
-  return `<footer class="sv-footer"><div class="container"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav}<a href="${p}kontakty/">Все контакты →</a></nav><p>${esc(site.origin)}.</p><span class="sv-copyright">© МСК, 2026</span><p id="demo-info">Дизайн-концепция страницы «Сервис». Изображения — предметные визуализации. Рабочие контакты и приём обращений готовятся к подключению.</p></div></footer>`;
+  return `<footer class="sv-footer"><div class="container"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav.replace(">Контакты</a>", ">Все контакты →</a>")}</nav><p>${esc(site.origin)}.</p><span class="sv-copyright">© МСК, 2026</span><p id="demo-info">Дизайн-концепция страницы «Сервис». Изображения — предметные визуализации. Рабочие контакты и приём обращений готовятся к подключению.</p></div></footer>`;
 }
