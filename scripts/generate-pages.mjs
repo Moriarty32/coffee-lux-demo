@@ -26,6 +26,19 @@ const homeSeo = {
   title: "МСК — профессиональная кофемашина для кофейни в Москве",
   description: `Рожковая кофемашина МСК: 2 высокие группы, бойлер ${site.specifications.boilerLitres} л, цена ${site.retailPrice}. Сборка в России, гарантия ${site.warranty}. Продажи в Москве и Московской области.`,
 };
+const buyerSeo = {
+  title: `Купить кофемашину МСК — 2 группы, цена ${site.retailPrice}`,
+  description: `Двухгруппная рожковая кофемашина МСК — ${site.retailPrice}. Бойлер ${site.specifications.boilerLitres} л, ТЭН ${site.specifications.heatingElementWatts} Вт, гарантия ${site.warranty}. Характеристики и условия покупки в Москве и Московской области.`,
+  url: new URL("kofemashina/", site.publicDemoUrl).href,
+};
+const buyerBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Главная", item: site.publicDemoUrl },
+    { "@type": "ListItem", position: 2, name: "Кофемашина МСК", item: buyerSeo.url },
+  ],
+};
 const pages = [
   [
     "",
@@ -43,7 +56,7 @@ const pages = [
     "kofemashina",
     "Кофемашина",
     "Профессиональная кофемашина МСК для кофейни",
-    "Запросите комплектацию и условия поставки для вашего заведения",
+    buyerSeo.description,
     "Получить предложение",
     "#request",
     "Посмотреть характеристики",
@@ -274,19 +287,21 @@ for (const [
     (page === ""
       ? homeSeo.title
       : page === "kofemashina"
-        ? "Кофемашина МСК для кофейни — 240 000 ₽"
+        ? buyerSeo.title
         : page === "partneram"
           ? "Дистрибуция кофемашин МСК — партнёрские условия от 200 000 ₽"
           : title) +
     '</title><meta name="description" content="' +
     (page === "kofemashina"
-      ? "Кофемашина МСК — 240 000 ₽. Российская сборка, гарантия 1 год, продажи в Москве и Московской области. Условия установки и сервиса согласуются для адреса."
+      ? buyerSeo.description
       : page === "partneram"
         ? "Приглашаем региональных дистрибьюторов кофемашин МСК. Цена от 200 000 ₽ за единицу в партии. Индивидуально обсудим закупку, поставку и сервис."
         : intro) +
     '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
     (page === ""
       ? homeSeo.title
+      : page === "kofemashina"
+        ? buyerSeo.title
       : page === "partneram"
         ? "Дистрибуция кофемашин МСК — партнёрские условия"
         : title) +
@@ -298,6 +313,8 @@ for (const [
     site.publicDemoUrl +
     (page === ""
       ? "images/home-hero-reference/hero-wide-v2.webp"
+      : page === "kofemashina"
+        ? "images/msk-v2/hero.webp"
       : page === "proizvodstvo"
         ? "images/assembly-reference/hero.webp"
         : page === "servis"
@@ -319,7 +336,7 @@ for (const [
     p +
     'prototype.js"></script>' +
     (page === "kofemashina"
-      ? '<link rel="stylesheet" href="../buyer.css"><script type="module" src="../buyer.js"></script>'
+      ? '<link rel="canonical" href="' + buyerSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1100"><meta property="og:image:alt" content="Двухгруппная рожковая кофемашина МСК — визуализация"><script type="application/ld+json">' + JSON.stringify(buyerBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../buyer.css"><script type="module" src="../buyer.js"></script>'
       : "") +
     (page === "partneram"
       ? '<link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
@@ -362,7 +379,7 @@ for (const [
     (page === ""
       ? homeHero(p, site)
       : page === "kofemashina"
-        ? buyerHero(p)
+        ? buyerHero(p, site)
         : page === "partneram"
           ? partnerHero(p)
           : page === "proizvodstvo"
