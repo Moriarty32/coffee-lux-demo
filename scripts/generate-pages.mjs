@@ -52,6 +52,19 @@ const assemblyBreadcrumb = {
     { "@type": "ListItem", position: 2, name: "Сборка", item: assemblySeo.url },
   ],
 };
+const serviceSeo = {
+  title: "Сервис кофемашин МСК в Москве — гарантия и обслуживание",
+  description: `Гарантия на кофемашину МСК — ${site.warranty}. Сервис в Москве, условия обслуживания в Московской области — по адресу. Вопросы эксплуатации, запчастей и документов.`,
+  url: new URL("servis/", site.publicDemoUrl).href,
+};
+const serviceBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Главная", item: site.publicDemoUrl },
+    { "@type": "ListItem", position: 2, name: "Сервис", item: serviceSeo.url },
+  ],
+};
 const pages = [
   [
     "",
@@ -92,8 +105,8 @@ const pages = [
   [
     "servis",
     "Сервис",
-    "Сервис и гарантия МСК — для кофеен и партнёров",
-    "Гарантия 1 год. Сервис МСК в Москве, условия обслуживания в области и регионах, подготовка к запуску, запрос инструкций и вопросы по запчастям.",
+    serviceSeo.title,
+    serviceSeo.description,
     "Обратиться в сервис",
     "#request",
     "Гарантия и обслуживание",
@@ -361,7 +374,7 @@ for (const [
       ? '<link rel="canonical" href="' + assemblySeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="1983"><meta property="og:image:height" content="793"><meta property="og:image:alt" content="Кофемашина МСК на дубовой стойке — предметная визуализация"><script type="application/ld+json">' + JSON.stringify(assemblyBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../assembly.css"><script type="module" src="../assembly.js"></script>'
       : "") +
     (page === "servis"
-      ? '<link rel="stylesheet" href="../service-reference.css"><script type="module" src="../service-reference.js"></script>'
+      ? '<link rel="canonical" href="' + serviceSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="1983"><meta property="og:image:height" content="793"><meta property="og:image:alt" content="Кофемашина МСК на стойке — предметная визуализация страницы сервиса"><script type="application/ld+json">' + JSON.stringify(serviceBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../service-reference.css"><script type="module" src="../service-reference.js"></script>'
       : "") +
     (page === "kontakty"
       ? '<link rel="canonical" href="' +

@@ -736,6 +736,11 @@ body[data-page="servis"] .site-header .button {
 .sv-faq-list .sv-link > span {
   display: none;
 }
+.sv-faq-list details > .sv-button {
+  max-width: 100%;
+  margin-bottom: 14px;
+  font-size: 0.875rem;
+}
 .sv-request {
   background: #f1eee8;
 }

@@ -34,7 +34,7 @@ const photo = (p, name, w, h, alt, source = "service-reference") =>
   `<button class="photo-button sv-photo" type="button" aria-label="Увеличить: ${alt}"><img src="${p}images/${source}/${name}.webp" srcset="${p}images/${source}/${name}-800.webp 800w, ${p}images/${source}/${name}.webp ${w}w" sizes="(max-width:800px) 92vw, 52vw" width="${w}" height="${h}" alt="${alt} — предметная визуализация" loading="lazy"><span class="sv-expand" aria-hidden="true">⌕</span></button>`;
 
 export function serviceHero(p, site) {
-  return `<section class="sv-hero"><picture class="sv-hero-picture"><source media="(max-width:800px)" srcset="${p}images/assembly/hero-mobile-480.webp 480w, ${p}images/assembly/hero-mobile.webp 836w" sizes="100vw" width="836" height="1881"><source media="(max-width:1100px)" srcset="${p}images/home-reference/hero-1280.webp 1280w, ${p}images/home-reference/hero.webp 2400w" sizes="100vw" width="2400" height="1530"><img src="${p}images/service-reference/hero.webp" srcset="${p}images/service-reference/hero-1280.webp 1280w, ${p}images/service-reference/hero.webp 1983w" sizes="100vw" width="1983" height="793" alt="Кофемашина МСК целиком на стойке — предметная визуализация по фото аппарата" fetchpriority="high"></picture><div class="container sv-hero-inner"><nav class="sv-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Сервис</span></nav><div class="sv-hero-copy"><h1>Сервис и гарантия<br>кофемашин МСК</h1><p class="sv-intro">Гарантия на кофемашину — ${site.warranty}. Собственный сервис в Москве. Условия обслуживания в области согласуем по адресу, а в регионах — с партнёром.</p><div class="sv-hero-actions">${ask("Обратиться в сервис")}<a class="sv-link" href="#warranty">Условия гарантии</a></div><p class="sv-hero-demo">${site.leadEndpoint ? "Условия работ согласуются отдельно" : "Макет страницы · форма в деморежиме"}</p><div class="sv-hero-paths">${commercial(p, "kofemashina", "Выбираете машину?", "hero")}${commercial(p, "partneram", "Планируете продажи в регионе?", "hero")}</div></div></div></section>`;
+  return `<section class="sv-hero"><picture class="sv-hero-picture"><source media="(max-width:800px)" srcset="${p}images/assembly/hero-mobile-480.webp 480w, ${p}images/assembly/hero-mobile.webp 836w" sizes="100vw" width="836" height="1881"><source media="(max-width:1100px)" srcset="${p}images/home-reference/hero-1280.webp 1280w, ${p}images/home-reference/hero.webp 2400w" sizes="100vw" width="2400" height="1530"><img src="${p}images/service-reference/hero.webp" srcset="${p}images/service-reference/hero-1280.webp 1280w, ${p}images/service-reference/hero.webp 1983w" sizes="100vw" width="1983" height="793" alt="Профессиональная рожковая кофемашина МСК на стойке — предметная визуализация" fetchpriority="high"></picture><div class="container sv-hero-inner"><nav class="sv-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Сервис</span></nav><div class="sv-hero-copy"><h1>Сервис и гарантия <br>кофемашин МСК</h1><p class="sv-intro">Гарантия на кофемашину — ${site.warranty}. Обслуживание МСК в Москве и Московской области: формат работ согласуем по адресу. Региональная поддержка — по схеме с партнёром.</p><div class="sv-hero-actions">${ask("Обратиться в сервис")}<a class="sv-link" href="#warranty">Условия гарантии</a></div><p class="sv-hero-demo">${site.leadEndpoint ? "Условия работ согласуются отдельно" : "Макет страницы · форма в деморежиме"}</p><div class="sv-hero-paths">${commercial(p, "kofemashina", "Выбираете машину?", "hero")}${commercial(p, "partneram", "Планируете продажи в регионе?", "hero")}</div></div></div></section>`;
 }
 function serviceDocuments(p) {
   return `<div class="sv-document-list">${data.documentRequests
@@ -60,7 +60,7 @@ export function serviceContent(p, site) {
     section(
       "coverage",
       "coverage",
-      `<div class="sv-editorial"><h2>Обслуживание<br>в Москве, области<br>и регионах</h2><div>${rowList(
+      `<div class="sv-editorial"><h2>Сервис МСК: <br>Москва, область <br>и регионы</h2><div>${rowList(
         [
           ["Москва", "Собственная сервисная команда МСК находится в Москве."],
           [
@@ -77,12 +77,12 @@ export function serviceContent(p, site) {
     section(
       "warranty",
       "warranty",
-      `<div class="sv-warranty-grid"><div><h2>Гарантия<br>на кофемашину МСК</h2><p class="sv-year">${site.warranty}</p></div><div><h2>Понятные условия до поставки</h2><p>До поставки согласуйте начало гарантийного срока, состав покрытия и порядок обращения.</p><ul class="sv-lined-list"><li>Начало и покрытие — по условиям поставки.</li><li>Диагностика, работы и перевозка — расходы согласуются отдельно.</li><li>Для партии — порядок гарантии при перепродаже.</li></ul>${ask("Задать вопрос по гарантии", "warranty", "warranty")}</div></div>`,
+      `<div class="sv-warranty-grid"><div><h2>Гарантия <br>на кофемашину МСК</h2><p class="sv-year">${site.warranty}</p></div><div><h2>Условия гарантии и обращения</h2><p>До поставки согласуйте начало гарантийного срока, состав покрытия и порядок обращения.</p><ul class="sv-lined-list"><li>Начало и покрытие — по условиям поставки.</li><li>Диагностика, работы и перевозка — расходы согласуются отдельно.</li><li>Для партии — порядок гарантии при перепродаже.</li></ul>${ask("Задать вопрос по гарантии", "warranty", "warranty")}</div></div>`,
     ) +
     section(
       "prepare",
       "prepare-request",
-      `<h2>Начните с описания ситуации</h2><div class="sv-prepare-grid"><ol class="sv-steps">${[
+      `<h2>Как обратиться в сервис МСК</h2><div class="sv-prepare-grid"><ol class="sv-steps">${[
         [
           "Что происходит",
           "Опишите симптом, когда он появился и мешает ли работать.",
@@ -101,7 +101,7 @@ export function serviceContent(p, site) {
     section(
       "care",
       "care",
-      `<h2>Подготовьте кофейню к работе машины</h2><p class="sv-section-intro">До поставки запросите требования МСК к установке и уходу. Согласуйте, кто выполняет первый запуск и показывает порядок работы.</p><div class="sv-care-grid"><figure>${photo(p, "care", 1774, 887, "Передняя панель, манометр и паровые трубки МСК")}</figure><div class="sv-care-topics">${[
+      `<h2>Подключение и уход за МСК</h2><p class="sv-section-intro">До поставки запросите требования МСК к установке и уходу. Согласуйте, кто выполняет первый запуск и показывает порядок работы.</p><div class="sv-care-grid"><figure>${photo(p, "care", 1774, 887, "Передняя панель, манометр и паровые трубки МСК")}</figure><div class="sv-care-topics">${[
         [
           "box",
           "Место и подключения",
@@ -129,7 +129,7 @@ export function serviceContent(p, site) {
     section(
       "parts",
       "parts",
-      `<div class="sv-parts-grid"><div><h2>Запчасти и дальнейшее обслуживание</h2><p>Опишите задачу и укажите сведения о машине. Серийный номер и фото помогут уточнить её исполнение. Номер детали знать необязательно.</p><figure>${photo(p, "controls", 1600, 900, "Таймер и ручка управления МСК", "home-reference")}</figure></div><div>${rowList(
+      `<div class="sv-parts-grid"><div><h2>Запчасти для кофемашины МСК</h2><p>Для подбора запчасти опишите задачу и укажите сведения о МСК. Серийный номер и фото помогут уточнить исполнение. Номер детали знать необязательно; совместимость, наличие, стоимость и срок подтверждаются отдельно.</p><figure>${photo(p, "controls", 1600, 900, "Таймер и ручка управления МСК", "home-reference")}</figure></div><div>${rowList(
         [
           ["Подбор", "Модель, исполнение и нужный узел."],
           ["Заказ", "Совместимость, наличие, цена и срок."],
@@ -140,12 +140,12 @@ export function serviceContent(p, site) {
     section(
       "documents",
       "documents",
-      `<div class="sv-documents-grid"><h2>Документы<br>для вашей<br>машины</h2><div>${serviceDocuments(p)}<div class="sv-documents-bottom"><p>Укажите нужный документ и доступные сведения о машине.</p>${ask("Запросить инструкцию", "documents", "documents")}</div><p class="sv-doc-note">Публичные файлы пока не предоставлены. Запрос не означает наличие готового комплекта.</p></div></div>`,
+      `<div class="sv-documents-grid"><h2>Инструкции <br>и документы МСК</h2><div>${serviceDocuments(p)}<div class="sv-documents-bottom"><p>Укажите нужный документ и доступные сведения о машине.</p>${ask("Запросить инструкцию", "documents", "documents")}</div><p class="sv-doc-note">Публичные файлы пока не предоставлены. Запрос не означает наличие готового комплекта.</p></div></div>`,
     ) +
     section(
       "dealer",
       "dealer-service",
-      `<div class="sv-dealer-grid"><div><h2>Продажи в регионе начинаются<br>с понятной схемы поддержки</h2><p>До начала сотрудничества обсудим роли, работы, запчасти и сервисные расходы.</p></div><div>${rowList(
+      `<div class="sv-dealer-grid"><div><h2>Продажи в регионе начинаются <br>с понятной схемы поддержки</h2><p>До начала сотрудничества обсудим роли, работы, запчасти и сервисные расходы.</p></div><div>${rowList(
         [
           [
             "Обращения покупателей",
@@ -166,7 +166,7 @@ export function serviceContent(p, site) {
     section(
       "faq",
       "questions",
-      `<div class="sv-faq-grid"><h2>Вопросы<br>о сервисе</h2><div class="sv-faq-list">${[
+      `<div class="sv-faq-grid"><h2>Вопросы <br>о сервисе МСК</h2><div class="sv-faq-list">${[
         [
           "Можно обратиться без серийного номера?",
           "Да. Для начала достаточно города, контакта и описания. Номер можно добавить позже, если он понадобится для уточнения исполнения машины.",
@@ -178,6 +178,21 @@ export function serviceContent(p, site) {
         [
           "Не знаю, какая деталь неисправна. Что написать?",
           "Опишите, что изменилось, когда это началось и работает ли машина сейчас. Сообщение на экране можно переписать или показать на фото. Самостоятельно определять узел не требуется.",
+        ],
+        [
+          "Что покрывает гарантия МСК и кто оплачивает работы?",
+          `Гарантия ${site.warranty} относится к кофемашине МСК. Начало срока, состав покрытия и порядок обращения определяются условиями поставки. Расходы на диагностику, работы, детали, выезд и перевозку согласуются отдельно.`,
+          ask("Уточнить гарантийные условия", "warranty", "faq"),
+        ],
+        [
+          "Можно ли обслуживать МСК после окончания гарантии?",
+          "Опишите ситуацию с машиной. Доступный формат диагностики и обслуживания, исполнитель и стоимость работ согласуются по обращению. Окончание гарантии можно указать в комментарии.",
+          ask("Обсудить обслуживание после гарантии", "maintenance", "faq"),
+        ],
+        [
+          "Есть ли запчасти для МСК в наличии?",
+          "Наличие детали, её совместимость с исполнением машины, цена и срок подтверждаются при подборе. Для первого сообщения достаточно описать задачу; серийный номер, фото и известный артикул можно добавить при наличии.",
+          ask("Уточнить запчасть для МСК", "parts", "faq"),
         ],
         [
           "Нужно ли сразу привозить машину?",
@@ -197,8 +212,8 @@ export function serviceContent(p, site) {
         ],
       ]
         .map(
-          ([q, a], i) =>
-            `<details${i === 0 ? " open" : ""}><summary>${q}</summary><p>${a}</p></details>`,
+          ([q, a, link], i) =>
+            `<details${i === 0 ? " open" : ""}><summary>${q}</summary><p>${a}</p>${link || ""}</details>`,
         )
         .join("")}</div></div>`,
     )
@@ -221,12 +236,12 @@ export function serviceForm(p, site) {
     section(
       "request",
       "request",
-      `<div class="sv-request-grid"><div><h2 id="request-title" tabindex="-1">Опишите вопрос<br>по машине</h2><p>Достаточно города, одного контакта и описания. Остальные сведения — по желанию.</p></div><form data-page="servis" data-endpoint="${esc(site.leadEndpoint || "")}" novalidate aria-labelledby="request-title"><input type="hidden" name="topic" value="service"><input type="hidden" name="requestPage" value="servis"><input type="hidden" name="requestBlock" value="form"><div class="sv-form-top"><label class="sv-field"><span>Тема обращения</span><select name="serviceTopic">${data.topics.map((t) => `<option value="${t.value}">${t.label}</option>`).join("")}</select></label><div class="sv-role"><span id="sv-role-label">Ваша роль <span class="sv-optional">(необязательно)</span></span><div role="group" aria-labelledby="sv-role-label"><button type="button" data-sv-role-choice="cafe" aria-pressed="false">Кофейня</button><button type="button" data-sv-role-choice="dealer" aria-pressed="false">Представитель дилера</button></div><input type="hidden" name="customerRole" value=""></div></div><label class="sv-field sv-document-kind" hidden>Какой документ нужен?<select name="documentKind" disabled><option value="">Укажу в описании</option>${data.documentRequests.map((d) => `<option value="${d.value}">${d.label}</option>`).join("")}</select></label>${field("Город или населённый пункт", "city", "address-level2", true)}<div class="sv-contact-method"><div role="group" aria-label="Способ связи"><button type="button" data-sv-contact="phone" aria-pressed="true">Телефон</button><button type="button" data-sv-contact="email" aria-pressed="false">Email</button></div><select hidden name="contactMethod" aria-label="Способ связи"><option value="phone">Телефон</option><option value="email">Email</option></select></div>${field("Контакт", "contact", "tel", true, "tel")}<label class="sv-field"><span>Что происходит с машиной? <span aria-hidden="true">*</span></span><textarea name="message" rows="3" required aria-describedby="sv-error-message"></textarea><span class="error" id="sv-error-message" data-error="message"></span></label><label class="sv-stopped"><input type="checkbox" name="machineStopped" value="yes">Работа машины остановлена</label><details class="sv-extra" open><summary>Дополнительные сведения — необязательно</summary><div class="sv-extra-fields">${field("Имя", "name", "name")}${field("Компания", "company", "organization")}${field("Серийный номер", "serial")}${field("Продавец / дата покупки", "purchaseDetails")}</div></details>${upload}<div class="sv-form-bottom"><p class="form-intro sv-form-demo">${icon("info")}<span>${working ? "Отправка обращения не означает согласование работ и расходов." : "Демонстрационная форма — данные не отправляются."} <button type="button" data-privacy>О данных</button></span></p><button class="button" type="submit">${working ? "Отправить обращение" : "Проверить заполнение"}</button></div><p class="form-status" role="status" tabindex="-1"></p></form></div>`,
+      `<div class="sv-request-grid"><div><h2 id="request-title" tabindex="-1">Опишите вопрос <br>по машине</h2><p>Достаточно города, одного контакта и описания. Остальные сведения — по желанию.</p></div><form data-page="servis" data-endpoint="${esc(site.leadEndpoint || "")}" novalidate aria-labelledby="request-title"><input type="hidden" name="topic" value="service"><input type="hidden" name="requestPage" value="servis"><input type="hidden" name="requestBlock" value="form"><div class="sv-form-top"><label class="sv-field"><span>Тема обращения</span><select name="serviceTopic">${data.topics.map((t) => `<option value="${t.value}">${t.label}</option>`).join("")}</select></label><div class="sv-role"><span id="sv-role-label">Ваша роль <span class="sv-optional">(необязательно)</span></span><div role="group" aria-labelledby="sv-role-label"><button type="button" data-sv-role-choice="cafe" aria-pressed="false">Кофейня</button><button type="button" data-sv-role-choice="dealer" aria-pressed="false">Представитель дилера</button></div><input type="hidden" name="customerRole" value=""></div></div><label class="sv-field sv-document-kind" hidden>Какой документ нужен?<select name="documentKind" disabled><option value="">Укажу в описании</option>${data.documentRequests.map((d) => `<option value="${d.value}">${d.label}</option>`).join("")}</select></label>${field("Город или населённый пункт", "city", "address-level2", true)}<div class="sv-contact-method"><div role="group" aria-label="Способ связи"><button type="button" data-sv-contact="phone" aria-pressed="true">Телефон</button><button type="button" data-sv-contact="email" aria-pressed="false">Email</button></div><select hidden name="contactMethod" aria-label="Способ связи"><option value="phone">Телефон</option><option value="email">Email</option></select></div>${field("Контакт", "contact", "tel", true, "tel")}<label class="sv-field"><span>Что происходит с машиной? <span aria-hidden="true">*</span></span><textarea name="message" rows="3" required aria-describedby="sv-error-message"></textarea><span class="error" id="sv-error-message" data-error="message"></span></label><label class="sv-stopped"><input type="checkbox" name="machineStopped" value="yes">Работа машины остановлена</label><details class="sv-extra" open><summary>Дополнительные сведения — необязательно</summary><div class="sv-extra-fields">${field("Имя", "name", "name")}${field("Компания", "company", "organization")}${field("Серийный номер", "serial")}${field("Продавец / дата покупки", "purchaseDetails")}</div></details>${upload}<div class="sv-form-bottom"><p class="form-intro sv-form-demo">${icon("info")}<span>${working ? "Отправка обращения не означает согласование работ и расходов." : "Демонстрационная форма — данные не отправляются."} <button type="button" data-privacy>О данных</button></span></p><button class="button" type="submit">${working ? "Отправить обращение" : "Проверить заполнение"}</button></div><p class="form-status" role="status" tabindex="-1"></p></form></div>`,
     ) +
     section(
       "offers",
       "offers",
-      `<div class="sv-offers-grid"><h2>Выберите<br>формат работы<br>с МСК</h2><article><h3>Для своей кофейни</h3><p class="sv-offer-region">Москва и Московская область</p><p class="sv-price"><strong>${site.retailPrice}</strong></p><p>Характеристики, покупка<br>и обслуживание по вашему адресу.</p>${commercial(p, "kofemashina", "Кофемашина для кофейни", "offers", "", "sv-button")}</article><article><h3>Для продаж в регионе</h3><p class="sv-offer-region">Дистрибуция по России</p><p class="sv-price"><strong>${esc(site.partnerPrice.replace(/^от/, "От"))}</strong><span>за единицу<br>в партии</span></p><p>Для перепродажи. Цена и условия<br>зависят от партии.</p>${commercial(p, "partneram", "Обсудить дистрибуцию", "offers", "", "sv-button")}</article></div>`,
+      `<div class="sv-offers-grid"><h2>Выберите <br>формат работы <br>с МСК</h2><article><h3>Для своей кофейни</h3><p class="sv-offer-region">Москва и Московская область</p><p class="sv-price"><strong>${site.retailPrice}</strong></p><p>Характеристики, покупка<br>и обслуживание по вашему адресу.</p>${commercial(p, "kofemashina", "Кофемашина для кофейни", "offers", "", "sv-button")}</article><article><h3>Для продаж в регионе</h3><p class="sv-offer-region">Дистрибуция по России</p><p class="sv-price"><strong>${esc(site.partnerPrice.replace(/^от/, "От"))}</strong><span>за единицу<br>в партии</span></p><p>Для перепродажи. Цена и условия<br>зависят от партии.</p>${commercial(p, "partneram", "Обсудить дистрибуцию", "offers", "", "sv-button")}</article></div>`,
     )
   );
 }
