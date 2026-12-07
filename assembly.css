@@ -304,6 +304,8 @@ body[data-page="proizvodstvo"] .site-header .button {
   border-bottom: 0;
 }
 .ar-origin-facts span {
+  flex-shrink: 0;
+  white-space: nowrap;
   color: #93442f;
   font-size: 1.8rem;
   font-weight: 800;

@@ -290,7 +290,7 @@ body[data-page=""] .hp-ref-partners h2 {
 .hp-ref-partners :focus-visible {
   outline-color: #93442f;
 }
-@media (min-width: 901px) and (max-height: 700px) {
+@media (min-width: 1101px) and (max-height: 700px) {
   body[data-page=""] .hp-ref-inner {
     padding-block: 18px;
   }
@@ -329,7 +329,7 @@ body[data-page=""] .hp-ref-partners h2 {
     font-size: 0.875rem;
   }
 }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .hp-hero-reference {
     min-height: 0;
   }
@@ -500,7 +500,7 @@ body[data-page=""] .hp-ref-partners h2 {
       border-color 0.18s ease;
   }
 }
-@media (min-width: 901px) and (max-height: 700px) {
+@media (min-width: 1101px) and (max-height: 700px) {
   body[data-page=""] .hp-ref-partners h2 {
     font-size: 1.25rem;
   }
@@ -521,12 +521,12 @@ body[data-page=""] .hp-ref-partners h2 {
     font-size: 1.8rem;
   }
 }
-@media (min-width: 901px) and (min-height: 701px) and (max-height: 800px) {
+@media (min-width: 1101px) and (min-height: 701px) and (max-height: 800px) {
   body[data-page=""] .hp-ref-inner {
     padding-block: 24px;
   }
 }
-@media (min-width: 901px) and (max-height: 700px) {
+@media (min-width: 1101px) and (max-height: 700px) {
   body[data-page=""] .hp-ref-inner {
     padding-block: 16px;
   }
@@ -544,7 +544,7 @@ body[data-page=""] .hp-ref-partners h2 {
     mask-image: none;
   }
 }
-@media (min-width: 901px) {
+@media (min-width: 1101px) {
   .hp-ref-stage {
     min-height: calc(100vw / 3.5);
   }

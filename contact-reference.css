@@ -1085,7 +1085,7 @@ body[data-page="kontakty"] .site-header .button {
     min-height: 34vw;
   }
 }
-@media (min-width: 901px) and (max-width: 1350px) {
+@media (min-width: 1101px) and (max-width: 1350px) {
   .ct-hero {
     min-height: 550px;
   }
@@ -1205,7 +1205,7 @@ body[data-page="kontakty"] .site-header .button {
     grid-column: 2;
   }
 }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .ct-hero {
     min-height: 0;
   }

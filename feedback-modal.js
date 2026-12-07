@@ -377,13 +377,13 @@ function open(link, next) {
   form.querySelectorAll("details").forEach(el => el.open = false);
   setStep(1, false);
   closeMenu();
-  const gap = innerWidth - document.documentElement.clientWidth;
-  document.body.style.setProperty(
-    "--fb-scroll-gap",
-    `${gap + (parseFloat(getComputedStyle(document.body).paddingRight) || 0)}px`,
-  );
-  document.body.classList.add("fb-lock");
+  const availableWidth = document.documentElement.clientWidth;
+  const bodyPadding = parseFloat(getComputedStyle(document.body).paddingRight) || 0;
   dialog.showModal();
+  // Stable root gutters already reserve the scrollbar; compensate only released space.
+  const releasedSpace = Math.max(0, document.documentElement.clientWidth - availableWidth);
+  document.body.style.setProperty("--fb-scroll-gap", `${bodyPadding + releasedSpace}px`);
+  document.body.classList.add("fb-lock");
   dialog.scrollTop = 0;
   title.focus({ preventScroll: true });
   event("feedback_modal_open");

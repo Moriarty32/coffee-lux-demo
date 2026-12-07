@@ -1,0 +1,157 @@
+/* Shared frame. Scoped selectors remain authoritative when Vite extracts shared CSS before page CSS. */
+:root {
+  --site-content-max: 1320px;
+  --site-gutter: 32px;
+  --site-header-row: 84px;
+  --site-section-space: 40px;
+  scrollbar-gutter: stable;
+}
+html body[data-page] :is(.site-header, main, footer) .container {
+  width: min(var(--site-content-max), calc(100% - var(--site-gutter) * 2));
+  max-width: var(--site-content-max);
+  min-width: 0;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+body[data-page] .prototype-note { display: none; }
+body[data-page] .site-header { background: #f3efe7; }
+body[data-page] .site-header .header-inner {
+  height: var(--site-header-row);
+  min-height: var(--site-header-row);
+  gap: 24px;
+}
+body[data-page] .site-header .header-inner .brand {
+  flex: 0 0 auto;
+  margin: 0;
+}
+body[data-page] .site-header .header-inner .brand img {
+  width: 190px;
+  height: auto;
+}
+body[data-page] .site-header #navigation {
+  gap: 24px;
+  margin-left: auto;
+}
+body[data-page] .site-header #navigation > a {
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+body[data-page] .site-header #navigation > .button,
+body[data-page] .site-header .header-primary-action {
+  min-height: 46px;
+  padding: 10px 20px;
+  border: 1px solid #93442f;
+  border-radius: 5px;
+  background: #93442f;
+  box-shadow: none;
+  color: #fff;
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+body[data-page] .site-header #navigation > .button { width: 132px; }
+body[data-page] .site-header .header-primary-action { display: none; }
+body[data-page] .site-header .menu-toggle { display: none; }
+body[data-page] main :is(.hp-hero-reference,.bp-hero,.ap-hero,.sv-hero,.pt-hero,.ct-hero) h1 {
+  font-size: clamp(1.75rem, 3.8vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -.04em;
+  overflow-wrap: anywhere;
+}
+body[data-page] :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) {
+  padding-block: var(--site-section-space);
+}
+body[data-page] main :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) h2 {
+  font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+body[data-page] footer .brand img { width: 170px; height: auto; }
+@media (max-width: 1000px) {
+  :root { --site-header-row: 72px; }
+  body[data-page] .site-header .header-inner { gap: 12px; }
+  body[data-page] .site-header .header-inner .brand img { width: 160px; }
+  body[data-page] .site-header .header-primary-action {
+    display: inline-flex;
+    margin-left: auto;
+    min-height: 44px;
+    padding-inline: 14px;
+    font-size: .8125rem;
+  }
+  body[data-page] .site-header .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    margin: 0;
+    font-size: 0;
+    border: 1px solid #777;
+    background: transparent;
+  }
+  body[data-page] .site-header .menu-toggle span { font-size: 0; }
+  body[data-page] .site-header .menu-toggle::after { content: '☰'; font-size: 22px; }
+  body[data-page] .site-header .menu-toggle[aria-expanded=true]::after { content: '×'; }
+  body[data-page] .site-header #navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 16px max(var(--site-gutter), calc((100% - var(--site-content-max)) / 2));
+    gap: 4px;
+    max-height: calc(100dvh - 144px);
+    overflow-y: auto;
+    background: #f3efe7;
+    border-bottom: 1px solid #c9c7bc;
+  }
+  body[data-page] .site-header #navigation.open { display: flex; flex-direction: column; align-items: stretch; }
+  body[data-page] .site-header #navigation > a { display: flex; min-height: 44px; padding-block: 10px; font-size: 1rem; }
+  body[data-page] .site-header #navigation > .button { display: none; }
+}
+@media (max-width: 1100px) {
+  /* The first screen switches to text above the product on every route. */
+  body[data-page] :is(.hp-ref-copy,.bp-hero-copy,.pt-hero-copy,.ap-hero-copy,.sv-hero-copy,.ct-hero-copy) {
+    width: 100%;
+    max-width: 680px;
+    margin-inline: 0;
+  }
+}
+@media (max-width: 800px) {
+  :root { --site-gutter: 20px; --site-section-space: 32px; }
+}
+@media (max-width: 540px) {
+  body[data-page] .site-header .header-inner .brand img { width: 120px; }
+  body[data-page] .site-header .header-inner { gap: 10px; }
+  body[data-page] .site-header .header-primary-action { padding-inline: 12px; }
+}
+/* Tablet first screens use the same mobile composition and matching picture source. */
+@media (min-width: 801px) and (max-width: 1100px) {
+  body[data-page] .ap-hero, body[data-page] .sv-hero { min-height: 0; }
+  body[data-page] .ap-hero-inner, body[data-page] .sv-hero-inner { padding-block: 20px; }
+  body[data-page] .ap-hero-picture img, body[data-page] .sv-hero-picture img { object-position: center bottom; }
+  body[data-page] .ap-hero::after { background: linear-gradient(180deg,rgba(247,237,224,.35),rgba(247,237,224,.14) 45%,rgba(247,237,224,0) 75%); }
+  body[data-page] .sv-hero::after { background: linear-gradient(180deg,rgba(24,28,23,.6),rgba(24,28,23,.32) 45%,rgba(24,28,23,0) 80%); }
+  body[data-page] .ap-hero-copy, body[data-page] .sv-hero-copy { padding: 0; margin-block: 0; }
+  body[data-page] .ap-hero-copy::after, body[data-page] .sv-hero-copy::after { content: ''; display: block; }
+  body[data-page] .ap-hero-copy::after { height: max(280px,92vw); }
+  body[data-page] .sv-hero-copy::after { height: max(280px,78vw); }
+  body[data-page] .ap-breadcrumbs { margin-bottom: 32px; }
+  body[data-page] .sv-breadcrumbs { margin-bottom: 26px; }
+}
+/* Contact details may wrap when the visitor enlarges text. */
+body[data-page] .site-header .hc-inner { flex-wrap: wrap; }
+body[data-page] .site-header .hc-phone { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  body[data-page] .site-header .hc-inner { grid-template-columns: minmax(0,1fr) auto; }
+}
+@media (max-width: 540px) {
+  body[data-page] .site-header .header-inner .brand { flex-shrink: 1; min-width: 0; }
+}

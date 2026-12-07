@@ -399,7 +399,7 @@ for (const [
       : "") +
     '<link rel="stylesheet" href="' +
     p +
-    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><script type="module" src="' +
+    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><link rel="stylesheet" href="' + p + 'site-layout.css"><script type="module" src="' +
     p +
     'feedback-modal.js"></script></head><body data-page="' +
     page +
@@ -408,15 +408,13 @@ for (const [
     '"><img src="' +
     p +
     'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a>' +
-    (page === ""
-      ? '<a class="button hp-header-action" href="#request" data-home-request="">Связаться</a>'
-      : "") +
+    '<a class="button header-primary-action' + (page === "" ? ' hp-header-action' : '') + '" href="' + headerTarget + '" aria-label="' + (page ? 'Связаться: ' + headerText : 'Связаться с МСК') + '">Связаться</a>' +
     '<button type="button" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
     nav +
     '<a class="button" href="' +
     headerTarget +
     '">' +
-    headerText +
+    'Связаться' +
     '</a></nav></div></header><main id="main">' +
     (page === ""
       ? homeHero(p, site)

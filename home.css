@@ -39,7 +39,7 @@ body[data-page=""] .prototype-note {
   background: #e9e5db;
 }
 .hp-header-action {
-  display: none !important;
+  display: none;
 }
 .hp-section {
   padding: 34px 0;
@@ -838,7 +838,7 @@ body[data-page=""] .prototype-note {
     width: clamp(108px, 25vw, 160px);
   }
   body[data-page=""] .hp-header-action {
-    display: inline-flex !important;
+    display: inline-flex;
     margin-left: auto;
     font-size: 0.75rem;
     padding: 8px 12px;
