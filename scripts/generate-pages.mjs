@@ -39,6 +39,19 @@ const buyerBreadcrumb = {
     { "@type": "ListItem", position: 2, name: "Кофемашина МСК", item: buyerSeo.url },
   ],
 };
+const assemblySeo = {
+  title: "Сборка кофемашин МСК в России — комплектующие и конструкция",
+  description: "Сборка кофемашины МСК в России из комплектующих китайского производства. Известные параметры конструкции и вопросы по подготовке к поставке и документам.",
+  url: new URL("proizvodstvo/", site.publicDemoUrl).href,
+};
+const assemblyBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Главная", item: site.publicDemoUrl },
+    { "@type": "ListItem", position: 2, name: "Сборка", item: assemblySeo.url },
+  ],
+};
 const pages = [
   [
     "",
@@ -67,8 +80,8 @@ const pages = [
   [
     "proizvodstvo",
     "Сборка",
-    "Сборка кофемашин МСК — конструкция и поддержка",
-    "Сборка в России из комплектующих китайского производства. Конструкция кофемашины МСК, документы для обсуждения поставки, гарантия и поддержка кофеен и дистрибьюторов.",
+    assemblySeo.title,
+    assemblySeo.description,
     "Обсудить поставку",
     "#request",
     "О кофемашине",
@@ -345,7 +358,7 @@ for (const [
       ? '<link rel="stylesheet" href="./home.css"><link rel="stylesheet" href="./home-hero.css"><script type="module" src="./home.js"></script>'
       : "") +
     (page === "proizvodstvo"
-      ? '<link rel="stylesheet" href="../assembly.css"><script type="module" src="../assembly.js"></script>'
+      ? '<link rel="canonical" href="' + assemblySeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="1983"><meta property="og:image:height" content="793"><meta property="og:image:alt" content="Кофемашина МСК на дубовой стойке — предметная визуализация"><script type="application/ld+json">' + JSON.stringify(assemblyBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../assembly.css"><script type="module" src="../assembly.js"></script>'
       : "") +
     (page === "servis"
       ? '<link rel="stylesheet" href="../service-reference.css"><script type="module" src="../service-reference.js"></script>'
@@ -383,7 +396,7 @@ for (const [
         : page === "partneram"
           ? partnerHero(p)
           : page === "proizvodstvo"
-            ? assemblyHero(p)
+            ? assemblyHero(p, site)
             : page === "servis"
               ? serviceHero(p, site)
               : page === "kontakty"

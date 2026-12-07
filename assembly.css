@@ -830,6 +830,12 @@ body[data-page="proizvodstvo"] .site-header .button {
   margin: 0 30px 14px 0;
   font-size: 0.9375rem;
 }
+.ap-faq details > .ap-link,
+.ap-faq details > .ap-action {
+  margin-bottom: 14px;
+  font-size: 0.875rem;
+  max-width: 100%;
+}
 .ap-faq summary:focus-visible {
   outline: 3px solid #93442f;
   outline-offset: 3px;

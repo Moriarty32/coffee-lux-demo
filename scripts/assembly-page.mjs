@@ -66,44 +66,45 @@ function preparationMockup() {
   return section(
     "preparation",
     "checks",
-    `<div class="ar-preparation-grid"><div><div class="ar-title-row"><h2>Подготовка к передаче</h2>${mockBadge("Макет блока проверок")}</div><p class="ar-preparation-intro">Состав проверок и их подтверждение добавим по данным команды.</p><div class="ar-table-wrap"><table><thead><tr><th>Что уточняем</th><th>Описание процедуры</th><th>Подтверждение</th></tr></thead><tbody><tr><th scope="row">Соединения и подача воды</th><td>Метод и критерии проверки</td><td>Фото или запись результата</td></tr><tr><th scope="row">Нагрев и управление</th><td>Режимы и порядок проверки</td><td>Фото или запись результата</td></tr><tr><th scope="row">Комплектность</th><td>Для конкретной поставки</td><td>Состав поставки</td></tr></tbody></table></div>${ask("Уточнить подготовку к поставке", "", "checks", "Подготовка машины к поставке")}</div><div class="ar-sample-sheet" aria-label="Образец структуры, не протокол проверки"><span class="ar-paper-clip" aria-hidden="true"></span><strong>ОБРАЗЕЦ<br>СТРУКТУРЫ</strong><dl><div><dt>Модель</dt><dd></dd></div><div><dt>Дата</dt><dd></dd></div><div><dt>Проверка</dt><dd></dd></div></dl></div></div><p class="ar-evidence-note">Реальные процедуры и результаты требуют подтверждения.</p>`,
+    `<div class="ar-preparation-grid"><div><div class="ar-title-row"><h2>Подготовка МСК к передаче</h2>${mockBadge("Макет блока проверок")}</div><p class="ar-preparation-intro">Состав проверок, режимы и подтверждение результата уточняются для конкретной поставки МСК.</p><div class="ar-table-wrap"><table><thead><tr><th>Что уточняем</th><th>Описание процедуры</th><th>Подтверждение</th></tr></thead><tbody><tr><th scope="row">Соединения и подача воды</th><td>Метод и критерии проверки</td><td>Фото или запись результата</td></tr><tr><th scope="row">Нагрев и управление</th><td>Режимы и порядок проверки</td><td>Фото или запись результата</td></tr><tr><th scope="row">Комплектность</th><td>Для конкретной поставки</td><td>Состав поставки</td></tr></tbody></table></div>${ask("Уточнить подготовку к поставке", "", "checks", "Подготовка машины к поставке")}</div><div class="ar-sample-sheet" aria-label="Образец структуры, не протокол проверки"><span class="ar-paper-clip" aria-hidden="true"></span><strong>ОБРАЗЕЦ<br>СТРУКТУРЫ</strong><dl><div><dt>Модель</dt><dd></dd></div><div><dt>Дата</dt><dd></dd></div><div><dt>Проверка</dt><dd></dd></div></dl></div></div><p class="ar-evidence-note">Реальные процедуры и результаты требуют подтверждения.</p>`,
   );
 }
 function processMockup(p) {
   const steps = [
     ["parts", "Комплектующие", "Происхождение<br>и состав узлов"],
-    ["tools", "Сборочные операции", "Работы на площадке МСК"],
+    ["tools", "Сборочные операции", "Состав и порядок операций"],
     ["gauge", "Подготовка", "Проверки<br>и настройка"],
     ["box", "Передача", "Комплект, документы<br>и упаковка"],
   ];
   return section(
     "process",
     "assembly-process",
-    `<div class="ar-title-row"><h2>Как собирается машина</h2>${mockBadge("Схема для макета. Этапы уточняются с командой")}</div><ol class="ar-process-grid">${steps.map(([icon, title, text], i) => `<li>${lineArt(icon, "ar-process-art")}<div><span class="ar-step-number">0${i + 1}</span><h3>${title}</h3><p>${text}</p></div></li>`).join("")}</ol><div class="ar-video-placeholder" aria-label="Иллюстрация места для будущего видео, видео пока не предоставлено"><span class="ar-video-image">${refImage(p, "controls", "Деталь корпуса — предметная визуализация")}<span aria-hidden="true">▶</span></span><p>Место для реального видео сборки</p></div>`,
+    `<div class="ar-title-row"><h2>Схема этапов сборки</h2>${mockBadge("Схема для макета. Этапы уточняются с командой")}</div><ol class="ar-process-grid">${steps.map(([icon, title, text], i) => `<li>${lineArt(icon, "ar-process-art")}<div><span class="ar-step-number">0${i + 1}</span><h3>${title}</h3><p>${text}</p></div></li>`).join("")}</ol><div class="ar-video-placeholder" aria-label="Иллюстрация места для будущего видео, видео пока не предоставлено"><span class="ar-video-image">${refImage(p, "controls", "Деталь корпуса — предметная визуализация")}<span aria-hidden="true">▶</span></span><p>Место для реального видео сборки</p></div>`,
   );
 }
-export function assemblyHero(p) {
-  return `<section class="ap-hero ar-reference-hero"><picture class="ap-hero-picture"><source media="(max-width:800px)" srcset="${p}images/assembly-reference/hero-mobile-480.webp 480w, ${p}images/assembly-reference/hero-mobile.webp 740w" sizes="100vw" width="740" height="2126"><source media="(max-width:1100px)" srcset="${p}images/home-reference/hero-1280.webp 1280w, ${p}images/home-reference/hero.webp 2400w" sizes="100vw" width="2400" height="1530"><img src="${p}images/assembly-reference/hero.webp" srcset="${p}images/assembly-reference/hero-1280.webp 1280w, ${p}images/assembly-reference/hero.webp 1983w" sizes="100vw" width="1983" height="793" alt="Кофемашина МСК на дубовой стойке — предметная визуализация по фото аппарата" fetchpriority="high"></picture><div class="container ap-hero-inner"><nav class="ap-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Сборка</span></nav><div class="ap-hero-copy"><p class="eyebrow">Собственный проект. Сборка в России</p><h1>Сборка<br>кофемашин МСК</h1><p class="ap-intro">Собираем в России из комплектующих китайского производства. Для кофеен Москвы и области и дистрибьюторов по России.</p><div class="ap-hero-actions">${ask("Обсудить покупку", "purchase", "hero")}${ask("Обсудить партнёрство", "partnership", "hero")}</div><p class="ap-hero-facts"><span>2 высокие группы</span><span>Бойлер 10 л</span><span>Гарантия 1 год</span></p></div></div></section>`;
+export function assemblyHero(p, site) {
+  return `<section class="ap-hero ar-reference-hero"><picture class="ap-hero-picture"><source media="(max-width:800px)" srcset="${p}images/assembly-reference/hero-mobile-480.webp 480w, ${p}images/assembly-reference/hero-mobile.webp 740w" sizes="100vw" width="740" height="2126"><source media="(max-width:1100px)" srcset="${p}images/home-reference/hero-1280.webp 1280w, ${p}images/home-reference/hero.webp 2400w" sizes="100vw" width="2400" height="1530"><img src="${p}images/assembly-reference/hero.webp" srcset="${p}images/assembly-reference/hero-1280.webp 1280w, ${p}images/assembly-reference/hero.webp 1983w" sizes="100vw" width="1983" height="793" alt="Кофемашина МСК на дубовой стойке — предметная визуализация по фото аппарата" fetchpriority="high"></picture><div class="container ap-hero-inner"><nav class="ap-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Сборка</span></nav><div class="ap-hero-copy"><p class="eyebrow">Собственный проект. Сборка в России</p><h1>Сборка в России<br>кофемашин МСК</h1><p class="ap-intro">Собираем в России из комплектующих китайского производства. Для кофеен Москвы и области и дистрибьюторов по России.</p><div class="ap-hero-actions">${ask("Обсудить покупку", "purchase", "hero")}${ask("Обсудить партнёрство", "partnership", "hero")}</div><p class="ap-hero-facts"><span>2 высокие группы</span><span>Бойлер ${site.specifications.boilerLitres} л</span><span>Гарантия ${site.warranty}</span></p></div></div></section>`;
 }
 export function assemblyContent(p, site) {
+  const s = site.specifications;
   return (
     `<nav class="ap-local-nav" aria-label="На странице"><div class="container"><a href="#origin">Происхождение</a><a href="#checks">Проверки</a><a href="#construction">Конструкция</a><a href="#documents">Документы</a><a href="#support">Поддержка</a></div></nav>` +
     section(
       "origin",
       "origin",
-      `<div class="ar-origin-grid"><div><h2>Что мы делаем<br>в России</h2><p>МСК — кофемашина собственного проекта. Сборка выполняется в России, комплектующие поступают из Китая.</p></div><figure class="ar-origin-photo">${refPhoto(p, "controls", "Панель управления МСК — визуализация")}</figure><ol class="ar-origin-facts"><li><span>01</span>Собственный проект</li><li><span>02</span>Сборка в России</li><li><span>03</span>Комплектующие из Китая</li></ol></div>`,
+      `<div class="ar-origin-grid"><div><h2>Российская сборка МСК</h2><p>МСК — профессиональная рожковая кофемашина собственного проекта. Сборка выполняется в России из комплектующих китайского производства.</p></div><figure class="ar-origin-photo">${refPhoto(p, "controls", "Панель управления МСК — визуализация")}</figure><ol class="ar-origin-facts"><li><span>01</span>Собственный проект</li><li><span>02</span>Сборка в России</li><li><span>03</span>Комплектующие из Китая</li></ol></div>`,
     ) +
     (assemblyChecks(p) || preparationMockup()) +
     section(
       "construction",
       "construction",
-      `<h2>Конструкция крупным планом</h2><div class="ar-construction-grid"><figure class="ar-machine-figure">${refPhoto(p, "front", "Кофемашина МСК целиком — визуализация", '<span class="ar-photo-mark ar-photo-mark-one" aria-hidden="true">1</span><span class="ar-photo-mark ar-photo-mark-two" aria-hidden="true">2</span>')}</figure><div class="ar-detail-photos"><figure>${refPhoto(p, "controls", "Панель с таймером МСК — визуализация")}</figure><figure>${refPhoto(p, "groups", "Группы и манометр МСК — визуализация")}</figure></div><div class="ar-specifications"><ul><li>Две высокие группы</li><li>Бойлер 10 л · нержавеющая сталь</li><li>Таймеры экстракции</li><li>ТЭН 3500 Вт</li><li>Экономайзер</li><li>625 × 425 × 495 мм · 46 кг</li></ul>${route(p, "kofemashina", "Все характеристики кофемашины", "purchase", "construction")}</div></div><p class="ar-construction-note">Предметные визуализации. 1 — панель управления, 2 — рабочая зона. Мощность указана для ТЭНа; порядок осей габаритов — по паспорту.</p>`,
+      `<h2>Конструкция рожковой кофемашины</h2><div class="ar-construction-grid"><figure class="ar-machine-figure">${refPhoto(p, "front", "Кофемашина МСК целиком, метки 1 2 — визуализация", '<span class="ar-photo-mark ar-photo-mark-one" aria-hidden="true">1</span> <span class="ar-photo-mark ar-photo-mark-two" aria-hidden="true">2</span>')}</figure><div class="ar-detail-photos"><figure>${refPhoto(p, "controls", "Панель с таймером МСК — визуализация")}</figure><figure>${refPhoto(p, "groups", "Группы и манометр МСК — визуализация")}</figure></div><div class="ar-specifications"><ul><li>Две высокие группы</li><li>Бойлер ${s.boilerLitres} л · нержавеющая сталь</li><li>Таймеры экстракции</li><li>ТЭН ${s.heatingElementWatts} Вт</li><li>Экономайзер</li><li>${s.dimensionsMm.join(" × ")} мм · ${s.weightKg} кг</li></ul>${route(p, "kofemashina", "Характеристики и комплектация МСК", "purchase", "construction")}</div></div><p class="ar-construction-note">Предметные визуализации. 1 — панель управления, 2 — рабочая зона. Мощность указана для ТЭНа; порядок осей габаритов — по паспорту.</p>`,
     ) +
     (assemblyStages(p) || processMockup(p)) +
     section(
       "documents",
       "documents",
-      `<div class="ar-title-row"><h2>Документы на вашу машину</h2>${mockBadge("Место для реальных документов")}</div><div class="ar-documents-grid"><div class="ar-books" aria-label="Иллюстрации для макета, реальные документы пока не предоставлены">${documentMockup(p, "Паспорт", "machine")}${documentMockup(p, "Руководство", "manual")}${documentMockup(p, "Гарантийные<br>условия", "shield")}</div><div class="ar-documents-copy"><ul><li>Модель и исполнение</li><li>Комплект поставки</li><li>Идентификация машины</li></ul>${ask("Уточнить комплект документов", "", "documents", "Комплект документов на машину")}</div></div>${documents(p)}<p class="ar-documents-note">Обложки — иллюстрации для макета. Состав и наличие документов требуют подтверждения.</p>`,
+      `<div class="ar-title-row"><h2>Паспорт и документы на МСК</h2>${mockBadge("Место для реальных документов")}</div><div class="ar-documents-grid"><div class="ar-books" aria-label="Иллюстрации для макета, реальные документы пока не предоставлены">${documentMockup(p, "Паспорт", "machine")}${documentMockup(p, "Руководство", "manual")}${documentMockup(p, "Гарантийные<br>условия", "shield")}</div><div class="ar-documents-copy"><p>Уточните применимые документы для модели и исполнения до согласования поставки.</p><ul><li>Модель и исполнение</li><li>Комплект поставки</li><li>Идентификация машины</li></ul>${ask("Уточнить комплект документов", "", "documents", "Комплект документов на машину")}</div></div>${documents(p)}<p class="ar-documents-note">Обложки — иллюстрации для макета. Состав и наличие документов требуют подтверждения.</p>`,
     ) +
     section(
       "support",
@@ -113,38 +114,43 @@ export function assemblyContent(p, site) {
     section(
       "faq",
       "questions",
-      `<div class="ar-faq-grid"><h2>Что ещё важно<br>перед покупкой</h2><div class="ap-faq">${[
+      `<div class="ar-faq-grid"><h2>Вопросы о сборке МСК</h2><div class="ap-faq">${[
         [
-          "Где можно купить машину?",
-          "Прямые продажи — в Москве и Московской области. Для продаж в других регионах приглашаем дистрибьюторов.",
+          "Где собирается МСК и откуда комплектующие?",
+          "Сборка кофемашины МСК выполняется в России из комплектующих китайского производства. Адрес сборочной площадки и возможность посещения уточняются отдельно до заказа.",
+          '<a class="ap-link" href="#origin">О российской сборке МСК →</a>',
         ],
         [
-          "Можно ли посмотреть машину до заказа?",
-          "Возможность и формат показа нужно согласовать до покупки. Доступные на странице изображения — предметные визуализации аппарата; подтверждённого графика демонстраций пока нет.",
+          "Проверяют ли каждую машину перед передачей?",
+          "Состав и охват проверок нужно подтвердить для конкретной поставки. Уточните режимы, критерии, дату и способ фиксации результата. Таблица на странице — макет структуры; реальные результаты проверок пока не предоставлены.",
+          ask("Уточнить проверки машины", "", "questions", "Проверки конкретной машины перед передачей"),
         ],
         [
-          "Какие документы доступны до сделки?",
-          "Можно запросить сведения о модели, требованиях к подключению, комплектации и гарантийных условиях. Публичные файлы пока не предоставлены; обложки выше показывают оформление будущего блока.",
+          "Можно ли увидеть реальную сборку МСК?",
+          "Реальные фото и видео сборочных операций пока не опубликованы. На странице показаны предметные визуализации кофемашины. Формат демонстрации готовой машины и возможность визита согласуются отдельно.",
+          ask("Уточнить материалы о сборке", "", "questions", "Реальные материалы и демонстрация сборки МСК"),
         ],
         [
-          "Что входит в комплект поставки?",
-          "Точный состав согласуется в предложении для одной машины или партии. Доставка, установка, обучение и налоговый состав цены не считаются включёнными автоматически.",
+          "Какие документы запросить на кофемашину?",
+          "Уточните паспорт, руководство, гарантийные условия и сведения о модели, исполнении и комплекте поставки. Состав и наличие файлов требуют подтверждения. Обложки на странице — иллюстрации для макета.",
+          ask("Уточнить паспорт и документы", "", "questions", "Паспорт и документы на исполнение МСК"),
         ],
         [
-          "Как согласовать повторную партию?",
-          "Укажите компанию, регион, предполагаемый объём и пожелания к исполнению. Условия цены, логистики и поддержки обсуждаются индивидуально; минимальная партия пока не подтверждена.",
+          "Как связаны сборка, установка и сервис?",
+          "Российская сборка описывает происхождение машины. Параметры подключения уточняются по паспорту. Сервисная команда МСК находится в Москве; условия установки, выезда и обслуживания согласуются для конкретного адреса.",
+          `<a class="ap-link" href="${p}servis/">Гарантия и сервис МСК →</a>`,
         ],
       ]
         .map(
-          ([q, a], i) =>
-            `<details${i === 0 ? " open" : ""}><summary>${q}</summary><p>${a}</p></details>`,
+          ([q, a, link], i) =>
+            `<details${i === 0 ? " open" : ""}><summary>${q}</summary><p>${a}</p>${link}</details>`,
         )
         .join("")}</div></div>`,
     ) +
     section(
       "offers",
       "offers",
-      `<div class="ar-offers-grid"><h2>Выберите свой<br>следующий шаг</h2><article><h3>Для своей кофейни</h3><p class="ap-offer-region">Москва и Московская область</p><p class="ap-price"><strong>${site.retailPrice}</strong></p><p>Комплектация и условия<br>поставки — в предложении</p>${ask("Обсудить покупку", "purchase", "offers")}${route(p, "kofemashina", "О кофемашине", "purchase", "offers")}</article><article><h3>Для продаж в регионе</h3><p class="ap-offer-region">Дистрибуция по России</p><p class="ap-price"><strong>От 200 000 ₽</strong><span>за единицу<br>в партии</span></p><p>Для перепродажи. Цена зависит от партии.<br>Условия согласуем индивидуально.</p>${ask("Обсудить партнёрство", "partnership", "offers")}${route(p, "partneram", "Партнёрская программа", "partnership", "offers")}</article></div>`,
+      `<div class="ar-offers-grid"><h2>Выберите свой<br>следующий шаг</h2><article><h3>Для своей кофейни</h3><p class="ap-offer-region">Москва и Московская область</p><p class="ap-price"><strong>${site.retailPrice}</strong></p><p>Комплектация и условия<br>поставки — в предложении</p>${ask("Обсудить покупку", "purchase", "offers")}${route(p, "kofemashina", "Цена и комплектация МСК", "purchase", "offers")}</article><article><h3>Для продаж в регионе</h3><p class="ap-offer-region">Дистрибуция по России</p><p class="ap-price"><strong>${site.partnerPrice.replace(/^от\s*/i, "От ")}</strong><span>за единицу<br>в партии</span></p><p>Для перепродажи. Цена зависит от партии.<br>Условия согласуем индивидуально.</p>${ask("Обсудить партнёрство", "partnership", "offers")}${route(p, "partneram", "Условия дистрибуции МСК", "partnership", "offers")}</article></div>`,
     )
   );
 }
