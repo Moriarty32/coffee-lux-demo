@@ -21,15 +21,14 @@ const nav = document.querySelector("#navigation");
 function closeMenu() {
   nav.classList.remove("open");
   menu.setAttribute("aria-expanded", "false");
-  menu.innerHTML = 'Меню <span aria-hidden="true">☰</span>';
+  menu.setAttribute("aria-label", "Открыть меню");
 }
 menu?.addEventListener("click", () => {
   const open = menu.getAttribute("aria-expanded") !== "true";
   nav.classList.toggle("open", open);
   menu.setAttribute("aria-expanded", String(open));
-  menu.innerHTML = open
-    ? 'Закрыть <span aria-hidden="true">×</span>'
-    : 'Меню <span aria-hidden="true">☰</span>';
+  menu.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+  if (open) nav.querySelector("a")?.focus({preventScroll:true});
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && nav?.classList.contains("open")) {
@@ -44,7 +43,7 @@ document.addEventListener("click", (event) => {
 nav
   ?.querySelectorAll("a")
   .forEach((a) => a.addEventListener("click", closeMenu));
-matchMedia("(min-width: 1001px)").addEventListener("change", (e) => {
+matchMedia("(min-width: 1201px)").addEventListener("change", (e) => {
   if (e.matches) closeMenu();
 });
 
@@ -61,6 +60,8 @@ document.querySelectorAll("[data-contact-channel]").forEach((a) =>
 const siteHeader = document.querySelector(".site-header");
 if (siteHeader && typeof ResizeObserver !== "undefined") {
   new ResizeObserver(() => {
-    document.documentElement.style.scrollPaddingTop = `${Math.ceil(siteHeader.getBoundingClientRect().height) + 16}px`;
+    const height = Math.ceil(siteHeader.getBoundingClientRect().height);
+    document.documentElement.style.setProperty("--header-height", `${height}px`);
+    document.documentElement.style.scrollPaddingTop = `${height + 16}px`;
   }).observe(siteHeader);
 }

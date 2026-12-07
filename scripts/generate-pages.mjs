@@ -19,7 +19,7 @@ import {
   contactsForm,
   contactsFooter,
 } from "./contact-reference-page.mjs";
-import { headerContacts } from "./header-contacts.mjs";
+import { siteHeader } from "./site-header.mjs";
 import { feedbackModal } from "./feedback-modal.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
@@ -257,29 +257,7 @@ for (const [
         "</a>",
     )
     .join("");
-  const headerTarget =
-    page === "" ||
-    page === "servis" ||
-    page === "kofemashina" ||
-    page === "partneram" ||
-    page === "kontakty" ||
-    page === "proizvodstvo"
-      ? "#request"
-      : p + "partneram/#request";
-  const headerText =
-    page === ""
-      ? "Связаться"
-      : page === "servis"
-        ? "Обратиться в сервис"
-        : page === "kofemashina"
-          ? "Получить предложение"
-          : page === "kontakty"
-            ? "Написать нам"
-            : page === "partneram"
-              ? "Обсудить партнёрство"
-              : page === "proizvodstvo"
-                ? "Обсудить задачу"
-                : "Партнёрам";
+
   const pricing =
     page === "kofemashina"
       ? '<p class="price">' +
@@ -407,19 +385,7 @@ for (const [
     p +
     'feedback-modal.js"></script>' + companySchema(site) + '</head><body data-page="' +
     page +
-    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header">' + headerContacts() + '<div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
-    p +
-    '"><img src="' +
-    p +
-    'brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a>' +
-    '<a class="button header-primary-action' + (page === "" ? ' hp-header-action' : '') + '" href="' + headerTarget + '" aria-label="' + (page ? 'Связаться: ' + headerText : 'Связаться с МСК') + '">Связаться</a>' +
-    '<button type="button" class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="navigation">Меню ☰</button><nav id="navigation" aria-label="Основная навигация">' +
-    nav +
-    '<a class="button" href="' +
-    headerTarget +
-    '">' +
-    'Связаться' +
-    '</a></nav></div></header><main id="main">' +
+    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside>' + siteHeader(p, page) + '<main id="main">' +
     (page === ""
       ? homeHero(p, site)
       : page === "kofemashina"

@@ -366,7 +366,7 @@ function closeMenu() {
   nav?.classList.remove("open");
   if (button) {
     button.setAttribute("aria-expanded", "false");
-    button.innerHTML = 'Меню <span aria-hidden="true">☰</span>';
+    button.setAttribute("aria-label", "Открыть меню");
   }
 }
 function open(link, next) {

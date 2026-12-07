@@ -1,0 +1,7 @@
+import { headerContacts } from './header-contacts.mjs';
+const routes = [['kofemashina','Кофемашина'],['proizvodstvo','Сборка'],['servis','Сервис'],['partneram','Партнёрам'],['kontakty','Контакты']];
+export function siteHeader(p, page='legal') {
+  const request = page==='legal' ? p+'kontakty/#request' : '#request';
+  const nav = routes.map(([route,label])=>`<a href="${p}${route}/"${page===route?' aria-current="page"':''}>${label}</a>`).join('');
+  return `<header class="site-header site-header-unified"><div class="container header-inner"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav id="navigation" aria-label="Основная навигация">${nav}</nav>${headerContacts(request)}<a class="button header-primary-action${page===''?' hp-header-action':''}" href="${request}" aria-label="Связаться с МСК">Связаться<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><button type="button" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><svg class="header-menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="header-close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div></header>`;
+}
