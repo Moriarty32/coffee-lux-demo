@@ -1,3 +1,4 @@
+import { legalPagePaths } from "./legal-pages.mjs";
 import { readFile, access } from "node:fs/promises";
 import { resolve, dirname, join } from "node:path";
 import { channels } from "../contact-config.mjs";
@@ -10,6 +11,7 @@ const pages = [
   "servis/index.html",
   "partneram/index.html",
   "kontakty/index.html",
+  ...legalPagePaths,
 ];
 const failures = [];
 for (const page of pages) {
@@ -40,7 +42,12 @@ for (const page of pages) {
   if (html.includes("{{")) failures.push(`${page}: unresolved data token`);
   if (!html.includes("noindex"))
     failures.push(`${page}: demo indexing protection missing`);
-  if (!html.includes("form-intro")) failures.push(`${page}: form mode missing`);
+  if (!legalPagePaths.includes(page) && !html.includes("form-intro")) failures.push(`${page}: form mode missing`);
+  const formCount = (html.match(/<form\b/g) || []).length;
+  const consents = [...html.matchAll(/<input\b[^>]*name="personalDataConsent"[^>]*>/g)].map(m=>m[0]);
+  if (consents.length !== formCount) failures.push(`${page}: each form needs a separate consent`);
+  if (consents.some(tag => !/\srequired(?:[\s=>])/.test(tag) || /\schecked(?:[\s=>])/.test(tag))) failures.push(`${page}: consent must be required and initially unchecked`);
+  if (!html.includes('aria-label="Правовые документы"')) failures.push(`${page}: legal footer missing`);
   for (const match of html.matchAll(
     /<(a|img|script|link)\b[^>]*\b(href|src)="([^"]+)"/g,
   )) {
@@ -76,5 +83,5 @@ if (failures.length) {
   process.exitCode = 1;
 } else
   console.log(
-    "Six built pages: headings, IDs, resources, routes, anchors and demo contracts passed.",
+    "Ten built pages: headings, IDs, resources, routes, anchors and demo contracts passed.",
   );

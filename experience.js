@@ -1,5 +1,5 @@
 import { track } from "./ui.js";
-// One local attribution record survives internal navigation; never send click IDs or field values to analytics.
+// Only the current navigation source is read; no campaign/click-ID storage.
 const params = new URLSearchParams(location.search);
 const sourceNames = new Set([
   "yandex",
@@ -9,25 +9,11 @@ const sourceNames = new Set([
   "email",
   "referral",
 ]);
-let attribution = {};
-try {
-  attribution = JSON.parse(
-    sessionStorage.getItem("coffeelux:attribution") || "{}",
-  );
-} catch {
-  /* Storage may be disabled. */
-}
+const attribution = {};
 if (sourceNames.has(params.get("utm_source")?.toLowerCase()))
   attribution.source = params.get("utm_source").toLowerCase();
-for (const key of ["utm_campaign", "yclid"]) {
-  const value = params.get(key);
-  if (value && /^[a-zA-Z0-9_-]{1,128}$/.test(value)) attribution[key] = value;
-}
-try {
-  sessionStorage.setItem("coffeelux:attribution", JSON.stringify(attribution));
-} catch {
-  /* Forms remain usable without storage. */
-}
+// Campaign and click identifiers are not persisted by this version.
+
 for (const form of document.querySelectorAll("main form")) {
   for (const [name, value] of Object.entries({
     requestPage: location.pathname.split("/").filter(Boolean).at(-1) || "home",

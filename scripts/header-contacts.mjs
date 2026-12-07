@@ -9,11 +9,11 @@ const icon = kind => {
   };
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[kind] || paths.chat}</svg>`;
 };
-export function headerContacts() {
+export function headerContacts(requestTarget = "#request") {
   const available = channels(), phone = available.find(c => c.kind === 'phone');
   const messengers = available.filter(c => !['phone','email'].includes(c.kind) && c.purpose === 'conversation');
   const schedule = approved(data.common.schedule) && textValue(data.common.schedule.label) ? `${data.common.schedule.label}${textValue(data.common.schedule.timeZone) ? ' · ' + data.common.schedule.timeZone : ''}` : 'Пн–Пт, 09:00–18:00 МСК';
   const sample = !phone || !approved(data.common.schedule) || !messengers.length;
-  const chats = messengers.length ? messengers.map(c => `<a class="hc-messenger" href="${esc(c.href)}" target="_blank" rel="noopener noreferrer" data-contact-channel="${esc(c.id)}" data-contact-type="${esc(c.kind)}" aria-label="Написать в ${esc(c.label)} (новая вкладка)">${icon(c.kind)}<span>${esc(c.label)}</span></a>`).join('') : ['telegram','whatsapp'].map(kind => `<a class="hc-messenger" href="#request" data-header-chat="${kind}" aria-label="${kind === 'telegram' ? 'Telegram' : 'WhatsApp'} — демонстрация">${icon(kind)}<span>${kind === 'telegram' ? 'Telegram' : 'WhatsApp'}</span></a>`).join('');
+  const chats = messengers.length ? messengers.map(c => `<a class="hc-messenger" href="${esc(c.href)}" target="_blank" rel="noopener noreferrer" data-contact-channel="${esc(c.id)}" data-contact-type="${esc(c.kind)}" aria-label="Написать в ${esc(c.label)} (новая вкладка)">${icon(c.kind)}<span>${esc(c.label)}</span></a>`).join('') : ['telegram','whatsapp'].map(kind => `<a class="hc-messenger" href="${esc(requestTarget)}" data-header-chat="${kind}" aria-label="${kind === 'telegram' ? 'Telegram' : 'WhatsApp'} — демонстрация">${icon(kind)}<span>${kind === 'telegram' ? 'Telegram' : 'WhatsApp'}</span></a>`).join('');
   return `<div class="header-contacts"><div class="container hc-inner"><span class="hc-caption">${sample ? 'Контакты · пример' : 'Связаться с МСК'}</span>${phone ? `<a class="hc-phone" href="${esc(phone.href)}" data-contact-channel="${esc(phone.id)}" data-contact-type="phone">${icon('phone')}${esc(phone.label)}</a>` : `<span class="hc-phone" aria-label="Пример номера телефона">${icon('phone')}${esc(data.prototypeExamples.phone)}</span>`}<span class="hc-hours${!approved(data.common.schedule) ? " hc-example" : ""}">${esc(schedule)}</span><div class="hc-messengers" role="group" aria-label="Написать в мессенджер">${chats}</div></div></div>`;
 }

@@ -1,3 +1,4 @@
+import { resetLegalConsent } from "./legal-consent.js";
 import { track } from "./ui.js";
 const dialog = document.querySelector("#feedback-dialog"),
   form = dialog.querySelector("form"),
@@ -317,6 +318,8 @@ function update() {
 }
 function setStep(next, focus = true) {
   step = next;
+  const consent = form.querySelector("[data-legal-consent]");
+  if (consent) consent.hidden = step !== 2;
   dialog.dataset.step = String(step);
   form.querySelectorAll("[data-fb-step]").forEach(el => el.hidden = Number(el.dataset.fbStep) !== step);
   dialog.querySelectorAll("[data-fb-progress]").forEach(el => {
@@ -374,6 +377,7 @@ function open(link, next) {
   if (!form.querySelector("#fb-comment").value && form.elements.message.value)
     form.querySelector("#fb-comment").value = form.elements.message.value;
   update();
+  resetLegalConsent(form);
   form.querySelectorAll("details").forEach(el => el.open = false);
   setStep(1, false);
   closeMenu();

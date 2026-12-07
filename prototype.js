@@ -43,25 +43,10 @@ const sourceNames = new Set([
   "email",
   "referral",
 ]);
-let attribution = {};
-try {
-  attribution = JSON.parse(
-    sessionStorage.getItem("coffeelux:attribution") || "{}",
-  );
-} catch {
-  /* Storage may be disabled. */
-}
+const attribution = {};
 if (sourceNames.has(params.get("utm_source")?.toLowerCase()))
   attribution.source = params.get("utm_source").toLowerCase();
-for (const key of ["utm_campaign", "yclid"]) {
-  const value = params.get(key);
-  if (value && /^[a-zA-Z0-9_-]{1,128}$/.test(value)) attribution[key] = value;
-}
-try {
-  sessionStorage.setItem("coffeelux:attribution", JSON.stringify(attribution));
-} catch {
-  /* Forms remain usable without storage. */
-}
+// Campaign and click identifiers are not persisted by this version.
 
 const knownPages = [
   "home",
@@ -74,9 +59,6 @@ const knownPages = [
 let entryPage = page,
   selectedPath = "";
 try {
-  const saved = sessionStorage.getItem("coffeelux:entryPage");
-  if (knownPages.includes(saved)) entryPage = saved;
-  else sessionStorage.setItem("coffeelux:entryPage", page);
   const selected = sessionStorage.getItem("coffeelux:selectedPath");
   if (["purchase", "partnership"].includes(selected)) selectedPath = selected;
 } catch {

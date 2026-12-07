@@ -1,9 +1,8 @@
+import "./legal-consent.js";
 export function track(event, properties = {}) {
   let campaignSource = "direct";
   try {
-    const source = JSON.parse(
-      sessionStorage.getItem("coffeelux:attribution") || "{}",
-    ).source;
+    const source = new URLSearchParams(location.search).get("utm_source")?.toLowerCase();
     if (
       ["yandex", "google", "vk", "telegram", "email", "referral"].includes(
         source,
