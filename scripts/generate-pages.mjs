@@ -22,12 +22,16 @@ import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
   await readFile(new URL("../data/site.json", import.meta.url), "utf8"),
 );
+const homeSeo = {
+  title: "МСК — профессиональная кофемашина для кофейни в Москве",
+  description: `Рожковая кофемашина МСК: 2 высокие группы, бойлер ${site.specifications.boilerLitres} л, цена ${site.retailPrice}. Сборка в России, гарантия ${site.warranty}. Продажи в Москве и Московской области.`,
+};
 const pages = [
   [
     "",
     "Главная",
     "Профессиональная кофемашина МСК",
-    "Профессиональная кофемашина МСК российской сборки. Продажи кофейням Москвы и Московской области. Партнёрские условия для дистрибьюторов по России.",
+    homeSeo.description,
     "Обсудить партнёрство",
     "partneram/#request",
     "Кофемашина для кофейни",
@@ -268,7 +272,7 @@ for (const [
   const html =
     '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' +
     (page === ""
-      ? "Кофемашины МСК — покупка для кофейни и партнёрство"
+      ? homeSeo.title
       : page === "kofemashina"
         ? "Кофемашина МСК для кофейни — 240 000 ₽"
         : page === "partneram"
@@ -282,7 +286,7 @@ for (const [
         : intro) +
     '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
     (page === ""
-      ? "Кофемашины МСК — покупка для кофейни и партнёрство"
+      ? homeSeo.title
       : page === "partneram"
         ? "Дистрибуция кофемашин МСК — партнёрские условия"
         : title) +
@@ -304,6 +308,9 @@ for (const [
     '"><meta property="og:url" content="' +
     site.publicDemoUrl +
     (page ? page + "/" : "") +
+    (page === ""
+      ? '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2079"><meta property="og:image:height" content="756"><meta property="og:image:alt" content="Профессиональная кофемашина МСК на деревянной стойке — визуализация"><link rel="canonical" href="' + site.publicDemoUrl
+      : "") +
     '"><link rel="icon" href="' +
     p +
     'brand/msk-icon.png"><link rel="stylesheet" href="' +

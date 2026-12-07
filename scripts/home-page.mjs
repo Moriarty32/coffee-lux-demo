@@ -7,7 +7,7 @@ const path = (p, route, label, topic, source, kind = "hp-text-link") =>
 const icon = (name) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${{ phone: '<path d="M5 3 2 6c1 8 8 15 16 16l3-3-5-5-3 2c-3-1-5-3-6-6l2-3Z"/>', mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/>', telegram: '<path d="m2 10 20-8-4 20-7-6-4 3 1-7 11-7-9 10"/>', expand: '<path d="M14 3h7v7m0-7-8 8M10 21H3v-7m0 7 8-8"/>', info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/>' }[name] || ""}</svg>`;
 const photos = {
-  front: [1600, 1000, "Кофемашина МСК целиком"],
+  front: [1600, 1000, "Двухгруппная рожковая кофемашина МСК целиком"],
   controls: [1600, 900, "Панель управления МСК"],
   groups: [1200, 1000, "Две группы и манометр МСК"],
 };
@@ -24,7 +24,7 @@ export function homeContent(p, site) {
     section(
       "product",
       "product",
-      `<h2>Познакомьтесь с кофемашиной МСК</h2><div class="hp-product-layout"><div class="hp-gallery" aria-label="Изображения одной модели МСК"><div class="hp-gallery-frame"><button class="photo-button" type="button" aria-label="Увеличить выбранное изображение МСК">${picture(p, "front")}<span class="hp-expand">${icon("expand")}</span></button><button type="button" class="hp-gallery-arrow hp-prev" data-home-gallery-step="-1" aria-label="Предыдущее изображение">←</button><button type="button" class="hp-gallery-arrow hp-next" data-home-gallery-step="1" aria-label="Следующее изображение">→</button><span class="hp-gallery-count" aria-live="polite" aria-atomic="true">01 / 03</span></div><div class="hp-thumbs">${Object.entries(
+      `<h2>Двухгруппная кофемашина МСК</h2><div class="hp-product-layout"><div class="hp-gallery" aria-label="Изображения одной модели МСК"><div class="hp-gallery-frame"><button class="photo-button" type="button" aria-label="Увеличить выбранное изображение МСК">${picture(p, "front")}<span class="hp-expand">${icon("expand")}</span></button><button type="button" class="hp-gallery-arrow hp-prev" data-home-gallery-step="-1" aria-label="Предыдущее изображение">←</button><button type="button" class="hp-gallery-arrow hp-next" data-home-gallery-step="1" aria-label="Следующее изображение">→</button><span class="hp-gallery-count" aria-live="polite" aria-atomic="true">01 / 03</span></div><div class="hp-thumbs">${Object.entries(
         photos,
       )
         .map(
@@ -33,24 +33,51 @@ export function homeContent(p, site) {
         )
         .join(
           "",
-        )}</div><p class="hp-media-note">Одна модель МСК · визуализации по фотографии аппарата</p></div><div class="hp-product-copy">${checkList(["Две высокие группы", "Бойлер 10 л из нержавеющей стали", "Таймеры экстракции"], "hp-product-facts")}<p>Перед покупкой обсудим меню, пиковую нагрузку и условия подключения в вашей кофейне.</p><p>Комплектацию, поставку и необходимые работы согласуем для вашего объекта.</p><details open><summary>Краткие характеристики</summary><dl><div><dt>Экономайзер</dt><dd>Есть</dd></div><div><dt>Мощность ТЭНа</dt><dd>${s.heatingElementWatts} Вт</dd></div><div><dt>Габариты</dt><dd>${s.dimensionsMm.join(" × ")} мм</dd></div><div><dt>Масса</dt><dd>${s.weightKg} кг</dd></div></dl><p>Мощность указана для ТЭНа. Порядок осей габаритов — по паспорту.</p></details><div class="hp-links">${path(p, "kofemashina", "Все характеристики и комплектация →", "purchase", "product")}${request("Обсудить покупку", "purchase", "button")}</div><p class="hp-demo-caption">Форма — предпросмотр без отправки.</p></div></div>`,
+        )}</div><p class="hp-media-note">Одна модель МСК · визуализации по фотографии аппарата</p></div><div class="hp-product-copy">${checkList(["Две высокие группы", `Бойлер ${s.boilerLitres} л из нержавеющей стали`, "Таймеры экстракции"], "hp-product-facts")}<p>МСК — рожковая кофемашина для приготовления эспрессо. Перед покупкой обсудим меню, пиковую нагрузку и условия подключения в вашей кофейне.</p><p>Прямые продажи — в Москве и Московской области. Комплектацию, поставку и необходимые работы согласуем для вашего объекта.</p><details open><summary>Краткие характеристики</summary><dl><div><dt>Экономайзер</dt><dd>Есть</dd></div><div><dt>Мощность ТЭНа</dt><dd>${s.heatingElementWatts} Вт</dd></div><div><dt>Габариты</dt><dd>${s.dimensionsMm.join(" × ")} мм</dd></div><div><dt>Масса</dt><dd>${s.weightKg} кг</dd></div></dl><p>Мощность указана для ТЭНа. Порядок осей габаритов — по паспорту.</p></details><div class="hp-links">${path(p, "kofemashina", "Цена, характеристики и комплектация МСК →", "purchase", "product")}${request("Обсудить покупку", "purchase", "button")}</div><p class="hp-demo-caption">Форма — предпросмотр без отправки.</p></div></div>`,
     ) +
     section(
       "distribution",
       "distribution",
-      `<div class="hp-distribution-layout"><div><h2>Развивайте продажи<br>МСК в своём регионе</h2><p>Приглашаем поставщиков кофейного оборудования, сервисные компании и поставщиков кофе с клиентами среди заведений.</p><p>Добавьте МСК в свой ассортимент. Обсудим первую партию, региональные продажи и организацию обслуживания.</p></div><div class="hp-distribution-terms"><p class="hp-distribution-price"><strong>От 200 000 ₽</strong><span>за машину в партии</span></p><p class="hp-price-note">Цена зависит от партии.<br>Условия согласуем индивидуально.</p></div></div><ol class="hp-distribution-topics"><li><span>01</span>Партия, цена и оплата</li><li><span>02</span>Регион и работа с клиентами</li><li><span>03</span>Запуск оборудования и сервис</li></ol><div class="hp-distribution-actions">${request("Обсудить партнёрство", "partnership", "button")}${path(p, "partneram", "Партнёрская программа →", "partnership", "distribution")}<span class="hp-demo-caption">Форма — предпросмотр</span></div>`,
+      `<div class="hp-distribution-layout"><div><h2>Кофемашины МСК<br>для дистрибьюторов</h2><p>Приглашаем поставщиков кофейного оборудования, сервисные компании и поставщиков кофе с клиентами среди заведений.</p><p>Добавьте МСК в свой ассортимент. Обсудим первую партию для перепродажи, региональные продажи и организацию обслуживания.</p></div><div class="hp-distribution-terms"><p class="hp-distribution-price"><strong>${site.partnerPrice.replace(/^от\s*/i, "От ")}</strong><span>за машину в партии</span></p><p class="hp-price-note">Цена зависит от партии.<br>Условия согласуем индивидуально.</p></div></div><ol class="hp-distribution-topics"><li><span>01</span>Партия, цена и оплата</li><li><span>02</span>Регион и работа с клиентами</li><li><span>03</span>Запуск оборудования и сервис</li></ol><div class="hp-distribution-actions">${request("Обсудить партнёрство", "partnership", "button")}${path(p, "partneram", "Условия дистрибуции кофемашин МСК →", "partnership", "distribution")}<span class="hp-demo-caption">Форма — предпросмотр</span></div>`,
     ) +
     section(
       "service",
       "warranty",
-      `<h2>Гарантия и обслуживание</h2><div class="hp-service-scenarios"><div class="hp-warranty-value"><strong>1 год</strong><span>Гарантия<br>на машину</span></div><div><h3>Кофейням Москвы и области</h3><p>Сервисная команда МСК находится в Москве. Условия установки, выезда и обслуживания согласуем для вашего адреса.</p></div><div><h3>Региональным партнёрам</h3><p>До первой поставки определим, кто выполняет запуск, принимает обращения и организует местное обслуживание.</p></div></div><p class="hp-service-note">Порядок гарантийного обращения и работы с деталями фиксируется в условиях сотрудничества. Распределение расходов согласуем отдельно.</p><div class="hp-links"><a href="${p}servis/">Гарантия и обслуживание →</a><a href="${p}servis/#request" data-home-service>Обратиться в сервис →</a></div>`,
+      `<h2>Гарантия и сервис кофемашины МСК</h2><div class="hp-service-scenarios"><div class="hp-warranty-value"><strong>${site.warranty}</strong><span>Гарантия<br>на машину</span></div><div><h3>Кофейням Москвы и области</h3><p>Сервисная команда МСК находится в Москве. Условия установки, выезда и обслуживания согласуем для вашего адреса.</p></div><div><h3>Региональным партнёрам</h3><p>До первой поставки определим, кто выполняет запуск, принимает обращения и организует местное обслуживание.</p></div></div><p class="hp-service-note">Порядок гарантийного обращения и работы с деталями фиксируется в условиях сотрудничества. Распределение расходов согласуем отдельно.</p><div class="hp-links"><a href="${p}servis/">Гарантия и обслуживание МСК →</a><a href="${p}servis/#request" data-home-service>Обратиться в сервис →</a></div>`,
     ) +
     section(
       "assembly",
       "assembly",
-      `<h2>Сборка МСК в России</h2><div class="hp-assembly-layout"><div><p>Кофемашина собирается в России из комплектующих китайского производства.</p><p>Изучите устройство машины, характеристики и информацию о сборке.</p><a class="hp-text-link" href="${p}proizvodstvo/">Подробнее о сборке МСК →</a></div><figure><div class="hp-assembly-images"><button class="photo-button" type="button" aria-label="Увеличить панель управления">${picture(p, "controls")}</button><button class="photo-button" type="button" aria-label="Увеличить рабочую зону">${picture(p, "groups")}</button></div><figcaption>Корпус и рабочая зона МСК · визуализации по фото аппарата</figcaption></figure></div>`,
-    )
+      `<h2>Сборка МСК в России</h2><div class="hp-assembly-layout"><div><p>Кофемашина собирается в России из комплектующих китайского производства.</p><p>Изучите устройство машины, характеристики и информацию о сборке.</p><a class="hp-text-link" href="${p}proizvodstvo/">Как собирают кофемашину МСК →</a></div><figure><div class="hp-assembly-images"><button class="photo-button" type="button" aria-label="Увеличить панель управления">${picture(p, "controls")}</button><button class="photo-button" type="button" aria-label="Увеличить рабочую зону">${picture(p, "groups")}</button></div><figcaption>Корпус и рабочая зона МСК · визуализации по фото аппарата</figcaption></figure></div>`,
+    ) +
+    homeQuestions(p, site)
   );
+}
+function homeQuestions(p, site) {
+  const s = site.specifications;
+  const questions = [
+    [
+      "Сколько стоит купить МСК для кофейни?",
+      `${site.retailPrice} за кофемашину. Комплектацию, сроки и стоимость поставки согласуем до заказа. Условия установки и выезда сервисной команды зависят от адреса.`,
+      "kofemashina/#purchase-steps", "Цена и условия покупки МСК →",
+    ],
+    [
+      "Подойдёт ли двухгруппная МСК вашей кофейне?",
+      `У модели две высокие группы и бойлер ${s.boilerLitres} л. Для выбора важны меню, число бариста и нагрузка в пиковые часы. Обсудим эти условия перед заказом.`,
+      "kofemashina/#specifications", "Характеристики и комплектация МСК →",
+    ],
+    [
+      "Что учесть перед установкой?",
+      `Габариты машины — ${s.dimensionsMm.join(" × ")} мм, масса — ${s.weightKg} кг. Мощность ТЭНа — ${s.heatingElementWatts} Вт. Порядок осей габаритов и требования к питанию, воде и сливу нужно уточнить по паспорту перед подготовкой стойки.`,
+      "kofemashina/#installation", "Размеры и подключение кофемашины →",
+    ],
+    [
+      "Можно ли продавать МСК в другом регионе?",
+      `Приглашаем региональных дистрибьюторов. Партнёрская цена — ${site.partnerPrice} за машину в партии для перепродажи. Объём закупки, поставку и организацию местного сервиса обсуждаем индивидуально.`,
+      "partneram/", "Партнёрство с МСК в вашем регионе →",
+    ],
+  ];
+  return section("questions", "buying-questions", `<div class="hp-questions-heading"><h2>Перед покупкой кофемашины</h2><p>Цена, подбор и подготовка стойки — что обсудить до заказа МСК.</p></div><div class="hp-questions-list">${questions.map(([question, answer, route, label]) => `<div class="hp-question"><h3>${question}</h3><div><p>${answer}</p><a class="hp-text-link" href="${p}${route}">${label}</a></div></div>`).join("")}</div>`);
 }
 const field = (label, name, auto, type = "text") =>
   `<label class="hp-field-${name}"><span ${name === "city" ? "data-home-city-label" : ""}>${label}</span><input name="${name}" type="${type}" autocomplete="${auto}" ${["city", "contact"].includes(name) ? "required" : ""} aria-describedby="hp-error-${name}"><span class="error" id="hp-error-${name}" data-error="${name}"></span></label>`;

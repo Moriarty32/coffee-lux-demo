@@ -443,6 +443,59 @@ body[data-page=""] .prototype-note {
 .hp-request {
   background: #f2f0e9;
 }
+.hp-questions {
+  padding-block: 48px;
+  border-top: 1px solid #d1d1c7;
+}
+.hp-questions-heading {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 32px;
+}
+.hp-questions-heading h2 {
+  margin-bottom: 0 !important;
+  max-width: 13em !important;
+  text-wrap: balance;
+}
+.hp-questions-heading p {
+  max-width: 36em;
+  margin: 0;
+  color: #5b6156;
+}
+.hp-question {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  padding-block: 24px;
+  border-top: 1px solid #d1d1c7;
+}
+.hp-question > * {
+  min-width: 0;
+}
+.hp-question h3 {
+  max-width: 25em;
+  text-wrap: balance;
+  margin-bottom: 0 !important;
+}
+.hp-question p {
+  max-width: 40em;
+  margin: 0 0 10px;
+}
+.hp-question a {
+  display: inline-block;
+}
+@media (max-width: 800px) {
+  .hp-questions-heading,
+  .hp-question {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .hp-questions-heading {
+    margin-bottom: 24px;
+  }
+}
 .hp-request-layout {
   display: grid;
   grid-template-columns: 0.85fr 1.6fr;
