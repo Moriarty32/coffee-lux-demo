@@ -1,0 +1,46 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-12-07",
+  "intent": "Generate photographic layers for partners hero using the user's dark showroom screenshot as composition reference and assets/home-viewport/machine.png as product identity reference.",
+  "assets": [
+    {
+      "file": "background.png",
+      "nativeSize": [
+        1896,
+        830
+      ],
+      "requestedSize": [
+        2560,
+        1120
+      ],
+      "prompt": "Use case: product-mockup. Generate a photorealistic EMPTY premium espresso-machine showroom backdrop for the MSK partners website hero. The screenshot with Russian headline is the exact visual/composition reference; the isolated espresso machine is product reference only and must NOT be placed in the foreground of this backdrop. Output a high-detail wide landscape photograph, target 2560 x 1120 pixels (16:7 panorama). Recreate the reference atmosphere: deep nearly black olive-green softly blurred wall across the left 58%, warm amber-lit vertical walnut slats on the right, a very small heavily defocused espresso machine on a distant rear counter at the far right, a few soft green plant leaves in the upper-right corner. A broad polished dark honey-walnut foreground counter spans the entire lower 32% of the image with realistic natural longitudinal wood grain, warm reflected light and the front edge near the very bottom. Keep the surface empty with generous clear space at lower right for a separately layered large product photograph. Left half must stay very dark, uncluttered and low contrast for white live website text. Camera almost frontal and slightly elevated as in the screenshot, premium commercial interior photography, soft cinematic tungsten light and deep green shadows. Full continuous scene edge to edge, no seams, artificial rectangular panels or frames. NO foreground machine, NO large objects on the foreground counter, NO people, NO cups, NO text, NO letters, NO website typography, NO UI controls, NO logos or watermark. This is only the photographic environment, not a screenshot."
+    },
+    {
+      "file": "machine.png",
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "requestedSize": [
+        2400,
+        1600
+      ],
+      "transparentBackground": true,
+      "prompt": "Use case: product-mockup, identity-preserve product cutout. The isolated stainless MSK machine photograph is the immutable product identity reference; the dark showroom website screenshot is a lighting and camera reference only. Generate a highly detailed photorealistic cutout of the EXACT SAME MSK two-group espresso machine, target 2400 x 1600 pixels landscape 3:2. Near-frontal three-quarter view from the right and slightly above, matching the machine in the screenshot. Whole appliance inside the canvas, every corner, tray, wand and foot visible with 5% safe margins; machine about 90% of image width. Preserve precise rectangular proportions, brushed stainless front and rim, matte black right side, glossy black fascia, exactly three ivory rectangular switches, small cyan central timer, large black round controls at far left and far right, analog gauge at left of front panel, two recessed brew groups without portafilter handles, two slim stainless steam wands with ribbed black grips, perforated stainless drip tray and short steel cylinder feet. Preserve the small existing factory badge in its existing position without inventing large branding. Soft warm amber highlights from upper right, realistic restrained brushed-steel grain, clean joins and physically plausible reflections, no exaggerated gold metal. Genuine TRANSPARENT alpha background including gaps beneath appliance and around wands. Absolutely no opaque or translucent beige/gray background, no bright halo, no glowing outline, no table, no floor, no shadow plane. At most a very subtle dark transparent contact shadow directly under feet. NO people, NO props, NO cups, NO portafilters, NO added components, NO UI, NO captions or watermark. Prioritize accurate product construction and clean anti-aliased transparency."
+    },
+    {
+      "file": "background-mobile.png",
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "requestedSize": [
+        1024,
+        1536
+      ],
+      "reference": "background.png",
+      "prompt": "Use case: product-mockup. Make a portrait mobile-web adaptation of the supplied EMPTY dark olive and amber walnut espresso showroom backdrop. The supplied landscape photograph is the immutable style/material/lighting reference. Target 1024 x 1536 portrait 2:3. Same premium photorealistic showroom and camera, restrained warm tungsten highlights, dark olive-black wall, natural polished walnut counter. Recompose for a tall smartphone hero: upper 65% is calm very dark olive wall with generous uninterrupted space for white live text, tiny soft amber walnut slats confined to the far right edge; lower 35% is a broad empty polished wood counter in perspective, suitable for a separate espresso machine cutout over it. Warm realistic wood grain, counter front edge near bottom, subtle depth of field. No machine in foreground OR background, no people, no accessories, no lettering, no typography, no UI, no logos or watermark. No seams, frames or rectangular overlays. Match the reference colors exactly; do not make a beige or bright room."
+    }
+  ],
+  "exports": "public/images/partner-hero-dark/: background.webp 1896x830; background-1280.webp 1280x560; background-mobile.webp 1024x1536; background-mobile-640.webp 640x960; lossless machine.webp 1536x1024, machine-1100.webp 1100x733, machine-800.webp 800x533. Downsampled or format-converted only; no upscaling or compositing of bitmap source files."
+}
