@@ -2,11 +2,14 @@
 :root {
   --site-content-max: 1320px;
   --site-gutter: 32px;
+  --site-safe-gutter:max(var(--site-gutter),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+  background:#fbfaf7;
+  color-scheme:light;
   --site-section-space: 40px;
   scrollbar-gutter: stable;
 }
 html body[data-page] :is(.site-header, main, footer) .container {
-  width: min(var(--site-content-max), calc(100% - var(--site-gutter) * 2));
+  width: min(var(--site-content-max), calc(100% - var(--site-safe-gutter) * 2));
   max-width: var(--site-content-max);
   min-width: 0;
   margin-inline: auto;

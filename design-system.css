@@ -42,6 +42,7 @@ html body[data-page] main form :is(input:not([type=hidden]):not([type=checkbox])
  background:var(--msk-paper); border:1px solid #aeb3a4; border-radius:var(--msk-radius); color:var(--msk-ink); min-height:48px; font-size:1rem; line-height:1.5; padding:10px 12px;
 }
 html body[data-page] main form textarea { min-height:112px; }
+html body[data-page] main form select { min-width:0; max-width:100%; overflow:hidden; text-overflow:ellipsis; appearance:none; -webkit-appearance:none; padding-right:36px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='m4 6 4 4 4-4' stroke='%23535c49' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-size:16px; background-position:right 12px center; }
 html body[data-page] main form label { font-size:.875rem; line-height:1.5; }
 body[data-page] main form :is(input,textarea)::placeholder { color:#646b5b; opacity:1; }
 body[data-page] main form :is(input,textarea,select):focus-visible { outline:2px solid var(--msk-accent); outline-offset:3px; }
@@ -78,3 +79,7 @@ html body[data-page] main :is(.hp-media-note,.hp-demo-caption,.hp-product detail
  html body[data-page] :is(.bp-subnav,.ap-local-nav,.sv-local-nav) > .container { display:flex; flex-wrap:wrap; justify-content:flex-start; overflow:visible; gap:0 20px; padding-block:8px; }
  html body[data-page] :is(.bp-subnav,.ap-local-nav,.sv-local-nav) a { flex:0 1 auto; padding:8px 0; border:0; white-space:normal; }
 }
+
+/* Full-bleed iPhone viewport: protect controls and footer from the sensor housing/home indicator. */
+html body[data-page] #feedback-dialog { padding-top:max(12px,env(safe-area-inset-top,0px)); padding-right:max(12px,env(safe-area-inset-right,0px)); padding-bottom:max(12px,env(safe-area-inset-bottom,0px)); padding-left:max(12px,env(safe-area-inset-left,0px)); }
+html body[data-page] footer { padding-bottom:max(24px,env(safe-area-inset-bottom,0px)); }

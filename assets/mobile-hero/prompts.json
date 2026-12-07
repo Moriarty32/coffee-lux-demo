@@ -1,0 +1,15 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Edit the supplied complete MSK machine photo into a premium DARK mobile website hero photograph. Output 1536x1024 landscape 3:2, opaque. Preserve exact machine geometry, fascia, knobs, three ivory buttons, two high groups, gauge, steam wands, drip tray, feet, brushed satin silver steel, camera view and proportions from supplied reference. Change environment and light only: background wall dark nearly black olive (#171d11) with subdued warm vertical walnut slats on far right only, no people, no other equipment or text. Machine stands solidly on a broad polished walnut tabletop: all feet touching the SAME table plane with realistic dark contact shadows. CRITICAL: table extends well beyond the feet and machine toward every side. Do NOT show a table front edge or drop-off anywhere in this frame, including bottom; image bottom is continuous wood surface. Whole machine and all feet completely in view with 9% horizontal margins, 8% above top, 10% below feet. Top edge of frame must be a plain dark olive shadow so it blends with dark website text area above. Warm studio reflections, elegant real stainless steel not gold; realistic wood texture and coherent perspective. No cutout, no transparency, no collage seam, no detached legs, no levitating machine, no enlarged or distorted controls. This is one coherent photograph of product plus table, not a website screenshot.",
+  "reference": "assets/design-audit/service-care.png",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "source": "assets/mobile-hero/machine-on-table.png",
+  "exports": [
+    "public/images/mobile-hero/machine-on-table.webp",
+    "public/images/mobile-hero/machine-on-table-800.webp"
+  ],
+  "notes": "Opaque integrated photo. Machine, feet, contact shadows and tabletop scale as one image. No upscaling."
+}
