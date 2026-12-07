@@ -16,6 +16,7 @@ import {
   contactsForm,
   contactsFooter,
 } from "./contact-reference-page.mjs";
+import { feedbackModal } from "./feedback-modal.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
@@ -330,7 +331,11 @@ for (const [
         site.publicDemoUrl +
         'kontakty/"><link rel="stylesheet" href="../contact-reference.css"><script type="module" src="../contact-reference.js"></script>'
       : "") +
-    '</head><body data-page="' +
+    '<link rel="stylesheet" href="' +
+    p +
+    'feedback-modal.css"><script type="module" src="' +
+    p +
+    'feedback-modal.js"></script></head><body data-page="' +
     page +
     '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
     p +
@@ -398,6 +403,7 @@ for (const [
                   '</p></div><nav aria-label="Навигация в подвале">' +
                   nav +
                   '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+    feedbackModal(p) +
     '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Юридические тексты будут добавлены после согласования.</p></dialog></body></html>';
   await writeFile(
     new URL("../" + (page ? page + "/" : "") + "index.html", import.meta.url),

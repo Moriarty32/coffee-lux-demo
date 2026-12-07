@@ -257,7 +257,7 @@ document.querySelectorAll("[data-privacy]").forEach((button) =>
     privacyDialog.showModal();
   }),
 );
-for (const dialog of document.querySelectorAll("dialog")) {
+for (const dialog of document.querySelectorAll("dialog:not(.fb-dialog)")) {
   dialog
     .querySelector("[data-close]")
     .addEventListener("click", () => dialog.close());
