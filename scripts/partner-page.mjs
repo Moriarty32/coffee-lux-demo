@@ -1,3 +1,4 @@
+import { sharedHero } from "./shared-hero.mjs";
 const cta = (
   label = "Обсудить партнёрские условия",
   context = "partnership",
@@ -19,7 +20,7 @@ const checks = (items, cls = "") =>
   `<ul class="pt-checks ${cls}">${items.map((x) => `<li>${x}</li>`).join("")}</ul>`;
 const partnerAmount = (site) => site.partnerPrice.replace(/^от\s*/i, "От ").replace(/\s/g, "&nbsp;");
 export function partnerHero(p, site) {
-  return `<nav class="pt-breadcrumbs" aria-label="Хлебные крошки"><ol class="container"><li><a href="${p}">Главная</a></li><li aria-current="page"><span aria-hidden="true">/</span> Партнёрам</li></ol></nav><section class="pt-hero"><picture><source media="(max-width:1100px)" srcset="${p}images/partners-v2/machine-front-800.webp 800w, ${p}images/partners-v2/machine-front.webp 1600w" sizes="100vw" width="1600" height="1000"><img src="${p}images/partners-v2/hero.webp" srcset="${p}images/partners-v2/hero-1280.webp 1280w, ${p}images/partners-v2/hero.webp 2400w" sizes="100vw" width="2400" height="1150" alt="Профессиональная рожковая кофемашина МСК на стойке — предметная визуализация" fetchpriority="high"></picture><div class="container"><div class="pt-hero-copy"><p class="eyebrow">Дистрибьюторам и региональным партнёрам</p><h1>Развивайте продажи <br>кофемашин МСК <br>в своём регионе</h1><p class="pt-intro">Двухгруппная рожковая кофемашина МСК российской сборки для региональных продаж.</p><div class="pt-hero-price"><strong>${partnerAmount(site)}</strong><span>за кофемашину<br>в партии</span></div><p class="pt-price-condition">Партия для перепродажи. Цена зависит от объёма; условия согласуем индивидуально.</p><div class="pt-hero-actions">${cta()}<a href="#partner-product" data-partner-interest="product">Изучить кофемашину ↓</a></div><p class="pt-fact-note">Российская сборка <span>·</span> Гарантия ${site.warranty}</p></div></div></section><div class="pt-benefits"><div class="container">${[
+  return sharedHero("partneram", p, site) + `<div class="pt-benefits"><div class="container">${[
     ["Дополните ассортимент", "Предлагайте МСК вашим клиентам"],
     ["Согласуйте первую партию", "Объём, оплата и поставка под вашу задачу"],
     ["Общайтесь напрямую", "Обсуждайте условия с командой МСК"],

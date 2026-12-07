@@ -121,6 +121,11 @@ function target(link) {
     doc = "",
     role = "",
     place = "";
+  if (Object.hasOwn(topics, d.heroRequest)) {
+    topic = d.heroRequest;
+    ctx = Object.hasOwn(contextLabels, d.heroContext) ? d.heroContext : "general";
+    if (topic === "service") sub = "operation";
+  }
   if (Object.hasOwn(topics, d.homeRequest)) topic = d.homeRequest;
   if (Object.hasOwn(topics, d.assemblyRequest)) topic = d.assemblyRequest;
   if (d.partnerCta !== undefined) {

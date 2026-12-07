@@ -1,3 +1,4 @@
+import { sharedHero } from "./shared-hero.mjs";
 import {
   data,
   approved,
@@ -98,7 +99,7 @@ export function contactsHero(p, site, config = data) {
       : proto
         ? "График связи уточняется · время МСК"
         : "График связи будет опубликован после подтверждения";
-  return `<section class="ct-hero" id="contact-channels"><picture class="ct-hero-picture"><source media="(max-width:1100px)" srcset="${p}images/contact-reference/hero-mobile-480.webp 480w, ${p}images/contact-reference/hero-mobile.webp 724w" sizes="100vw" width="724" height="2172"><source media="(max-width:1350px)" srcset="${p}images/contact-reference/hero-1280.webp 1280w, ${p}images/contact-reference/hero.webp 2172w" sizes="100vw" width="2172" height="724"><img src="${p}images/contact-reference/hero.webp" srcset="${p}images/contact-reference/hero-1280.webp 1280w, ${p}images/contact-reference/hero.webp 2172w" sizes="100vw" width="2172" height="724" alt="Кофемашина МСК целиком на стойке — предметная визуализация" fetchpriority="high"></picture><div class="container ct-hero-inner"><nav class="ct-breadcrumbs" aria-label="Хлебные крошки"><a href="${p}">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Контакты</span></nav><div class="ct-hero-copy"><div class="ct-title-row"><h1>Контакты МСК</h1>${proto ? `<span class="ct-demo-badge">${all.length ? "Макет страницы" : "Демонстрационные контакты"}</span>` : ""}</div><p class="ct-intro">Покупка кофемашины, сотрудничество или вопрос по оборудованию — выберите удобный способ связи.</p><div class="ct-direct-channels">${row("phone", phone)}${row("email", email)}</div><p class="ct-schedule">${icon("clock")}<span>${schedule}</span></p>${
+  return sharedHero("kontakty", p, site, config) + `<section class="shared-contact-channels" id="direct-channels"><div class="container"><h2>Прямые каналы связи</h2><div class="ct-direct-channels">${row("phone", phone)}${row("email", email)}</div><p class="ct-schedule">${icon("clock")}<span>${schedule}</span></p>${
     messengerMarkup
       ? `<div class="ct-messengers"><span>${messengers.length ? "Написать удобным способом" : "Пример каналов связи"}</span><div>${messengerMarkup}</div>${
           messengers.some((c) => c.hours)
@@ -109,7 +110,7 @@ export function contactsHero(p, site, config = data) {
             : ""
         }</div>`
       : ""
-  }<div class="ct-hero-actions">${ask("Оставить обращение")}<a class="ct-link" href="#visits">Адрес и проезд <span aria-hidden="true">↓</span></a></div></div></div></section>`;
+  }</div></section>`;
 }
 function demoMap(p) {
   return `<div class="ct-demo-map" data-ct-demo-map><div class="ct-map-art"><img src="${p}images/contact-reference/map-demo.svg" width="1000" height="560" alt="Абстрактные кварталы и улицы для макета. Это не реальная карта и не адрес МСК." loading="lazy"></div><div class="ct-map-overlay"><h3>Демонстрационная схема</h3><p>Карта появится после подтверждения адреса</p></div><div class="ct-demo-pin" aria-label="Пример метки, не точка компании">${icon("pin")}<span>Пример метки</span></div><div class="ct-map-controls"><button type="button" data-ct-map-expand aria-label="Увеличить демонстрационную схему" disabled>${icon("expand")}</button><div><button type="button" data-ct-map-zoom="1" aria-label="Приблизить демонстрационную схему" disabled>+</button><button type="button" data-ct-map-zoom="-1" aria-label="Отдалить демонстрационную схему" disabled>−</button></div></div><span class="ct-map-scale ct-visually-hidden" aria-live="polite"></span></div>`;

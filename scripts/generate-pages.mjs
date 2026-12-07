@@ -401,7 +401,7 @@ for (const [
       : "") +
     '<link rel="stylesheet" href="' +
     p +
-    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><link rel="stylesheet" href="' + p + 'site-layout.css"><link rel="stylesheet" href="' + p + 'legal.css"><script type="module" src="' +
+    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><link rel="stylesheet" href="' + p + 'site-layout.css"><link rel="stylesheet" href="' + p + 'legal.css"><link rel="stylesheet" href="' + p + 'shared-hero.css"><script type="module" src="' + p + 'shared-hero.js"></script><script type="module" src="' +
     p +
     'feedback-modal.js"></script></head><body data-page="' +
     page +
