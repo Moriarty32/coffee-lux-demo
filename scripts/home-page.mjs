@@ -1,3 +1,5 @@
+import { data as contactData, channels } from "../contact-config.mjs";
+const esc = value => String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 import { sharedHero } from "./shared-hero.mjs";
 const section = (kind, id, html) =>
   `<section class="hp-section hp-${kind}" id="${id}"><div class="container">${html}</div></section>`;
@@ -6,7 +8,7 @@ const request = (label, topic, kind = "hp-text-link") =>
 const path = (p, route, label, topic, source, kind = "hp-text-link") =>
   `<a class="${kind}" href="${p}${route}/" data-home-path="${topic}" data-home-source="${source}">${label}</a>`;
 const icon = (name) =>
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${{ phone: '<path d="M5 3 2 6c1 8 8 15 16 16l3-3-5-5-3 2c-3-1-5-3-6-6l2-3Z"/>', mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/>', telegram: '<path d="m2 10 20-8-4 20-7-6-4 3 1-7 11-7-9 10"/>', expand: '<path d="M14 3h7v7m0-7-8 8M10 21H3v-7m0 7 8-8"/>', info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/>' }[name] || ""}</svg>`;
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${{ pin: '<path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="3"/>', phone: '<path d="M5 3 2 6c1 8 8 15 16 16l3-3-5-5-3 2c-3-1-5-3-6-6l2-3Z"/>', mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/>', telegram: '<path d="m2 10 20-8-4 20-7-6-4 3 1-7 11-7-9 10"/>', expand: '<path d="M14 3h7v7m0-7-8 8M10 21H3v-7m0 7 8-8"/>', info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/>' }[name] || ""}</svg>`;
 const photos = {
   front: [1600, 1000, "Двухгруппная рожковая кофемашина МСК целиком"],
   controls: [1600, 900, "Панель управления МСК"],
@@ -92,21 +94,10 @@ export function homeForm(p, site) {
     section(
       "contacts",
       "contacts",
-      `<h2>Свяжитесь с МСК</h2><div class="hp-contact-channels" aria-label="Каналы готовятся к подключению">${[
-        ["phone", "Телефон МСК"],
-        ["mail", "Email МСК"],
-        ["telegram", "Мессенджеры"],
-      ]
-        .map(
-          ([i, t]) =>
-            `<div>${icon(i)}<span>${t}<small>Готовится к подключению</small></span></div>`,
-        )
-        .join(
-          "",
-        )}</div><div class="hp-contacts-bottom"><a class="hp-text-link" href="${p}kontakty/">Все контакты и схема проезда →</a><p>Рабочие контакты и адрес будут опубликованы после подтверждения.</p></div>`,
+      `<h2>Свяжитесь с МСК</h2><div class="hp-contact-channels" aria-label="Контакты компании"><div>${icon("phone")}<span><a href="${esc(channels().find(c=>c.id==='phone')?.href || '#request')}">${esc(contactData.common.phone.display)}</a><small>Телефон компании</small></span></div><div>${icon("pin")}<span>${esc(contactData.company.actualAddress)}<small>Визит согласуйте по телефону</small></span></div><div>${icon("info")}<span>${esc(contactData.company.legalName)}<small>ИНН ${esc(contactData.company.inn)}</small></span></div></div><div class="hp-contacts-bottom"><a class="hp-text-link" href="${p}kontakty/">Все контакты и реквизиты →</a><p>График связи и возможность посещения уточняйте по телефону.</p></div>`,
     )
   );
 }
 export function homeFooter(p, nav) {
-  return `<footer class="hp-footer"><div class="container"><div class="hp-footer-top"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav}</nav></div><div class="hp-footer-bottom"><span>© МСК, 2026</span><button type="button" data-privacy>О данных формы</button><p id="demo-info">Демонстрационный сайт. Изображения — визуализации. Рабочие контакты и приём обращений готовятся к подключению.</p></div></div></footer>`;
+  return `<footer class="hp-footer"><div class="container"><div class="hp-footer-top"><a class="brand" href="${p}" aria-label="МСК — главная"><img src="${p}brand/msk-logo.webp" width="800" height="180" alt="МСК — кофемашины"></a><nav aria-label="Навигация в подвале">${nav}</nav></div><div class="hp-footer-bottom"><span>© МСК, 2026</span><button type="button" data-privacy>О данных формы</button><p id="demo-info">Демонстрационный сайт. Изображения — визуализации. Телефон и реквизиты компании опубликованы. Формы работают в деморежиме.</p></div></div></footer>`;
 }

@@ -1678,3 +1678,7 @@ body[data-page="kontakty"] .site-header .button {
 .ct-messenger-hours > span {
   display: block;
 }
+.ct-location-summary { width:100%; max-width:430px; }
+.ct-location-summary > svg { width:40px; height:40px; margin-bottom:18px; color:#93442f; }
+.ct-location-summary h3 { margin-bottom:16px; }
+.ct-location-summary p { max-width:34ch; }

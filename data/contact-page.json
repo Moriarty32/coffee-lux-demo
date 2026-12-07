@@ -1,14 +1,14 @@
 {
-  "source": "Задание и референс страницы «Контакты», предоставлены клиентом 03.12.2026. Реальные контакты, адреса и контрагент не подтверждены.",
+  "source": "Карточка учёта ООО «Кофе-Люкс», предоставлена пользователем в переписке 07.12.2026 с поручением разместить сведения на сайте.",
   "common": {
     "phone": {
-      "display": null,
-      "uri": null,
-      "confirmed": false,
-      "source": null,
-      "confirmedAt": null,
-      "purpose": null,
-      "owner": null,
+      "display": "+7 (985) 764-88-84",
+      "uri": "tel:+79857648884",
+      "confirmed": true,
+      "source": "Карточка учёта ООО «Кофе-Люкс», предоставлена пользователем в переписке 07.12.2026 с поручением разместить сведения на сайте.",
+      "confirmedAt": "2026-12-07",
+      "purpose": "Общий контакт компании",
+      "owner": "ООО «Кофе-Люкс»",
       "hours": null
     },
     "email": {
@@ -31,35 +31,72 @@
   },
   "directions": {
     "purchase": {
-      "channelIds": []
+      "channelIds": [
+        "phone"
+      ]
     },
     "partnership": {
-      "channelIds": []
+      "channelIds": [
+        "phone"
+      ]
     },
     "service": {
       "channelIds": []
     },
     "general": {
-      "channelIds": []
+      "channelIds": [
+        "phone"
+      ]
     }
   },
-  "places": [],
+  "places": [
+    {
+      "id": "company-office",
+      "title": "ООО «Кофе-Люкс»",
+      "purpose": "office",
+      "purposeLabel": "Фактический адрес компании",
+      "address": "123022, г. Москва, ул. 1905 года, д. 19, оф. 84",
+      "confirmed": true,
+      "source": "Карточка учёта ООО «Кофе-Люкс», предоставлена пользователем в переписке 07.12.2026 с поручением разместить сведения на сайте.",
+      "confirmedAt": "2026-12-07",
+      "visitable": null,
+      "hours": null,
+      "visitRule": "Возможность визита, время приёма и передачу оборудования уточняйте по телефону.",
+      "contactLabel": "+7 (985) 764-88-84",
+      "mapVerified": false,
+      "searchUrl": "https://yandex.ru/maps/?text=123022%2C%20%D0%B3.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D1%83%D0%BB.%201905%20%D0%B3%D0%BE%D0%B4%D0%B0%2C%20%D0%B4.%2019%2C%20%D0%BE%D1%84.%2084"
+    }
+  ],
   "company": {
-    "confirmed": false,
-    "source": null,
-    "confirmedAt": null,
-    "legalName": null,
-    "entityType": null,
-    "brandRelation": null,
-    "inn": null,
-    "ogrn": null,
+    "confirmed": true,
+    "source": "Карточка учёта ООО «Кофе-Люкс», предоставлена пользователем в переписке 07.12.2026 с поручением разместить сведения на сайте.",
+    "confirmedAt": "2026-12-07",
+    "legalName": "ООО «Кофе-Люкс»",
+    "entityType": "ooo",
+    "brandRelation": "Юридическое лицо, представленное на сайте МСК, — ООО «Кофе-Люкс».",
+    "inn": "7703711699",
+    "ogrn": "1097746776896",
     "ogrnip": null,
-    "kpp": null,
-    "legalAddress": null,
+    "kpp": "770301001",
+    "legalAddress": "123022, г. Москва, ул. 1905 года, д. 19, оф. 84",
     "postalAddress": null,
     "documentContact": null,
     "bankDetails": null,
-    "card": null
+    "card": {
+      "url": "documents/kofe-lux-company-card.txt",
+      "format": "TXT",
+      "confirmed": true,
+      "source": "Карточка учёта ООО «Кофе-Люкс», предоставлена пользователем в переписке 07.12.2026 с поручением разместить сведения на сайте.",
+      "confirmedAt": "2026-12-07"
+    },
+    "actualAddress": "123022, г. Москва, ул. 1905 года, д. 19, оф. 84",
+    "director": "Кудрявцев Сергей Николаевич",
+    "okpo": "64446408",
+    "okved": "52.27.36",
+    "bankName": "Филиал «Центральный» Банка ВТБ (ПАО) в г. Москве",
+    "settlementAccount": "40702810300120011756",
+    "correspondentAccount": "30101810145250000411",
+    "bik": "044525411"
   },
   "form": {
     "endpoint": null,

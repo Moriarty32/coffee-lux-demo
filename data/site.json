@@ -1,14 +1,18 @@
 {
   "mode": "prototype",
   "brand": "МСК",
-  "companyName": null,
+  "companyName": "ООО «Кофе-Люкс»",
   "retailPrice": "240 000 ₽",
   "partnerPrice": "от 200 000 ₽",
   "partnerCondition": "за машину при закупке партии. Конкретная цена зависит от объёма и согласуется отдельно.",
   "warranty": "1 год",
   "origin": "Сборка в России из комплектующих китайского производства",
   "geography": "Прямые продажи в Москве и Московской области. Условия установки, выезда и обслуживания согласуются для конкретного адреса.",
-  "contacts": null,
+  "contacts": {
+    "phone": "+7 (985) 764-88-84",
+    "phoneUri": "tel:+79857648884",
+    "address": "123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
+  },
   "specifications": {
     "source": "Описание машины «Современная классика» на изображении, предоставленном клиентом в переписке",
     "groups": 2,
@@ -18,7 +22,11 @@
     "extractionTimer": true,
     "economizer": true,
     "heatingElementWatts": 3500,
-    "dimensionsMm": [625, 425, 495],
+    "dimensionsMm": [
+      625,
+      425,
+      495
+    ],
     "dimensionsOrder": null,
     "weightKg": 46
   },

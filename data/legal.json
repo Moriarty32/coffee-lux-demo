@@ -1,21 +1,21 @@
 {
   "status": "draft",
-  "version": "2026-12-07-draft-1",
+  "version": "2026-12-07-draft-2",
   "updatedAt": "2026-12-07",
   "approvedBy": null,
   "approvedAt": null,
   "operator": {
-    "name": null,
-    "inn": null,
-    "registrationNumber": null,
-    "address": null,
+    "name": "ООО «Кофе-Люкс»",
+    "inn": "7703711699",
+    "registrationNumber": "1097746776896",
+    "address": "123022, г. Москва, ул. 1905 года, д. 19, оф. 84",
     "privacyEmail": null,
-    "requestAddress": null
+    "requestAddress": "123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
   },
   "productionUrl": null,
   "retentionSchedule": null,
   "processors": [],
   "processingLocation": null,
   "backendConsentAuditConfirmed": false,
-  "source": "Проект документов для текущего демонстрационного сайта. Перед рабочим запуском владелец подтверждает оператора, сроки, получателей, размещение данных и порядок обработки обращений."
+  "source": "Карточка учёта ООО «Кофе-Люкс», предоставлена пользователем в переписке 07.12.2026 с поручением разместить сведения на сайте. Условия обработки данных и рабочая отправка ещё не утверждены."
 }

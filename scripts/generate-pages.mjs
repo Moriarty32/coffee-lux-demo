@@ -1,3 +1,4 @@
+import { companySchema, generateCompanyCard } from './company-data.mjs';
 import { generateLegalPages } from "./legal-pages.mjs";
 import { decorateLegalForms, legalLinks } from "./legal-components.mjs";
 import { partnerHero, partnerForm, partnerFooter } from "./partner-page.mjs";
@@ -25,6 +26,7 @@ import { readFile, writeFile } from "node:fs/promises";
 const site = JSON.parse(
   await readFile(new URL("../data/site.json", import.meta.url), "utf8"),
 );
+await generateCompanyCard();
 const homeSeo = {
   title: "МСК — профессиональная кофемашина для кофейни в Москве",
   description: `Рожковая кофемашина МСК: 2 высокие группы, бойлер ${site.specifications.boilerLitres} л, цена ${site.retailPrice}. Сборка в России, гарантия ${site.warranty}. Продажи в Москве и Московской области.`,
@@ -403,7 +405,7 @@ for (const [
     p +
     'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><link rel="stylesheet" href="' + p + 'site-layout.css"><link rel="stylesheet" href="' + p + 'legal.css"><link rel="stylesheet" href="' + p + 'shared-hero.css"><script type="module" src="' + p + 'shared-hero.js"></script><script type="module" src="' +
     p +
-    'feedback-modal.js"></script></head><body data-page="' +
+    'feedback-modal.js"></script>' + companySchema(site) + '</head><body data-page="' +
     page +
     '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header">' + headerContacts() + '<div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
     p +
@@ -468,7 +470,7 @@ for (const [
                   site.geography +
                   '</p></div><nav aria-label="Навигация в подвале">' +
                   nav +
-                  '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Рабочие контакты и отправка обращений готовятся к подключению.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
+                  '</nav></div><p id="demo-info">МСК — рабочее название. Прототип для согласования. Изображения — визуализации. Телефон и реквизиты компании опубликованы. Формы работают в деморежиме.</p><button type="button" data-privacy>О данных формы</button></div></footer>') +
     feedbackModal(p) +
     '<dialog class="image-dialog" aria-label="Увеличенное изображение"><button type="button" data-close aria-label="Закрыть">×</button><img alt=""><p>Предметная визуализация по фотографиям</p></dialog><dialog class="privacy-dialog" aria-label="О данных формы"><button type="button" data-close>Закрыть</button><p>Форма демонстрирует заполнение. Введённые данные не отправляются. Политика и проект отдельного согласия доступны по ссылкам под формой.</p></dialog></body></html>';
   html = decorateLegalForms(html.replace('</footer>', legalLinks(p) + '</footer>'), p);
