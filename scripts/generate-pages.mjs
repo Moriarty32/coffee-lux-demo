@@ -65,6 +65,19 @@ const serviceBreadcrumb = {
     { "@type": "ListItem", position: 2, name: "Сервис", item: serviceSeo.url },
   ],
 };
+const partnerSeo = {
+  title: "Кофемашины МСК для дистрибьюторов — партнёрство в регионах",
+  description: `Кофемашины МСК партиями для перепродажи — ${site.partnerPrice} за единицу. Дистрибьюторам по России: объём, оплата, поставка и сервис согласуются индивидуально.`,
+  url: new URL("partneram/", site.publicDemoUrl).href,
+};
+const partnerBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Главная", item: site.publicDemoUrl },
+    { "@type": "ListItem", position: 2, name: "Партнёрам", item: partnerSeo.url },
+  ],
+};
 const pages = [
   [
     "",
@@ -117,8 +130,8 @@ const pages = [
   [
     "partneram",
     "Партнёрам",
-    "Партнёрство с МСК в вашем регионе",
-    "Приглашаем компании, готовые продавать кофемашины и организовать их обслуживание. Обсудим регион, объём закупки и условия сотрудничества",
+    partnerSeo.title,
+    partnerSeo.description,
     "Обсудить партнёрство",
     "#request",
     "Изучить кофемашину",
@@ -315,13 +328,13 @@ for (const [
       : page === "kofemashina"
         ? buyerSeo.title
         : page === "partneram"
-          ? "Дистрибуция кофемашин МСК — партнёрские условия от 200 000 ₽"
+          ? partnerSeo.title
           : title) +
     '</title><meta name="description" content="' +
     (page === "kofemashina"
       ? buyerSeo.description
       : page === "partneram"
-        ? "Приглашаем региональных дистрибьюторов кофемашин МСК. Цена от 200 000 ₽ за единицу в партии. Индивидуально обсудим закупку, поставку и сервис."
+        ? partnerSeo.description
         : intro) +
     '"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="' +
     (page === ""
@@ -329,11 +342,11 @@ for (const [
       : page === "kofemashina"
         ? buyerSeo.title
       : page === "partneram"
-        ? "Дистрибуция кофемашин МСК — партнёрские условия"
+        ? partnerSeo.title
         : title) +
     '"><meta property="og:description" content="' +
     (page === "partneram"
-      ? "От 200 000 ₽ за кофемашину в партии. Цена зависит от объёма; условия согласуются индивидуально."
+      ? partnerSeo.description
       : intro) +
     '"><meta property="og:image" content="' +
     site.publicDemoUrl +
@@ -345,6 +358,8 @@ for (const [
         ? "images/assembly-reference/hero.webp"
         : page === "servis"
           ? "images/service-reference/hero.webp"
+          : page === "partneram"
+            ? "images/partners-v2/hero.webp"
           : page === "kontakty"
             ? "images/contact-reference/hero.webp"
             : "images/cl2-hero.webp") +
@@ -365,7 +380,7 @@ for (const [
       ? '<link rel="canonical" href="' + buyerSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1100"><meta property="og:image:alt" content="Двухгруппная рожковая кофемашина МСК — визуализация"><script type="application/ld+json">' + JSON.stringify(buyerBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../buyer.css"><script type="module" src="../buyer.js"></script>'
       : "") +
     (page === "partneram"
-      ? '<link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
+      ? '<link rel="canonical" href="' + partnerSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1150"><meta property="og:image:alt" content="Кофемашина МСК для региональных партнёров — предметная визуализация"><script type="application/ld+json">' + JSON.stringify(partnerBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
       : "") +
     (page === ""
       ? '<link rel="stylesheet" href="./home.css"><link rel="stylesheet" href="./home-hero.css"><script type="module" src="./home.js"></script>'
@@ -407,7 +422,7 @@ for (const [
       : page === "kofemashina"
         ? buyerHero(p, site)
         : page === "partneram"
-          ? partnerHero(p)
+          ? partnerHero(p, site)
           : page === "proizvodstvo"
             ? assemblyHero(p, site)
             : page === "servis"
