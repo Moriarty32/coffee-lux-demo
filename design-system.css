@@ -1,0 +1,80 @@
+/* Refinement layer shared by commercial and legal pages. All copy remains in HTML. */
+:root {
+ --msk-paper:#fbfaf7;
+ --msk-surface:#eeebe4;
+ --msk-forest:#222f24;
+ --msk-ink:#20281f;
+ --msk-muted:#535c49;
+ --msk-line:#d5d3c8;
+ --msk-accent:#93442f;
+ --msk-radius:4px;
+ --site-section-space:clamp(48px,5vw,72px);
+}
+html { accent-color:var(--msk-accent); scrollbar-color:#888e80 var(--msk-paper); }
+::selection { color:var(--msk-paper); background:var(--msk-accent); }
+body[data-page] { caret-color:var(--msk-accent); }
+body[data-page] main :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) h2 {
+ font-size:clamp(1.75rem,2.7vw,2.5rem); font-weight:700; line-height:1.16; letter-spacing:-.035em; text-wrap:balance; margin-bottom:24px;
+}
+body[data-page] main :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) h3 {
+ font-size:1.125rem; font-weight:700; line-height:1.35; letter-spacing:-.02em;
+}
+body[data-page] main :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) p { line-height:1.6; }
+body[data-page] :is(.bp-subnav,.ap-local-nav,.sv-local-nav) {
+ background:var(--msk-surface); border-bottom:1px solid var(--msk-line);
+}
+body[data-page] :is(.bp-subnav,.ap-local-nav,.sv-local-nav) a { font-size:.8125rem; min-height:48px; display:inline-flex; align-items:center; }
+body[data-page] main :is(.button,.sv-button,.ct-button,.ap-button) { border-radius:var(--msk-radius); min-height:48px; font-size:.9375rem; line-height:1.4; font-weight:650; }
+body[data-page] main :is(.hp-gallery-frame,.bp-main-photo,.pt-main-photo,.sv-photo,.ct-topic-card) { border-radius:var(--msk-radius); }
+/* Factual qualifiers and image captions must be readable, including on phones. */
+body[data-page] main :is(.hp-gallery-note,.hp-spec-note,.hp-form-data,.hp-form-demo,.hp-contact-note,.bp-media-note,.bp-contact-pending,.buyer-context,.pt-media-note,.pt-form-context,.pt-form-data,.pt-status-note,.legal-policy-note,.sv-document-note,.ap-visual-note) { font-size:.8125rem; line-height:1.55; }
+html body[data-page] [data-legal-consent] .legal-policy-note { font-size:.75rem; line-height:1.5; }
+/* Full machine and controls stay within their photographic frame. */
+html body[data-page="servis"] .sv-care-grid { align-items:center; }
+html body[data-page="servis"] .sv-care-grid figure { aspect-ratio:1.5; }
+html body[data-page="servis"] .sv-parts-grid figure { aspect-ratio:16/9; }
+html body[data-page="servis"] .sv-photo img { object-fit:contain; height:auto; aspect-ratio:3/2; display:block; }
+html body[data-page="servis"] .sv-photo { height:auto; }
+html body[data-page="servis"] .sv-parts-grid .sv-photo img { aspect-ratio:16/9; }
+/* One form vocabulary: consistent surface, legible labels and 48 px inputs. */
+body[data-page] main :is(.hp-request,.bp-request,.ap-request,.sv-request,.pt-request,.ct-request) { background:var(--msk-surface); border-top:1px solid var(--msk-line); }
+html body[data-page] main form :is(input:not([type=hidden]):not([type=checkbox]):not([type=radio]),select,textarea) {
+ background:var(--msk-paper); border:1px solid #aeb3a4; border-radius:var(--msk-radius); color:var(--msk-ink); min-height:48px; font-size:1rem; line-height:1.5; padding:10px 12px;
+}
+html body[data-page] main form textarea { min-height:112px; }
+html body[data-page] main form label { font-size:.875rem; line-height:1.5; }
+body[data-page] main form :is(input,textarea)::placeholder { color:#646b5b; opacity:1; }
+body[data-page] main form :is(input,textarea,select):focus-visible { outline:2px solid var(--msk-accent); outline-offset:3px; }
+body[data-page] main :is(.hp-contact-tabs,.bp-contact-tabs,.pt-contact-tabs,.ap-contact-tabs,.sv-contact-tabs,.ct-contact-tabs) button { min-height:44px; font-size:.875rem; }
+body[data-page] main :is(.hp-seo-faq-row,.bp-faq-row,.pt-faq-row) { padding-block:24px; }
+body[data-page] main details summary { min-height:48px; }
+/* Footer data and document links have the same baseline on every route. */
+html body[data-page] footer { background:var(--msk-forest); padding-block:36px 24px; }
+html body[data-page] footer :is(.brand img) { width:170px; height:auto; }
+html body[data-page] footer nav a { min-height:44px; display:inline-flex; align-items:center; font-size:.8125rem; line-height:1.5; }
+html body[data-page] footer :is(.company-footer,.legal-footer) { margin-top:24px; }
+html body[data-page] footer :is(#demo-info,.legal-footer p,.company-footer p,.footer-bottom,.hp-footer-bottom,.bp-footer-bottom,.pt-footer-bottom) { font-size:.75rem; line-height:1.6; }
+html body[data-page] footer .legal-footer nav { gap:8px 24px; }
+@media (max-width:800px) {
+ :root { --site-section-space:40px; }
+ body[data-page] main :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) h2 { margin-bottom:20px; }
+ body[data-page] main :is(.hp-section,.bp-section,.ap-section,.sv-section,.pt-section,.ct-section) h3 { font-size:1.0625rem; }
+ html body[data-page] main form :is(input:not([type=checkbox]):not([type=radio]),select,textarea) { font-size:1rem; }
+ html body[data-page] footer { padding-block:32px 20px; }
+}
+html body[data-page] footer :is(.hp-footer-top,.bp-footer-top,.pt-footer-top) { display:grid; grid-template-columns:200px minmax(0,1fr) 220px; gap:32px; align-items:center; }
+html body[data-page] footer :is(.hp-footer-top,.bp-footer-top,.pt-footer-top) > nav { display:flex; flex-direction:row; flex-wrap:wrap; gap:4px 20px; justify-content:flex-start; border:0; padding:0; }
+html body[data-page] footer .hp-footer-top > nav { grid-column:2/-1; justify-content:flex-end; }
+html body[data-page] footer :is(.hp-footer-top,.bp-footer-top,.pt-footer-top) > .brand { border:0; padding:0; }
+html body[data-page] footer :is(.bp-footer-contact,.pt-footer-top>div) { border-left:1px solid #66715f; padding-left:24px; font-size:.8125rem; }
+html body[data-page] footer :is(.bp-footer-contact,.pt-footer-top>div) a { display:block; min-height:44px; padding-top:8px; }
+@media (max-width:1000px) {
+ html body[data-page] footer :is(.hp-footer-top,.bp-footer-top,.pt-footer-top) { grid-template-columns:minmax(0,1fr); gap:20px; }
+ html body[data-page] footer :is(.hp-footer-top,.bp-footer-top,.pt-footer-top) > nav { grid-column:auto; justify-content:flex-start; }
+ html body[data-page] footer :is(.bp-footer-contact,.pt-footer-top>div) { padding:16px 0 0; border-left:0; border-top:1px solid #66715f; }
+}
+html body[data-page] main :is(.hp-media-note,.hp-demo-caption,.hp-product details p,.hp-contacts-bottom p,.hp-form-data) { font-size:.8125rem; line-height:1.55; }
+@media (max-width:800px) {
+ html body[data-page] :is(.bp-subnav,.ap-local-nav,.sv-local-nav) > .container { display:flex; flex-wrap:wrap; justify-content:flex-start; overflow:visible; gap:0 20px; padding-block:8px; }
+ html body[data-page] :is(.bp-subnav,.ap-local-nav,.sv-local-nav) a { flex:0 1 auto; padding:8px 0; border:0; white-space:normal; }
+}

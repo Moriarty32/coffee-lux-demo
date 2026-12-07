@@ -1,0 +1,28 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: product-mockup. Generate a premium, photorealistic editorial photograph for the service and care section of the MSK espresso machine website. Requested output 1800x1200, 3:2 landscape. Reference image defines exact machine identity and construction: preserve black gloss fascia with two large rotary knobs at ends, three ivory square buttons, blue central timer, brushed stainless body, black right side panel, two high brewing groups, round gauge left, two complete metal steam wands with ribbed black grips, perforated drip tray, short cylindrical steel feet with black bases. Keep the whole machine visible with 9% safe margins on all sides, front-right three-quarter view, eye level slightly above top, avoid wide-angle distortion. Place it physically on a warm walnut countertop with convincing contact shadows directly beneath every foot, an uncluttered muted olive plaster wall behind and soft natural side light. Steel should look satin silver with restrained warm reflections, not gold. This is a credible product visualization, not a workshop photograph. No people, hands, cups, pitchers, tools, slogans, labels or decorative text. All parts intact and mechanically plausible; no detached or fused parts. No extra machine in background. Crisp microtexture without oversharpening. Do not copy transparent backdrop from reference: output fully opaque complete scene.",
+  "requested": {
+    "width": 1800,
+    "height": 1200
+  },
+  "actual": {
+    "width": 1536,
+    "height": 1024
+  },
+  "source": "assets/design-audit/service-care.png",
+  "exports": [
+    {
+      "file": "public/images/design-audit/service-care.webp",
+      "width": 1536,
+      "height": 1024,
+      "quality": 92
+    },
+    {
+      "file": "public/images/design-audit/service-care-800.webp",
+      "width": 800,
+      "height": 533,
+      "quality": 92
+    }
+  ],
+  "reference": "assets/partner-hero-dark/machine.png"
+}

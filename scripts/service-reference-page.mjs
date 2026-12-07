@@ -102,7 +102,7 @@ export function serviceContent(p, site) {
     section(
       "care",
       "care",
-      `<h2>Подключение и уход за МСК</h2><p class="sv-section-intro">До поставки запросите требования МСК к установке и уходу. Согласуйте, кто выполняет первый запуск и показывает порядок работы.</p><div class="sv-care-grid"><figure>${photo(p, "care", 1774, 887, "Передняя панель, манометр и паровые трубки МСК")}</figure><div class="sv-care-topics">${[
+      `<h2>Подключение и уход за МСК</h2><p class="sv-section-intro">До поставки запросите требования МСК к установке и уходу. Согласуйте, кто выполняет первый запуск и показывает порядок работы.</p><div class="sv-care-grid"><figure>${photo(p, "service-care", 1536, 1024, "Кофемашина МСК целиком: панель, манометр и паровые трубки", "design-audit")}</figure><div class="sv-care-topics">${[
         [
           "box",
           "Место и подключения",

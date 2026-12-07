@@ -148,7 +148,7 @@ const pages = [
     "kontakty",
     "Контакты",
     "Контакты МСК — покупка кофемашины, партнёрство и сервис",
-    "Покупка, дистрибуция и сервис МСК. Демонстрационная контактная форма; рабочие каналы, адрес и реквизиты готовятся к подтверждению.",
+    "Контакты МСК и ООО «Кофе-Люкс»: +7 (985) 764-88-84, Москва, ул. 1905 года, д. 19, оф. 84. Покупка кофемашины, партнёрство, сервис и реквизиты компании.",
     "Связаться с нами",
     "#request",
     "",
@@ -363,7 +363,7 @@ for (const [
       ? '<link rel="canonical" href="' + buyerSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1100"><meta property="og:image:alt" content="Двухгруппная рожковая кофемашина МСК — визуализация"><script type="application/ld+json">' + JSON.stringify(buyerBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../buyer.css"><script type="module" src="../buyer.js"></script>'
       : "") +
     (page === "partneram"
-      ? '<link rel="canonical" href="' + partnerSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1150"><meta property="og:image:alt" content="Кофемашина МСК для региональных партнёров — предметная визуализация"><script type="application/ld+json">' + JSON.stringify(partnerBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../partner.css"><link rel="stylesheet" href="../partner-hero.css"><script type="module" src="../partner.js"></script>'
+      ? '<link rel="canonical" href="' + partnerSeo.url + '"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="МСК — кофемашины"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1150"><meta property="og:image:alt" content="Кофемашина МСК для региональных партнёров — предметная визуализация"><script type="application/ld+json">' + JSON.stringify(partnerBreadcrumb).replace(/</g, "\\u003c") + '</script><link rel="stylesheet" href="../partner.css"><script type="module" src="../partner.js"></script>'
       : "") +
     (page === ""
       ? '<link rel="stylesheet" href="./home.css"><link rel="stylesheet" href="./home-hero.css"><script type="module" src="./home.js"></script>'
@@ -381,7 +381,7 @@ for (const [
       : "") +
     '<link rel="stylesheet" href="' +
     p +
-    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><link rel="stylesheet" href="' + p + 'site-layout.css"><link rel="stylesheet" href="' + p + 'legal.css"><link rel="stylesheet" href="' + p + 'shared-hero.css"><script type="module" src="' + p + 'shared-hero.js"></script><script type="module" src="' +
+    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><link rel="stylesheet" href="' + p + 'site-layout.css"><link rel="stylesheet" href="' + p + 'legal.css"><link rel="stylesheet" href="' + p + 'shared-hero.css"><link rel="stylesheet" href="' + p + 'design-system.css"><script type="module" src="' + p + 'shared-hero.js"></script><script type="module" src="' +
     p +
     'feedback-modal.js"></script>' + companySchema(site) + '</head><body data-page="' +
     page +
