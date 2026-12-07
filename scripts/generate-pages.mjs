@@ -16,6 +16,7 @@ import {
   contactsForm,
   contactsFooter,
 } from "./contact-reference-page.mjs";
+import { headerContacts } from "./header-contacts.mjs";
 import { feedbackModal } from "./feedback-modal.mjs";
 import { content, heroMedia } from "./architecture.mjs";
 import { readFile, writeFile } from "node:fs/promises";
@@ -398,11 +399,11 @@ for (const [
       : "") +
     '<link rel="stylesheet" href="' +
     p +
-    'feedback-modal.css"><script type="module" src="' +
+    'header-contacts.css"><link rel="stylesheet" href="' + p + 'feedback-modal.css"><script type="module" src="' +
     p +
     'feedback-modal.js"></script></head><body data-page="' +
     page +
-    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header"><div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
+    '"><a class="skip" href="#main">Перейти к содержанию</a><aside class="prototype-note"><div class="container">Прототип для обсуждения <a href="#demo-info">О материалах и данных</a></div></aside><header class="site-header">' + headerContacts() + '<div class="container header-inner"><a class="brand" aria-label="МСК — главная" href="' +
     p +
     '"><img src="' +
     p +

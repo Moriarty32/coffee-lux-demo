@@ -57,3 +57,11 @@ document.querySelectorAll("[data-contact-channel]").forEach((a) =>
     }),
   ),
 );
+
+// Keep in-page headings below the contact strip and navigation at every width.
+const siteHeader = document.querySelector(".site-header");
+if (siteHeader && typeof ResizeObserver !== "undefined") {
+  new ResizeObserver(() => {
+    document.documentElement.style.scrollPaddingTop = `${Math.ceil(siteHeader.getBoundingClientRect().height) + 16}px`;
+  }).observe(siteHeader);
+}

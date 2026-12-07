@@ -1,0 +1,25 @@
+.site-header .header-contacts { background:#e9e5dc; border-bottom:1px solid #d5d1c6; }
+.site-header .hc-inner { display:flex; align-items:center; gap:24px; min-height:54px; padding-block:5px; }
+.site-header .hc-caption { margin-right:auto; color:#5f6359; font-size:.75rem; line-height:1.35; }
+.site-header .hc-phone { display:inline-flex; align-items:center; gap:9px; font-size:1rem; line-height:1.4; font-weight:750; white-space:nowrap; color:#252923; text-decoration:none; }
+.site-header .hc-phone svg { width:17px; height:17px; flex:none; }
+.site-header .hc-hours { color:#545b4d; font-size:.8125rem; line-height:1.35; }
+.site-header .hc-messengers { display:flex; gap:8px; align-items:center; }
+.site-header .hc-messenger { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:8px 11px; gap:7px; color:#354335; font-size:.8125rem; font-weight:650; border:1px solid #c2c7ba; border-radius:5px; text-decoration:none; }
+.site-header .hc-messenger svg { width:20px; height:20px; flex:none; }
+.site-header .hc-messenger:hover { background:#f7f5ef; border-color:#75826e; }
+.site-header .hc-messenger:focus-visible,.site-header .hc-phone:focus-visible { outline:2px solid #93442f; outline-offset:3px; }
+@media(max-width:1000px){
+ .site-header .hc-inner { gap:16px; }
+ .site-header .hc-caption { display:none; }
+ .site-header .hc-phone { margin-right:auto; }
+ .site-header .hc-hours.hc-example::after { content:' · пример'; }
+}
+@media(max-width:600px){
+ .site-header .hc-inner { display:grid; grid-template-columns:1fr auto; gap:0 12px; padding-block:4px 6px; }
+ .site-header .hc-phone { font-size:.9375rem; gap:6px; }
+ .site-header .hc-hours { grid-column:1/-1; grid-row:2; font-size:.6875rem; }
+ .site-header .hc-messengers { gap:6px; }
+ .site-header .hc-messenger { width:44px; padding:10px; }
+ .site-header .hc-messenger span { display:none; }
+}

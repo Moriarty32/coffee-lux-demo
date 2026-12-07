@@ -17,22 +17,22 @@ const topics = {
   general: {
     title: "Свяжитесь с МСК",
     description:
-      "Выберите тему и оставьте один контакт. Коротко опишите, что хотите обсудить.",
+      "Оставьте контакт для ответа и расскажите о задаче.",
   },
   purchase: {
     title: "Обсудим вашу кофейню",
     description:
-      "Оставьте контакт и город. Комплектацию, поставку и подключение согласуем для вашего заведения.",
+      "Обсудим комплектацию, поставку и подключение.",
   },
   partnership: {
     title: "Обсудим партнёрство",
     description:
-      "Расскажите о компании и регионе. Обсудим партию, поставки и организацию обслуживания.",
+      "Обсудим партию, поставку и сервис в регионе.",
   },
   service: {
     title: "Вопрос по вашей МСК",
     description:
-      "Укажите город и опишите ситуацию. Дополнительные сведения о машине можно добавить ниже.",
+      "Укажите город и кратко опишите вопрос по машине.",
   },
 };
 const contextLabels = {
@@ -72,6 +72,7 @@ let opener,
     placeId: "",
     subject: "",
   },
+  step = 1,
   method = "phone",
   started = false,
   restore = true,
@@ -157,6 +158,11 @@ function target(link) {
   )
     topic = "service";
   if (Object.hasOwn(topics, d.svCommerce)) topic = d.svCommerce;
+  if (["telegram", "whatsapp"].includes(d.headerChat)) {
+    topic = "general";
+    ctx = "header-" + d.headerChat;
+    subject = d.headerChat === "telegram" ? "Telegram · демонстрация" : "WhatsApp · демонстрация";
+  }
   const incoming = url.searchParams.get("context");
   if (Object.hasOwn(contextLabels, incoming)) ctx = incoming;
   if (serviceTopics.has(url.searchParams.get("service_topic")))
@@ -207,7 +213,10 @@ function update() {
     partner = topic === "partnership",
     service = topic === "service",
     general = topic === "general";
-  const specialized = service
+  const messenger = context.context.startsWith("header-");
+  const specialized = messenger
+    ? ["Написать в " + (context.context === "header-telegram" ? "Telegram" : "WhatsApp"), "Мессенджер пока не подключён. Ниже можно проверить демонстрационную форму."]
+    : service
     ? {
         operation: ["Вопрос по вашей МСК", t.description],
         warranty: ["Вопрос по гарантии", t.description],
@@ -256,7 +265,7 @@ function update() {
   showField("company", partner, partner);
   form.querySelector('[data-fb-label="company"]').innerHTML =
     'Компания <span aria-hidden="true">*</span>';
-  form.querySelector(".fb-extra-grid").classList.toggle("fb-paired", service);
+
   showField("city", !general, !general);
   form.querySelector('[data-fb-label="city"]').innerHTML =
     (partner ? "Регион" : "Город") + ' <span aria-hidden="true">*</span>';
@@ -283,7 +292,7 @@ function update() {
       : service
         ? "Опишите ситуацию и что уже проверили"
         : "Коротко опишите ваш вопрос";
-  form.querySelector(".fb-top-grid").classList.toggle("fb-paired", service);
+
   const serviceFields = form.querySelector(".fb-service-fields");
   serviceFields.hidden = !service;
   form.elements.serviceTopic.disabled = !service;
@@ -295,6 +304,9 @@ function update() {
   stopped.hidden = !service;
   form.elements.machineStopped.disabled = !service;
   showField("serial", service);
+  form.querySelector(".fb-extra").hidden = general;
+  form.querySelector(".fb-extra > summary").firstChild.textContent = service ? "О машине " : "Комментарий ";
+  form.querySelector(".fb-purchase-hint").hidden = topic !== "purchase";
   form.querySelector(".fb-comment").hidden = service || general;
   form.querySelector("#fb-comment").disabled = service || general;
   const text = context.subject || contextLabels[context.context] || "";
@@ -303,6 +315,43 @@ function update() {
   note.querySelector("strong").textContent = text;
   clearErrors();
 }
+function setStep(next, focus = true) {
+  step = next;
+  dialog.dataset.step = String(step);
+  form.querySelectorAll("[data-fb-step]").forEach(el => el.hidden = Number(el.dataset.fbStep) !== step);
+  dialog.querySelectorAll("[data-fb-progress]").forEach(el => {
+    if (Number(el.dataset.fbProgress) === step) el.setAttribute("aria-current", "step");
+    else el.removeAttribute("aria-current");
+  });
+  form.querySelector("[data-fb-next]").hidden = step !== 1;
+  form.querySelector("[data-fb-back]").hidden = step !== 2;
+  form.querySelector(".fb-submit").hidden = step !== 2;
+  dialog.querySelector("[data-fb-step-status]").textContent = `Шаг ${step} из 2: ${step === 1 ? "контакты" : "детали обращения"}`;
+  dialog.scrollTop = 0;
+  if (focus) {
+    const first = form.querySelector(`[data-fb-step="${step}"] input:not([disabled]), [data-fb-step="${step}"] select:not([disabled]), [data-fb-step="${step}"] textarea:not([disabled])`);
+    if (step === 2) title.focus({ preventScroll: true });
+    else (first || title).focus({ preventScroll: true });
+  }
+}
+function validContact() {
+  const value = form.elements.contact.value.trim();
+  return method === "email"
+    ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
+    : /^\+?[\d\s()\-]+$/.test(value) && value.replace(/\D/g, "").length >= 10 && value.replace(/\D/g, "").length <= 15;
+}
+function nextStep() {
+  clearErrors();
+  if (!validContact()) {
+    form.querySelector('[data-fb-error="contact"]').textContent = method === "email" ? "Укажите Email, например name@company.ru." : "Укажите телефон с кодом страны.";
+    form.elements.contact.setAttribute("aria-invalid", "true");
+    form.elements.contact.focus();
+    return;
+  }
+  setStep(2);
+}
+form.querySelector("[data-fb-next]").addEventListener("click", nextStep);
+form.querySelector("[data-fb-back]").addEventListener("click", () => { clearErrors(); setStep(1); });
 function closeMenu() {
   const nav = document.querySelector("#navigation"),
     button = document.querySelector(".menu-toggle");
@@ -325,6 +374,8 @@ function open(link, next) {
   if (!form.querySelector("#fb-comment").value && form.elements.message.value)
     form.querySelector("#fb-comment").value = form.elements.message.value;
   update();
+  form.querySelectorAll("details").forEach(el => el.open = false);
+  setStep(1, false);
   closeMenu();
   const gap = innerWidth - document.documentElement.clientWidth;
   document.body.style.setProperty(
@@ -372,6 +423,7 @@ form.querySelectorAll("[data-fb-method]").forEach((button) =>
     form.elements.contact.value = contacts[method];
     form.elements.contact.type = method === "email" ? "email" : "tel";
     form.elements.contact.autocomplete = method === "email" ? "email" : "tel";
+    form.querySelector("[data-fb-contact-label]").innerHTML = (method === "email" ? "Ваш Email" : "Номер телефона") + ' <span aria-hidden="true">*</span>';
     form.elements.contact.placeholder =
       method === "email" ? "name@company.ru" : "+7 (___) ___-__-__";
     form
@@ -421,21 +473,12 @@ dialog.addEventListener("cancel", (e) => {
 });
 dialog.addEventListener(
   "pointerdown",
-  (e) => (pointerOnBackdrop = e.target === dialog && outside(e)),
+  (e) => (pointerOnBackdrop = e.target === dialog),
 );
 dialog.addEventListener("click", (e) => {
-  if (e.target === dialog && pointerOnBackdrop && outside(e)) dismiss();
+  if (e.target === dialog && pointerOnBackdrop) dismiss();
   pointerOnBackdrop = false;
 });
-function outside(e) {
-  const r = dialog.getBoundingClientRect();
-  return (
-    e.clientX < r.left ||
-    e.clientX > r.right ||
-    e.clientY < r.top ||
-    e.clientY > r.bottom
-  );
-}
 dialog.addEventListener("close", () => {
   releaseScroll();
   event("feedback_modal_close");
@@ -486,6 +529,7 @@ form.addEventListener("input", (e) => {
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   e.stopImmediatePropagation();
+  if (step === 1) { nextStep(); return; }
   clearErrors();
   const errors = {},
     topic = form.elements.topic.value;
@@ -525,6 +569,7 @@ form.addEventListener("submit", (e) => {
     }
     status.dataset.state = "invalid";
     status.textContent = "Проверьте отмеченные поля.";
+    if (errors.contact) setStep(1, false);
     form.elements[Object.keys(errors)[0]].focus();
     event("feedback_validation_error");
     return;
@@ -532,7 +577,7 @@ form.addEventListener("submit", (e) => {
   status.dataset.state = "demo";
   status.textContent =
     "Поля заполнены корректно. Обращение не отправлено: это демонстрационный режим.";
-  status.focus();
+  status.focus({ preventScroll: true });
   event("feedback_demo_validated", { sent: false });
 });
 fields.disabled = false;
