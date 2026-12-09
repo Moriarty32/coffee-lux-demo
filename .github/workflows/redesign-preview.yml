@@ -1,0 +1,24 @@
+name: Build pull request preview
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build -- --base=./
+      - run: npm run check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coffee-lux-preview
+          path: dist
+          if-no-files-found: error

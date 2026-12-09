@@ -21,11 +21,10 @@
       "hours": null
     },
     "schedule": {
-      "label": null,
-      "timeZone": null,
-      "confirmed": false,
-      "source": null,
-      "confirmedAt": null
+      "label": "Приём звонков: 12:00–20:00 МСК",
+      "timeZone": "Europe/Moscow",
+      "confirmed": true,
+      "source": "Техническое задание на редизайн"
     },
     "messengers": []
   },
@@ -41,7 +40,9 @@
       ]
     },
     "service": {
-      "channelIds": []
+      "channelIds": [
+        "phone"
+      ]
     },
     "general": {
       "channelIds": [
@@ -97,29 +98,6 @@
     "settlementAccount": "40702810300120011756",
     "correspondentAccount": "30101810145250000411",
     "bik": "044525411"
-  },
-  "form": {
-    "endpoint": null,
-    "confirmed": false,
-    "source": null,
-    "routing": {
-      "mode": "topic",
-      "recipientByTopic": {
-        "purchase": null,
-        "partnership": null,
-        "service": null,
-        "general": null
-      }
-    },
-    "privacy": {
-      "url": null,
-      "confirmed": false,
-      "source": null
-    }
-  },
-  "prototypeExamples": {
-    "phone": "+7 (000) 000-00-00",
-    "email": "contact@msk.example"
   },
   "extraChannels": []
 }

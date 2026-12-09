@@ -1,0 +1,83 @@
+import { button, call, escape, hours, imageInfo, phone, picture, site, svg } from './premium-shell.mjs';
+
+export const section = (content, { id = '', tone = '' } = {}) =>
+  `<section class="section ${tone}"${id ? ` id="${id}"` : ''}><div class="frame">${content}</div></section>`;
+export const heading = (title, text = '') =>
+  `<header class="section-heading"><h2>${title}</h2>${text ? `<p>${text}</p>` : ''}</header>`;
+export const textLink = (label, href) => `<a class="text-link" href="${escape(href)}">${label}${svg('arrow', 17)}</a>`;
+export const list = rows => `<ul class="plain-list">${rows.map(row => `<li>${row}</li>`).join('')}</ul>`;
+export const table = rows => `<table class="data-table"><tbody>${rows.map(([key, value]) =>
+  `<tr><th scope="row">${escape(key)}</th><td>${escape(value)}</td></tr>`).join('')}</tbody></table>`;
+export const faq = (items, title = 'Ответы на важные вопросы') =>
+  section(`<div class="faq">${heading(title)}${items.map(([question, answer]) => `<details name="faq">
+    <summary>${question}${svg('plus')}</summary><p>${answer}</p></details>`).join('')}</div>`, { id: 'faq' });
+export const contact = (prefix, title = 'Обсудим вашу задачу', text = 'Поможем подобрать оборудование и обсудить условия покупки или сотрудничества.', links = true) =>
+  section(`<div class="contact-band">${heading(title, text)}
+   <div><a class="display-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p>
+   <div class="actions">${call()}${links ? button('Все контакты', prefix + 'kontakty/', true) : ''}</div></div></div>`, { id: 'contacts', tone: 'dark' });
+
+const products = {
+  machine: ['machine-light', 'Кофемашина МСК', 'Две высокие группы и бойлер 10 л.', 'kofemashina/', false],
+  grinder: ['grinder', 'Кофемолка', 'Свежий помол для профессионального эспрессо.', 'kofemolka/', true],
+  filter: ['filter', 'Фильтр для воды', 'Водоподготовка для кофейного оборудования.', 'filtr-dlya-vody/', true],
+};
+export function cards(prefix, names, title, id = '') {
+  return section(`${heading(title)}<div class="cards cards--${names.length}">${names.map(name => {
+    const [art, label, description, href, preliminary] = products[name];
+    return `<a class="product-card" href="${prefix + href}">
+      <div class="card-media">${picture(prefix, art, label + ' — предметная визуализация', { sizes: '(max-width: 700px) 90vw, 35vw' })}</div>
+      <div class="card-copy"><h3>${label}</h3><p>${description}</p>${preliminary ? '<p class="note">Предварительная визуализация</p>' : ''}
+      <span class="card-arrow">${svg('arrow')}</span></div></a>`;
+  }).join('')}</div>`, { id });
+}
+export function hero(prefix, { art, title, intro, action = call(), tone = 'dark', kicker = '', price = '', note = '' }) {
+  return `<section class="feature-hero ${tone}">
+  <div class="frame hero-grid">
+   <div class="hero-copy">${kicker ? `<p class="eyebrow">${kicker}</p>` : ''}
+    <h1>${title}</h1><p class="lead">${intro}</p>
+${price ? `    <p class="price">${price}</p>
+` : ''}    <div class="actions">${action}</div>
+${note ? `    <p class="note">${note}</p>
+` : ''}
+   </div>
+   <div class="hero-media">${picture(prefix, art, title + ' — визуализация', { eager: true, sizes: '(max-width: 800px) calc(100vw - 40px), (min-width: 1440px) 730px, 53vw' })}</div>
+  </div></section>`;
+}
+export function split(prefix, { title, text, art, alt, action = '', reverse = false, tone = '', id = '' }) {
+  return section(`<div class="split${reverse ? ' split--reverse' : ''}">
+    <div class="split-copy">${heading(title)}${text}${action ? `<div class="actions">${action}</div>` : ''}</div>
+    <div class="split-media">${picture(prefix, art, alt || title + ' — визуализация', { sizes: '(max-width: 800px) 90vw, 52vw' })}</div></div>`, { tone, id });
+}
+export const metrics = () => `<dl class="metrics">
+ <div><dt>Высокие рабочие группы</dt><dd>${site.specifications.groups}</dd></div>
+ <div><dt>Объём бойлера</dt><dd>${site.specifications.boilerLitres} л</dd></div>
+ <div><dt>Мощность ТЭНа</dt><dd>${site.specifications.heatingElementWatts} Вт</dd></div>
+ </dl>`;
+
+export const machineViews = [
+  ['machine-light', 'Вид спереди'], ['product', 'Вид в три четверти'], ['machine-side', 'Вид сбоку'],
+  ['machine-rear', 'Вид сзади'], ['controls', 'Панель управления'], ['groups', 'Рабочие группы'],
+  ['gauge', 'Манометр'], ['steam', 'Паровая трубка'],
+];
+
+export function gallery(prefix, views = machineViews, title = 'Кофемашина в деталях', id = 'gallery') {
+  const [first, caption] = views[0];
+  return section(`${heading(title, 'Выберите ракурс. Нажмите на изображение, чтобы увеличить его.')}
+   <div class="gallery" data-gallery>
+    <figure><a class="gallery-main" data-zoom href="${prefix}images/premium/${first}.webp" aria-label="Увеличить изображение">
+      ${picture(prefix, first, caption, { sizes: '(max-width: 800px) 90vw, 900px' })}
+      <span class="gallery-zoom">${svg('zoom')}</span></a><figcaption aria-live="polite">${caption} · Визуализация</figcaption></figure>
+    <div class="gallery-choices" aria-label="Ракурсы">${views.map(([file, label], index) =>
+      `<a href="${prefix}images/premium/${file}.webp" data-view data-width="${imageInfo(file).width}" data-height="${imageInfo(file).height}" data-alt="${escape(label)}" aria-current="${index === 0}">
+       <img src="${prefix}images/premium/${file}-160.webp" width="72" height="48" alt="" loading="lazy"><span>${label}</span></a>`
+    ).join('')}</div>
+    <dialog class="lightbox" aria-label="Увеличенное изображение"><div class="lightbox-content">
+     <button type="button" class="icon-button lightbox-close" data-close aria-label="Закрыть">${svg('close')}</button>
+     <button type="button" class="icon-button" data-previous aria-label="Предыдущий ракурс">${svg('prev')}</button>
+     <figure><figcaption></figcaption></figure>
+     <button type="button" class="icon-button" data-next aria-label="Следующий ракурс">${svg('next')}</button>
+    </div></dialog>
+   </div>`, { id, tone: 'soft' });
+}
+export const grinderViews = [['grinder', 'Кофемолка на светлом фоне'], ['grinder-dark', 'Кофемолка на графитовом фоне']];
+export const filterViews = [['filter', 'Фильтр на светлом фоне'], ['filter-dark', 'Фильтр на графитовом фоне']];

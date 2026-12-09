@@ -1,0 +1,174 @@
+const mobileNav = document.querySelector('.mobile-nav');
+if (mobileNav) {
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileNav.open) {
+      mobileNav.open = false;
+      mobileNav.querySelector('summary').focus();
+    }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (mobileNav.open && !mobileNav.contains(event.target)) mobileNav.open = false;
+  });
+}
+
+const carousel = document.querySelector('[data-carousel]');
+if (carousel) {
+  const stage = carousel.querySelector('.carousel-stage');
+  const controls = carousel.querySelector('.carousel-controls');
+  const slides = [...carousel.querySelectorAll('.slide')];
+  const buttons = [...carousel.querySelectorAll('[data-slide]')];
+  const pause = controls.querySelector('.slide-pause');
+  const status = carousel.querySelector('[data-carousel-status]');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const hoverDevice = matchMedia('(hover: hover)');
+  let active = 0;
+  let paused = false;
+  let hovering = false;
+  let inView = true;
+  let start;
+  let timer;
+
+  function schedule() {
+    clearTimeout(timer);
+    const blocked = paused || reduce.matches || document.hidden || !inView
+      || hovering || start || mobileNav?.open || carousel.contains(document.activeElement);
+    if (!blocked) timer = setTimeout(() => select(active + 1), 7500);
+  }
+
+  function select(index, manual = false) {
+    const next = (index + slides.length) % slides.length;
+    const shouldMoveFocus = slides[active].contains(document.activeElement) && next !== active;
+    slides.forEach((slide, i) => {
+      slide.inert = i !== next;
+      if (i === next) slide.removeAttribute('aria-hidden');
+      else slide.setAttribute('aria-hidden', 'true');
+      buttons[i].setAttribute('aria-pressed', String(i === next));
+    });
+    active = next;
+    carousel.classList.toggle('light', slides[active].dataset.tone === 'light');
+    carousel.classList.toggle('dark', slides[active].dataset.tone !== 'light');
+    if (manual) status.textContent = buttons[active].getAttribute('aria-label');
+    slides[active].querySelector('img').loading = 'eager';
+    if (shouldMoveFocus) buttons[active].focus({ preventScroll: true });
+    schedule();
+  }
+
+  for (const [index, button] of buttons.entries()) {
+    button.addEventListener('click', () => select(index, true));
+    button.addEventListener('keydown', event => {
+      const indexByKey = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: slides.length - 1 };
+      if (!Object.hasOwn(indexByKey, event.key)) return;
+      event.preventDefault();
+      select(indexByKey[event.key], true);
+      buttons[active].focus({ preventScroll: true });
+    });
+  }
+  pause.addEventListener('click', () => {
+    paused = !paused;
+    pause.setAttribute('aria-pressed', String(paused));
+    pause.setAttribute('aria-label', paused ? 'Продолжить смену слайдов' : 'Приостановить смену слайдов');
+    schedule();
+  });
+  stage.addEventListener('pointerdown', event => {
+    if (event.pointerType !== 'touch' || event.target.closest('a,button')) return;
+    start = { x: event.clientX, y: event.clientY };
+    stage.setPointerCapture(event.pointerId);
+    schedule();
+  });
+  stage.addEventListener('pointerup', event => {
+    if (!start) return;
+    const x = event.clientX - start.x;
+    const y = event.clientY - start.y;
+    start = undefined;
+    if (Math.abs(x) > 46 && Math.abs(x) > 1.4 * Math.abs(y)) select(active + (x < 0 ? 1 : -1), true);
+    else schedule();
+  });
+  stage.addEventListener('pointercancel', () => { start = undefined; schedule(); });
+  carousel.addEventListener('pointerenter', () => { hovering = hoverDevice.matches; schedule(); });
+  carousel.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  carousel.addEventListener('focusin', schedule);
+  carousel.addEventListener('focusout', () => setTimeout(schedule, 0));
+  document.addEventListener('visibilitychange', schedule);
+  reduce.addEventListener('change', schedule);
+  mobileNav?.addEventListener('toggle', schedule);
+  new IntersectionObserver(([entry]) => {
+    inView = entry.isIntersecting;
+    schedule();
+  }, { threshold: .12 }).observe(carousel);
+
+  controls.hidden = false;
+  schedule();
+}
+
+function enhanceGallery(gallery) {
+  const views = [...gallery.querySelectorAll('[data-view]')];
+  const zoom = gallery.querySelector('[data-zoom]');
+  const preview = zoom.querySelector('img');
+  const caption = gallery.querySelector('figure figcaption');
+  const dialog = gallery.querySelector('dialog');
+  const large = document.createElement('img');
+  const largeFigure = dialog.querySelector('figure');
+  const close = dialog.querySelector('[data-close]');
+  let active = 0;
+
+  function show(index) {
+    active = (index + views.length) % views.length;
+    const view = views[active];
+    const label = view.dataset.alt;
+    preview.srcset = view.href.replace(/\.webp$/, '-720.webp') + ' 720w, ' + view.href + ' ' + view.dataset.width + 'w';
+    preview.src = view.href;
+    preview.width = Number(view.dataset.width);
+    preview.height = Number(view.dataset.height);
+    preview.alt = label;
+    zoom.href = view.href;
+    caption.textContent = label + ' · Визуализация';
+    if (dialog.open) {
+      large.src = view.href;
+      if (!large.isConnected) largeFigure.prepend(large);
+      large.alt = label;
+      dialog.querySelector('figcaption').textContent = caption.textContent;
+    }
+    views.forEach((item, i) => item.setAttribute('aria-current', String(i === active)));
+  }
+
+  views.forEach((view, index) => view.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    show(index);
+  }));
+  zoom.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !dialog.showModal) return;
+    event.preventDefault();
+    dialog.showModal();
+    show(active);
+    close.focus();
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', event => {
+    if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    show(active + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+  close.addEventListener('click', () => dialog.close());
+  dialog.querySelector('[data-previous]').addEventListener('click', () => show(active - 1));
+  dialog.querySelector('[data-next]').addEventListener('click', () => show(active + 1));
+  dialog.addEventListener('close', () => zoom.focus({ preventScroll: true }));
+}
+
+document.querySelectorAll('[data-gallery]').forEach(enhanceGallery);
+const copy = document.querySelector('[data-copy]');
+if (copy && navigator.clipboard) {
+  copy.hidden = false;
+  copy.addEventListener('click', async () => {
+    const text = document.getElementById(copy.dataset.copy).textContent.trim();
+    const status = document.querySelector('.copy-status');
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = 'Реквизиты скопированы.';
+    } catch {
+      status.textContent = 'Не удалось скопировать. Скачайте карточку предприятия.';
+    }
+  });
+}
