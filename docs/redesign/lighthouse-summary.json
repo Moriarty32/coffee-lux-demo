@@ -1,0 +1,170 @@
+[
+  {
+    "page": "cookies-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.9 s",
+    "cls": "0.002"
+  },
+  {
+    "page": "filtr-dlya-vody-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "1.9 s",
+    "cls": "0"
+  },
+  {
+    "page": "home-desktop",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.7 s",
+    "cls": "0"
+  },
+  {
+    "page": "home-mobile",
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "2.2 s",
+    "cls": "0.001"
+  },
+  {
+    "page": "kofemashina-desktop",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.5 s",
+    "cls": "0.004"
+  },
+  {
+    "page": "kofemashina-mobile",
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "2.1 s",
+    "cls": "0.001"
+  },
+  {
+    "page": "kofemolka-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "1.9 s",
+    "cls": "0.001"
+  },
+  {
+    "page": "kontakty-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.9 s",
+    "cls": "0.001"
+  },
+  {
+    "page": "oborudovanie-mobile",
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "2.0 s",
+    "cls": "0.001"
+  },
+  {
+    "page": "partneram-mobile",
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "2.2 s",
+    "cls": "0.008"
+  },
+  {
+    "page": "politika-konfidencialnosti-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.9 s",
+    "cls": "0.029"
+  },
+  {
+    "page": "pravovaya-informatsiya-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.9 s",
+    "cls": "0.016"
+  },
+  {
+    "page": "servis-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "1.8 s",
+    "cls": "0.001"
+  },
+  {
+    "page": "soglasie-na-obrabotku-personalnyh-dannyh-mobile",
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 66,
+    "failedSeo": [
+      "is-crawlable"
+    ],
+    "lcp": "0.9 s",
+    "cls": "0.002"
+  }
+]

@@ -1,0 +1,146 @@
+import { readFileSync } from 'node:fs';
+
+const json = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url), 'utf8'));
+export const site = json('site');
+export const contacts = json('contact-page');
+export const company = contacts.company;
+export const phone = contacts.common.phone;
+export const hours = contacts.common.schedule.label;
+export const escape = value => String(value).replace(/[&<>"']/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+})[char]);
+
+export const labels = {
+  '': 'Главная', kofemashina: 'Кофемашина', oborudovanie: 'Оборудование',
+  kofemolka: 'Кофемолка', 'filtr-dlya-vody': 'Фильтр для воды',
+  partneram: 'Партнёрам', servis: 'Сервис', kontakty: 'Контакты',
+  'politika-konfidencialnosti': 'Политика обработки данных',
+  'soglasie-na-obrabotku-personalnyh-dannyh': 'Согласие на обработку данных',
+  cookies: 'Cookies и хранение данных', 'pravovaya-informatsiya': 'Правовая информация',
+};
+export const navigation = ['kofemashina', 'oborudovanie', 'partneram', 'servis', 'kontakty'];
+const legal = ['politika-konfidencialnosti', 'soglasie-na-obrabotku-personalnyh-dannyh', 'cookies', 'pravovaya-informatsiya'];
+const categories = ['kofemolka', 'filtr-dlya-vody'];
+export const pagePath = (prefix, route = '') => prefix + (route && route + '/');
+const canonical = route => new URL(pagePath('./', route), site.publicDemoUrl).href;
+export const svg = (name, size = 20) => {
+  const paths = {
+    arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
+    phone: '<path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2c-3-1.3-5.7-4-7-7l2-2-2-5Z"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    close: '<path d="m6 6 12 12M18 6 6 18"/>',
+    pause: '<path d="M9 5v14M15 5v14"/>',
+    play: '<path d="m8 5 11 7-11 7V5Z"/>',
+    next: '<path d="m9 5 7 7-7 7"/>',
+    prev: '<path d="m15 5-7 7 7 7"/>',
+    zoom: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4m-12-9.5h5m-2.5-2.5v5"/>',
+  };
+  return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]}</svg>`;
+};
+export const button = (label, href, secondary = false, icon = 'arrow') =>
+  `<a class="button${secondary ? ' button--outline' : ''}" href="${escape(href)}">${escape(label)}${svg(icon, 17)}</a>`;
+export const call = (label = 'Позвонить') => button(label, phone.uri, false, 'phone');
+
+const media = json('premium-media');
+export const imageInfo = name => media[name].variants[0];
+export function picture(prefix, name, alt, { eager = false, mobile = false, sizes = '(max-width: 800px) 100vw, 65vw' } = {}) {
+  const base = prefix + 'images/premium/';
+  const { file, width, height } = imageInfo(name);
+  const sources = key => media[key].variants.filter(item => item.width > 160).map(item => base + item.file + ' ' + item.width + 'w').join(', ');
+  return `<picture>${mobile ? `<source media="(max-width: 800px)" srcset="${sources(name + '-mobile')}" sizes="100vw">` : ''}
+  <img src="${base + file}" srcset="${sources(name)}" sizes="${sizes}"
+    width="${width}" height="${height}" alt="${escape(alt)}"
+    ${eager ? 'fetchpriority="high"' : 'decoding="async" loading="lazy" fetchpriority="low"'}></picture>`;
+}
+
+function nav(prefix, current) {
+  return navigation.map(route => {
+    const active = categories.includes(current) ? 'oborudovanie' : current;
+    const attr = route === current ? ' aria-current="page"' : route === active ? ' class="nav-parent"' : '';
+    return `<a href="${pagePath(prefix, route)}"${attr}>${labels[route]}</a>`;
+  }).join('');
+}
+function header(prefix, route) {
+  return `<header class="site-header">
+   <div class="topline"><div class="frame"><a href="${phone.uri}">${phone.display}</a><span>${hours}</span></div></div>
+   <div class="frame header-main">
+    <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-logo-160.webp" srcset="${prefix}brand/msk-logo-160.webp 160w, ${prefix}brand/msk-logo-320.webp 320w, ${prefix}brand/msk-logo-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="180" alt="МСК — кофемашины"></a>
+    <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route)}</nav>
+    ${call()}
+    <details class="mobile-nav"><summary aria-label="Главное меню">${svg('menu')}${svg('close')}</summary><nav aria-label="Мобильное меню">${nav(prefix, route)}<p>${phone.display}<br>${hours}</p></nav></details>
+   </div>
+  </header>`;
+}
+export function breadcrumbs(prefix, route) {
+  if (!route) return '';
+  const crumbs = categories.includes(route) ? ['', 'oborudovanie', route] : ['', route];
+  return `<nav class="breadcrumbs frame" aria-label="Хлебные крошки"><ol>${crumbs.map(item =>
+    item === route ? `<li aria-current="page">${labels[item]}</li>` : `<li><a href="${pagePath(prefix, item)}">${labels[item]}</a></li>`
+  ).join('')}</ol></nav>`;
+}
+function footer(prefix, route) {
+  return `<footer class="site-footer"><div class="frame">
+    <div class="footer-grid"><div><a class="brand" href="${prefix}"><img src="${prefix}brand/msk-logo-160.webp" srcset="${prefix}brand/msk-logo-160.webp 160w, ${prefix}brand/msk-logo-320.webp 320w, ${prefix}brand/msk-logo-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="180" alt="МСК — кофемашины"></a><p>${company.legalName}<br>ИНН ${company.inn} · ОГРН ${company.ogrn}</p></div>
+    <nav aria-label="Разделы сайта">${nav(prefix, route)}</nav>
+    <div><a class="footer-phone" href="${phone.uri}">${phone.display}</a><p>${hours}<br>${company.actualAddress}</p></div></div>
+    <div class="footer-legal"><span>Демонстрационная версия МСК</span><nav aria-label="Правовые документы">${legal.map(item => `<a href="${pagePath(prefix, item)}">${labels[item]}</a>`).join('')}</nav></div>
+  </div></footer>`;
+}
+
+function structuredData(route) {
+  const organization = new URL('#company', site.publicDemoUrl).href;
+  const graph = [{
+    '@type': 'Organization', '@id': organization, name: company.legalName, alternateName: 'МСК',
+    url: site.publicDemoUrl, logo: new URL('brand/msk-logo.webp', site.publicDemoUrl).href,
+    telephone: phone.display, taxID: company.inn,
+    address: { '@type': 'PostalAddress', streetAddress: 'ул. 1905 года, д. 19, оф. 84', addressLocality: 'Москва', postalCode: '123022', addressCountry: 'RU' }
+  }];
+  if (route) {
+    const crumbs = categories.includes(route) ? ['', 'oborudovanie', route] : ['', route];
+    graph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map((item, index) => ({
+      '@type': 'ListItem', position: index + 1, name: labels[item], item: canonical(item)
+    })) });
+  }
+  if (route === 'kofemashina') graph.push({
+    '@type': 'Product', name: 'Профессиональная кофемашина МСК',
+    image: new URL('images/premium/product.webp', site.publicDemoUrl).href,
+    brand: { '@type': 'Brand', name: 'МСК' },
+    description: 'Две высокие группы, бойлер из нержавеющей стали объёмом 10 л, таймеры экстракции.',
+    offers: { '@type': 'Offer', price: 240000, priceCurrency: 'RUB', url: canonical(route), seller: { '@id': organization } }
+  });
+  return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+}
+
+export function documentPage(route, { title, description, art = 'flagship', content }) {
+  const prefix = route ? '../' : './';
+  const url = canonical(route);
+  const titleText = escape(title);
+  const descText = escape(description);
+  return `<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, nofollow">
+<title>${titleText}</title>
+<meta name="description" content="${descText}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="${titleText}">
+<meta property="og:description" content="${descText}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${new URL(`images/premium/${art}.webp`, site.publicDemoUrl).href}">
+<link rel="icon" href="${prefix}brand/msk-icon.png" type="image/png">
+<link rel="stylesheet" href="${prefix}premium.css">
+<script type="module" src="${prefix}premium.js"></script>
+<script type="application/ld+json">${structuredData(route)}</script>
+</head><body data-page="${route || 'home'}">
+<a class="skip" href="#main">Перейти к содержанию</a>
+${header(prefix, route)}
+<main id="main">${breadcrumbs(prefix, route)}${content}</main>
+${footer(prefix, route)}
+</body></html>
+`;
+}

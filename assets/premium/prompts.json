@@ -1,0 +1,62 @@
+{
+  "flagship": {
+    "prompt": "Wide 3:2 hero product photograph. Relight the supplied single machine in a seamless graphite studio (#111214), dark matte graphite floor, precise softbox lighting highlighting silver edges and brushed steel, three-quarter angle. Center the product with ample margins all sides, especially around feet. Background almost black at all edges for a split layout. No other objects. For the espresso machine preserve the reference product exact geometry and hardware: brushed steel front, black side panels, 2 high circular group heads, 2 knobs at the ends, 3 square pale buttons, blue central timer, single round gauge low left, 2 steam wands, drip tray, mesh top, original feet. Full machine in frame with realistic grounded shadows. Natural stainless steel, no fake text or graphic overlays.",
+    "reference": "assets/design-audit/service-care.png"
+  },
+  "showroom": {
+    "prompt": "Wide 3:2 professional commercial photograph in a bright, minimalist modern coffee showroom. Pale concrete counter, broad daylight, neutral white walls and subtle architectural vertical details. Supplied espresso machine is dominant, centered on counter. Clean studio composition without people. Soft gray and cool whites, restrained commercial photography. For the espresso machine preserve the reference product exact geometry and hardware: brushed steel front, black side panels, 2 high circular group heads, 2 knobs at the ends, 3 square pale buttons, blue central timer, single round gauge low left, 2 steam wands, drip tray, mesh top, original feet. Full machine in frame with realistic grounded shadows. Natural stainless steel, no fake text or graphic overlays.",
+    "reference": "assets/design-audit/service-care.png"
+  },
+  "station": {
+    "prompt": "Wide 3:2 industrial studio photograph, professional station on graphite counter. Center-left identical supplied MSK espresso machine, smaller black single-hopper grinder to right, short unbranded vertical water filter cartridge with black head as clearly separate compact object to its right. True-to-life scale. Broad neutral graphite background, no other equipment or text. All three objects fully visible and grounded, balanced close composition, neutral dark charcoal blended at edges. For the espresso machine preserve the reference product exact geometry and hardware: brushed steel front, black side panels, 2 high circular group heads, 2 knobs at the ends, 3 square pale buttons, blue central timer, single round gauge low left, 2 steam wands, drip tray, mesh top, original feet. Full machine in frame with realistic grounded shadows. Natural stainless steel, no fake text or graphic overlays.",
+    "reference": "assets/design-audit/service-care.png"
+  },
+  "grinder": {
+    "prompt": "Square studio packshot of an unbranded premium professional espresso grinder with a matte black and graphite metal body, simple adjustable dosing controls, compact base, short transparent hopper partially filled with coffee beans, fork for portafilter. On light gray seamless studio table #f5f5f7, no espresso machine, no other objects. Entire grinder fully visible with 15% margins, three-quarter front angle, controlled realistic lighting, no logo, no claims, no text.",
+    "reference": null
+  },
+  "filter": {
+    "prompt": "Square studio packshot of an unbranded coffee-shop water filtration unit: a single white replaceable upright canister, matte-black filter head, discrete black mounting bracket, coherent minimal product proportions. On very light cool gray seamless studio table #f5f5f7. Complete product, 15% margin, soft realistic retail studio lighting and natural contact shadow. No loose hoses, text, markings or branding.",
+    "reference": null
+  },
+  "service": {
+    "prompt": "Wide 3:2 professional espresso machine in neutral service studio. Take the reference MSK machine from a front left angle on a matte graphite workbench, beside a folded clean gray microfibre towel and a small unbranded brush. No people, hands, removed panels or fictional repair action. Quiet neutral cool gray scene. Realistic material and soft directional light. For the espresso machine preserve the reference product exact geometry and hardware: brushed steel front, black side panels, 2 high circular group heads, 2 knobs at the ends, 3 square pale buttons, blue central timer, single round gauge low left, 2 steam wands, drip tray, mesh top, original feet. Full machine in frame with realistic grounded shadows. Natural stainless steel, no fake text or graphic overlays.",
+    "reference": "assets/design-audit/service-care.png"
+  },
+  "product": {
+    "prompt": "Wide 3:2 detailed model presentation, the reference espresso machine on a gray seamless floor against mid charcoal #1c1c1e. Slightly lower three-quarter front angle at machine eye level, clean silhouette, full product fills 80 percent of width, dark contact shadow and controlled diffuse reflections. No other objects. For the espresso machine preserve the reference product exact geometry and hardware: brushed steel front, black side panels, 2 high circular group heads, 2 knobs at the ends, 3 square pale buttons, blue central timer, single round gauge low left, 2 steam wands, drip tray, mesh top, original feet. Full machine in frame with realistic grounded shadows. Natural stainless steel, no fake text or graphic overlays.",
+    "reference": "assets/design-audit/service-care.png"
+  },
+  "flagship-mobile": {
+    "prompt": "Create a composed mobile 4:3 version of this studio image, single machine centered and complete, tighter portrait-friendly three-quarter crop of the scene but the whole machine, all feet, realistic contact shadows and matte seamless graphite backdrop intact. 10% breathing room. No text.",
+    "reference": "1df6cb5a-b33b-482a-9aa5-fa0ce6f03737"
+  },
+  "showroom-mobile": {
+    "prompt": "Create a 4:3 mobile commercial showroom photograph from this scene with the same espresso machine as reference. Keep entire machine intact in a tighter portrait-friendly composition, centered on pale quartz counter, original front design, both groups, knobs, buttons, gauge, steam wands, all feet. White architectural environment, no humans and no typography.",
+    "reference": "26b1fc60-fbdf-4a59-9b46-ce904032ef81"
+  },
+  "station-mobile": {
+    "prompt": "Recompose this precise espresso machine, black grinder and white filter together for mobile website in a 4:3 frame. Bring grinder and filter closer, preserve real sizes, machine dominant and fully visible, grounded across a seamless dark floor, no cropping or text.",
+    "reference": "9d0cd24f-3953-499e-9e68-79626bd0d1ee"
+  },
+  "grinder-dark": {
+    "prompt": "Same unbranded black professional grinder with identical design and hopper. Photograph in a dark seamless graphite studio #111214, realistic soft edge light. Square product composition with complete product centered, nuanced shadows, no letters, no text.",
+    "reference": "81adfcc9-ca69-4214-8e25-db8824b8a7d1"
+  },
+  "filter-dark": {
+    "prompt": "Same single white water filter cartridge with black head and black bracket, intact, presented at a complementary three-quarter angle. Sophisticated, dark charcoal seamless studio, grounded realistically. Square packshot, entire item centered. No text.",
+    "reference": "d502cdb7-1fc2-4903-ab77-c0a4e414b9dd"
+  },
+  "rental": {
+    "prompt": "Generate a different scene for a commercial coffee equipment fleet operator. One exact same MSK espresso machine at foreground in a clean neutral industrial showroom with second same apparatus at right deeper into space, not repeated in a perfect row. Entire foreground machine on wide matte counter. No people, signs or labels. Wide 3:2 photograph, high-end editorial, muted neutral tones.",
+    "reference": "26b1fc60-fbdf-4a59-9b46-ce904032ef81"
+  },
+  "machine-light": {
+    "prompt": "Photograph the exact same professional espresso machine from the reference, precisely frontal straight-on camera view, silver brushed stainless face with two raised group heads, 2 black knobs, exactly 3 small ivory switches in the original locations, the central blue timer screen, one round pressure gauge low left, 2 steam wands, the same drip tray and all feet. On a luminous near-white #f5f5f7 seamless studio studio background with realistic grounded soft contact shadow, entire product occupies 78% width, all geometry retained. Landscape 3:2 subject photograph. No people or added text.",
+    "reference": "flagship"
+  },
+  "gauge": {
+    "prompt": "Macro product detail of the pressure gauge on the low left of the espresso machine in the supplied image. The exact same single round mechanical pressure gauge with brushed steel surround and original black hand, glimpses of the black steam wand and brushed front panel edges. High-resolution macro studio, restrained neutral silver light, photograph horizontal 3:2. No typography other than tiny markings on gauge; do not introduce new instruments or buttons.",
+    "reference": "flagship"
+  }
+}
