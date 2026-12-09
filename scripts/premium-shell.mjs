@@ -35,6 +35,7 @@ export const svg = (name, size = 20) => {
     next: '<path d="m9 5 7 7-7 7"/>',
     prev: '<path d="m15 5-7 7 7 7"/>',
     zoom: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4m-12-9.5h5m-2.5-2.5v5"/>',
+    download: '<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
   };
   return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]}</svg>`;
 };
@@ -68,7 +69,7 @@ function header(prefix, route) {
     <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-logo-160.webp" srcset="${prefix}brand/msk-logo-160.webp 160w, ${prefix}brand/msk-logo-320.webp 320w, ${prefix}brand/msk-logo-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="180" alt="МСК — кофемашины"></a>
     <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route)}</nav>
     ${call()}
-    <details class="mobile-nav"><summary aria-label="Главное меню">${svg('menu')}${svg('close')}</summary><nav aria-label="Мобильное меню">${nav(prefix, route)}<p>${phone.display}<br>${hours}</p></nav></details>
+    <details class="mobile-nav"><summary aria-label="Главное меню">${svg('menu')}${svg('close')}</summary><nav aria-label="Мобильное меню">${nav(prefix, route)}<div class="mobile-nav-contact"><a href="${phone.uri}">${phone.display}</a><p>${hours}</p></div></nav></details>
    </div>
   </header>`;
 }

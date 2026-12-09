@@ -1,0 +1,10 @@
+{
+  "galleryLoading": true,
+  "galleryFailureKeepsSelection": true,
+  "galleryRetry": true,
+  "latestSelectionWins": true,
+  "lightboxKeyboardAndFocus": true,
+  "carouselArrows": true,
+  "landscapeMenu": true,
+  "sectionLinks": true
+}

@@ -63,6 +63,8 @@ if (carousel) {
       buttons[active].focus({ preventScroll: true });
     });
   }
+  controls.querySelector('[data-carousel-prev]').addEventListener('click', () => select(active - 1, true));
+  controls.querySelector('[data-carousel-next]').addEventListener('click', () => select(active + 1, true));
   pause.addEventListener('click', () => {
     paused = !paused;
     pause.setAttribute('aria-pressed', String(paused));
@@ -104,31 +106,69 @@ function enhanceGallery(gallery) {
   const views = [...gallery.querySelectorAll('[data-view]')];
   const zoom = gallery.querySelector('[data-zoom]');
   const preview = zoom.querySelector('img');
-  const caption = gallery.querySelector('figure figcaption');
+  const caption = gallery.querySelector('[data-view-caption]');
+  const count = gallery.querySelector('.gallery-count');
+  const status = gallery.querySelector('.gallery-status');
   const dialog = gallery.querySelector('dialog');
   const large = document.createElement('img');
   const largeFigure = dialog.querySelector('figure');
   const close = dialog.querySelector('[data-close]');
+  const modalStatus = status.cloneNode(true);
+  dialog.append(modalStatus);
   let active = 0;
+  let requested = 0;
+  let revision = 0;
 
-  function show(index) {
-    active = (index + views.length) % views.length;
-    const view = views[active];
-    const label = view.dataset.alt;
-    preview.srcset = view.href.replace(/\.webp$/, '-720.webp') + ' 720w, ' + view.href + ' ' + view.dataset.width + 'w';
-    preview.src = view.href;
-    preview.width = Number(view.dataset.width);
-    preview.height = Number(view.dataset.height);
-    preview.alt = label;
-    zoom.href = view.href;
-    caption.textContent = label + ' · Визуализация';
-    if (dialog.open) {
-      large.src = view.href;
-      if (!large.isConnected) largeFigure.prepend(large);
-      large.alt = label;
-      dialog.querySelector('figcaption').textContent = caption.textContent;
+  function announce(message) {
+    for (const node of [status, modalStatus]) {
+      node.textContent = message;
+      node.hidden = !message;
     }
-    views.forEach((item, i) => item.setAttribute('aria-current', String(i === active)));
+  }
+  async function show(index) {
+    requested = (index + views.length) % views.length;
+    const next = requested;
+    const ticket = ++revision;
+    const view = views[next];
+    const image = new Image();
+    gallery.setAttribute('aria-busy', 'true');
+    announce('');
+    const loading = setTimeout(() => {
+      if (ticket === revision) announce('Загружаем изображение…');
+    }, 200);
+    try {
+      image.src = view.href;
+      await image.decode();
+      if (ticket !== revision) return false;
+      const label = view.dataset.alt;
+      preview.srcset = view.href.replace(/\.webp$/, '-720.webp') + ' 720w, ' + view.href + ' ' + view.dataset.width + 'w';
+      preview.src = view.href;
+      preview.width = Number(view.dataset.width);
+      preview.height = Number(view.dataset.height);
+      preview.alt = label;
+      zoom.href = view.href;
+      caption.textContent = label;
+      count.textContent = (next + 1) + ' / ' + views.length + ' · Визуализация';
+      large.src = view.href;
+      large.width = preview.width;
+      large.height = preview.height;
+      large.alt = label;
+      if (!large.isConnected) largeFigure.prepend(large);
+      largeFigure.querySelector('figcaption').textContent = label + ' · ' + (next + 1) + ' / ' + views.length;
+      views.forEach((item, i) => item.setAttribute('aria-current', String(i === next)));
+      active = next;
+      announce('');
+      return true;
+    } catch {
+      if (ticket === revision) {
+        requested = active;
+        announce('Не удалось загрузить изображение. Выберите ракурс ещё раз.');
+      }
+      return false;
+    } finally {
+      clearTimeout(loading);
+      if (ticket === revision) gallery.removeAttribute('aria-busy');
+    }
   }
 
   views.forEach((view, index) => view.addEventListener('click', event => {
@@ -136,12 +176,13 @@ function enhanceGallery(gallery) {
     event.preventDefault();
     show(index);
   }));
-  zoom.addEventListener('click', event => {
+  zoom.addEventListener('click', async event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !dialog.showModal) return;
     event.preventDefault();
-    dialog.showModal();
-    show(active);
-    close.focus();
+    if (await show(requested)) {
+      dialog.showModal();
+      close.focus();
+    }
   });
   dialog.addEventListener('click', event => {
     if (event.target === dialog) dialog.close();
@@ -149,11 +190,11 @@ function enhanceGallery(gallery) {
   dialog.addEventListener('keydown', event => {
     if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
     event.preventDefault();
-    show(active + (event.key === 'ArrowRight' ? 1 : -1));
+    show(requested + (event.key === 'ArrowRight' ? 1 : -1));
   });
   close.addEventListener('click', () => dialog.close());
-  dialog.querySelector('[data-previous]').addEventListener('click', () => show(active - 1));
-  dialog.querySelector('[data-next]').addEventListener('click', () => show(active + 1));
+  dialog.querySelector('[data-previous]').addEventListener('click', () => show(requested - 1));
+  dialog.querySelector('[data-next]').addEventListener('click', () => show(requested + 1));
   dialog.addEventListener('close', () => zoom.focus({ preventScroll: true }));
 }
 

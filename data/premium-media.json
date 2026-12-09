@@ -46,19 +46,25 @@
         "height": 1024
       },
       {
+        "file": "station-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
         "file": "station-720.webp",
         "width": 720,
         "height": 480
       },
       {
-        "file": "station-960.webp",
-        "width": 960,
-        "height": 640
+        "file": "station-160.webp",
+        "width": 160,
+        "height": 107
       }
     ],
     "origin": "ImageGen",
-    "prompt": "Wide 3:2 industrial studio photograph, professional station on graphite counter. Center-left identical supplied MSK espresso machine, smaller black single-hopper grinder to right, short unbranded vertical water filter cartridge with black head as clearly separate compact object to its right. True-to-life scale. Broad neutral graphite background, no other equipment or text. All three objects fully visible and grounded, balanced close composition, neutral dark charcoal blended at edges. For the espresso machine preserve the reference product exact geometry and hardware: brushed steel front, black side panels, 2 high circular group heads, 2 knobs at the ends, 3 square pale buttons, blue central timer, single round gauge low left, 2 steam wands, drip tray, mesh top, original feet. Full machine in frame with realistic grounded shadows. Natural stainless steel, no fake text or graphic overlays.",
-    "reference": "assets/design-audit/service-care.png"
+    "prompt": "Create a new premium commercial equipment family photograph, 1536x1024 pixels landscape 3:2. Use all THREE supplied input images as EXACT product identity references: 1 espresso machine, 2 grinder, 3 filter. Arrange machine at left dominating ~60% width, grinder at its right, filter at far right, entire products and all feet fully in frame with 8% margin. IMPORTANT the grinder MUST have same SHORT wide cylindrical hopper with flat black lid, triangular graphite body, round front selector, metal chute and fork as input 2. Filter MUST have same SHORT broad white fluted canister and black head with rectangular wall bracket and two keyholes as input 3. Do not invent taller slender replacement products. Machine hardware exactly as input1, silver brushed steel, 2 high groups, 3 cream switches, blue timer, two black end knobs and steam wands. Seamless matte graphite studio #111214, realistic neutral silver light and shadows, no warm cast or room decoration. Same ground plane and credible scale, grinder about machine height, filter approx 60% machine height. No people, text, watermarks.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/station.png"
   },
   "grinder": {
     "variants": [
@@ -215,9 +221,9 @@
         "height": 720
       },
       {
-        "file": "station-mobile-480.webp",
-        "width": 480,
-        "height": 360
+        "file": "station-mobile-800.webp",
+        "width": 800,
+        "height": 600
       },
       {
         "file": "station-mobile-720.webp",
@@ -225,14 +231,15 @@
         "height": 540
       },
       {
-        "file": "station-mobile-800.webp",
-        "width": 800,
-        "height": 600
+        "file": "station-mobile-480.webp",
+        "width": 480,
+        "height": 360
       }
     ],
     "origin": "ImageGen",
-    "prompt": "Recompose this precise espresso machine, black grinder and white filter together for mobile website in a 4:3 frame. Bring grinder and filter closer, preserve real sizes, machine dominant and fully visible, grounded across a seamless dark floor, no cropping or text.",
-    "reference": "9d0cd24f-3953-499e-9e68-79626bd0d1ee"
+    "prompt": "Recompose this exact three-product family scene for mobile web, NEW 1536x1152 pixels 4:3 composition. Preserve exactly the machine and accessories identities, positions left-to-right and proportions: machine, short-hopper round-dial graphite grinder, broad white fluted filter with bracket. Do not distort, crop or change hardware. Increase breathing room, all feet, drip tray and filter head fully visible, minimum 8% margin left/right. Entire objects together rest naturally on a single neutral seamless graphite studio floor #111214. Silvery neutral light, no bronze color or new text. This must be a newly composed photograph, not stretched.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/station-mobile.png"
   },
   "grinder-dark": {
     "variants": [
@@ -344,104 +351,195 @@
       {
         "file": "machine-side.webp",
         "width": 1536,
-        "height": 1152
+        "height": 1024
+      },
+      {
+        "file": "machine-side-960.webp",
+        "width": 960,
+        "height": 640
       },
       {
         "file": "machine-side-720.webp",
         "width": 720,
-        "height": 540
+        "height": 480
       },
       {
         "file": "machine-side-160.webp",
         "width": 160,
-        "height": 120
+        "height": 107
       }
     ],
-    "origin": "Существующая визуализация МСК",
-    "source": "public/images/msk-v2/machine-side.webp"
+    "origin": "ImageGen",
+    "prompt": "Regenerate this machine SIDE VIEW into a premium neutral seamless studio photograph 1536x1024 (3:2). Input 1 establishes whole machine design; input 2 establishes right side profile silhouette. Camera from right side looking across, front extends toward left. Preserve black L-shaped side casing, steel tray projecting front, original grille top, feet grounded. Center WHOLE machine with at least 12% margins. Cool pale neutral gray seamless backdrop #f5f5f7, no window shadows, no marble, no wood. Silver highlights, credible soft contact shadow. No typography or extra parts.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/machine-side.png"
   },
   "machine-rear": {
     "variants": [
       {
         "file": "machine-rear.webp",
         "width": 1536,
-        "height": 1152
+        "height": 1024
+      },
+      {
+        "file": "machine-rear-960.webp",
+        "width": 960,
+        "height": 640
       },
       {
         "file": "machine-rear-720.webp",
         "width": 720,
-        "height": 540
+        "height": 480
       },
       {
         "file": "machine-rear-160.webp",
         "width": 160,
-        "height": 120
+        "height": 107
       }
     ],
-    "origin": "Существующая визуализация МСК",
-    "source": "public/images/msk-v2/machine-rear.webp"
+    "origin": "ImageGen",
+    "prompt": "Regenerate this exact machine REAR three-quarter view as premium neutral seamless studio product photograph 1536x1024 (3:2). Input 1 defines product; input 2 defines rear. Preserve full unmarked broad brushed stainless rear panel, black side panel, mesh top, 4 cylindrical feet, front tray only visible peeking at far right edge. Whole product centered with at least 12% margins. Pale neutral gray backdrop #f5f5f7 with natural soft grounded contact shadow, neutral softbox silver reflections without ghostly window grids, no wood or warm tint. No letters, accessories or people.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/machine-rear.png"
   },
   "controls": {
     "variants": [
       {
         "file": "controls.webp",
         "width": 1536,
-        "height": 864
+        "height": 1024
+      },
+      {
+        "file": "controls-960.webp",
+        "width": 960,
+        "height": 640
       },
       {
         "file": "controls-720.webp",
         "width": 720,
-        "height": 405
+        "height": 480
       },
       {
         "file": "controls-160.webp",
         "width": 160,
-        "height": 90
+        "height": 107
       }
     ],
-    "origin": "Существующая визуализация МСК",
-    "source": "public/images/home-reference/controls.webp"
+    "origin": "ImageGen",
+    "prompt": "Generate a new 1536x1024 (3:2) premium macro product photograph of this exact espresso machine's front control fascia, photographed at subtle three quarter angle. Frame BOTH end knobs and all THREE cream rectangular switches, central BLUE digital timer in the ORIGINAL exact locations. Include top mesh and only top part of steel working zone. Sharp full width fascia comfortably INSIDE frame with 8% margin, no clipped knobs. Neutral cool silver studio softbox illumination, graphite seamless background. No warm brown, gold cast, wood, plants, people or added typography. Preserve hardware geometry and black glossy fascia from reference.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/controls.png"
   },
   "groups": {
     "variants": [
       {
         "file": "groups.webp",
-        "width": 1200,
-        "height": 1000
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "file": "groups-960.webp",
+        "width": 960,
+        "height": 640
       },
       {
         "file": "groups-720.webp",
         "width": 720,
-        "height": 600
+        "height": 480
       },
       {
         "file": "groups-160.webp",
         "width": 160,
-        "height": 133
+        "height": 107
       }
     ],
-    "origin": "Существующая визуализация МСК",
-    "source": "public/images/home-reference/groups.webp"
+    "origin": "ImageGen",
+    "prompt": "Generate a new 1536x1024 (3:2) professional close product photograph of the working area of this EXACT espresso machine. Two high circular steel brewing groups under original control fascia, one round pressure gauge low left, two complete metal steam wands with black grips and original wide drip tray. Show BOTH group heads clearly, no portafilter handles. All wands and working area fully in frame, 8% side margin. Neutral silver steel, no bronze or golden cast, graphite studio backdrop. Soft directional lighting, exceptional crisp metal craftsmanship. No people, hands, cups, wood, decorations or extra labels. Hardware matches reference.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/groups.png"
   },
   "steam": {
     "variants": [
       {
         "file": "steam.webp",
-        "width": 1448,
-        "height": 1086
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "file": "steam-960.webp",
+        "width": 960,
+        "height": 640
       },
       {
         "file": "steam-720.webp",
         "width": 720,
-        "height": 540
+        "height": 480
       },
       {
         "file": "steam-160.webp",
         "width": 160,
-        "height": 120
+        "height": 107
       }
     ],
-    "origin": "Существующая визуализация МСК",
-    "source": "public/images/cl2-steam.webp"
+    "origin": "ImageGen",
+    "prompt": "Generate a new 1536x1024 (3:2) premium editorial detail photo of the RIGHT steam wand on this EXACT espresso machine. Entire bent stainless wand including black rubber grip and tip visible with generous margins, right knob, edge of original steel drip tray and black side panel in context. Wand tip ends above tray; no dangling off-machine tubes. Graphite studio environment, neutral silver reflections, precise physical geometry, clean softbox highlights, sharp material texture. No people, hands, milk jug, steam clouds, warm light, wood, text, watermarks.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/steam.png"
+  },
+  "grinder-card": {
+    "variants": [
+      {
+        "file": "grinder-card.webp",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "file": "grinder-card-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "file": "grinder-card-720.webp",
+        "width": 720,
+        "height": 480
+      },
+      {
+        "file": "grinder-card-160.webp",
+        "width": 160,
+        "height": 107
+      }
+    ],
+    "origin": "ImageGen",
+    "prompt": "Rephotograph the EXACT short-hopper graphite espresso grinder from this input for a premium ecommerce category card. Output landscape 1536x1024 (3:2), all product visible centered, product height 78% of frame, minimum 11% top and bottom breathing room. Uniform seamless neutral light gray studio backdrop #f5f5f7, soft grounded shadow, neutral daylight silver lighting. Preserve exact hardware silhouette, finishes and proportions of reference. No extra objects, text, invented controls or logos. This is a new wider composition, do not stretch the product.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/grinder-card.png"
+  },
+  "filter-card": {
+    "variants": [
+      {
+        "file": "filter-card.webp",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "file": "filter-card-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "file": "filter-card-720.webp",
+        "width": 720,
+        "height": 480
+      },
+      {
+        "file": "filter-card-160.webp",
+        "width": 160,
+        "height": 107
+      }
+    ],
+    "origin": "ImageGen",
+    "prompt": "Rephotograph the EXACT short broad white fluted filter with black bracket from this input for a premium ecommerce category card. Output landscape 1536x1024 (3:2), all product visible centered, product height 78% of frame, minimum 11% top and bottom breathing room. Uniform seamless neutral light gray studio backdrop #f5f5f7, soft grounded shadow, neutral daylight silver lighting. Preserve exact hardware silhouette, finishes and proportions of reference. No extra objects, text, invented controls or logos. This is a new wider composition, do not stretch the product.",
+    "reference": "assets/premium-audit/prompts.json",
+    "master": "assets/premium-audit/filter-card.png"
   }
 }

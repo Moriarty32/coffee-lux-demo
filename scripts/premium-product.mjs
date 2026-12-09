@@ -1,5 +1,5 @@
 import { button, call, picture, site, svg } from './premium-shell.mjs';
-import { cards, contact, faq, gallery, grinderViews, filterViews, heading, hero, list, metrics, section, split, table, textLink } from './premium-components.mjs';
+import { cards, contact, faq, gallery, grinderViews, filterViews, heading, hero, list, metrics, section, sectionNav, split, table, textLink } from './premium-components.mjs';
 
 const p = '../';
 const retail = site.retailPrice;
@@ -23,7 +23,7 @@ const serviceBanner = prefix => split(prefix, {
 const slides = [
   { title: 'Профессиональная кофемашина МСК', kicker: 'Профессиональное кофейное оборудование', intro: 'Две высокие группы. Бойлер 10 литров. Создана для профессиональной работы с кофе.', art: 'flagship', cta: 'Подробнее о кофемашине', url: './kofemashina/', tone: 'dark', extra: retail },
   { title: 'Станьте партнёром МСК', kicker: 'МСК для бизнеса', intro: 'Развивайте свой бизнес вместе с МСК. Приглашаем дилеров и профессиональных участников кофейного рынка.', art: 'showroom', cta: 'Условия партнёрства', url: './partneram/', tone: 'light', extra: 'Гибкие условия сотрудничества.' },
-  { title: 'Всё для профессионального кофе', kicker: 'Профессиональные решения', intro: 'Кофемашина, кофемолка и система фильтрации воды — основа профессиональной кофейной станции.', art: 'station', cta: 'Смотреть оборудование', url: './oborudovanie/', tone: 'dark', extra: 'Кофемолка и фильтр подбираются отдельно.' },
+  { title: 'Кофейная станция МСК', kicker: 'Профессиональные решения', intro: 'Кофемашина, кофемолка и система фильтрации воды — основа профессиональной кофейной станции.', art: 'station', cta: 'Смотреть оборудование', url: './oborudovanie/', tone: 'dark', extra: 'Кофемолка и фильтр подбираются отдельно.' },
 ];
 function carousel() {
   const labels = ['Кофемашина МСК', 'Партнёрство', 'Оборудование'];
@@ -37,10 +37,10 @@ function carousel() {
        <div class="hero-media">${picture('./', art, title + ' — визуализация', { eager: index === 0, mobile: true })}</div></div>
      </article>`;
    }).join('')}</div>
-   <div class="carousel-controls" hidden><div class="frame carousel-bar">
+   <div class="carousel-controls" hidden><div class="frame carousel-bar"><div class="carousel-navigation"><button class="icon-button" type="button" data-carousel-prev aria-label="Предыдущий слайд">${svg('prev')}</button>
     <div class="slide-index" role="group" aria-label="Выбор слайда">${labels.map((label, index) =>
-       `<button type="button" data-slide="${index}" aria-controls="slide-${index + 1}" aria-label="${label}" aria-pressed="${index === 0}"><span></span></button>`
-    ).join('')}</div>
+       `<button type="button" data-slide="${index}" aria-controls="slide-${index + 1}" aria-label="${label}" aria-pressed="${index === 0}"><span class="slide-marker"></span><span class="slide-label">${label}</span></button>`
+    ).join('')}</div><button class="icon-button" type="button" data-carousel-next aria-label="Следующий слайд">${svg('next')}</button></div>
     <button class="icon-button slide-pause" type="button" aria-label="Приостановить смену слайдов" aria-pressed="false">${svg('pause')}${svg('play')}</button>
    </div></div><span class="visually-hidden" data-carousel-status aria-live="polite"></span>
   </section>`;
@@ -70,6 +70,7 @@ export const machine = {
   description: 'Кофемашина МСК для профессиональной кофейни. Две высокие группы, бойлер 10 л, ТЭН 3500 Вт. Фото деталей, комплектация, гарантия 1 год.',
   art: 'product',
   content: hero(p, { art: 'product', title: 'Кофемашина МСК', intro: 'Две высокие группы для ежедневной работы за баром.', price: retail, note: 'Гарантия 1 год' }) +
+    sectionNav([['gallery','Ракурсы'], ['specifications','Характеристики'], ['purchase','Покупка'], ['faq','Вопросы']]) +
     section(`${heading('Создана для работы в кофейне')}${metrics()}`) +
     split(p, { title: 'Подойдёт ли МСК вашей кофейне?', text: list(['<strong>Пиковые заказы.</strong> Оцените нагрузку и сколько напитков приходится готовить одновременно.', '<strong>Молочное меню.</strong> Учитывайте долю напитков с молоком и рабочий процесс бариста.', '<strong>Работа за стойкой.</strong> Сопоставьте привычную посуду и сценарии команды с рабочей зоной машины.']), art: 'showroom', tone: 'soft' }) +
     gallery(p) + technology(p) +
@@ -77,7 +78,7 @@ export const machine = {
     section(`${heading('Комплектация и покупка', 'Прямые продажи в Москве и Московской области. Условия фиксируем в коммерческом предложении.')}
     <div class="editorial-grid"><div><h3>Состав предложения</h3><p>Кофемашина МСК за ${retail}, согласованная комплектация и документы поставки. Уточните стандартные принадлежности у менеджера.</p></div>
     <div><h3>Согласуем отдельно</h3><p>Наличие, способ оплаты, срок и способ поставки, дополнительные принадлежности и работы. Кофемолка и фильтр приобретаются отдельно.</p></div></div>
-    <div class="steps"><p><strong>1.</strong> Обсудим задачи вашей кофейни.</p><p><strong>2.</strong> Согласуем комплект и предложение.</p><p><strong>3.</strong> Подтвердим сроки и передачу.</p></div><div class="actions">${call('Обсудить покупку')}</div>`, { tone: 'soft', id: 'purchase' }) +
+    <ol class="steps"><li>Обсудим задачи вашей кофейни.</li><li>Согласуем комплект и предложение.</li><li>Подтвердим сроки и передачу.</li></ol><div class="actions">${call('Обсудить покупку')}</div>`, { tone: 'soft', id: 'purchase' }) +
     cards(p, ['grinder','filter'], 'Дополните кофейную станцию') + serviceBanner(p) +
     faq([...buyingFaq, ['Сколько чашек в час готовит МСК?', 'Фактический результат зависит от меню, рецептуры и команды. Обсудим пиковую нагрузку и рабочий процесс вашей кофейни.']], 'Вопросы о покупке МСК') +
     contact(p, 'Обсудим МСК для вашей кофейни'),
