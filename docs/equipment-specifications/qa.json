@@ -1,0 +1,118 @@
+{
+  "pages": [
+    {
+      "route": "home",
+      "width": 390,
+      "overflow": false,
+      "updated": 3,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemashina/",
+      "width": 390,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "oborudovanie/",
+      "width": 390,
+      "overflow": false,
+      "updated": 2,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemolka/",
+      "width": 390,
+      "overflow": false,
+      "updated": 2,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "filtr-dlya-vody/",
+      "width": 390,
+      "overflow": false,
+      "updated": 5,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "partneram/",
+      "width": 390,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "home",
+      "width": 1440,
+      "overflow": false,
+      "updated": 3,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemashina/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "oborudovanie/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 2,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemolka/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 2,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "filtr-dlya-vody/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 5,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "partneram/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    }
+  ],
+  "extremeWidths": [
+    320,
+    2560
+  ],
+  "filterGalleryLightboxDesktopMobile": true,
+  "pdfBytes": 162105
+}

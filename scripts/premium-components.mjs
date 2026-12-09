@@ -19,8 +19,8 @@ export const contact = (prefix, title = 'Обсудим вашу задачу', 
 
 const products = {
   machine: ['machine-light', 'Кофемашина МСК', 'Две высокие группы и бойлер 10 л.', 'kofemashina/', false],
-  grinder: ['grinder-card', 'Кофемолка', 'Свежий помол для профессионального эспрессо.', 'kofemolka/', true],
-  filter: ['filter-card', 'Фильтр для воды', 'Водоподготовка для кофейного оборудования.', 'filtr-dlya-vody/', true],
+  grinder: ['grinder-card', 'Кофемолка JX-650', 'Плоские жернова 64 мм. Бункер 1,5 кг.', 'kofemolka/', true],
+  filter: ['filter-card', 'Фильтр B100K', 'Четыре размера картриджа. Настройка под вашу воду.', 'filtr-dlya-vody/', true],
 };
 export function cards(prefix, names, title, id = '') {
   return section(`${heading(title)}<div class="cards cards--${names.length}">${names.map(name => {

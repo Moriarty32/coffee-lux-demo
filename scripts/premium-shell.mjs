@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 
 const json = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url), 'utf8'));
 export const site = json('site');
+export const accessories = json('accessory-specifications');
 export const contacts = json('contact-page');
 export const company = contacts.company;
 export const phone = contacts.common.phone;
