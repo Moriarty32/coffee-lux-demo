@@ -41,30 +41,30 @@
   "station": {
     "variants": [
       {
-        "file": "station-jx650.webp",
+        "file": "station-b100k.webp",
         "width": 1536,
         "height": 1024
       },
       {
-        "file": "station-jx650-160.webp",
+        "file": "station-b100k-160.webp",
         "width": 160,
         "height": 107
       },
       {
-        "file": "station-jx650-720.webp",
+        "file": "station-b100k-720.webp",
         "width": 720,
         "height": 480
       },
       {
-        "file": "station-jx650-960.webp",
+        "file": "station-b100k-960.webp",
         "width": 960,
         "height": 640
       }
     ],
-    "master": "assets/grinder-jx650/station.png",
+    "master": "assets/filter-b100k/station.png",
     "origin": "ImageGen",
-    "reference": "assets/grinder-jx650/prompts.json",
-    "prompt": "Use case: precise-object-edit. Output1536x1024 landscape3:2 premium equipment family photograph. Input1 sets the dark seamless graphite studio style and machine/filter identities. Replace the old angular grinder entirely with the exact black Jiehui JX650 from inputs2 and3: tall empty smoky bowl hopper with flat black lid, internal cone, silver knurled collar, pale green LCD with3tiny symbols, round angled steel chute, twin-post two-level chrome fork, green front button, lower-right rotary switch, curved glossy black cast body and projecting rounded grounds tray. The JX650 is640mm tall compared with495mm espresso machine, so grinder TOP must be about29% higher above the SAME ground plane than machine top; don't miniaturize or widen grinder. Preserve espresso machine exact steel/black design, two end knobs,3cream switches, blue timer,2highgroups,1gauge,2wands, mesh top, steel tray andfeet. Preserve white fluted filter and blackhead with bracket. All products full and separated, no intersecting geometry, no new text/people/logos. Arrange machine at left, taller JX650 at middle-right, shorter white filter far right. Center the entire group, leave at least8%margin all outer edges. Machine occupies about53%width, grinder22%, filter12%, modest gaps. New grinder lid higher than machine top with correct1.29height ratio; fully show its curvedbody and tray in foreground, no occlusion by machine. Entire family on single continuous neutral graphite #111214 studiofloor, soft silver lighting, authentic grounded shadows. All machinefeet/tray, grinderlid/tray, filterhead/base visible. No cropping, stretching, warm colorcast or typography."
+    "reference": "assets/filter-b100k/prompts.json",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Image 2 is the replacement B100K filter reference; image 3 is its actual manufacturer's head detail. Replace ONLY the rightmost old fluted white filter with black head by the smooth white B100K Coffee Master filter from image 2: white cylinder, navy/cyan label, white head with navy top dial and navy oval front control, white arch mounting bracket. Preserve the coffee machine and JX-650 grinder exactly, all switches, wands, display, hopper, holder, tray and silhouettes. Match realistic lighting, shadows and dark graphite counter. Filter must be entirely visible, stand grounded on the same counter, with approximately 83% of coffee machine height. Keep original photographic composition. Output 1536x1024 landscape, identical product arrangement. Premium commercial product photography, sharp natural details. No extra text, no humans, no additional equipment, no black filter head, no flutes."
   },
   "grinder": {
     "variants": [
@@ -97,24 +97,30 @@
   "filter": {
     "variants": [
       {
-        "file": "filter.webp",
-        "width": 1024,
-        "height": 1024
+        "file": "filter-b100k.webp",
+        "width": 1254,
+        "height": 1254
       },
       {
-        "file": "filter-720.webp",
+        "file": "filter-b100k-160.webp",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "file": "filter-b100k-720.webp",
         "width": 720,
         "height": 720
       },
       {
-        "file": "filter-160.webp",
-        "width": 160,
-        "height": 160
+        "file": "filter-b100k-1024.webp",
+        "width": 1024,
+        "height": 1024
       }
     ],
+    "master": "assets/filter-b100k/filter.png",
     "origin": "ImageGen",
-    "prompt": "Square studio packshot of an unbranded coffee-shop water filtration unit: a single white replaceable upright canister, matte-black filter head, discrete black mounting bracket, coherent minimal product proportions. On very light cool gray seamless studio table #f5f5f7. Complete product, 15% margin, soft realistic retail studio lighting and natural contact shadow. No loose hoses, text, markings or branding.",
-    "reference": null
+    "reference": "assets/filter-b100k/prompts.json",
+    "prompt": "Use case: product-mockup. Generate a premium photorealistic square1254x1254 studio photograph of the Bluepluser Coffee Master B100K water filter from the supplied manufacturer's PDF photos. Input1: actual assembled system front view; input2: exact white head close-up; input3: four cartridge sizes, use the MEDIUM proportions approximately117mm wide and410mm tall including head. Preserve identity: smooth WHITE cylindrical cartridge with rounded base/no feet, slightly tapered shoulder and horizontal cartridge seam, WHITE rounded filter head, small dark navy vertical oval control on its front, dark navy circular bypass dial/rim on TOP with pale center, WHITE rear wall-mount bracket arch rising behind head, small white side inlet/outlet fittings. A dark navy-to-blue/cyan rectangular wrap label on the middle of cartridge matching source position. Keep label clean: only small legible 'Coffee Master' and 'B100K', restrained thin rules instead of invented specifications/certifications. No invented black plumbing head, no fluted ribs, no blue canister. Center complete product on pale neutral gray #f5f5f7 seamless studio surface, soft realistic contact shadow, 3/4 front-right view, entire bracket/head/base uncropped with12%margins. Neutral restrained highlights compatible with premium monochrome MSK coffee equipment website; clean white plastic material with subtle real seams. No people, hoses, added accessories, watermark or text outside label."
   },
   "service": {
     "variants": [
@@ -222,35 +228,35 @@
   "station-mobile": {
     "variants": [
       {
-        "file": "station-mobile-jx650.webp",
+        "file": "station-mobile-b100k.webp",
         "width": 1448,
         "height": 1086
       },
       {
-        "file": "station-mobile-jx650-480.webp",
+        "file": "station-mobile-b100k-480.webp",
         "width": 480,
         "height": 360
       },
       {
-        "file": "station-mobile-jx650-720.webp",
+        "file": "station-mobile-b100k-720.webp",
         "width": 720,
         "height": 540
       },
       {
-        "file": "station-mobile-jx650-800.webp",
+        "file": "station-mobile-b100k-800.webp",
         "width": 800,
         "height": 600
       },
       {
-        "file": "station-mobile-jx650-960.webp",
+        "file": "station-mobile-b100k-960.webp",
         "width": 960,
         "height": 720
       }
     ],
-    "master": "assets/grinder-jx650/station-mobile.png",
+    "master": "assets/filter-b100k/station-mobile.png",
     "origin": "ImageGen",
-    "reference": "assets/grinder-jx650/prompts.json",
-    "prompt": "Use case: compositing. Create NEW1448x1086 4:3 mobile version of this premium graphite seamless studio equipment family photograph. Preserve exactly the MSK steel espresso machine and black JX650 grinder and white fluted filter identities. JX650 has tall empty smoky bowl hopper, black flatlid, silvercollar, palegreenLCD, rounded chromechute,2-level twinpost chromeholder, greenbutton, rightlowselector and projecting roundtray. Machine original2knobs3switchesblue timer,2groups2wands1gauge and steeltrayfeet. Grinder height should be1.29times machineheight on samecounter (640mm vs495mm). Allthreeproducts complete and separated, machine left, grinder middle-right, whitefilter far right. No text, logos added,people, extraitems or cropping. Keep exactneutralblack seamlessbackdrop and silverproductlight of input1. Center coherentgroup with minimum10%margins on all sides and12%ground below trays, all silhouettes fullyvisible. Entire setup grounded naturally atonelevel. Preserve mechanical detail and productproportions, no warping or changing hardware, no visiblearchitecture, no grainy noisybackground."
+    "reference": "assets/filter-b100k/prompts.json",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Image 2 is the replacement B100K filter reference; image 3 is its actual manufacturer's head detail. Replace ONLY the rightmost old fluted white filter with black head by the smooth white B100K Coffee Master filter from image 2: white cylinder, navy/cyan label, white head with navy top dial and navy oval front control, white arch mounting bracket. Preserve the coffee machine and JX-650 grinder exactly, all switches, wands, display, hopper, holder, tray and silhouettes. Match realistic lighting, shadows and dark graphite counter. Filter must be entirely visible, stand grounded on same counter, with approximately 83% of coffee machine height. Keep original photographic composition with ample headroom and margin below all feet. Output 1448x1086 4:3 landscape for responsive mobile hero. Premium commercial product photography, sharp natural details. No extra text, no humans, no additional equipment, no black filter head, no flutes."
   },
   "grinder-dark": {
     "variants": [
@@ -283,24 +289,30 @@
   "filter-dark": {
     "variants": [
       {
-        "file": "filter-dark.webp",
-        "width": 1024,
-        "height": 1024
+        "file": "filter-dark-b100k.webp",
+        "width": 1254,
+        "height": 1254
       },
       {
-        "file": "filter-dark-720.webp",
+        "file": "filter-dark-b100k-160.webp",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "file": "filter-dark-b100k-720.webp",
         "width": 720,
         "height": 720
       },
       {
-        "file": "filter-dark-160.webp",
-        "width": 160,
-        "height": 160
+        "file": "filter-dark-b100k-1024.webp",
+        "width": 1024,
+        "height": 1024
       }
     ],
+    "master": "assets/filter-b100k/filter-dark.png",
     "origin": "ImageGen",
-    "prompt": "Same single white water filter cartridge with black head and black bracket, intact, presented at a complementary three-quarter angle. Sophisticated, dark charcoal seamless studio, grounded realistically. Square packshot, entire item centered. No text.",
-    "reference": "d502cdb7-1fc2-4903-ab77-c0a4e414b9dd"
+    "reference": "assets/filter-b100k/prompts.json",
+    "prompt": "Use case: product-mockup. Square1254x1254 premium photorealistic studio photograph on neutral seamless graphite #111214 backdrop/floor. Exact product from input1, supported by real manufacturer head in input2: smooth WHITE cylindrical cartridge, roundedbase, tapered shoulder/seam, WHITE rounded head with darknavy oval front control and darknavy circular topdial with whitecenter, WHITE arch-shaped mountingbracket behind, white sideports. Navy-to-cyan wraplabel with only small 'Coffee Master' and 'B100K'. Preserve approx117x117x410mm proportions, do not inventblackhead or flutedcartridge. Entire product centered, complementary slightlymorefrontal3/4view, at least10%marginallaround. Realistic controlled whiteplastic highlights, contactshadow grounded, no floatingparts, no hoses/props/people/othertext. Refined MSK coffeeequipment site style."
   },
   "rental": {
     "variants": [
@@ -534,29 +546,29 @@
   "filter-card": {
     "variants": [
       {
-        "file": "filter-card.webp",
+        "file": "filter-card-b100k.webp",
         "width": 1536,
         "height": 1024
       },
       {
-        "file": "filter-card-960.webp",
-        "width": 960,
-        "height": 640
+        "file": "filter-card-b100k-160.webp",
+        "width": 160,
+        "height": 107
       },
       {
-        "file": "filter-card-720.webp",
+        "file": "filter-card-b100k-720.webp",
         "width": 720,
         "height": 480
       },
       {
-        "file": "filter-card-160.webp",
-        "width": 160,
-        "height": 107
+        "file": "filter-card-b100k-960.webp",
+        "width": 960,
+        "height": 640
       }
     ],
+    "master": "assets/filter-b100k/filter-card.png",
     "origin": "ImageGen",
-    "prompt": "Rephotograph the EXACT short broad white fluted filter with black bracket from this input for a premium ecommerce category card. Output landscape 1536x1024 (3:2), all product visible centered, product height 78% of frame, minimum 11% top and bottom breathing room. Uniform seamless neutral light gray studio backdrop #f5f5f7, soft grounded shadow, neutral daylight silver lighting. Preserve exact hardware silhouette, finishes and proportions of reference. No extra objects, text, invented controls or logos. This is a new wider composition, do not stretch the product.",
-    "reference": "assets/premium-audit/prompts.json",
-    "master": "assets/premium-audit/filter-card.png"
+    "reference": "assets/filter-b100k/prompts.json",
+    "prompt": "Use case: product-mockup. Landscape1536x1024 (3:2) premium catalog card on palegray #f5f5f7 seamlessstudio. Exact product from input1, supported by real manufacturer head in input2: smooth WHITE cylindrical cartridge, roundedbase, tapered shoulder/seam, WHITE rounded head with darknavy oval front control and darknavy circular topdial with whitecenter, WHITE arch-shaped mountingbracket behind, white sideports. Navy-to-cyan wraplabel with only small 'Coffee Master' and 'B100K'. Preserve approx117x117x410mm proportions, do not inventblackhead or flutedcartridge. Wholefilter centered with80%height and generoussidewhitespace, bracketheadbaseentirelyvisible, threequarterfront. Naturalcontactshadow, softdiffuse neutral silverlight, authenticwhiteplastic. No otherobjects or text outside label; no clipping or wide/differentfilter."
   }
 }

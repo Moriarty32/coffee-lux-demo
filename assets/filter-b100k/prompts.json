@@ -1,0 +1,117 @@
+[
+  {
+    "name": "filter",
+    "prompt": "Use case: product-mockup. Generate a premium photorealistic square1254x1254 studio photograph of the Bluepluser Coffee Master B100K water filter from the supplied manufacturer's PDF photos. Input1: actual assembled system front view; input2: exact white head close-up; input3: four cartridge sizes, use the MEDIUM proportions approximately117mm wide and410mm tall including head. Preserve identity: smooth WHITE cylindrical cartridge with rounded base/no feet, slightly tapered shoulder and horizontal cartridge seam, WHITE rounded filter head, small dark navy vertical oval control on its front, dark navy circular bypass dial/rim on TOP with pale center, WHITE rear wall-mount bracket arch rising behind head, small white side inlet/outlet fittings. A dark navy-to-blue/cyan rectangular wrap label on the middle of cartridge matching source position. Keep label clean: only small legible 'Coffee Master' and 'B100K', restrained thin rules instead of invented specifications/certifications. No invented black plumbing head, no fluted ribs, no blue canister. Center complete product on pale neutral gray #f5f5f7 seamless studio surface, soft realistic contact shadow, 3/4 front-right view, entire bracket/head/base uncropped with12%margins. Neutral restrained highlights compatible with premium monochrome MSK coffee equipment website; clean white plastic material with subtle real seams. No people, hoses, added accessories, watermark or text outside label.",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p2-image3.jpeg",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p2-image1.jpeg"
+    ],
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-3cf9d792-841b-4be6-ae97-02ea832f0834.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-3cf9d792-841b-4be6-ae97-02ea832f0834.png",
+    "master": "assets/filter-b100k/filter.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "filter-dark",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: product-mockup. Square1254x1254 premium photorealistic studio photograph on neutral seamless graphite #111214 backdrop/floor. Exact product from input1, supported by real manufacturer head in input2: smooth WHITE cylindrical cartridge, roundedbase, tapered shoulder/seam, WHITE rounded head with darknavy oval front control and darknavy circular topdial with whitecenter, WHITE arch-shaped mountingbracket behind, white sideports. Navy-to-cyan wraplabel with only small 'Coffee Master' and 'B100K'. Preserve approx117x117x410mm proportions, do not inventblackhead or flutedcartridge. Entire product centered, complementary slightlymorefrontal3/4view, at least10%marginallaround. Realistic controlled whiteplastic highlights, contactshadow grounded, no floatingparts, no hoses/props/people/othertext. Refined MSK coffeeequipment site style.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-e6d27e95-3d9c-4ff1-8fa7-3369558edd19.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-e6d27e95-3d9c-4ff1-8fa7-3369558edd19.png",
+    "master": "assets/filter-b100k/filter-dark.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "filter-card",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: product-mockup. Landscape1536x1024 (3:2) premium catalog card on palegray #f5f5f7 seamlessstudio. Exact product from input1, supported by real manufacturer head in input2: smooth WHITE cylindrical cartridge, roundedbase, tapered shoulder/seam, WHITE rounded head with darknavy oval front control and darknavy circular topdial with whitecenter, WHITE arch-shaped mountingbracket behind, white sideports. Navy-to-cyan wraplabel with only small 'Coffee Master' and 'B100K'. Preserve approx117x117x410mm proportions, do not inventblackhead or flutedcartridge. Wholefilter centered with80%height and generoussidewhitespace, bracketheadbaseentirelyvisible, threequarterfront. Naturalcontactshadow, softdiffuse neutral silverlight, authenticwhiteplastic. No otherobjects or text outside label; no clipping or wide/differentfilter.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-50093d2e-9477-4c4b-bd8d-54161e588604.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-50093d2e-9477-4c4b-bd8d-54161e588604.png",
+    "master": "assets/filter-b100k/filter-card.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "hero-filter",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/fullwidth-heroes/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: precise-object-edit. Output1942x809 ultrawide2.4:1 hero. Replace old flutedfilter/blackhead with exact B100K from input2 and actual PDF head input3: smoothwhitecylinder, whitehead/whitebackbracket, darknavytopdial and ovalfrontcontrol, whiteports, navy/cyanwraplabel with only Coffee Master and B100K, realistic117x117x410mm proportions. Preserve premium neutralgraphitestone counter/background, subtlewatery lightreflections at far right. No addedpipes/people/text or blackflutedhead. Fullfiltergrounded oncounter. Entire product at right, boundingboxapprox x1290..1590 and y130..690. Crucial at least130pxemptydarkwallabovebracket and110pxcounter belowbase; left55%empty dark for whitewebsitecopy. Do not enlargeproduct to edge. Matchperspective,softsilverlight andnaturalcontactshadow.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-eabd5ac0-4f4c-45cf-bf63-48f895302e6d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-eabd5ac0-4f4c-45cf-bf63-48f895302e6d.png",
+    "master": "assets/filter-b100k/hero-filter.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "hero-filter-mobile",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/fullwidth-heroes/filter-mobile.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: precise-object-edit. Output1448x1086 4:3 mobilehero. Replace old flutedfilter/blackhead with exact B100K from input2 and actual PDF head input3: smoothwhitecylinder, whitehead/whitebackbracket, darknavytopdial and ovalfrontcontrol, whiteports, navy/cyanwraplabel with only Coffee Master and B100K, realistic117x117x410mm proportions. Preserve premium neutralgraphitestone counter/background, subtlewatery lightreflections at far right. No addedpipes/people/text or blackflutedhead. Fullfiltergrounded oncounter. Center entire product withTOP230pixels entirely EMPTY DARK WALL forbreadcrumbs. Wholefilterinclbracketbetween y230and930, height700px maximum, preserve proportions; bottom156pxclearcounterforfade. Keep lightreflections subtleonrightbackground. No typographyoverlays; do notscaleproductuporcrop. Subjectpreciselycentered.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-153ae40a-b9fa-4a5a-b53e-b87a9183ad44.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-153ae40a-b9fa-4a5a-b53e-b87a9183ad44.png",
+    "master": "assets/filter-b100k/hero-filter-mobile.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "hero-equipment",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/grinder-jx650/hero-equipment.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Image 2 is the replacement B100K filter reference; image 3 is its actual manufacturer's head detail. Replace ONLY the rightmost old fluted white filter with black head by the smooth white B100K Coffee Master filter from image 2: white cylinder, navy/cyan label, white head with navy top dial and navy oval front control, white arch mounting bracket. Preserve the coffee machine and JX-650 grinder exactly, all switches, wands, display, hopper, holder, tray and silhouettes. Match realistic lighting, shadows and dark graphite counter. Filter must be entirely visible, stand grounded on the same counter, with approximately 83% of coffee machine height. Keep original photographic composition. Output 1942x809 ultrawide, identical composition and dark empty left 46%. Premium commercial product photography, sharp natural details. No extra text, no humans, no additional equipment, no black filter head, no flutes.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-939a3c47-5278-44ec-827d-f9c7996d6abb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-939a3c47-5278-44ec-827d-f9c7996d6abb.png",
+    "master": "assets/filter-b100k/hero-equipment.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "station",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/grinder-jx650/station.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Image 2 is the replacement B100K filter reference; image 3 is its actual manufacturer's head detail. Replace ONLY the rightmost old fluted white filter with black head by the smooth white B100K Coffee Master filter from image 2: white cylinder, navy/cyan label, white head with navy top dial and navy oval front control, white arch mounting bracket. Preserve the coffee machine and JX-650 grinder exactly, all switches, wands, display, hopper, holder, tray and silhouettes. Match realistic lighting, shadows and dark graphite counter. Filter must be entirely visible, stand grounded on the same counter, with approximately 83% of coffee machine height. Keep original photographic composition. Output 1536x1024 landscape, identical product arrangement. Premium commercial product photography, sharp natural details. No extra text, no humans, no additional equipment, no black filter head, no flutes.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-8f4540d2-b4d7-4815-ab90-1caeccc53428.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-8f4540d2-b4d7-4815-ab90-1caeccc53428.png",
+    "master": "assets/filter-b100k/station.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "hero-equipment-mobile",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/grinder-jx650/hero-equipment-mobile.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Image 2 is the replacement B100K filter reference; image 3 is its actual manufacturer's head detail. Replace ONLY the rightmost old fluted white filter with black head by the smooth white B100K Coffee Master filter from image 2: white cylinder, navy/cyan label, white head with navy top dial and navy oval front control, white arch mounting bracket. Preserve the coffee machine and JX-650 grinder exactly, all switches, wands, display, hopper, holder, tray and silhouettes. Match realistic lighting, shadows and dark graphite counter. Filter must be entirely visible, stand grounded on same counter, with approximately 83% of coffee machine height. Keep original photographic composition with ample headroom and margin below all feet. Output 1448x1086 4:3 landscape for responsive mobile hero. Premium commercial product photography, sharp natural details. No extra text, no humans, no additional equipment, no black filter head, no flutes.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-6202d4e1-7390-45f5-a210-a73342e9a6df.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-6202d4e1-7390-45f5-a210-a73342e9a6df.png",
+    "master": "assets/filter-b100k/hero-equipment-mobile.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "station-mobile",
+    "refs": [
+      "/home/e_bogomazov/Coffee Lux/assets/grinder-jx650/station-mobile.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/filter.png",
+      "/home/e_bogomazov/Coffee Lux/assets/filter-b100k/references/p3-image3.jpeg"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Image 2 is the replacement B100K filter reference; image 3 is its actual manufacturer's head detail. Replace ONLY the rightmost old fluted white filter with black head by the smooth white B100K Coffee Master filter from image 2: white cylinder, navy/cyan label, white head with navy top dial and navy oval front control, white arch mounting bracket. Preserve the coffee machine and JX-650 grinder exactly, all switches, wands, display, hopper, holder, tray and silhouettes. Match realistic lighting, shadows and dark graphite counter. Filter must be entirely visible, stand grounded on same counter, with approximately 83% of coffee machine height. Keep original photographic composition with ample headroom and margin below all feet. Output 1448x1086 4:3 landscape for responsive mobile hero. Premium commercial product photography, sharp natural details. No extra text, no humans, no additional equipment, no black filter head, no flutes.",
+    "output_hint": "Generated images are saved to /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e as /home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-4af6eef6-f0ac-453e-8c43-49b917445c1c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-4af6eef6-f0ac-453e-8c43-49b917445c1c.png",
+    "master": "assets/filter-b100k/station-mobile.png",
+    "tool": "built-in image_gen"
+  }
+]

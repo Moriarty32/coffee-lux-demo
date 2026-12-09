@@ -1,0 +1,439 @@
+{
+  "grinder": {
+    "model": "Jiehui JX-650",
+    "source": "https://www.jiehuicoffee.com/coffee-grinder/automatic-coffee-grinder/burr-mill-automatic-commercial-coffee-grinder.html",
+    "checked": "2026-12-09",
+    "specifications": [
+      [
+        "Жернова",
+        "Плоские, диаметр 64 мм"
+      ],
+      [
+        "Номинальная мощность",
+        "350 Вт"
+      ],
+      [
+        "Скорость двигателя",
+        "1400 об/мин"
+      ],
+      [
+        "Бункер для зерна",
+        "1,5 кг"
+      ],
+      [
+        "Заявленная производительность",
+        "7–12 кг/ч"
+      ],
+      [
+        "Питание по данным производителя",
+        "110–240 В, 50–60 Гц; исполнение уточняется при заказе"
+      ],
+      [
+        "Размеры (Д × Ш × В)",
+        "330 × 240 × 640 мм"
+      ],
+      [
+        "Масса нетто",
+        "14,5 кг"
+      ],
+      [
+        "Масса брутто",
+        "17,5 кг"
+      ],
+      [
+        "Размеры упаковки (Д × Ш × В)",
+        "440 × 300 × 720 мм"
+      ],
+      [
+        "Материал корпуса",
+        "Алюминий"
+      ],
+      [
+        "Материал бункера",
+        "Поликарбонат (PC)"
+      ]
+    ]
+  },
+  "filter": {
+    "model": "Bluepluser Coffee Master B100K",
+    "sourceFile": "public/documents/b100k-coffee-master.pdf",
+    "sourcePages": [
+      1,
+      2,
+      3
+    ],
+    "specifications": [
+      [
+        "Назначение",
+        "Водоподготовка для профессионального кофейного оборудования"
+      ],
+      [
+        "Подключение",
+        "⅜″ × ⅜″"
+      ],
+      [
+        "Давление на входе",
+        "2–8 бар"
+      ],
+      [
+        "Температура воды",
+        "4–30 °C"
+      ],
+      [
+        "Температура окружающей среды",
+        "4–40 °C"
+      ],
+      [
+        "Положение при установке",
+        "Вертикальное или горизонтальное"
+      ],
+      [
+        "Настройка байпаса",
+        "7 позиций с плавной подстройкой между ними"
+      ],
+      [
+        "Промывка",
+        "Встроенный ручной клапан в головке"
+      ]
+    ],
+    "variants": [
+      {
+        "id": "small",
+        "label": "Small",
+        "dimensionsMm": [
+          117,
+          117,
+          275
+        ],
+        "carbonGrams": 230,
+        "resinLitres": 0.9
+      },
+      {
+        "id": "medium",
+        "label": "Medium",
+        "dimensionsMm": [
+          117,
+          117,
+          410
+        ],
+        "carbonGrams": 230,
+        "resinLitres": 1.8
+      },
+      {
+        "id": "longer",
+        "label": "Longer",
+        "dimensionsMm": [
+          117,
+          117,
+          470
+        ],
+        "carbonGrams": 240,
+        "resinLitres": 2.7
+      },
+      {
+        "id": "biggest",
+        "label": "Biggest",
+        "dimensionsMm": [
+          144,
+          144,
+          552
+        ],
+        "carbonGrams": 380,
+        "resinLitres": 5.1
+      }
+    ],
+    "capacityTable": [
+      {
+        "hardnessMgCaCO3L": 60,
+        "bypass": 6,
+        "litres": {
+          "small": 1905,
+          "medium": 5124,
+          "longer": 7686,
+          "biggest": 14347
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 80,
+        "bypass": 6,
+        "litres": {
+          "small": 1886,
+          "medium": 5072,
+          "longer": 7608,
+          "biggest": 14202
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 100,
+        "bypass": 6,
+        "litres": {
+          "small": 1867,
+          "medium": 5022,
+          "longer": 7533,
+          "biggest": 14062
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 120,
+        "bypass": 6,
+        "litres": {
+          "small": 1848,
+          "medium": 4971,
+          "longer": 7457,
+          "biggest": 13919
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 140,
+        "bypass": 5,
+        "litres": {
+          "small": 1345,
+          "medium": 3618,
+          "longer": 5427,
+          "biggest": 10130
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 160,
+        "bypass": 5,
+        "litres": {
+          "small": 1224,
+          "medium": 3292,
+          "longer": 4938,
+          "biggest": 9218
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 180,
+        "bypass": 5,
+        "litres": {
+          "small": 1113,
+          "medium": 2995,
+          "longer": 4493,
+          "biggest": 8386
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 200,
+        "bypass": 5,
+        "litres": {
+          "small": 1013,
+          "medium": 2725,
+          "longer": 4088,
+          "biggest": 7630
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 220,
+        "bypass": 4,
+        "litres": {
+          "small": 851,
+          "medium": 2289,
+          "longer": 3434,
+          "biggest": 6409
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 240,
+        "bypass": 4,
+        "litres": {
+          "small": 774,
+          "medium": 2082,
+          "longer": 3123,
+          "biggest": 5830
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 260,
+        "bypass": 4,
+        "litres": {
+          "small": 704,
+          "medium": 1895,
+          "longer": 2843,
+          "biggest": 5306
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 280,
+        "bypass": 4,
+        "litres": {
+          "small": 641,
+          "medium": 1724,
+          "longer": 2586,
+          "biggest": 4827
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 300,
+        "bypass": 4,
+        "litres": {
+          "small": 583,
+          "medium": 1569,
+          "longer": 2354,
+          "biggest": 4393
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 320,
+        "bypass": 3,
+        "litres": {
+          "small": 496,
+          "medium": 1333,
+          "longer": 2000,
+          "biggest": 3732
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 340,
+        "bypass": 3,
+        "litres": {
+          "small": 451,
+          "medium": 1213,
+          "longer": 1820,
+          "biggest": 3396
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 360,
+        "bypass": 3,
+        "litres": {
+          "small": 410,
+          "medium": 1104,
+          "longer": 1656,
+          "biggest": 3091
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 380,
+        "bypass": 3,
+        "litres": {
+          "small": 373,
+          "medium": 1004,
+          "longer": 1506,
+          "biggest": 2811
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 400,
+        "bypass": 3,
+        "litres": {
+          "small": 339,
+          "medium": 913,
+          "longer": 1370,
+          "biggest": 2556
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 420,
+        "bypass": 2,
+        "litres": {
+          "small": 298,
+          "medium": 802,
+          "longer": 1203,
+          "biggest": 2246
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 440,
+        "bypass": 2,
+        "litres": {
+          "small": 277,
+          "medium": 745,
+          "longer": 1118,
+          "biggest": 2086
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 460,
+        "bypass": 2,
+        "litres": {
+          "small": 258,
+          "medium": 693,
+          "longer": 1040,
+          "biggest": 1940
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 480,
+        "bypass": 2,
+        "litres": {
+          "small": 240,
+          "medium": 645,
+          "longer": 968,
+          "biggest": 1806
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 500,
+        "bypass": 2,
+        "litres": {
+          "small": 223,
+          "medium": 600,
+          "longer": 900,
+          "biggest": 1680
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 520,
+        "bypass": 1,
+        "litres": {
+          "small": 201,
+          "medium": 540,
+          "longer": 810,
+          "biggest": 1512
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 540,
+        "bypass": 1,
+        "litres": {
+          "small": 188,
+          "medium": 507,
+          "longer": 761,
+          "biggest": 1420
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 560,
+        "bypass": 1,
+        "litres": {
+          "small": 177,
+          "medium": 477,
+          "longer": 716,
+          "biggest": 1336
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 580,
+        "bypass": 1,
+        "litres": {
+          "small": 167,
+          "medium": 448,
+          "longer": 672,
+          "biggest": 1254
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 600,
+        "bypass": 1,
+        "litres": {
+          "small": 157,
+          "medium": 421,
+          "longer": 632,
+          "biggest": 1179
+        }
+      },
+      {
+        "hardnessMgCaCO3L": 620,
+        "bypass": 1,
+        "litres": {
+          "small": 147,
+          "medium": 396,
+          "longer": 594,
+          "biggest": 1109
+        }
+      }
+    ],
+    "capacityTolerancePercent": 5
+  }
+}
