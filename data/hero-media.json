@@ -54,58 +54,62 @@
     "master": "assets/fullwidth-heroes/partners.png"
   },
   "equipment": {
-    "width": 1942,
-    "height": 809,
     "variants": [
       {
-        "file": "equipment-960.webp",
+        "file": "equipment-jx650-960.webp",
         "width": 960,
         "height": 400
       },
       {
-        "file": "equipment-1280.webp",
+        "file": "equipment-jx650-1280.webp",
         "width": 1280,
         "height": 533
       },
       {
-        "file": "equipment-1600.webp",
+        "file": "equipment-jx650-1600.webp",
         "width": 1600,
         "height": 667
       },
       {
-        "file": "equipment-1942.webp",
+        "file": "equipment-jx650-1942.webp",
         "width": 1942,
         "height": 809
       }
     ],
-    "master": "assets/fullwidth-heroes/equipment.png"
+    "master": "assets/grinder-jx650/hero-equipment.png",
+    "origin": "ImageGen",
+    "reference": "assets/grinder-jx650/prompts.json",
+    "width": 1942,
+    "height": 809
   },
   "grinder": {
-    "width": 1942,
-    "height": 809,
     "variants": [
       {
-        "file": "grinder-960.webp",
+        "file": "grinder-jx650-960.webp",
         "width": 960,
         "height": 400
       },
       {
-        "file": "grinder-1280.webp",
+        "file": "grinder-jx650-1280.webp",
         "width": 1280,
         "height": 533
       },
       {
-        "file": "grinder-1600.webp",
+        "file": "grinder-jx650-1600.webp",
         "width": 1600,
         "height": 667
       },
       {
-        "file": "grinder-1942.webp",
+        "file": "grinder-jx650-1942.webp",
         "width": 1942,
         "height": 809
       }
     ],
-    "master": "assets/fullwidth-heroes/grinder.png"
+    "master": "assets/grinder-jx650/hero-grinder.png",
+    "origin": "ImageGen",
+    "reference": "assets/grinder-jx650/prompts.json",
+    "width": 1942,
+    "height": 809
   },
   "filter": {
     "width": 1942,
@@ -270,58 +274,62 @@
     "master": "assets/fullwidth-heroes/partners-mobile.png"
   },
   "equipment-mobile": {
-    "width": 1448,
-    "height": 1086,
     "variants": [
       {
-        "file": "equipment-mobile-480.webp",
+        "file": "equipment-mobile-jx650-480.webp",
         "width": 480,
         "height": 360
       },
       {
-        "file": "equipment-mobile-800.webp",
+        "file": "equipment-mobile-jx650-800.webp",
         "width": 800,
         "height": 600
       },
       {
-        "file": "equipment-mobile-1200.webp",
+        "file": "equipment-mobile-jx650-1200.webp",
         "width": 1200,
         "height": 900
       },
       {
-        "file": "equipment-mobile-1448.webp",
+        "file": "equipment-mobile-jx650-1448.webp",
         "width": 1448,
         "height": 1086
       }
     ],
-    "master": "assets/fullwidth-heroes/equipment-mobile.png"
+    "master": "assets/grinder-jx650/hero-equipment-mobile.png",
+    "origin": "ImageGen",
+    "reference": "assets/grinder-jx650/prompts.json",
+    "width": 1448,
+    "height": 1086
   },
   "grinder-mobile": {
-    "width": 1448,
-    "height": 1086,
     "variants": [
       {
-        "file": "grinder-mobile-480.webp",
+        "file": "grinder-mobile-jx650-480.webp",
         "width": 480,
         "height": 360
       },
       {
-        "file": "grinder-mobile-800.webp",
+        "file": "grinder-mobile-jx650-800.webp",
         "width": 800,
         "height": 600
       },
       {
-        "file": "grinder-mobile-1200.webp",
+        "file": "grinder-mobile-jx650-1200.webp",
         "width": 1200,
         "height": 900
       },
       {
-        "file": "grinder-mobile-1448.webp",
+        "file": "grinder-mobile-jx650-1448.webp",
         "width": 1448,
         "height": 1086
       }
     ],
-    "master": "assets/fullwidth-heroes/grinder-mobile.png"
+    "master": "assets/grinder-jx650/hero-grinder-mobile.png",
+    "origin": "ImageGen",
+    "reference": "assets/grinder-jx650/prompts.json",
+    "width": 1448,
+    "height": 1086
   },
   "filter-mobile": {
     "width": 1448,
