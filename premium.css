@@ -368,3 +368,66 @@ address { font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0s !important; scroll-behavior: auto !important; transition-duration: 0s !important; transition-delay: 0s !important; }
 }
+
+/* Full-width photographic openings: a continuous environment and a protected reading area. */
+.wide-hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; align-items: center;
+  min-height: clamp(620px, 41.6667vw, 960px); padding: 86px 0;
+  background: var(--dark);
+}
+.wide-hero .hero-backdrop { position: absolute; z-index: -2; inset: 0; pointer-events: none; }
+.wide-hero .hero-backdrop img {
+  position: absolute; top: 50%; left: 0; transform: translateY(-50%);
+  width: 100%; height: auto; max-width: none; max-height: none;
+  mask-image: linear-gradient(180deg, transparent, #000 8%, #000 92%, transparent);
+}
+.wide-hero::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(90deg, rgb(9 11 13 / .76), rgb(9 11 13 / .58) 34%, rgb(9 11 13 / .12) 53%, transparent 68%);
+}
+.wide-hero .hero-grid { display: block; min-height: 0; }
+.wide-hero .hero-copy { width: 45%; max-width: 610px; padding: 0; gap: 18px; }
+.wide-hero .hero-copy :is(h1,h2) { font-size: clamp(32px, 4.05vw, 59px); }
+.wide-hero .hero-copy .lead { max-width: 43ch; font-size: clamp(17px, 1.55vw, 22px); }
+.wide-hero :is(.lead,.note,.hero-terms,.hero-offer > span,.slide-extra) { color: #d7d9dc; }
+.wide-hero .breadcrumbs {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  z-index: 3; color: #d7d9dc; font-size: 13px;
+}
+.wide-hero .breadcrumbs li + li::before { color: #aeb2b6; }
+.wide-hero .hero-phone { font-size: clamp(23px, 2.4vw, 34px); font-weight: 750; text-decoration: none; white-space: nowrap; }
+.wide-hero.legal-hero .hero-copy { width: 51%; max-width: 660px; }
+.wide-hero.legal-hero h1 { font-size: clamp(32px, 3.5vw, 50px); }
+.slide.wide-hero { padding-bottom: 104px; }
+.carousel-controls { bottom: 20px; }
+.carousel-bar { justify-content: space-between; }
+.carousel-controls .icon-button { background: rgb(17 18 20 / .78); }
+.slide-index button { color: #d7d9dc; }
+.slide-index [aria-pressed=true] { color: #fff; }
+.slide-pause { display: inline-flex; align-items: center; justify-content: center; width: auto; min-width: 126px; gap: 9px; padding-inline: 16px; border-radius: 100px; }
+.slide-pause [data-playback-label] { font-size: 13px; font-weight: 650; }
+.slide-pause > * { pointer-events: none; }
+.slide-pause[aria-pressed=true] svg:last-of-type { display: block; }
+.slide-pause[aria-pressed=false] svg:last-of-type { display: none; }
+
+@media (max-width: 800px) {
+  .wide-hero { min-height: calc(75vw + 360px); padding: calc(75vw - 12px) 0 42px; align-items: start; }
+  .wide-hero .hero-backdrop img { top: 0; transform: none; width: 100%; height: auto; mask-image: linear-gradient(180deg, #000 84%, transparent); }
+  .wide-hero::before { background: linear-gradient(180deg, rgb(17 18 20 / .82), rgb(17 18 20 / .78) 44px, transparent 84px, transparent calc(75vw - 56px), var(--dark) calc(75vw + 10px)); }
+  .slide.wide-hero::before { background: linear-gradient(180deg, transparent calc(75vw - 56px), var(--dark) calc(75vw + 10px)); }
+  .wide-hero .hero-copy, .wide-hero.legal-hero .hero-copy { width: 100%; max-width: none; gap: 12px; }
+  .wide-hero .hero-copy :is(h1,h2), .wide-hero.legal-hero h1 { font-size: clamp(29px, 8.3vw, 42px); }
+  .wide-hero .hero-copy .lead { font-size: 16px; }
+  .wide-hero .breadcrumbs { font-size: 11px; padding-block: 9px; }
+  .wide-hero .hero-phone { font-size: clamp(22px, 6.4vw, 30px); }
+  .slide.wide-hero { padding-bottom: 138px; }
+  .carousel-controls { bottom: 14px; }
+  .carousel-bar { display: grid; grid-template-columns: 1fr; justify-items: center; gap: 8px; }
+  .carousel-navigation { gap: 0; }
+  .slide-index { gap: 0; }
+  .slide-index button { width: 44px; min-width: 44px; padding-inline: 2px; }
+  .slide-marker { width: 20px; }
+  .slide-pause { width: auto; min-width: 140px; padding-inline: 14px; }
+  .slide-pause [data-playback-label] { display: inline; font-size: 12px; }
+}

@@ -44,6 +44,16 @@ export const button = (label, href, secondary = false, icon = 'arrow') =>
 export const call = (label = 'Позвонить') => button(label, phone.uri, false, 'phone');
 
 const media = json('premium-media');
+const heroMedia = json('hero-media');
+export function heroPicture(prefix, name, { eager = true } = {}) {
+  const desktop = heroMedia[name];
+  const mobile = heroMedia[name + '-mobile'];
+  const base = prefix + 'images/heroes/';
+  const sources = image => image.variants.map(item => `${base + item.file} ${item.width}w`).join(', ');
+  const fallback = desktop.variants.at(-1);
+  return `<picture class="hero-backdrop" aria-hidden="true"><source media="(max-width: 800px)" srcset="${sources(mobile)}" sizes="100vw" width="${mobile.width}" height="${mobile.height}">
+    <img src="${base + fallback.file}" srcset="${sources(desktop)}" sizes="100vw" width="${desktop.width}" height="${desktop.height}" alt="" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy" fetchpriority="low"'}></picture>`;
+}
 export const imageInfo = name => media[name].variants[0];
 export function picture(prefix, name, alt, { eager = false, mobile = false, sizes = '(max-width: 800px) 100vw, 65vw' } = {}) {
   const base = prefix + 'images/premium/';
@@ -118,6 +128,9 @@ export function documentPage(route, { title, description, art = 'flagship', cont
   const url = canonical(route);
   const titleText = escape(title);
   const descText = escape(description);
+  const pageContent = route
+    ? content.replace(/(<section[^>]*class="[^"]*wide-hero[^"]*"[^>]*>)/, '$1' + breadcrumbs(prefix, route))
+    : content;
   return `<!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8">
@@ -145,7 +158,7 @@ export function documentPage(route, { title, description, art = 'flagship', cont
 </head><body data-page="${route || 'home'}">
 <a class="skip" href="#main">Перейти к содержанию</a>
 ${header(prefix, route)}
-<main id="main">${breadcrumbs(prefix, route)}${content}</main>
+<main id="main">${pageContent}</main>
 ${footer(prefix, route)}
 </body></html>
 `;

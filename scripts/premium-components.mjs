@@ -1,4 +1,4 @@
-import { button, call, escape, hours, imageInfo, phone, picture, site, svg } from './premium-shell.mjs';
+import { button, call, escape, hours, heroPicture, imageInfo, phone, picture, site, svg } from './premium-shell.mjs';
 
 export const section = (content, { id = '', tone = '' } = {}) =>
   `<section class="section ${tone}"${id ? ` id="${id}"` : ''}><div class="frame">${content}</div></section>`;
@@ -32,16 +32,17 @@ export function cards(prefix, names, title, id = '') {
   }).join('')}</div>`, { id });
 }
 export function hero(prefix, { art, title, intro, action = call(), tone = 'dark', kicker = '', price = '', note = '' }) {
-  return `<section class="feature-hero ${tone}">
+  const scene = ({ product: 'machine', station: 'equipment', showroom: 'partners', 'grinder-dark': 'grinder', 'filter-dark': 'filter' })[art] || art;
+  return `<section class="feature-hero wide-hero dark">
+  ${heroPicture(prefix, scene)}
   <div class="frame hero-grid">
-   <div class="hero-copy">${kicker ? `<p class="eyebrow">${kicker}</p>` : ''}
+   <div class="hero-copy">
     <h1>${title}</h1><p class="lead">${intro}</p>
 ${price ? `    <p class="price">${price}</p>
 ` : ''}    <div class="actions">${action}</div>
 ${note ? `    <p class="note">${note}</p>
 ` : ''}
    </div>
-   <div class="hero-media">${picture(prefix, art, title + ' — визуализация', { eager: true, sizes: '(max-width: 800px) calc(100vw - 40px), (min-width: 1440px) 730px, 53vw' })}</div>
   </div></section>`;
 }
 export function split(prefix, { title, text, art, alt, action = '', reverse = false, tone = '', id = '' }) {

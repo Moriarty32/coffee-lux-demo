@@ -1,4 +1,4 @@
-import { company, hours, phone } from './premium-shell.mjs';
+import { company, heroPicture, hours, phone } from './premium-shell.mjs';
 import { table } from './premium-components.mjs';
 import { companyRows } from './premium-business.mjs';
 
@@ -10,9 +10,9 @@ const heading = (title, text) => `<section><h2>${title}</h2>${text}</section>`;
 function legal(title, description, body) {
   return {
     title: title + ' — МСК', description,
-    content: `<article class="frame legal-document"><div class="reading"><h1>${title}</h1>
+    content: `<section class="feature-hero wide-hero legal-hero dark">${heroPicture('../', 'documents')}<div class="frame hero-grid"><div class="hero-copy"><h1>${title}</h1>
     <p class="lead">${description}</p><p class="note">Редакция от <time datetime="2026-12-09">9 декабря 2026 года</time>. Проект документа для демонстрационной версии.</p>
-    ${body}</div></article>`,
+    </div></div></section><article class="frame legal-document"><div class="reading">${body}</div></article>`,
   };
 }
 export const legalPages = {
