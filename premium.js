@@ -44,7 +44,7 @@ if (carousel) {
   function schedule() {
     clearTimeout(timer);
     syncPlayback();
-    if (canRotate()) timer = setTimeout(() => { if (canRotate()) select(active + 1); }, 8000);
+    if (canRotate()) timer = setTimeout(() => { if (canRotate()) select(active + 1); }, 5000);
   }
   function stopReading() {
     userPaused = true;
