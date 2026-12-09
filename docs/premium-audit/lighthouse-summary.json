@@ -1,0 +1,57 @@
+[
+  {
+    "page": "filtr-dlya-vody-mobile",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "lcp": 1954,
+    "cls": 0.001
+  },
+  {
+    "page": "home-desktop",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "lcp": 681,
+    "cls": 0.001
+  },
+  {
+    "page": "home-mobile",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "lcp": 2178,
+    "cls": 0.001
+  },
+  {
+    "page": "kofemashina-mobile",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "lcp": 2103,
+    "cls": 0.001
+  },
+  {
+    "page": "kontakty-mobile",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "lcp": 902,
+    "cls": 0.001
+  }
+]

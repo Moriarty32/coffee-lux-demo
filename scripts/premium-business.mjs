@@ -1,5 +1,5 @@
-import { button, call, company, contacts, escape, hours, phone } from './premium-shell.mjs';
-import { cards, contact, faq, heading, hero, list, section, split, table, textLink } from './premium-components.mjs';
+import { button, call, company, contacts, escape, hours, phone, svg } from './premium-shell.mjs';
+import { cards, contact, faq, heading, hero, list, section, sectionNav, split, table, textLink } from './premium-components.mjs';
 
 const p = '../';
 const audiences = [
@@ -16,6 +16,7 @@ export const partners = {
   content: hero(p, { art: 'showroom', title: 'Развивайте бизнес вместе с МСК', kicker: 'Партнёрская программа МСК',
     intro: 'Приглашаем к сотрудничеству дилеров, поставщиков оборудования и профессиональных участников кофейного рынка.',
     note: 'Гибкие условия сотрудничества.', action: call('Обсудить сотрудничество'), tone: 'light' }) +
+    sectionNav([['conditions','Условия'], ['equipment','Оборудование'], ['support','Поддержка'], ['faq','Вопросы']]) +
     section(`${heading('Кого приглашаем к сотрудничеству')}<div class="editorial-grid">${audiences.map(([label, copy]) => `<div><h3>${label}</h3><p>${copy}</p></div>`).join('')}</div>`) +
     split(p, { title: 'Компаниям, сдающим кофемашины в аренду', text: '<p>Предлагаем обсудить сотрудничество и расширение вашего парка оборудования. Расскажите, с какими заведениями вы работаете и как обслуживаете технику.</p>', art: 'rental', action: call('Обсудить условия'), tone: 'dark', id: 'rental' }) +
     section(`${heading('Гибкие условия сотрудничества', 'До первой поставки обсуждаем условия, подходящие вашему бизнесу.')}
@@ -44,6 +45,7 @@ export const service = {
   description: 'Гарантия 1 год на кофемашину МСК. Порядок обращения, обслуживание в Москве, запчасти, уход и сервисная поддержка региональных партнёров.',
   art: 'service',
   content: hero(p, { art: 'service', title: '1 год гарантии на кофемашину МСК', intro: 'Сервисная команда в Москве. Поможем определить следующие шаги по вашей машине.', action: call('Позвонить по сервису') }) +
+    sectionNav([['warranty','Гарантия'], ['process','Обращение'], ['care','Уход'], ['documents','Документы']]) +
     section(`${heading('Гарантия и география обслуживания')}<div class="editorial-grid"><div><h3>Гарантийный порядок</h3><p>Подготовьте документы поставки. Гарантийность случая и состав работ определяются после рассмотрения обращения и диагностики.</p></div><div><h3>Москва, область и регионы</h3><p>Сервисная команда находится в Москве. Возможность выезда, передачи оборудования и обслуживания в регионе уточняйте по телефону.</p></div></div>`, { id: 'warranty' }) +
     section(`${heading('Как обратиться в сервис', 'Позвоните по общему номеру. Подготовьте информацию, чтобы специалисту было проще разобраться.')}
     <ol class="steps"><li>Назовите город и адрес, где стоит машина.</li><li>Укажите серийный номер и данные покупки.</li><li>Опишите симптом. Согласуйте диагностику или следующий шаг.</li></ol>
@@ -68,7 +70,7 @@ export const companyRows = [
 export const contactPage = {
   title: 'Контакты МСК — телефон, график и реквизиты ООО «Кофе-Люкс»',
   description: 'Телефон МСК +7 (985) 764-88-84. Приём звонков 12:00–20:00 МСК. Покупка, партнёрство, сервис, адрес в Москве и карточка предприятия.',
-  content: `<section class="section contact-intro soft"><div class="frame"><div class="contact-band">
+  content: `<section class="feature-hero contact-intro soft"><div class="frame"><div class="contact-band">
    <div><h1>Контакты МСК</h1><p class="lead">Покупка профессионального оборудования, партнёрство и сервис.</p></div>
    <div><a class="display-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p><div class="actions">${call()}</div></div></div></div></section>` +
   section(`${heading('Выберите тему обращения')}<div class="steps">
@@ -78,7 +80,7 @@ export const contactPage = {
   section(`<div class="contact-band"><div>${heading('Адрес компании')}<address>${escape(company.actualAddress)}</address><div class="actions">${button('Открыть в Яндекс Картах', contacts.places[0].searchUrl, true)}</div></div>
    <div><h3>Согласуйте визит</h3><p>Время визита и возможность передачи кофемашины уточняйте заранее по телефону. Не привозите оборудование без согласования.</p>${textLink(phone.display, phone.uri)}</div></div>`, { tone: 'soft', id: 'address' }) +
   section(`<div class="reading">${heading('Реквизиты компании')}${table(companyRows)}<div class="actions">
-   <a class="button" download href="../${company.card.url}">Скачать карточку предприятия</a>
+   <a class="button" download href="../${company.card.url}">Скачать карточку предприятия${svg('download',17)}</a>
    <button class="button button--outline" type="button" data-copy="company-rows" hidden>Скопировать реквизиты</button></div>
    <div class="visually-hidden" id="company-rows">${escape(companyRows.map(([name,value]) => name + ': ' + value).join('\n'))}</div>
    <p role="status" class="copy-status"></p></div>`, { id: 'requisites' }),
