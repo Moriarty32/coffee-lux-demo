@@ -66,13 +66,13 @@ export function gallery(prefix, views = machineViews, title = 'Кофемаши�
   const [first, caption] = views[0];
   return section(`${heading(title, 'Выберите ракурс. Нажмите на изображение, чтобы увеличить его.')}
    <div class="gallery" data-gallery>
-    <figure><a class="gallery-main" data-zoom href="${prefix}images/premium/${first}.webp" aria-label="Увеличить изображение">
+    <figure><a class="gallery-main" data-zoom href="${prefix}images/premium/${imageInfo(first).file}" aria-label="Увеличить изображение">
       ${picture(prefix, first, caption, { sizes: '(max-width: 800px) 90vw, 900px' })}
       <span class="gallery-zoom">${svg('zoom')}</span></a><figcaption aria-live="polite"><span data-view-caption>${caption}</span><span class="gallery-count">1 / ${views.length} · Визуализация</span></figcaption></figure>
     <p class="gallery-status note" role="status" hidden></p>
     <div class="gallery-choices${views.length <= 2 ? ' gallery-choices--pair' : ''}" aria-label="Ракурсы">${views.map(([file, label], index) =>
-      `<a href="${prefix}images/premium/${file}.webp" data-view data-width="${imageInfo(file).width}" data-height="${imageInfo(file).height}" data-alt="${escape(label)}" aria-current="${index === 0}">
-       <img src="${prefix}images/premium/${file}-160.webp" width="160" height="${Math.round(160 * imageInfo(file).height / imageInfo(file).width)}" alt="" loading="lazy"><span>${label}</span></a>`
+      `<a href="${prefix}images/premium/${imageInfo(file).file}" data-view data-width="${imageInfo(file).width}" data-height="${imageInfo(file).height}" data-alt="${escape(label)}" aria-current="${index === 0}">
+       <img src="${prefix}images/premium/${imageInfo(file, 160).file}" width="160" height="${Math.round(160 * imageInfo(file).height / imageInfo(file).width)}" alt="" loading="lazy"><span>${label}</span></a>`
     ).join('')}</div>
     <dialog class="lightbox" aria-label="Увеличенное изображение"><div class="lightbox-content">
      <button type="button" class="icon-button lightbox-close" data-close aria-label="Закрыть">${svg('close')}</button>

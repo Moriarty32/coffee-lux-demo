@@ -54,7 +54,7 @@ export function heroPicture(prefix, name, { eager = true } = {}) {
   return `<picture class="hero-backdrop" aria-hidden="true"><source media="(max-width: 800px)" srcset="${sources(mobile)}" sizes="100vw" width="${mobile.width}" height="${mobile.height}">
     <img src="${base + fallback.file}" srcset="${sources(desktop)}" sizes="100vw" width="${desktop.width}" height="${desktop.height}" alt="" decoding="async" ${eager ? 'fetchpriority="high"' : 'loading="lazy" fetchpriority="low"'}></picture>`;
 }
-export const imageInfo = name => media[name].variants[0];
+export const imageInfo = (name, width) => media[name].variants.find(item => item.width === width) || media[name].variants[0];
 export function picture(prefix, name, alt, { eager = false, mobile = false, sizes = '(max-width: 800px) 100vw, 65vw' } = {}) {
   const base = prefix + 'images/premium/';
   const { file, width, height } = imageInfo(name);
@@ -145,7 +145,7 @@ export function documentPage(route, { title, description, art = 'flagship', cont
 <meta property="og:title" content="${titleText}">
 <meta property="og:description" content="${descText}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${new URL(`images/premium/${art}.webp`, site.publicDemoUrl).href}">
+<meta property="og:image" content="${new URL(`images/premium/${imageInfo(art).file}`, site.publicDemoUrl).href}">
 <link rel="icon" href="${prefix}brand/msk-favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48">
 <link rel="icon" href="${prefix}brand/msk-favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="${prefix}brand/msk-favicon-16.png" type="image/png" sizes="16x16">

@@ -1,0 +1,121 @@
+{
+  "pages": [
+    {
+      "route": "home",
+      "width": 390,
+      "overflow": false,
+      "updated": 3,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/machine-mobile-480.webp"
+    },
+    {
+      "route": "kofemashina/",
+      "width": 390,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/machine-mobile-480.webp"
+    },
+    {
+      "route": "oborudovanie/",
+      "width": 390,
+      "overflow": false,
+      "updated": 2,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/equipment-mobile-jx650-480.webp"
+    },
+    {
+      "route": "kofemolka/",
+      "width": 390,
+      "overflow": false,
+      "updated": 6,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/grinder-mobile-jx650-480.webp"
+    },
+    {
+      "route": "filtr-dlya-vody/",
+      "width": 390,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/filter-mobile-480.webp"
+    },
+    {
+      "route": "partneram/",
+      "width": 390,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/partners-mobile-480.webp"
+    },
+    {
+      "route": "home",
+      "width": 1440,
+      "overflow": false,
+      "updated": 3,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/machine-1600.webp"
+    },
+    {
+      "route": "kofemashina/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/machine-1600.webp"
+    },
+    {
+      "route": "oborudovanie/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 2,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/equipment-jx650-1600.webp"
+    },
+    {
+      "route": "kofemolka/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 6,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/grinder-jx650-1600.webp"
+    },
+    {
+      "route": "filtr-dlya-vody/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/filter-1600.webp"
+    },
+    {
+      "route": "partneram/",
+      "width": 1440,
+      "overflow": false,
+      "updated": 1,
+      "broken": 0,
+      "h1": 1,
+      "source": "http://127.0.0.1:8610/coffee-lux-demo/images/heroes/partners-1600.webp"
+    }
+  ],
+  "extremeWidths": [
+    320,
+    2560
+  ],
+  "galleryLightboxDesktopMobile": true,
+  "generatedMasters": 9,
+  "webpFiles": 37,
+  "webpBytes": 1631212,
+  "finalHeroRevision": 2
+}

@@ -1,0 +1,151 @@
+[
+  {
+    "name": "grinder",
+    "prompt": "Use case: product-mockup. Generate a premium, photorealistic square 2048x2048 studio catalog photograph of the EXACT BLACK Jiehui JX-650 commercial coffee grinder in input 1. Input 1 is the primary product identity reference; inputs 2 and 3 show real hardware close-ups. Preserve its tall curved glossy-black cast body, very tall translucent slightly smoky bowl-shaped 1.5kg hopper with flat black lid and visible internal safety cone, silver knurled circular adjustment collar, forward-sloping rectangular control panel with small pale green LCD and three tiny white cup/manual symbols, rounded stainless downward angled dispensing chute, two-level polished portafilter support on twin vertical posts with adjustment thumbscrews, green round front button, lower right rotary black selector, and low rounded black grounds tray projecting toward viewer. Reference has NO branding: do not invent logos, words or LCD numbers. Hopper empty as reference. Entire grinder fully visible, uncut tray and lid, centered with at least 12% top/bottom breathing room, natural 3/4 front-right view matching reference. Neutral pale gray seamless surface #f5f5f7, soft grounded contact shadow, premium controlled silver highlights with realistic black lacquer reflection. Crisp credible mechanical geometry and accurate original proportions. No redesign, no short hopper, no square tower body, no people, no props, no watermark. This is the visual master for a coherent MSK coffee equipment website.",
+    "references": [
+      "assets/grinder-jx650/references/front.jpg",
+      "assets/grinder-jx650/references/features.jpg",
+      "assets/grinder-jx650/references/controls.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-7c473115-89b8-4d42-be6c-c14280af918e.png",
+    "master": "assets/grinder-jx650/grinder.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "grinder-dark",
+    "prompt": "Use case: product-mockup. Make a square 1254x1254 premium studio product photograph of EXACT SAME black Jiehui JX-650 grinder in the supplied images, on seamless matte graphite #111214 background and floor. Input1 establishes approved website product, input2 original manufacturer whole machine, input3 actual holder/chute. Slightly more frontal 3/4 view than input1, entire lid, tall empty smoky bowl hopper, silver adjustment ring, pale green screen, 3 symbols, rounded stainless chute, twin-post two-level polished portafilter holder, green button, low right rotary selector and projecting rounded grounds tray ALL present and uncropped. Correct flat plain black lid with no added handle or hole. Product occupies about80% image height, centered with generous clear margins. Glossy-black curved cast body with coherent neutral softbox silver edge highlights; realistically grounded shadow. Keep true JX650 proportions; no short hopper, no angular rectangular body or fake control dial replacing LCD. No logos, words, extra equipment, beans or people. Same refined monochrome MSK website style.",
+    "references": [
+      "assets/grinder-jx650/grinder.png",
+      "assets/grinder-jx650/references/front.jpg",
+      "assets/grinder-jx650/references/controls.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-fb5c6a07-18ec-4944-a7c3-e0da298696ac.png",
+    "master": "assets/grinder-jx650/grinder-dark.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "grinder-card",
+    "prompt": "Use case: product-mockup. Create a landscape1536x1024 (3:2) premium catalog card photograph. Show the EXACT black JX-650 grinder from inputs1 and2, centered on seamless pale neutral gray #f5f5f7 background. Input3 defines ONLY scene style and card aspect; replace that old grinder entirely with JX650. Preserve tall empty smoky translucent bowl hopper, plain flat black lid without hole, silver knurled adjustment collar, forward angled LCD panel with pale green screen and three tiny symbols, round stainless downward chute, two-level chrome fork on two posts, green round front button, lower right selector and black rounded projecting grounds tray. Smooth curved glossy black cast body, not the old angular steel tower. Whole product centered, fills80% HEIGHT but only35% WIDTH, side whitespace intentional, lid/tray fully visible. Natural3/4 front-right view, soft restrained silver highlights and grounded contact shadow, premium photographic detail. No people, text, brands, extra equipment, watermark or cropping.",
+    "references": [
+      "assets/grinder-jx650/grinder.png",
+      "assets/grinder-jx650/references/front.jpg",
+      "assets/premium-audit/grinder-card.png"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-1ecf02a9-0b43-4a34-a6f2-6d0790328a10.png",
+    "master": "assets/grinder-jx650/grinder-card.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "hero-grinder",
+    "prompt": "Use case: precise-object-edit. Output1942x809 wide landscape (2.4:1). Replace ONLY the old angular grinder in input1 with the exact black JX-650 grinder from input2 and original manufacturer input3. Keep the existing premium graphite stone counter, dark architectural wall and understated right vertical slats and lighting of input1. Keep LEFT55% as entirely quiet dark negative space for white website headline; subject fully contained in right38%, approximately74%canvasheight. Whole tall JX650 including lid, empty smoky bowl hopper with internal cone, silver knurled collar, pale green LCD3symbols, stainless rounded chute, two-level chrome fork on twin posts, green button, low right selector and black rounded projecting tray. Maintain curved black lacquer body and original proportions. Flat black lid. The product rests firmly on counter; no floating or cropping. Neutral controlled reflections matching MSK site, no bronze tint. Preserve clean empty left background; no text, people, brands or overlays. Remove loose beans as hopper is empty.",
+    "references": [
+      "assets/fullwidth-heroes/grinder.png",
+      "assets/grinder-jx650/grinder-dark.png",
+      "assets/grinder-jx650/references/front.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-7ecfbfc1-0cb7-48cf-8846-a6b02da279ad.png",
+    "master": "assets/grinder-jx650/hero-grinder.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": false
+  },
+  {
+    "name": "hero-grinder-mobile",
+    "prompt": "Use case: precise-object-edit. Output1448x1086 (4:3) newly composed mobile website hero photograph. Input1 is scene style to preserve: graphite stone counter and wall, subtle dark vertical slats at right; REMOVE its old angular grinder and all loose beans. Center the exact JX650 grinder from input2 and original manufacturer input3, whole product including tall empty smoky bowl hopper and flat black lid, silver ring, angled pale-green LCD, rounded chute, chrome double-level portafilter holder on two rods, green button and low right selector, rounded tray all fullyvisible. Product height75%canvas, at least10%headroom and12%clear ground beneath tray for dark mobile transition. Original tall curved glossy-black cast body, no angular box or short hopper. Natural coherent neutral silver edge lighting, grounded contact shadow, premium photographic detail. Do not duplicate objects or add people/words/logos. Do not crop or stretch the product.",
+    "references": [
+      "assets/fullwidth-heroes/grinder-mobile.png",
+      "assets/grinder-jx650/grinder-dark.png",
+      "assets/grinder-jx650/references/front.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-8b29f112-96ac-4b81-a238-82201c3951b9.png",
+    "master": "assets/grinder-jx650/hero-grinder-mobile.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": false
+  },
+  {
+    "name": "hero-equipment",
+    "prompt": "Use case: precise-object-edit. Output1942x809 wide2.4:1 premium hero photo. Input1 is the target environment/composition: keep its graphite stone counter, dark textured wall and subtle diagonal light. Replace the old angular grinder entirely with the exact black Jiehui JX650 from inputs2 and3: tall empty smoky bowl hopper with flat black lid, internal cone, silver knurled collar, pale green LCD with3tiny symbols, round angled steel chute, twin-post two-level chrome fork, green front button, lower-right rotary switch, curved glossy black cast body and projecting rounded grounds tray. The JX650 is640mm tall compared with495mm espresso machine, so grinder TOP must be about29% higher above the SAME ground plane than machine top; don't miniaturize or widen grinder. Preserve espresso machine exact steel/black design, two end knobs,3cream switches, blue timer,2highgroups,1gauge,2wands, mesh top, steel tray andfeet. Preserve white fluted filter and blackhead with bracket. All products full and separated, no intersecting geometry, no new text/people/logos. Place entire three-product group within RIGHT53% of frame; espresso machine left within group, taller grinder beside it, short white filter far right. LEFT46%must stay dark empty negative space for website text. Arrange foreground subjects between x47%and95%, never clipping sides. Because new grinder is tall, reduce the whole group coherently to leave at least8%margin above its lid and10%below allfeet; machine can be smaller than previous but preserve its proportions. Neutral silver highlights, realistic contact shadows on one counter, no bronze tint. Do not copy the old squat grinder. Keep left field visually quiet.",
+    "references": [
+      "assets/fullwidth-heroes/equipment.png",
+      "assets/grinder-jx650/grinder-dark.png",
+      "assets/grinder-jx650/references/front.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-67771c35-edca-4e15-bb13-cf138de52d01.png",
+    "master": "assets/grinder-jx650/hero-equipment.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "station",
+    "prompt": "Use case: precise-object-edit. Output1536x1024 landscape3:2 premium equipment family photograph. Input1 sets the dark seamless graphite studio style and machine/filter identities. Replace the old angular grinder entirely with the exact black Jiehui JX650 from inputs2 and3: tall empty smoky bowl hopper with flat black lid, internal cone, silver knurled collar, pale green LCD with3tiny symbols, round angled steel chute, twin-post two-level chrome fork, green front button, lower-right rotary switch, curved glossy black cast body and projecting rounded grounds tray. The JX650 is640mm tall compared with495mm espresso machine, so grinder TOP must be about29% higher above the SAME ground plane than machine top; don't miniaturize or widen grinder. Preserve espresso machine exact steel/black design, two end knobs,3cream switches, blue timer,2highgroups,1gauge,2wands, mesh top, steel tray andfeet. Preserve white fluted filter and blackhead with bracket. All products full and separated, no intersecting geometry, no new text/people/logos. Arrange machine at left, taller JX650 at middle-right, shorter white filter far right. Center the entire group, leave at least8%margin all outer edges. Machine occupies about53%width, grinder22%, filter12%, modest gaps. New grinder lid higher than machine top with correct1.29height ratio; fully show its curvedbody and tray in foreground, no occlusion by machine. Entire family on single continuous neutral graphite #111214 studiofloor, soft silver lighting, authentic grounded shadows. All machinefeet/tray, grinderlid/tray, filterhead/base visible. No cropping, stretching, warm colorcast or typography.",
+    "references": [
+      "assets/premium-audit/station.png",
+      "assets/grinder-jx650/grinder-dark.png",
+      "assets/grinder-jx650/references/front.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-f7322dc7-d5bc-4324-b269-ffe6976afb6d.png",
+    "master": "assets/grinder-jx650/station.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "hero-equipment-mobile",
+    "prompt": "Use case: compositing. Create NEW1448x1086 4:3 mobile hero photograph from input1's exact graphitecounter/texturedwall environment and neutral diagonallight; input2 provides clearer product identities and relative scale. Preserve exactly the MSK steel espresso machine and black JX650 grinder and white fluted filter identities. JX650 has tall empty smoky bowl hopper, black flatlid, silvercollar, palegreenLCD, rounded chromechute,2-level twinpost chromeholder, greenbutton, rightlowselector and projecting roundtray. Machine original2knobs3switchesblue timer,2groups2wands1gauge and steeltrayfeet. Grinder height should be1.29times machineheight on samecounter (640mm vs495mm). Allthreeproducts complete and separated, machine left, grinder middle-right, whitefilter far right. No text, logos added,people, extraitems or cropping. Center entire three-product family in middle80%width, noemptycolumnforcopy. Reduce coherentgroup to leave12%headroom above tallgrinder and14%clear counter below allfeet/trays for darkmobilefade. Preserve realistic glossyblack and brushedsteel materials, silver light, natural contactshadows on a single counter. Premium quiet industrial MSK website style. This is recomposition, never stretch widephoto.",
+    "references": [
+      "assets/grinder-jx650/hero-equipment.png",
+      "assets/grinder-jx650/station.png",
+      "assets/grinder-jx650/references/front.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-6ba55546-0a01-40ee-b607-9a3e8191693f.png",
+    "master": "assets/grinder-jx650/hero-equipment-mobile.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "station-mobile",
+    "prompt": "Use case: compositing. Create NEW1448x1086 4:3 mobile version of this premium graphite seamless studio equipment family photograph. Preserve exactly the MSK steel espresso machine and black JX650 grinder and white fluted filter identities. JX650 has tall empty smoky bowl hopper, black flatlid, silvercollar, palegreenLCD, rounded chromechute,2-level twinpost chromeholder, greenbutton, rightlowselector and projecting roundtray. Machine original2knobs3switchesblue timer,2groups2wands1gauge and steeltrayfeet. Grinder height should be1.29times machineheight on samecounter (640mm vs495mm). Allthreeproducts complete and separated, machine left, grinder middle-right, whitefilter far right. No text, logos added,people, extraitems or cropping. Keep exactneutralblack seamlessbackdrop and silverproductlight of input1. Center coherentgroup with minimum10%margins on all sides and12%ground below trays, all silhouettes fullyvisible. Entire setup grounded naturally atonelevel. Preserve mechanical detail and productproportions, no warping or changing hardware, no visiblearchitecture, no grainy noisybackground.",
+    "references": [
+      "assets/grinder-jx650/station.png",
+      "assets/grinder-jx650/references/front.jpg"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-860ab66a-55d4-41a4-b364-62fae9963d49.png",
+    "master": "assets/grinder-jx650/station-mobile.png",
+    "tool": "built-in image_gen",
+    "revision": 1,
+    "selected": true
+  },
+  {
+    "name": "hero-grinder",
+    "prompt": "Use case: precise-object-edit. Correct ONLY framing of this wide1942x809 photo. KEEP identical JX650 grinder design, graphitearchitecturalbackground and light. The product is currently too tall/near top. Recompose with grinder about20%smaller on same counter, entire silhouette bounding box approximately x1260..1640,y125..690. CRITICAL empty dark wall ABOVE lid must occupy AT LEAST125pixels (15%canvasheight); bottom of tray at y690 leaves119pixelsofclearcounter. This is a wider camera view, do not squash or distort hardware. Preserve exact tall hopper/body ratio and all hardware LCDgreenbuttonchromeholdertray. Subject right, left55%quietemptydark for text. Realistic contactshadowunder resizedproduct, remove any ghost of originallargerproduct. No added elements or text. Outputexact1942x809.",
+    "references": [
+      "assets/grinder-jx650/hero-grinder.png"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-ae481936-f414-4533-9873-7c271c1dfe14.png",
+    "master": "assets/grinder-jx650/hero-grinder.png",
+    "tool": "built-in image_gen",
+    "revision": 2,
+    "selected": true
+  },
+  {
+    "name": "hero-grinder-mobile",
+    "prompt": "Use case: precise-object-edit. Correct ONLY framing of this1448x1086 mobile scene. KEEP sameexactJX650, materialslighting and graphitewallcounter. Current hopper overlaps breadcrumb area on mobile. Recompose grinder SMALLER and LOWER: whole product silhouette between y230and930, centered aroundx730. TOP230pixelsofcanvas must be EMPTY DARK WALL, absolutely no lid/hopper or foregroundobject there. Entire tall grinderincllidandprojectingtray must fitheight700pixels (65%canvasheight), preserve original proportions, do not squash. Bottom156pixelsclearcounter forfade. Keepexact LCDpanel, emptysmokehopper, silvercollar, roundedchutechromeholder,greenbuttonandcurvedblackbody. Allgroundednaturally withnewcontactshadow, no duplicate/shadowghost. Keep rightslatsbackgroundsubtle. No textoroverlays. Output1448x1086.",
+    "references": [
+      "assets/grinder-jx650/hero-grinder-mobile.png"
+    ],
+    "generatedFile": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-d5b2b2a4-4b60-4b43-9b39-28f2f0bc05a8.png",
+    "master": "assets/grinder-jx650/hero-grinder-mobile.png",
+    "tool": "built-in image_gen",
+    "revision": 2,
+    "selected": true
+  }
+]
