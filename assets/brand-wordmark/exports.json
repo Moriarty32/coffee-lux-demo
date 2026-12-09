@@ -1,0 +1,43 @@
+{
+  "wordmark": [
+    {
+      "file": "msk-wordmark-160.webp",
+      "width": 160,
+      "height": 55
+    },
+    {
+      "file": "msk-wordmark-320.webp",
+      "width": 320,
+      "height": 110
+    },
+    {
+      "file": "msk-wordmark-480.webp",
+      "width": 480,
+      "height": 165
+    },
+    {
+      "file": "msk-wordmark-800.webp",
+      "width": 800,
+      "height": 274
+    },
+    {
+      "file": "msk-wordmark-1536.webp",
+      "width": 1536,
+      "height": 526
+    }
+  ],
+  "iconSizes": [
+    16,
+    32,
+    48,
+    180,
+    192,
+    512
+  ],
+  "alphaCrop": [
+    124,
+    143,
+    1822,
+    725
+  ]
+}

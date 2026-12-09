@@ -66,7 +66,7 @@ function header(prefix, route) {
   return `<header class="site-header">
    <div class="topline"><div class="frame"><a href="${phone.uri}">${phone.display}</a><span>${hours}</span></div></div>
    <div class="frame header-main">
-    <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-logo-160.webp" srcset="${prefix}brand/msk-logo-160.webp 160w, ${prefix}brand/msk-logo-320.webp 320w, ${prefix}brand/msk-logo-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="180" alt="МСК — кофемашины"></a>
+    <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-wordmark-160.webp" srcset="${prefix}brand/msk-wordmark-160.webp 160w, ${prefix}brand/msk-wordmark-320.webp 320w, ${prefix}brand/msk-wordmark-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="274" alt="МСК — кофемашины"></a>
     <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route)}</nav>
     ${call()}
     <details class="mobile-nav"><summary aria-label="Главное меню">${svg('menu')}${svg('close')}</summary><nav aria-label="Мобильное меню">${nav(prefix, route)}<div class="mobile-nav-contact"><a href="${phone.uri}">${phone.display}</a><p>${hours}</p></div></nav></details>
@@ -82,7 +82,7 @@ export function breadcrumbs(prefix, route) {
 }
 function footer(prefix, route) {
   return `<footer class="site-footer"><div class="frame">
-    <div class="footer-grid"><div><a class="brand" href="${prefix}"><img src="${prefix}brand/msk-logo-160.webp" srcset="${prefix}brand/msk-logo-160.webp 160w, ${prefix}brand/msk-logo-320.webp 320w, ${prefix}brand/msk-logo-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="180" alt="МСК — кофемашины"></a><p>${company.legalName}<br>ИНН ${company.inn} · ОГРН ${company.ogrn}</p></div>
+    <div class="footer-grid"><div><a class="brand" href="${prefix}"><img src="${prefix}brand/msk-wordmark-160.webp" srcset="${prefix}brand/msk-wordmark-160.webp 160w, ${prefix}brand/msk-wordmark-320.webp 320w, ${prefix}brand/msk-wordmark-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="274" alt="МСК — кофемашины"></a><p>${company.legalName}<br>ИНН ${company.inn} · ОГРН ${company.ogrn}</p></div>
     <nav aria-label="Разделы сайта">${nav(prefix, route)}</nav>
     <div><a class="footer-phone" href="${phone.uri}">${phone.display}</a><p>${hours}<br>${company.actualAddress}</p></div></div>
     <div class="footer-legal"><span>Демонстрационная версия МСК</span><nav aria-label="Правовые документы">${legal.map(item => `<a href="${pagePath(prefix, item)}">${labels[item]}</a>`).join('')}</nav></div>
@@ -93,7 +93,7 @@ function structuredData(route) {
   const organization = new URL('#company', site.publicDemoUrl).href;
   const graph = [{
     '@type': 'Organization', '@id': organization, name: company.legalName, alternateName: 'МСК',
-    url: site.publicDemoUrl, logo: new URL('brand/msk-logo.webp', site.publicDemoUrl).href,
+    url: site.publicDemoUrl, logo: new URL('brand/msk-wordmark.png', site.publicDemoUrl).href,
     telephone: phone.display, taxID: company.inn,
     address: { '@type': 'PostalAddress', streetAddress: 'ул. 1905 года, д. 19, оф. 84', addressLocality: 'Москва', postalCode: '123022', addressCountry: 'RU' }
   }];
@@ -133,7 +133,12 @@ export function documentPage(route, { title, description, art = 'flagship', cont
 <meta property="og:description" content="${descText}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${new URL(`images/premium/${art}.webp`, site.publicDemoUrl).href}">
-<link rel="icon" href="${prefix}brand/msk-icon.png" type="image/png">
+<link rel="icon" href="${prefix}brand/msk-favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48">
+<link rel="icon" href="${prefix}brand/msk-favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="${prefix}brand/msk-favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="${prefix}brand/msk-favicon-180.png" sizes="180x180">
+<link rel="manifest" href="${prefix}site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="МСК">
 <link rel="stylesheet" href="${prefix}premium.css">
 <script type="module" src="${prefix}premium.js"></script>
 <script type="application/ld+json">${structuredData(route)}</script>
