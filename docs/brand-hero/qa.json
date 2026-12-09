@@ -1,0 +1,70 @@
+{
+  "chromium": {
+    "engine": "Chromium",
+    "matrix": 120,
+    "geometry": [],
+    "errors": [],
+    "network": [],
+    "axe": []
+  },
+  "webkit": {
+    "engine": "WebKit",
+    "matrix": 48,
+    "geometry": [],
+    "errors": [],
+    "network": [],
+    "axe": []
+  },
+  "playback": {
+    "interval10000": true,
+    "hoverPauses": true,
+    "leaveStaysPaused": true,
+    "explicitPlay": true,
+    "manualSelectionStaysPaused": true,
+    "keyboardFocusStaysPaused": true,
+    "keyboardPlay": true,
+    "outOfViewportStops": true,
+    "reducedMotion": true,
+    "touchPause": true,
+    "touchPlay": true,
+    "swipeStaysPaused": true
+  },
+  "brand": {
+    "pages": 12,
+    "headerAndFooter": true,
+    "organizationLogo": true,
+    "manifest": true,
+    "faviconFiles": [
+      "brand/msk-wordmark.png",
+      "brand/msk-favicon.ico",
+      "brand/msk-favicon-192.png",
+      "brand/msk-favicon-512.png",
+      "brand/msk-favicon-16.png",
+      "brand/msk-favicon-32.png",
+      "brand/msk-favicon-48.png",
+      "brand/msk-favicon-180.png"
+    ],
+    "oldReferencesAbsent": true
+  },
+  "lighthouse": {
+    "mobile": {
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "LCP": "2.3 s"
+    },
+    "desktop": {
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "LCP": "0.7 s"
+    },
+    "seoNote": "Demo intentionally noindex,nofollow; only failed SEO audit is is-crawlable."
+  }
+}

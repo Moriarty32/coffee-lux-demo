@@ -21,19 +21,24 @@ const serviceBanner = prefix => split(prefix, {
 });
 
 const slides = [
-  { title: 'Профессиональная кофемашина МСК', kicker: 'Профессиональное кофейное оборудование', intro: 'Две высокие группы. Бойлер 10 литров. Создана для профессиональной работы с кофе.', art: 'flagship', cta: 'Подробнее о кофемашине', url: './kofemashina/', tone: 'dark', extra: retail },
-  { title: 'Станьте партнёром МСК', kicker: 'МСК для бизнеса', intro: 'Развивайте свой бизнес вместе с МСК. Приглашаем дилеров и профессиональных участников кофейного рынка.', art: 'showroom', cta: 'Условия партнёрства', url: './partneram/', tone: 'light', extra: 'Гибкие условия сотрудничества.' },
-  { title: 'Кофейная станция МСК', kicker: 'Профессиональные решения', intro: 'Кофемашина, кофемолка и система фильтрации воды — основа профессиональной кофейной станции.', art: 'station', cta: 'Смотреть оборудование', url: './oborudovanie/', tone: 'dark', extra: 'Кофемолка и фильтр подбираются отдельно.' },
+  { title: 'Профессиональная кофемашина МСК', intro: 'Для вашей кофейни. Сборка в России и сервисная команда в Москве.', art: 'flagship', tone: 'dark' },
+  { title: 'Станьте партнёром МСК', intro: 'Для дилеров, поставщиков и арендодателей кофейного оборудования по России.', art: 'showroom', cta: 'Обсудить партнёрство', url: './partneram/', link: 'Условия партнёрства', tone: 'light', extra: 'Объём закупки, поставку и поддержку согласуем индивидуально.' },
+  { title: 'Кофейная станция МСК', intro: 'Кофемашина, кофемолка и водоподготовка — под задачи вашей кофейни.', art: 'station', cta: 'Обсудить подбор', url: './oborudovanie/', link: 'Смотреть оборудование', tone: 'dark', extra: 'Кофемашина — ' + retail + '. Кофемолка и фильтр подбираются отдельно.' },
 ];
 function carousel() {
   const labels = ['Кофемашина МСК', 'Партнёрство', 'Оборудование'];
   return `<section class="carousel dark" data-carousel aria-label="Предложения МСК" aria-roledescription="слайдер">
-   <div class="carousel-stage">${slides.map(({ title, kicker, intro, art, cta, url, tone, extra }, index) => {
+   <div class="carousel-stage">${slides.map(({ title, intro, art, cta, url, link, tone, extra }, index) => {
      const tag = index === 0 ? 'h1' : 'h2';
-     return `<article id="slide-${index + 1}" class="slide ${tone}" data-tone="${tone}"${index ? ' inert aria-hidden="true"' : ''}>
-       <div class="frame hero-grid"><div class="hero-copy"><p class="eyebrow">${kicker}</p>
-       <${tag}>${title}</${tag}><p class="lead">${intro}</p>
-       <p class="${index ? 'slide-extra' : 'price'}">${extra}</p><div class="actions">${button(cta, url)}${index === 0 ? button('Позвонить', site.contacts.phoneUri, true, 'phone') : ''}</div></div>
+     const offer = index === 0 ? `
+       <ul class="hero-facts" aria-label="Основные характеристики"><li>2 высокие группы</li><li>Бойлер 10 л</li><li>Гарантия 1 год</li></ul>
+       <p class="hero-offer"><strong class="price">${retail}</strong><span>за кофемашину</span></p>
+       <div class="actions">${call('Обсудить покупку')}${textLink('Характеристики', './kofemashina/#specifications')}</div>
+       <p class="hero-terms">Прямые продажи: Москва и область.<br>Комплектацию и срок поставки согласуем до заказа.</p>` : `
+       <p class="slide-extra">${extra}</p><div class="actions">${call(cta)}${textLink(link, url)}</div>`;
+     return `<article id="slide-${index + 1}" class="slide ${tone}" data-tone="${tone}" aria-roledescription="слайд" aria-label="${index + 1} из 3"${index ? ' inert aria-hidden="true"' : ''}>
+       <div class="frame hero-grid"><div class="hero-copy">
+       <${tag}>${title}</${tag}><p class="lead">${intro}</p>${offer}</div>
        <div class="hero-media">${picture('./', art, title + ' — визуализация', { eager: index === 0, mobile: true })}</div></div>
      </article>`;
    }).join('')}</div>
