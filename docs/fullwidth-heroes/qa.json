@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-09",
+  "scope": "Full-width hero backgrounds on 12 routes and homepage carousel",
+  "siteCheck": "12 pages passed npm run check",
+  "build": "npm run build -- --base=./ passed",
+  "routeMatrices": [
+    {
+      "engine": "Chromium",
+      "matrix": 120,
+      "geometry": [],
+      "errors": [],
+      "network": [],
+      "axe": []
+    },
+    {
+      "engine": "WebKit",
+      "matrix": 48,
+      "geometry": [],
+      "errors": [],
+      "network": [],
+      "axe": []
+    }
+  ],
+  "playback": {
+    "chromium": {
+      "automatic8seconds": true,
+      "hoverPauses": true,
+      "mouseLeaveResumes": true,
+      "manualSelectionStaysPaused": true,
+      "explicitPlay": true,
+      "pauseClickFromPlaying": true,
+      "keyboardFocusAndPlay": true,
+      "keyboardSelection": true,
+      "arrowWrap": true,
+      "offscreenStops": true,
+      "reducedMotion": true,
+      "shortViewportAutoplay": true,
+      "menuStopsAndResumes": true,
+      "mobileAutoplay": true,
+      "touchPauseAndPlay": true,
+      "swipeAndPause": true,
+      "noNativeInert": true
+    },
+    "webkit": {
+      "automatic8seconds": true,
+      "hoverPauses": true,
+      "mouseLeaveResumes": true,
+      "manualSelectionStaysPaused": true,
+      "explicitPlay": true,
+      "pauseClickFromPlaying": true,
+      "keyboardFocusAndPlay": true,
+      "keyboardSelection": true,
+      "arrowWrap": true,
+      "offscreenStops": true,
+      "reducedMotion": true,
+      "shortViewportAutoplay": true,
+      "menuStopsAndResumes": true,
+      "mobileAutoplay": true,
+      "touchPauseAndPlay": true,
+      "noNativeInert": true
+    }
+  },
+  "finalMobileControls": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 360,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 768,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 360,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 768,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "state": "paused",
+      "buttons": 6,
+      "boundsAndTargets": true
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "state": "playing",
+      "buttons": 6,
+      "boundsAndTargets": true
+    }
+  ],
+  "lighthouseMobile": {
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "lcp": "2.5 s",
+    "seoNote": "Demo intentionally retains noindex; not a public SEO launch."
+  },
+  "imageProvenance": {
+    "masters": 16,
+    "missingEmbeddedPrompts": 0,
+    "desktop": [
+      1942,
+      809
+    ],
+    "mobile": [
+      1448,
+      1086
+    ],
+    "webpVariants": 64,
+    "artificialUpscale": false
+  },
+  "visualReview": "See independent-review.md; scoped to changed first screens, not lower-page content."
+}

@@ -1,0 +1,434 @@
+{
+  "machine": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "machine-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "machine-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "machine-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "machine-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/machine.png"
+  },
+  "partners": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "partners-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "partners-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "partners-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "partners-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/partners.png"
+  },
+  "equipment": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "equipment-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "equipment-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "equipment-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "equipment-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/equipment.png"
+  },
+  "grinder": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "grinder-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "grinder-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "grinder-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "grinder-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/grinder.png"
+  },
+  "filter": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "filter-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "filter-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "filter-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "filter-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/filter.png"
+  },
+  "service": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "service-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "service-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "service-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "service-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/service.png"
+  },
+  "contacts": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "contacts-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "contacts-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "contacts-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "contacts-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/contacts.png"
+  },
+  "documents": {
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "documents-960.webp",
+        "width": 960,
+        "height": 400
+      },
+      {
+        "file": "documents-1280.webp",
+        "width": 1280,
+        "height": 533
+      },
+      {
+        "file": "documents-1600.webp",
+        "width": 1600,
+        "height": 667
+      },
+      {
+        "file": "documents-1942.webp",
+        "width": 1942,
+        "height": 809
+      }
+    ],
+    "master": "assets/fullwidth-heroes/documents.png"
+  },
+  "machine-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "machine-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "machine-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "machine-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "machine-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/machine-mobile.png"
+  },
+  "partners-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "partners-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "partners-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "partners-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "partners-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/partners-mobile.png"
+  },
+  "equipment-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "equipment-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "equipment-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "equipment-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "equipment-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/equipment-mobile.png"
+  },
+  "grinder-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "grinder-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "grinder-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "grinder-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "grinder-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/grinder-mobile.png"
+  },
+  "filter-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "filter-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "filter-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "filter-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "filter-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/filter-mobile.png"
+  },
+  "service-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "service-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "service-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "service-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "service-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/service-mobile.png"
+  },
+  "contacts-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "contacts-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "contacts-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "contacts-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "contacts-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/contacts-mobile.png"
+  },
+  "documents-mobile": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "documents-mobile-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "file": "documents-mobile-800.webp",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "file": "documents-mobile-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "file": "documents-mobile-1448.webp",
+        "width": 1448,
+        "height": 1086
+      }
+    ],
+    "master": "assets/fullwidth-heroes/documents-mobile.png"
+  }
+}

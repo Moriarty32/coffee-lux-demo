@@ -1,4 +1,4 @@
-import { button, call, picture, site, svg } from './premium-shell.mjs';
+import { button, call, heroPicture, picture, site, svg } from './premium-shell.mjs';
 import { cards, contact, faq, gallery, grinderViews, filterViews, heading, hero, list, metrics, section, sectionNav, split, table, textLink } from './premium-components.mjs';
 
 const p = '../';
@@ -21,9 +21,9 @@ const serviceBanner = prefix => split(prefix, {
 });
 
 const slides = [
-  { title: 'Профессиональная кофемашина МСК', intro: 'Для вашей кофейни. Сборка в России и сервисная команда в Москве.', art: 'flagship', tone: 'dark' },
-  { title: 'Станьте партнёром МСК', intro: 'Для дилеров, поставщиков и арендодателей кофейного оборудования по России.', art: 'showroom', cta: 'Обсудить партнёрство', url: './partneram/', link: 'Условия партнёрства', tone: 'light', extra: 'Объём закупки, поставку и поддержку согласуем индивидуально.' },
-  { title: 'Кофейная станция МСК', intro: 'Кофемашина, кофемолка и водоподготовка — под задачи вашей кофейни.', art: 'station', cta: 'Обсудить подбор', url: './oborudovanie/', link: 'Смотреть оборудование', tone: 'dark', extra: 'Кофемашина — ' + retail + '. Кофемолка и фильтр подбираются отдельно.' },
+  { title: 'Профессиональная кофемашина МСК', intro: 'Для вашей кофейни. Сборка в России и сервисная команда в Москве.', art: 'machine', tone: 'dark' },
+  { title: 'Станьте партнёром МСК', intro: 'Для дилеров, поставщиков и арендодателей кофейного оборудования по России.', art: 'partners', cta: 'Обсудить партнёрство', url: './partneram/', link: 'Условия партнёрства', tone: 'dark', extra: 'Объём закупки, поставку и поддержку согласуем индивидуально.' },
+  { title: 'Кофейная станция МСК', intro: 'Кофемашина, кофемолка и водоподготовка — под задачи вашей кофейни.', art: 'equipment', cta: 'Обсудить подбор', url: './oborudovanie/', link: 'Смотреть оборудование', tone: 'dark', extra: 'Кофемашина — ' + retail + '. Кофемолка и фильтр подбираются отдельно.' },
 ];
 function carousel() {
   const labels = ['Кофемашина МСК', 'Партнёрство', 'Оборудование'];
@@ -36,17 +36,18 @@ function carousel() {
        <div class="actions">${call('Обсудить покупку')}${textLink('Характеристики', './kofemashina/#specifications')}</div>
        <p class="hero-terms">Прямые продажи: Москва и область.<br>Комплектацию и срок поставки согласуем до заказа.</p>` : `
        <p class="slide-extra">${extra}</p><div class="actions">${call(cta)}${textLink(link, url)}</div>`;
-     return `<article id="slide-${index + 1}" class="slide ${tone}" data-tone="${tone}" aria-roledescription="слайд" aria-label="${index + 1} из 3"${index ? ' inert aria-hidden="true"' : ''}>
+     return `<article id="slide-${index + 1}" class="slide wide-hero ${tone}" data-tone="${tone}" aria-roledescription="слайд" aria-label="${index + 1} из 3"${index ? ' inert aria-hidden="true"' : ''}>
+       ${heroPicture('./', art, { eager: index === 0 })}
        <div class="frame hero-grid"><div class="hero-copy">
        <${tag}>${title}</${tag}><p class="lead">${intro}</p>${offer}</div>
-       <div class="hero-media">${picture('./', art, title + ' — визуализация', { eager: index === 0, mobile: true })}</div></div>
+       </div>
      </article>`;
    }).join('')}</div>
    <div class="carousel-controls" hidden><div class="frame carousel-bar"><div class="carousel-navigation"><button class="icon-button" type="button" data-carousel-prev aria-label="Предыдущий слайд">${svg('prev')}</button>
     <div class="slide-index" role="group" aria-label="Выбор слайда">${labels.map((label, index) =>
        `<button type="button" data-slide="${index}" aria-controls="slide-${index + 1}" aria-label="${label}" aria-pressed="${index === 0}"><span class="slide-marker"></span><span class="slide-label">${label}</span></button>`
     ).join('')}</div><button class="icon-button" type="button" data-carousel-next aria-label="Следующий слайд">${svg('next')}</button></div>
-    <button class="icon-button slide-pause" type="button" aria-label="Приостановить смену слайдов" aria-pressed="false">${svg('pause')}${svg('play')}</button>
+    <button class="icon-button slide-pause" type="button" aria-label="Приостановить смену слайдов" aria-pressed="false">${svg('pause')}${svg('play')}<span data-playback-label>Пауза</span></button>
    </div></div><span class="visually-hidden" data-carousel-status aria-live="polite"></span>
   </section>`;
 }

@@ -1,4 +1,4 @@
-import { button, call, company, contacts, escape, hours, phone, svg } from './premium-shell.mjs';
+import { button, call, company, contacts, escape, heroPicture, hours, phone, svg } from './premium-shell.mjs';
 import { cards, contact, faq, heading, hero, list, section, sectionNav, split, table, textLink } from './premium-components.mjs';
 
 const p = '../';
@@ -70,9 +70,9 @@ export const companyRows = [
 export const contactPage = {
   title: 'Контакты МСК — телефон, график и реквизиты ООО «Кофе-Люкс»',
   description: 'Телефон МСК +7 (985) 764-88-84. Приём звонков 12:00–20:00 МСК. Покупка, партнёрство, сервис, адрес в Москве и карточка предприятия.',
-  content: `<section class="feature-hero contact-intro soft"><div class="frame"><div class="contact-band">
-   <div><h1>Контакты МСК</h1><p class="lead">Покупка профессионального оборудования, партнёрство и сервис.</p></div>
-   <div><a class="display-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p><div class="actions">${call()}</div></div></div></div></section>` +
+  content: `<section class="feature-hero wide-hero contact-intro dark">${heroPicture(p, 'contacts')}<div class="frame hero-grid"><div class="hero-copy">
+   <h1>Контакты МСК</h1><p class="lead">Покупка профессионального оборудования, партнёрство и сервис.</p>
+   <a class="hero-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p><div class="actions">${call()}</div></div></div></section>` +
   section(`${heading('Выберите тему обращения')}<div class="steps">
    <div><h3>Покупка оборудования</h3><p>Комплектация, стоимость и поставка.</p>${textLink('Оборудование', '../oborudovanie/')}</div>
    <div><h3>Партнёрство</h3><p>Дилерское и региональное сотрудничество.</p>${textLink('Партнёрам', '../partneram/')}</div>

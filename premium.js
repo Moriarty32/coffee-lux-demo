@@ -22,37 +22,47 @@ if (carousel) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const hoverDevice = matchMedia('(hover: hover)');
   let active = 0;
-  let paused = reduce.matches;
+  let userPaused = reduce.matches;
+  let hovering = false;
   let inView = false;
   let start;
   let timer;
+  let pointerPlaybackIntent;
+  const playbackLabel = pause.querySelector('[data-playback-label]');
+  const isPaused = () => userPaused || hovering;
+  const canRotate = () => !isPaused() && !document.hidden && inView && !start && !mobileNav?.open;
 
+  function syncPlayback() {
+    const stopped = isPaused();
+    pause.setAttribute('aria-pressed', String(stopped));
+    pause.setAttribute('aria-label', stopped ? 'Продолжить смену слайдов' : 'Приостановить смену слайдов');
+    pause.title = pause.getAttribute('aria-label');
+    const label = stopped ? 'Продолжить' : 'Пауза';
+    if (playbackLabel && playbackLabel.textContent !== label) playbackLabel.textContent = label;
+    carousel.dataset.playback = stopped ? 'paused' : 'playing';
+  }
   function schedule() {
     clearTimeout(timer);
-    const blocked = paused || document.hidden || !inView || start || mobileNav?.open;
-    if (!blocked) timer = setTimeout(() => select(active + 1), 10000);
+    syncPlayback();
+    if (canRotate()) timer = setTimeout(() => { if (canRotate()) select(active + 1); }, 8000);
   }
-
-  function setPaused(value) {
-    paused = value;
-    pause.setAttribute('aria-pressed', String(paused));
-    pause.setAttribute('aria-label', paused ? 'Продолжить смену слайдов' : 'Приостановить смену слайдов');
-    pause.title = pause.getAttribute('aria-label');
-    carousel.dataset.playback = paused ? 'paused' : 'playing';
+  function stopReading() {
+    userPaused = true;
     schedule();
   }
-
   function select(index, manual = false) {
-    if (manual) setPaused(true);
+    if (manual) userPaused = true;
     const next = (index + slides.length) % slides.length;
     const shouldMoveFocus = slides[active].contains(document.activeElement) && next !== active;
     slides.forEach((slide, i) => {
-      slide.inert = i !== next;
+      // The attribute also drives CSS in browsers without native inert support.
+      slide.toggleAttribute('inert', i !== next);
       if (i === next) slide.removeAttribute('aria-hidden');
       else slide.setAttribute('aria-hidden', 'true');
       buttons[i].setAttribute('aria-pressed', String(i === next));
     });
     active = next;
+    carousel.dataset.activeSlide = String(active + 1);
     carousel.classList.toggle('light', slides[active].dataset.tone === 'light');
     carousel.classList.toggle('dark', slides[active].dataset.tone !== 'light');
     if (manual) status.textContent = buttons[active].getAttribute('aria-label');
@@ -60,7 +70,6 @@ if (carousel) {
     if (shouldMoveFocus) buttons[active].focus({ preventScroll: true });
     schedule();
   }
-
   for (const [index, button] of buttons.entries()) {
     button.addEventListener('click', () => select(index, true));
     button.addEventListener('keydown', event => {
@@ -73,14 +82,21 @@ if (carousel) {
   }
   controls.querySelector('[data-carousel-prev]').addEventListener('click', () => select(active - 1, true));
   controls.querySelector('[data-carousel-next]').addEventListener('click', () => select(active + 1, true));
+  pause.addEventListener('pointerdown', () => { pointerPlaybackIntent = isPaused(); });
+  pause.addEventListener('pointercancel', () => { pointerPlaybackIntent = undefined; });
+  pause.addEventListener('keydown', () => { pointerPlaybackIntent = undefined; });
   pause.addEventListener('click', () => {
-    setPaused(!paused);
+    const resume = pointerPlaybackIntent ?? isPaused();
+    pointerPlaybackIntent = undefined;
+    if (resume) { userPaused = false; hovering = false; }
+    else userPaused = true;
+    schedule();
   });
   stage.addEventListener('pointerdown', event => {
     if (event.pointerType !== 'touch' || event.target.closest('a,button')) return;
     start = { x: event.clientX, y: event.clientY };
     stage.setPointerCapture(event.pointerId);
-    schedule();
+    stopReading();
   });
   stage.addEventListener('pointerup', event => {
     if (!start) return;
@@ -91,22 +107,30 @@ if (carousel) {
     else schedule();
   });
   stage.addEventListener('pointercancel', () => { start = undefined; schedule(); });
-  // Reading is an intentional stop. Only the play control may restart rotation.
-  carousel.addEventListener('pointerenter', () => { if (hoverDevice.matches) setPaused(true); });
-  carousel.addEventListener('pointerdown', event => {
-    if (!event.target.closest('.slide-pause')) setPaused(true);
+  // A deliberate mouse movement pauses reading temporarily; a stationary pointer
+  // present at page load must not prevent the carousel from starting at all.
+  carousel.addEventListener('pointermove', event => {
+    if (hoverDevice.matches && event.pointerType !== 'touch' && !event.target.closest('.slide-pause') && !hovering) {
+      hovering = true;
+      schedule();
+    }
   });
-  carousel.addEventListener('focusin', () => setPaused(true));
+  carousel.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  carousel.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'touch' && !event.target.closest('.slide-pause')) stopReading();
+  });
+  carousel.addEventListener('focusin', stopReading);
   document.addEventListener('visibilitychange', schedule);
-  reduce.addEventListener('change', () => { if (reduce.matches) setPaused(true); });
+  reduce.addEventListener('change', () => { if (reduce.matches) stopReading(); });
   mobileNav?.addEventListener('toggle', schedule);
   new IntersectionObserver(([entry]) => {
-    inView = entry.isIntersecting && entry.intersectionRatio >= .5;
+    // Tall mobile heroes may never reach 50% visibility in landscape orientation.
+    inView = entry.isIntersecting && entry.intersectionRect.height >= Math.min(120, innerHeight * .25);
     schedule();
-  }, { threshold: [0, .5] }).observe(carousel);
-
+  }, { threshold: [0, .1, .2, .3, .5, 1] }).observe(carousel);
+  carousel.dataset.activeSlide = '1';
   controls.hidden = false;
-  setPaused(paused || (hoverDevice.matches && carousel.matches(':hover')));
+  schedule();
 }
 
 function enhanceGallery(gallery) {
