@@ -1,5 +1,5 @@
 import { button, call, company, contacts, escape, heroPicture, hours, phone, purchase, svg } from './premium-shell.mjs';
-import { cards, contact, faq, heading, hero, list, section, sectionNav, split, table, textLink } from './premium-components.mjs';
+import { cards, contact, dataSection, groupedTable, faq, heading, hero, list, section, sectionNav, split, table, textLink } from './premium-components.mjs';
 
 const p = '../';
 const audiences = [
@@ -18,7 +18,7 @@ export const partners = {
     intro: 'Для дилеров и компаний, сдающих кофейное оборудование в аренду. Гибкую систему скидок и условия поставки обсудим индивидуально.',
     action: call('Обсудить дилерские условия'), tone: 'light' }) +
     sectionNav([['conditions','Условия'], ['equipment','Оборудование'], ['support','Поддержка'], ['faq','Вопросы']]) +
-    section(`${heading('Кого приглашаем к сотрудничеству')}<div class="editorial-grid">${audiences.map(([label, copy]) => `<div><h3>${label}</h3><p>${copy}</p></div>`).join('')}</div>`) +
+    section(`${heading('Кого приглашаем к сотрудничеству')}<ol class="audience-list">${audiences.map(([label, copy]) => `<li><h3>${label}</h3><p>${copy}</p></li>`).join('')}</ol>`) +
     split(p, { title: 'Компаниям, сдающим кофемашины в аренду', text: '<p>Предлагаем обсудить сотрудничество и расширение вашего парка оборудования. Расскажите, с какими заведениями вы работаете и как обслуживаете технику.</p>', art: 'rental', action: call('Обсудить условия'), tone: 'dark', id: 'rental' }) +
     section(`${heading('Гибкие условия сотрудничества', 'Для дилеров действует гибкая система скидок. До первой поставки обсуждаем условия, подходящие вашему бизнесу.')}
     <div class="editorial-grid"><div><h3>Коммерческие условия</h3>${list(['Объём закупки', 'Формат сотрудничества', 'Регион работы'])}</div>
@@ -56,8 +56,7 @@ export const service = {
     section(`${heading('Запчасти и обслуживание после гарантии')}
     <div class="editorial-grid"><div><h3>Запчасти</h3><p>Сообщите модель, серийный номер и нужную деталь. Если маркировка неизвестна, уточните, какое фото поможет подобрать запчасть. Наличие и сроки проверяем по запросу.</p></div>
     <div><h3>После гарантии</h3><p>Расскажите о состоянии техники и истории обслуживания. Возможность ремонта, стоимость и сроки определяются после оценки.</p></div></div>`, { tone: 'soft', id: 'parts' }) +
-    section(`<div class="reading">${heading('Инструкции и документы', 'Руководство по эксплуатации, регламент ухода и условия гарантии запрашивайте для вашей машины.')}
-    ${textLink('Сводка характеристик МСК (PDF)', '../documents/msk-specifications.pdf')}</div>`, { id: 'documents' }) +
+    dataSection('Инструкции и документы', `<p>Руководство по эксплуатации, регламент ухода и условия гарантии запрашивайте для вашей машины.</p>${textLink('Сводка характеристик МСК (PDF)', '../documents/msk-specifications.pdf')}`, { id: 'documents' }) +
     section(`${heading('Поддержка региональных партнёров')}${regional}<div class="actions">${button('Условия партнёрства', '../partneram/')}</div>`, { tone: 'soft' }) +
     faq(serviceFaq, 'Вопросы о сервисе МСК') + contact(p, 'Нужна помощь с кофемашиной?', 'Позвоните и расскажите, что происходит с машиной.'),
 };
@@ -81,9 +80,9 @@ export const contactPage = {
    <div><h3>Сервис и гарантия</h3><p>Порядок обращения и обслуживание.</p>${textLink('Сервис', '../servis/')}</div></div>`, { id: 'directions' }) +
   section(`<div class="contact-band"><div>${heading('Адрес компании')}<address>${escape(company.actualAddress)}</address><div class="actions">${button('Открыть в Яндекс Картах', contacts.places[0].searchUrl, true)}</div></div>
    <div><h3>Склад самовывоза</h3><address>${escape(warehouse.address)}</address><p>${escape(warehouse.visitNote)}</p>${textLink('Согласовать самовывоз', phone.uri)}<p class="note">Время визита в компанию и возможность передачи машины в сервис также согласуйте заранее. Не привозите оборудование без согласования.</p></div></div>`, { tone: 'soft', id: 'address' }) +
-  section(`<div class="reading">${heading('Реквизиты компании')}${table(companyRows)}<div class="actions">
+  dataSection('Реквизиты компании', `${groupedTable([['Организация и адреса', companyRows.slice(0,4)], ['Регистрационные данные', companyRows.slice(4,10)], ['Банковские реквизиты', companyRows.slice(10)]])}<div class="actions">
    <a class="button" download href="../${company.card.url}">Скачать карточку предприятия${svg('download',17)}</a>
    <button class="button button--outline" type="button" data-copy="company-rows" hidden>Скопировать реквизиты</button></div>
    <div class="visually-hidden" id="company-rows">${escape(companyRows.map(([name,value]) => name + ': ' + value).join('\n'))}</div>
-   <p role="status" class="copy-status"></p></div>`, { id: 'requisites' }),
+   <p role="status" class="copy-status"></p>`, { id: 'requisites' }),
 };

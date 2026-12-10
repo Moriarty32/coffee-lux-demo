@@ -9,8 +9,12 @@ export const sectionNav = items => `<nav class="section-nav" aria-label="На э
 export const list = rows => `<ul class="plain-list">${rows.map(row => `<li>${row}</li>`).join('')}</ul>`;
 export const table = rows => `<table class="data-table"><tbody>${rows.map(([key, value]) =>
   `<tr><th scope="row">${escape(key)}</th><td>${escape(value)}</td></tr>`).join('')}</tbody></table>`;
+export const dataSection = (title, content, options = {}, intro = '') =>
+  section(`<div class="data-layout">${heading(title, intro)}<div class="data-body">${content}</div></div>`, options);
+export const groupedTable = groups => groups.map(([title, rows]) =>
+  `<div class="spec-group"><h3>${title}</h3>${table(rows)}</div>`).join('');
 export const faq = (items, title = 'Ответы на важные вопросы') =>
-  section(`<div class="faq">${heading(title)}${items.map(([question, answer]) => `<details name="faq">
+  section(`<div class="faq">${heading(title, 'Выберите вопрос, чтобы узнать подробности.')}${items.map(([question, answer]) => `<details name="faq">
     <summary>${question}${svg('plus')}</summary><p>${answer}</p></details>`).join('')}</div>`, { id: 'faq' });
 export const contact = (prefix, title = 'Обсудим вашу задачу', text = 'Поможем подобрать оборудование и обсудить условия покупки или сотрудничества.', links = true) =>
   section(`<div class="contact-band">${heading(title, text)}

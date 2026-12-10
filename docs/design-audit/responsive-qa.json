@@ -1,0 +1,686 @@
+{
+  "results": [
+    {
+      "route": "home",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 320,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "home",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 390,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "home",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 768,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "home",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 1024,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "home",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 1440,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "home",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 1920,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "home",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemashina",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "oborudovanie",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "partneram",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "servis",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kontakty",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "kofemolka",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "route": "cookies",
+      "width": 2560,
+      "overflow": false,
+      "offscreen": [],
+      "h1": 1,
+      "broken": []
+    }
+  ],
+  "errors": [],
+  "interactions": {
+    "menu": true,
+    "menuClosed": true,
+    "faq": true,
+    "zoom": true,
+    "zoomClosed": true,
+    "next": "slide-2",
+    "stableHeight": true
+  }
+}
