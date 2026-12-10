@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { access, readFile, readdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { labels, phone } from './premium-shell.mjs';
+import { labels, phone, site, purchase, money } from './premium-shell.mjs';
 
 const root = resolve(process.argv[2] || 'dist');
 const pages = Object.keys(labels).map(route => join(route, 'index.html'));
@@ -51,7 +51,20 @@ for (const page of pages) {
       assert.match(image, /\balt="[^"]*"/);
     }
     if (page === 'index.html') assert.equal((html.match(/class="slide /g) || []).length, 3);
-    if (page === 'kofemashina/index.html') assert.ok(html.includes('240 000 ₽'));
+    if (page === 'kofemashina/index.html') {
+      const product = graph['@graph'].find(item => item['@type'] === 'Product');
+      assert.equal(product.offers.price, site.retailPriceRub, 'цена машины в разметке');
+      assert.ok(product.name.includes(site.modelName), 'модель в разметке');
+      for (const value of [money(site.retailPriceRub), 'НДС включён', '3800 Вт', '3500 Вт', 'Масса без воды', '46 кг', 'PUROCAFF #2']) assert.ok(html.includes(value), value);
+      assert.doesNotMatch(html, /120 мм|400[–-]500|Прямые продажи.{0,50}Москв|комплектующих китайского/);
+    }
+    if (page === 'oborudovanie/index.html') {
+      assert.equal(purchase.bundleItems.reduce((sum, item) => sum + item.priceRub, 0), purchase.bundlePriceRub);
+      for (const value of [money(purchase.bundlePriceRub), 'в расчёте комплекта', 'вариант фильтра', 'до оплаты']) assert.ok(html.includes(value), value);
+    }
+    if (page === 'kontakty/index.html') {
+      assert.ok(html.includes('1905 года') && html.includes('Самаринская'), 'раздельные адреса компании и склада');
+    }
   } catch (error) {
     failures.push(page + ': ' + error.message);
   }

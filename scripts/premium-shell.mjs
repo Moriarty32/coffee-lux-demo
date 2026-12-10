@@ -3,6 +3,8 @@ import { readFileSync } from 'node:fs';
 const json = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url), 'utf8'));
 export const site = json('site');
 export const accessories = json('accessory-specifications');
+export const purchase = json('purchase');
+export const money = value => new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 0 }).format(value).replace(/\u00a0/g, ' ') + ' ₽';
 export const contacts = json('contact-page');
 export const company = contacts.company;
 export const phone = contacts.common.phone;
@@ -115,11 +117,11 @@ function structuredData(route) {
     })) });
   }
   if (route === 'kofemashina') graph.push({
-    '@type': 'Product', name: 'Профессиональная кофемашина МСК',
+    '@type': 'Product', name: 'Профессиональная кофемашина ' + site.modelName,
     image: new URL('images/premium/product.webp', site.publicDemoUrl).href,
     brand: { '@type': 'Brand', name: 'МСК' },
     description: 'Две высокие группы, бойлер из нержавеющей стали объёмом 10 л, таймеры экстракции.',
-    offers: { '@type': 'Offer', price: 240000, priceCurrency: 'RUB', url: canonical(route), seller: { '@id': organization } }
+    offers: { '@type': 'Offer', price: site.retailPriceRub, priceCurrency: 'RUB', url: canonical(route), seller: { '@id': organization } }
   });
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 }

@@ -1,0 +1,142 @@
+{
+  "pages": [
+    {
+      "route": "home",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemashina/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "oborudovanie/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "partneram/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "servis/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kontakty/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemolka/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "filtr-dlya-vody/",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "home",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemashina/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "oborudovanie/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "partneram/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "servis/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kontakty/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "kofemolka/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    },
+    {
+      "route": "filtr-dlya-vody/",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "h1": 1,
+      "invalidAnchors": 0
+    }
+  ],
+  "extremeWidths": [
+    320,
+    430,
+    768,
+    1024,
+    1920,
+    2560
+  ],
+  "carouselHeightStable": true,
+  "pdfGenerated": true
+}
