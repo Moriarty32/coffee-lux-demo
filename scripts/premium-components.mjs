@@ -18,7 +18,7 @@ export const contact = (prefix, title = 'Обсудим вашу задачу', 
    <div class="actions">${call()}${links ? button('Все контакты', prefix + 'kontakty/', true) : ''}</div></div></div>`, { id: 'contacts', tone: 'dark' });
 
 const products = {
-  machine: ['machine-light', 'Кофемашина МСК', 'Две высокие группы и бойлер 10 л.', 'kofemashina/', false],
+  machine: ['machine-light', 'Кофемашина ' + site.modelName, 'Две высокие группы и бойлер 10 л.', 'kofemashina/', false],
   grinder: ['grinder-card', 'Кофемолка JX-650', 'Плоские жернова 64 мм. Бункер 1,5 кг.', 'kofemolka/', true],
   filter: ['filter-card', 'Фильтр B100K', 'Четыре размера картриджа. Настройка под вашу воду.', 'filtr-dlya-vody/', true],
 };

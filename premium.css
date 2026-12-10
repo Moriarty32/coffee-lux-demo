@@ -184,6 +184,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .editorial-grid, .contact-band { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 36px 64px; }
 .editorial-grid > div, .steps > * { border-top: 1px solid var(--divider); padding-top: 18px; }
 .editorial-grid h3 + p, .steps h3 + p, .contact-band h3 + p { margin-top: 12px; }
+.editorial-grid h3 + .plain-list { margin-top: 14px; }
+.editorial-grid .plain-list + h3 { margin-top: 28px; }
+.editorial-grid + p { margin-top: 28px; max-width: 70ch; }
+.editorial-grid p + p { margin-top: 12px; }
+:is(#installation, #bundle) .reading > p + p { margin-top: 16px; }
+.section > .frame > .actions + p { margin-top: 24px; max-width: 70ch; }
+@media (min-width: 801px) {
+  .steps.steps--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .editorial-grid.editorial-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .editorial-grid p, .steps p, .contact-band p { color: var(--subtle); }
 .steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; margin: 32px 0 0; }
 ol.steps { list-style: none; padding: 0; counter-reset: steps; }
