@@ -15,6 +15,7 @@ for (const page of pages) {
   try {
     const html = await readFile(join(root, page), 'utf8');
     assert.equal((html.match(/<h1\b/g) || []).length, 1, 'один H1');
+    assert.doesNotMatch(html, /Классика/iu, 'в названии оборудования используется только МСК');
     assert.match(html, /content="noindex, nofollow"/);
     assert.ok(html.includes('Приём звонков: 12:00–20:00 МСК'));
     assert.doesNotMatch(html, /дистриб|200(?:&nbsp;|\s)*000|proizvodstvo|<form\b|<input\b|feedback-modal|[Пп]одключение оборудования/iu);

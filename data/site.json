@@ -42,7 +42,7 @@
   },
   "publicDemoUrl": "https://moriarty32.github.io/coffee-lux-demo/",
   "source": "Ответы клиента в опросе «МСК Классика вопросы.xlsx», разделы 01–03; внедрение 10.12.2026.",
-  "modelName": "МСК Классика",
+  "modelName": "МСК",
   "retailPriceRub": 240000,
   "retailVatIncluded": true
 }
