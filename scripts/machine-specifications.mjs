@@ -10,6 +10,6 @@ export const machineSpecs = [
  ['Габариты', s.dimensionsMm.join(' × ') + ' мм'], ['Масса без воды', s.dryWeightKg + ' кг'],
  ['Диаметр портафильтра', `${s.portafilterMm} мм`], ['Паровые трубки', String(s.steamWands)], ['Выход горячей воды', String(s.hotWaterOutlets)],
  ['Помпа', `${s.pumpLitresHour} л/ч; ${s.pumpOrigin}. Настройку выполняет техник`],
- ['Корпус', s.bodyMaterial], ['Цвет боковых панелей', s.panelColour], ['Гарантия', site.warranty], ['Производство', site.origin],
+ ['Корпус', s.bodyMaterial], ['Цвет боковых панелей', s.panelColour], ['Гарантия', site.warranty + ' с даты покупки'],
 ];
-export const dimensionsNote = 'Порядок размеров по осям уточняется по руководству. Перед подготовкой места согласуйте монтажную схему.';
+export const dimensionsNote = 'Порядок размеров по осям требует подтверждения. Перед подготовкой места согласуйте монтажную схему.';

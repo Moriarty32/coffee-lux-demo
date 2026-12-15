@@ -1,4 +1,4 @@
-import { button, call, escape, hours, heroPicture, imageInfo, phone, picture, site, svg } from './premium-shell.mjs';
+import { accessories, button, call, escape, hours, money, heroPicture, imageInfo, phone, picture, site, svg } from './premium-shell.mjs';
 
 export const section = (content, { id = '', tone = '' } = {}) =>
   `<section class="section ${tone}"${id ? ` id="${id}"` : ''}><div class="frame">${content}</div></section>`;
@@ -16,22 +16,22 @@ export const groupedTable = groups => groups.map(([title, rows]) =>
 export const faq = (items, title = 'Ответы на важные вопросы') =>
   section(`<div class="faq">${heading(title, 'Выберите вопрос, чтобы узнать подробности.')}${items.map(([question, answer]) => `<details name="faq">
     <summary>${question}${svg('plus')}</summary><p>${answer}</p></details>`).join('')}</div>`, { id: 'faq' });
-export const contact = (prefix, title = 'Обсудим вашу задачу', text = 'Поможем подобрать оборудование и обсудить условия покупки или сотрудничества.', links = true) =>
+export const contact = (prefix, title = 'Обсудим вашу задачу', text = 'Поможем подобрать оборудование и обсудить условия покупки или сотрудничества.', links = true, channel = { phone, hours }) =>
   section(`<div class="contact-band">${heading(title, text)}
-   <div><a class="display-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p>
-   <div class="actions">${call()}${links ? button('Все контакты', prefix + 'kontakty/', true) : ''}</div></div></div>`, { id: 'contacts', tone: 'dark' });
+   <div><a class="display-phone" href="${channel.phone.uri}">${channel.phone.display}</a><p>${channel.hours}</p>
+   <div class="actions">${button('Позвонить', channel.phone.uri, false, 'phone')}${links ? button('Все контакты', prefix + 'kontakty/', true) : ''}</div></div></div>`, { id: 'contacts', tone: 'dark' });
 
 const products = {
-  machine: ['machine-light', 'Кофемашина ' + site.modelName, 'Две высокие группы и бойлер 10 л.', 'kofemashina/', false],
-  grinder: ['grinder-card', 'Кофемолка JX-650', 'Плоские жернова 64 мм. Бункер 1,5 кг.', 'kofemolka/', true],
-  filter: ['filter-card', 'Фильтр B100K', 'Четыре размера картриджа. Настройка под вашу воду.', 'filtr-dlya-vody/', true],
+  machine: ['machine-light', 'Кофемашина ' + site.modelName, 'Две высокие группы и бойлер 10 л.', 'kofemashina/', false, money(site.retailPriceRub) + ' с НДС'],
+  grinder: ['grinder-card', 'Кофемолка JX-650', 'Плоские жернова 64 мм. Бункер 1,5 кг.', 'kofemolka/', true, money(accessories.grinder.priceRub)],
+  filter: [null, 'Фильтры OEM', 'Умягчение и фильтрация воды. Две модели.', 'filtr-dlya-vody/', false, 'От 10 000 ₽'],
 };
 export function cards(prefix, names, title, id = '') {
   return section(`${heading(title)}<div class="cards cards--${names.length}">${names.map(name => {
-    const [art, label, description, href, preliminary] = products[name];
+    const [art, label, description, href, preliminary, price] = products[name];
     return `<a class="product-card" href="${prefix + href}">
-      <div class="card-media">${picture(prefix, art, label + ' — предметная визуализация', { sizes: `(max-width: 800px) 90vw, (min-width: 1440px) ${names.length === 2 ? 646 : 422}px, ${names.length === 2 ? 46 : 30}vw` })}</div>
-      <div class="card-copy"><h3>${label}</h3><p>${description}</p>${preliminary ? '<p class="note">Предварительная визуализация</p>' : ''}
+      <div class="card-media">${art ? picture(prefix, art, label + ' — предметная визуализация', { sizes: `(max-width: 800px) 90vw, (min-width: 1440px) ${names.length === 2 ? 646 : 422}px, ${names.length === 2 ? 46 : 30}vw` }) : '<div class="oem-visual" aria-hidden="true"><span>Водоподготовка</span><strong>OEM</strong><span>150 / 300</span></div>'}</div>
+      <div class="card-copy"><h3>${label}</h3><p>${description}</p><p class="card-price">${price}</p>${preliminary ? '<p class="note">Предварительная визуализация</p>' : ''}
       <span class="card-arrow">${svg('arrow')}</span></div></a>`;
   }).join('')}</div>`, { id });
 }
@@ -88,3 +88,6 @@ export function gallery(prefix, views = machineViews, title = 'Кофемаши�
 }
 export const grinderViews = [['grinder', 'Кофемолка на светлом фоне'], ['grinder-dark', 'Кофемолка на графитовом фоне']];
 export const filterViews = [['filter', 'Фильтр на светлом фоне'], ['filter-dark', 'Фильтр на графитовом фоне']];
+
+export const preflight = () => section(`${heading('Проверяем перед отправкой', 'Каждая машина проходит проверку перед передачей покупателю.')}<ol class="steps"><li><h3>Опрессовка</h3><p>Проверяем герметичность системы.</p></li><li><h3>Нагрев</h3><p>Проверяем работу нагрева.</p></li><li><h3>Комплектность</h3><p>Проверяем состав поставки.</p></li></ol>`, { id: 'preparation', tone: 'soft' });
+export const filterOptions = (prefix, compact = false) => section(`${heading('Две модели водоподготовки', 'Система состоит из головной части и сменного картриджа. Вариант подбираем по исходной воде и условиям работы.')}<div class="oem-options">${accessories.filter.variants.map(item => `<article class="oem-option"><p class="eyebrow">Фильтрация и умягчение</p><h3>${item.model}</h3><p class="oem-price">${money(item.priceRub)}<span>головная часть + картридж</span></p><dl><div><dt>Сменный картридж</dt><dd>${money(item.cartridgePriceRub)}</dd></div><div><dt>Гарантия на головную часть</dt><dd>1 год</dd></div></dl>${compact ? textLink('О фильтрах OEM', prefix + 'filtr-dlya-vody/') : call('Обсудить ' + item.model)}</article>`).join('')}</div><p class="note">Комплектацию, наличие и условия поставки согласуем до заказа. Период замены картриджа зависит от эксплуатации.</p>`, { id: 'variants' });

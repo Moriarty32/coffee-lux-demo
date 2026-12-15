@@ -528,9 +528,10 @@ ol.steps > li::before { font-size: 30px; line-height: 1; font-weight: 500; lette
 }
 @media (min-width: 801px) and (max-width: 1100px) {
   .data-layout, .bundle-layout, .purchase-layout { gap: 32px; }
-  .cards--2 .product-card { grid-template-columns: 1fr; }
-  .cards--2 .card-media { min-height: 0; aspect-ratio: 1.5; }
-  .cards--2 .card-media picture, .cards--2 .card-media img { height: 100%; }
+  .cards--2 .product-card { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .cards--2 .card-media { min-height: 0; aspect-ratio: 1.5; position: relative; display: block; }
+  .cards--2 .card-media > picture, .cards--2 .card-media > .oem-visual { position: absolute; inset: 0; }
+  .cards--2 .card-media picture, .cards--2 .card-media img { height: 100%; aspect-ratio: auto; }
   .cards--2 .card-copy { padding: 24px 62px 28px 24px; }
   .cards--2 .card-arrow { left: auto; right: 20px; }
 }
@@ -567,4 +568,33 @@ ol.steps > li::before { font-size: 30px; line-height: 1; font-weight: 500; lette
 @media (max-width: 360px) {
   .inventory .plain-list { grid-template-columns: minmax(0,1fr); }
   .bundle-items > div { grid-template-columns: minmax(0,1fr); gap: 5px; }
+}
+
+/* Confirmed OEM range: editorial presentation until model photography is supplied. */
+.oem-visual { width: 100%; height: 100%; min-height: 0; padding: 28px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #424549; background: #e9ebed; }
+.oem-visual strong { font-size: clamp(42px, 5vw, 72px); font-weight: 500; line-height: 1.1; letter-spacing: -.055em; }
+.oem-visual span { font-size: 13px; letter-spacing: .06em; }
+.oem-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.oem-option { background: var(--soft, #f5f5f7); border-radius: 22px; padding: clamp(24px, 3.5vw, 48px); }
+.oem-option .eyebrow { font-size: 13px; color: var(--subtle); margin: 0 0 20px; }
+.oem-option h3 { font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; letter-spacing: -.04em; }
+.oem-price { font-size: clamp(30px, 3vw, 40px); font-weight: 600; letter-spacing: -.04em; margin: 28px 0; }
+.oem-price span { display: block; font-size: 14px; letter-spacing: 0; font-weight: 400; color: var(--subtle); margin-top: 6px; }
+.oem-option dl { margin: 28px 0; }
+.oem-option dl > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; border-top: 1px solid var(--divider); padding: 16px 0; font-size: 15px; }
+.oem-option dt { color: var(--subtle); }
+.oem-option dd { margin: 0; font-weight: 600; white-space: nowrap; }
+.oem-options + .note { margin-top: 24px; }
+@media (max-width: 800px) {
+  .oem-options { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .steps > li > h3, .steps > li > p { grid-column: 2; }
+  .steps > li > p { margin-top: 0; }
+  .steps > li:has(h3) { row-gap: 12px; }
+}
+.card-copy .card-price { color: var(--text); font-weight: 650; font-size: 18px; white-space: nowrap; }
+.steps + .note { margin-top: 24px; }
+.secondary-phone > span { display: block; font-size: 13px; color: var(--subtle); }
+.secondary-phone .text-link { white-space: nowrap; }
+@media (min-width: 801px) {
+  .card-copy > p:first-of-type { min-height: 2lh; }
 }
