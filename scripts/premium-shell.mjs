@@ -9,6 +9,8 @@ export const contacts = json('contact-page');
 export const company = contacts.company;
 export const phone = contacts.common.phone;
 export const hours = contacts.common.schedule.label;
+export const serviceContact = contacts.service;
+export const serviceCall = (label = 'Позвонить в сервис') => button(label, serviceContact.phone.uri, false, 'phone');
 export const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
@@ -49,6 +51,7 @@ export const call = (label = 'Позвонить') => button(label, phone.uri, f
 const media = json('premium-media');
 const heroMedia = json('hero-media');
 export function heroPicture(prefix, name, { eager = true } = {}) {
+  name = ({equipment: 'service', filter: 'documents'})[name] || name;
   const desktop = heroMedia[name];
   const mobile = heroMedia[name + '-mobile'];
   const base = prefix + 'images/heroes/';

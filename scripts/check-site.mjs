@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { access, readFile, readdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { labels, phone, site, purchase, money } from './premium-shell.mjs';
+import { labels, phone, site, purchase, money, serviceContact } from './premium-shell.mjs';
 
 const root = resolve(process.argv[2] || 'dist');
 const pages = Object.keys(labels).map(route => join(route, 'index.html'));
@@ -15,6 +15,7 @@ for (const page of pages) {
   try {
     const html = await readFile(join(root, page), 'utf8');
     assert.equal((html.match(/<h1\b/g) || []).length, 1, 'один H1');
+    assert.doesNotMatch(html, /Сборка — в России|Российская сборка|сборк[аи] в России|b100k|brandname\.ru/iu, 'неподтверждённые утверждения и прежние фильтры');
     assert.doesNotMatch(html, /Классика/iu, 'в названии оборудования используется только МСК');
     assert.match(html, /content="noindex, nofollow"/);
     assert.ok(html.includes('Приём звонков: 12:00–20:00 МСК'));
@@ -40,7 +41,7 @@ for (const page of pages) {
     for (const [, attribute, value] of attributes) {
       const urls = attribute === 'srcset' ? value.split(',').map(item => item.trim().split(/\s/)[0]) : [value];
       for (const href of urls) {
-        if (href.startsWith('tel:')) { assert.equal(href, phone.uri); continue; }
+        if (href.startsWith('tel:')) { assert.ok([phone.uri, serviceContact.phone.uri].includes(href), "подтверждённый телефон"); continue; }
         if (/^(https?:|data:)/.test(href)) continue;
         const url = new URL(href, 'https://check.local/' + page);
         const file = filePath(url);
@@ -63,6 +64,21 @@ for (const page of pages) {
       assert.equal(purchase.bundleItems.reduce((sum, item) => sum + item.priceRub, 0), purchase.bundlePriceRub);
       for (const value of [money(purchase.bundlePriceRub), 'в расчёте комплекта', 'вариант фильтра', 'до оплаты']) assert.ok(html.includes(value), value);
     }
+    if (['servis/index.html', 'kontakty/index.html'].includes(page)) {
+      assert.ok(html.includes(serviceContact.phone.uri), 'отдельный телефон сервиса');
+      assert.ok(html.includes('10:00–18:00'), 'график сервиса');
+    }
+    if (page === 'servis/index.html') {
+      const serviceHero = html.split('<section class="feature-hero')[1].split('</section>')[0];
+      assert.ok(serviceHero.includes('href="' + serviceContact.phone.uri + '"'), 'главный CTA ведёт в сервис');
+      const contactBlock = html.split('id="contacts"')[1].split('</section>')[0];
+      assert.ok(contactBlock.includes('href="' + serviceContact.phone.uri + '"'), 'нижний контакт ведёт в сервис');
+      assert.ok(html.includes('1 год с даты покупки'), 'начало гарантийного срока');
+    }
+    if (page === 'filtr-dlya-vody/index.html') {
+      for (const value of ['OEM 150', 'OEM 300', '10 000 ₽', '16 000 ₽', '8 000 ₽', '14 000 ₽']) assert.ok(html.includes(value), value);
+    }
+    if (page === 'kofemolka/index.html') assert.ok(html.includes('50 000 ₽'), 'цена кофемолки');
     if (page === 'kontakty/index.html') {
       assert.ok(html.includes('1905 года') && html.includes('Самаринская'), 'раздельные адреса компании и склада');
     }

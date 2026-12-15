@@ -41,6 +41,7 @@
     },
     "service": {
       "channelIds": [
+        "servicePhone",
         "phone"
       ]
     },
@@ -106,5 +107,19 @@
     "correspondentAccount": "30101810145250000411",
     "bik": "044525411"
   },
-  "extraChannels": []
+  "extraChannels": [],
+  "service": {
+    "phone": {
+      "display": "+7 (999) 807-85-84",
+      "uri": "tel:+79998078584",
+      "id": "servicePhone",
+      "confirmed": true,
+      "confirmedAt": "2026-12-15",
+      "source": "МСК.xlsx 07.06; инструкция стр. 31"
+    },
+    "hours": "По будням, 10:00–18:00 МСК",
+    "address": "г. Москва, ул. Самаринская, д. 1",
+    "area": "Москва и Московская область",
+    "source": "МСК.xlsx 07.04–07.08, 07.12; инструкция стр. 31"
+  }
 }
