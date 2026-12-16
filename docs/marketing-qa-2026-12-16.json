@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-16",
+  "browser": "Chromium",
+  "routes": 12,
+  "responsiveCases": 84,
+  "issues": [],
+  "jsErrors": [],
+  "interactions": {
+    "menu": true,
+    "menuClosed": true,
+    "faq": true,
+    "zoom": true,
+    "zoomClosed": true,
+    "next": "slide-2",
+    "stableHeight": true
+  },
+  "slider": {
+    "initial": "1",
+    "after5seconds": "2",
+    "hoverPaused": true,
+    "resumeAfterHover": true,
+    "manualPaused": true,
+    "stableHeight": true,
+    "explicitResume": true,
+    "reducedMotionPaused": true
+  },
+  "lighthouse": {
+    "environment": "local production build, mobile laboratory; not field CWV",
+    "categories": {
+      "performance": 0.98,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66
+    },
+    "LCP": "1.7 s",
+    "CLS": "0",
+    "TBT": "160 ms"
+  },
+  "dimensions": [
+    {
+      "route": "home",
+      "width": 1440,
+      "height": 4630
+    },
+    {
+      "route": "partneram",
+      "width": 1440,
+      "height": 5773
+    },
+    {
+      "route": "kofemashina",
+      "width": 1440,
+      "height": 11065
+    },
+    {
+      "route": "oborudovanie",
+      "width": 1440,
+      "height": 6315
+    },
+    {
+      "route": "kofemolka",
+      "width": 1440,
+      "height": 5848
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 1440,
+      "height": 5283
+    },
+    {
+      "route": "servis",
+      "width": 1440,
+      "height": 6554
+    },
+    {
+      "route": "kontakty",
+      "width": 1440,
+      "height": 3236
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 1440,
+      "height": 2080
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 1440,
+      "height": 1728
+    },
+    {
+      "route": "cookies",
+      "width": 1440,
+      "height": 1473
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 1440,
+      "height": 2747
+    },
+    {
+      "route": "home",
+      "width": 390,
+      "height": 6387
+    },
+    {
+      "route": "partneram",
+      "width": 390,
+      "height": 7586
+    },
+    {
+      "route": "kofemashina",
+      "width": 390,
+      "height": 14443
+    },
+    {
+      "route": "oborudovanie",
+      "width": 390,
+      "height": 8645
+    },
+    {
+      "route": "kofemolka",
+      "width": 390,
+      "height": 7310
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "width": 390,
+      "height": 7154
+    },
+    {
+      "route": "servis",
+      "width": 390,
+      "height": 8721
+    },
+    {
+      "route": "kontakty",
+      "width": 390,
+      "height": 4435
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "width": 390,
+      "height": 2597
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "width": 390,
+      "height": 2230
+    },
+    {
+      "route": "cookies",
+      "width": 390,
+      "height": 1876
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "width": 390,
+      "height": 3654
+    }
+  ],
+  "limitations": [
+    "No real Safari/iPhone test",
+    "No field INP/CWV data",
+    "Production indexation not enabled; demo intentionally noindex",
+    "New OEM media and corrected manual require client confirmation"
+  ]
+}

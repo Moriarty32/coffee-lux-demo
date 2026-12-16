@@ -7,9 +7,10 @@ const pages = [
   'soglasie-na-obrabotku-personalnyh-dannyh', 'cookies', 'pravovaya-informatsiya',
 ];
 export default defineConfig({
+  appType: 'mpa',
   build: {
     rollupOptions: {
-      input: Object.fromEntries(pages.map(page => [page || 'home', resolve(import.meta.dirname, page, 'index.html')])),
+      input: { ...Object.fromEntries(pages.map(page => [page || 'home', resolve(import.meta.dirname, page, 'index.html')])), notFound: resolve(import.meta.dirname, '404.html') },
     },
   },
 });

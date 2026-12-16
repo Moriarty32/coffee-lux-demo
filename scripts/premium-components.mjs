@@ -35,13 +35,13 @@ export function cards(prefix, names, title, id = '') {
       <span class="card-arrow">${svg('arrow')}</span></div></a>`;
   }).join('')}</div>`, { id });
 }
-export function hero(prefix, { art, title, intro, action = call(), tone = 'dark', kicker = '', price = '', note = '' }) {
+export function hero(prefix, { art, title, intro, action = call(), tone = 'dark', kicker = '', price = '', note = '', variant = '' }) {
   const scene = ({ product: 'machine', station: 'equipment', showroom: 'partners', 'grinder-dark': 'grinder', 'filter-dark': 'filter' })[art] || art;
-  return `<section class="feature-hero wide-hero dark">
-  ${heroPicture(prefix, scene)}
+  return `<section class="feature-hero ${art ? 'wide-hero dark' : 'text-hero soft'} ${variant ? 'hero--' + variant : ''}">
+  ${art ? heroPicture(prefix, scene) : ''}
   <div class="frame hero-grid">
    <div class="hero-copy">
-    <h1>${title}</h1><p class="lead">${intro}</p>
+    ${kicker ? `<p class="eyebrow">${kicker}</p>` : ''}<h1>${title}</h1><p class="lead">${intro}</p>
 ${price ? `    <p class="price">${price}</p>
 ` : ''}    <div class="actions">${action}</div>
 ${note ? `    <p class="note">${note}</p>

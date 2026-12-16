@@ -35,7 +35,7 @@ if (carousel) {
   function syncPlayback() {
     const stopped = isPaused();
     pause.setAttribute('aria-pressed', String(stopped));
-    pause.setAttribute('aria-label', stopped ? 'Продолжить смену слайдов' : 'Приостановить смену слайдов');
+    pause.setAttribute('aria-label', stopped ? 'Продолжить смену слайдов' : 'Пауза — приостановить смену слайдов');
     pause.title = pause.getAttribute('aria-label');
     const label = stopped ? 'Продолжить' : 'Пауза';
     if (playbackLabel && playbackLabel.textContent !== label) playbackLabel.textContent = label;

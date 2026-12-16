@@ -93,3 +93,23 @@ if (failures.length) {
 } else {
   console.log(`${pages.length} pages verified: links, assets, anchors, titles, canonical, Open Graph, Schema.org and demo constraints.`);
 }
+
+// Cross-page commercial contracts: preserve the client-confirmed routes and roles.
+const homeHtml = await readFile(join(root, 'index.html'), 'utf8');
+const partnerHtml = await readFile(join(root, 'partneram/index.html'), 'utf8');
+const machineHtml = await readFile(join(root, 'kofemashina/index.html'), 'utf8');
+const serviceHtml = await readFile(join(root, 'servis/index.html'), 'utf8');
+assert.ok(homeHtml.indexOf('id="partnership"') < homeHtml.indexOf('id="machine"'), 'условия партнёрства до товарной презентации');
+assert.ok(homeHtml.split('id="slide-2"')[0].includes('Обсудить партнёрство'), 'первый слайд — партнёрский');
+assert.ok(machineHtml.indexOf('id="purchase"') < machineHtml.indexOf('id="gallery"'), 'покупка доступна до галереи');
+assert.ok(serviceHtml.indexOf('id="documents"') < serviceHtml.indexOf('id="care"'), 'инструкция до ухода');
+for (const fact of ['Начните с одной машины', 'опыт обслуживания', 'Без жёсткого плана', 'Рекомендованная розница', 'Партнёр может устанавливать свою цену', 'Гарантийное обслуживание', 'Консультации по ремонту']) assert.ok(partnerHtml.includes(fact), fact);
+for (const route of ['politika-konfidencialnosti','soglasie-na-obrabotku-personalnyh-dannyh','cookies','pravovaya-informatsiya','kontakty']) {
+ const html = await readFile(join(root,route,'index.html'),'utf8');
+ assert.ok(!html.includes('class="hero-backdrop"'), 'контактная и документные страницы без большого фотоблока');
+}
+const grinderGraph = JSON.parse((await readFile(join(root,'kofemolka/index.html'),'utf8')).match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+assert.equal(grinderGraph['@graph'].find(item=>item['@type']==='Product').offers.price, 50000);
+assert.ok((await readFile(join(root,'404.html'),'utf8')).includes('Страница не найдена'));
+assert.ok(!(await readdir(join(root,'documents'))).includes('b100k-coffee-master.pdf'), 'неподтверждённый паспорт фильтра не публикуется');
+console.log('Partner-first journeys, service routing, accessory offers and document release gates verified.');

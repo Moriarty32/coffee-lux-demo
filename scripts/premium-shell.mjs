@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 
 const json = name => JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url), 'utf8'));
 export const site = json('site');
+const seo = json('page-seo');
 export const accessories = json('accessory-specifications');
 export const purchase = json('purchase');
 export const money = value => new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 0 }).format(value).replace(/\u00a0/g, ' ') + ' ₽';
@@ -23,7 +24,7 @@ export const labels = {
   'soglasie-na-obrabotku-personalnyh-dannyh': 'Согласие на обработку данных',
   cookies: 'Cookies и хранение данных', 'pravovaya-informatsiya': 'Правовая информация',
 };
-export const navigation = ['kofemashina', 'oborudovanie', 'partneram', 'servis', 'kontakty'];
+export const navigation = ['partneram', 'kofemashina', 'oborudovanie', 'servis', 'kontakty'];
 const legal = ['politika-konfidencialnosti', 'soglasie-na-obrabotku-personalnyh-dannyh', 'cookies', 'pravovaya-informatsiya'];
 const categories = ['kofemolka', 'filtr-dlya-vody'];
 export const pagePath = (prefix, route = '') => prefix + (route && route + '/');
@@ -126,16 +127,19 @@ function structuredData(route) {
     description: 'Две высокие группы, бойлер из нержавеющей стали объёмом 10 л, таймеры экстракции.',
     offers: { '@type': 'Offer', price: site.retailPriceRub, priceCurrency: 'RUB', url: canonical(route), seller: { '@id': organization } }
   });
+  if (route === 'kofemolka') graph.push({ '@type': 'Product', name: 'Кофемолка JX-650', description: 'Плоские жернова 64 мм, бункер 1,5 кг, микрометрическая регулировка.', image: new URL('images/premium/' + imageInfo('grinder').file, site.publicDemoUrl).href, offers: { '@type': 'Offer', price: accessories.grinder.priceRub, priceCurrency: 'RUB', url: canonical(route), seller: { '@id': organization } } });
+  if (route === 'filtr-dlya-vody') graph.push({ '@type': 'ItemList', itemListElement: accessories.filter.variants.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.model, url: canonical(route) + '#variants' })) });
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 }
 
-export function documentPage(route, { title, description, art = 'flagship', content }) {
-  const prefix = route ? '../' : './';
-  const url = canonical(route);
+export function documentPage(route, { title, description, art = 'flagship', content, notFound = false }) {
+  const prefix = notFound ? site.publicDemoUrl : route ? '../' : './';
+  const url = notFound ? new URL('404.html', site.publicDemoUrl).href : canonical(route);
+  if (!notFound && seo[route]) { title = seo[route].title; description = seo[route].meta; }
   const titleText = escape(title);
   const descText = escape(description);
   const pageContent = route
-    ? content.replace(/(<section[^>]*class="[^"]*wide-hero[^"]*"[^>]*>)/, '$1' + breadcrumbs(prefix, route))
+    ? content.replace(/(<section[^>]*class="[^"]*feature-hero[^"]*"[^>]*>)/, '$1' + breadcrumbs(prefix, route))
     : content;
   return `<!doctype html>
 <html lang="ru"><head>
@@ -167,5 +171,5 @@ ${header(prefix, route)}
 <main id="main">${pageContent}</main>
 ${footer(prefix, route)}
 </body></html>
-`;
+`.replace(/[ \t]+$/gm, '');
 }
