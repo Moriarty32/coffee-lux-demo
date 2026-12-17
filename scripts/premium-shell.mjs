@@ -83,9 +83,9 @@ function nav(prefix, current) {
     return `<a href="${pagePath(prefix, route)}"${attr}>${labels[route]}</a>`;
   }).join('');
 }
-function header(prefix, route) {
+function header(prefix, route, notFound = false) {
   return `<header class="site-header">
-   <div class="topline"><div class="frame"><a href="${phone.uri}">${route === 'kontakty' ? svg('phone',14) : ''}${phone.display}</a><span>${route === 'kontakty' ? svg('clock',14) : ''}${hours}</span></div></div>
+   <div class="topline"><div class="frame"><a href="${phone.uri}">${!notFound && ['kontakty',''].includes(route) ? svg('phone',14) : ''}${phone.display}</a><span>${!notFound && ['kontakty',''].includes(route) ? svg('clock',14) : ''}${hours}</span></div></div>
    <div class="frame header-main">
     <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-wordmark-160.webp" srcset="${prefix}brand/msk-wordmark-160.webp 160w, ${prefix}brand/msk-wordmark-320.webp 320w, ${prefix}brand/msk-wordmark-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="274" alt="МСК — кофемашины"></a>
     <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route)}</nav>
@@ -166,12 +166,12 @@ export function documentPage(route, { title, description, art = 'flagship', cont
 <link rel="apple-touch-icon" href="${prefix}brand/msk-favicon-180.png" sizes="180x180">
 <link rel="manifest" href="${prefix}site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="МСК">
-<link rel="stylesheet" href="${prefix}premium.css">${route === 'kontakty' ? `\n<link rel="stylesheet" href="${prefix}contacts.css">` : ''}
+<link rel="stylesheet" href="${prefix}premium.css">${route === 'kontakty' ? `\n<link rel="stylesheet" href="${prefix}contacts.css">` : route === '' && !notFound ? `\n<link rel="stylesheet" href="${prefix}home.css">` : ''}
 <script type="module" src="${prefix}premium.js"></script>
 <script type="application/ld+json">${structuredData(route)}</script>
 </head><body data-page="${route || 'home'}">
 <a class="skip" href="#main">Перейти к содержанию</a>
-${header(prefix, route)}
+${header(prefix, route, notFound)}
 <main id="main">${pageContent}</main>
 ${footer(prefix, route)}
 </body></html>

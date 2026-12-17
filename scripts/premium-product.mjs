@@ -1,3 +1,4 @@
+import { decorateHome } from './home-reference.mjs';
 import { partnerSummary, purchaseChoices, serviceRoutes, quickPurchase, delivery, orderSteps } from './marketing-components.mjs';
 import { accessories, button, call, heroPicture, picture, purchase, money, contacts, site, svg } from './premium-shell.mjs';
 import { cards, contact, filterOptions, preflight, dataSection, groupedTable, faq, gallery, grinderViews, heading, hero, list, metrics, section, sectionNav, split, table, textLink } from './premium-components.mjs';
@@ -43,7 +44,7 @@ function carousel() {
 }
 export const home = {
  title: 'МСК — профессиональные кофемашины и партнёрство', description: 'Партнёрство с МСК и оборудование для кофеен.',
- content: carousel() + partnerSummary('./') +
+ content: decorateHome(carousel() + partnerSummary('./') +
  split('./',{title:'Одна модель. Два рабочих поста',text:'<p>Две высокие группы, бойлер 10 литров и независимые таймеры экстракции. Бариста запускает и останавливает пролив — управление остаётся в его руках.</p><p>МСК помогает организовать приготовление эспрессо и молочных напитков на небольшой рабочей поверхности.</p>',art:'product',action:button('Изучить кофемашину','./kofemashina/'),id:'machine'}) +
  purchaseChoices('./') + serviceRoutes('./') + preflight() +
  faq([
@@ -51,7 +52,7 @@ export const home = {
  ['Как узнать партнёрскую цену?','Позвоните нам. Коммерческие условия обсуждаются лично. <a href="./partneram/">Подробнее о партнёрстве</a>.'],
  ['Кто обслуживает МСК?','При прямой покупке обслуживаем Москву и Московскую область. У покупателя партнёра установку и обслуживание организует партнёр. <a href="./servis/">Контакты сервиса</a>.'],
  ['Что входит в комплект за 300 000 ₽?','Кофемашина, кофемолка и фильтр воды. Модели и состав фиксируем до оплаты. Для комплекта доставка и установка по Москве — без доплаты. <a href="./oborudovanie/">Состав и условия</a>.']
- ],'О покупке и сотрудничестве — коротко') + contact('./','Обсудим ваш формат работы','Партнёрство по России или оборудование для кофейни в Москве и области. Позвоните — начнём с вашей задачи.'),
+ ],'О покупке и сотрудничестве — коротко') + contact('./','Обсудим ваш формат работы','Партнёрство по России или оборудование для кофейни в Москве и области. Позвоните — начнём с вашей задачи.')),
 };
 
 export const machine = {

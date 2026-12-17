@@ -1,0 +1,211 @@
+{
+  "hero": {
+    "master": "assets/home-2026-12-17/hero.png",
+    "width": 1774,
+    "height": 887,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 240
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 400
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 600
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 800
+      },
+      {
+        "file": "hero-1774.webp",
+        "width": 1774,
+        "height": 887
+      }
+    ]
+  },
+  "groups": {
+    "master": "assets/home-2026-12-17/groups.png",
+    "width": 1622,
+    "height": 970,
+    "variants": [
+      {
+        "file": "groups-480.webp",
+        "width": 480,
+        "height": 287
+      },
+      {
+        "file": "groups-800.webp",
+        "width": 800,
+        "height": 478
+      },
+      {
+        "file": "groups-1200.webp",
+        "width": 1200,
+        "height": 718
+      },
+      {
+        "file": "groups-1600.webp",
+        "width": 1600,
+        "height": 957
+      },
+      {
+        "file": "groups-1622.webp",
+        "width": 1622,
+        "height": 970
+      }
+    ]
+  },
+  "care": {
+    "master": "assets/home-2026-12-17/care.png",
+    "width": 1284,
+    "height": 1225,
+    "variants": [
+      {
+        "file": "care-480.webp",
+        "width": 480,
+        "height": 458
+      },
+      {
+        "file": "care-800.webp",
+        "width": 800,
+        "height": 763
+      },
+      {
+        "file": "care-1200.webp",
+        "width": 1200,
+        "height": 1145
+      },
+      {
+        "file": "care-1284.webp",
+        "width": 1284,
+        "height": 1225
+      }
+    ]
+  },
+  "heat": {
+    "master": "assets/home-2026-12-17/heat.png",
+    "width": 1648,
+    "height": 954,
+    "variants": [
+      {
+        "file": "heat-480.webp",
+        "width": 480,
+        "height": 278
+      },
+      {
+        "file": "heat-800.webp",
+        "width": 800,
+        "height": 463
+      },
+      {
+        "file": "heat-1200.webp",
+        "width": 1200,
+        "height": 695
+      },
+      {
+        "file": "heat-1600.webp",
+        "width": 1600,
+        "height": 926
+      },
+      {
+        "file": "heat-1648.webp",
+        "width": 1648,
+        "height": 954
+      }
+    ]
+  },
+  "kit": {
+    "master": "assets/home-2026-12-17/kit.png",
+    "width": 1648,
+    "height": 954,
+    "variants": [
+      {
+        "file": "kit-480.webp",
+        "width": 480,
+        "height": 278
+      },
+      {
+        "file": "kit-800.webp",
+        "width": 800,
+        "height": 463
+      },
+      {
+        "file": "kit-1200.webp",
+        "width": 1200,
+        "height": 695
+      },
+      {
+        "file": "kit-1600.webp",
+        "width": 1600,
+        "height": 926
+      },
+      {
+        "file": "kit-1648.webp",
+        "width": 1648,
+        "height": 954
+      }
+    ]
+  },
+  "station": {
+    "master": "assets/home-2026-12-17/station.png",
+    "width": 1637,
+    "height": 961,
+    "variants": [
+      {
+        "file": "station-480.webp",
+        "width": 480,
+        "height": 282
+      },
+      {
+        "file": "station-800.webp",
+        "width": 800,
+        "height": 470
+      },
+      {
+        "file": "station-1200.webp",
+        "width": 1200,
+        "height": 704
+      },
+      {
+        "file": "station-1600.webp",
+        "width": 1600,
+        "height": 939
+      },
+      {
+        "file": "station-1637.webp",
+        "width": 1637,
+        "height": 961
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/home-2026-12-17/hero.png",
+    "width": 976,
+    "height": 887,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 436
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 727
+      },
+      {
+        "file": "hero-mobile-976.webp",
+        "width": 976,
+        "height": 887
+      }
+    ]
+  }
+}

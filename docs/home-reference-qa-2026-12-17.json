@@ -1,0 +1,752 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "height": 9589,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1120
+        },
+        {
+          "id": "partnership",
+          "y": 1192,
+          "height": 1090
+        },
+        {
+          "id": "machine",
+          "y": 2282,
+          "height": 836
+        },
+        {
+          "id": "equipment",
+          "y": 3118,
+          "height": 1949
+        },
+        {
+          "id": "support",
+          "y": 5067,
+          "height": 1044
+        },
+        {
+          "id": "preparation",
+          "y": 6110,
+          "height": 1269
+        },
+        {
+          "id": "faq",
+          "y": 7379,
+          "height": 726
+        },
+        {
+          "id": "contacts",
+          "y": 8105,
+          "height": 758
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 9122,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1069
+        },
+        {
+          "id": "partnership",
+          "y": 1141,
+          "height": 992
+        },
+        {
+          "id": "machine",
+          "y": 2134,
+          "height": 763
+        },
+        {
+          "id": "equipment",
+          "y": 2896,
+          "height": 1827
+        },
+        {
+          "id": "support",
+          "y": 4723,
+          "height": 1055
+        },
+        {
+          "id": "preparation",
+          "y": 5778,
+          "height": 1240
+        },
+        {
+          "id": "faq",
+          "y": 7018,
+          "height": 673
+        },
+        {
+          "id": "contacts",
+          "y": 7691,
+          "height": 729
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 9088,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1065
+        },
+        {
+          "id": "partnership",
+          "y": 1137,
+          "height": 992
+        },
+        {
+          "id": "machine",
+          "y": 2129,
+          "height": 772
+        },
+        {
+          "id": "equipment",
+          "y": 2901,
+          "height": 1777
+        },
+        {
+          "id": "support",
+          "y": 4678,
+          "height": 1042
+        },
+        {
+          "id": "preparation",
+          "y": 5720,
+          "height": 1252
+        },
+        {
+          "id": "faq",
+          "y": 6971,
+          "height": 673
+        },
+        {
+          "id": "contacts",
+          "y": 7644,
+          "height": 741
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 9018,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1057
+        },
+        {
+          "id": "partnership",
+          "y": 1129,
+          "height": 938
+        },
+        {
+          "id": "machine",
+          "y": 2067,
+          "height": 781
+        },
+        {
+          "id": "equipment",
+          "y": 2848,
+          "height": 1777
+        },
+        {
+          "id": "support",
+          "y": 4625,
+          "height": 1056
+        },
+        {
+          "id": "preparation",
+          "y": 5681,
+          "height": 1278
+        },
+        {
+          "id": "faq",
+          "y": 6959,
+          "height": 647
+        },
+        {
+          "id": "contacts",
+          "y": 7606,
+          "height": 753
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "height": 9020,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1079
+        },
+        {
+          "id": "partnership",
+          "y": 1151,
+          "height": 911
+        },
+        {
+          "id": "machine",
+          "y": 2062,
+          "height": 795
+        },
+        {
+          "id": "equipment",
+          "y": 2857,
+          "height": 1716
+        },
+        {
+          "id": "support",
+          "y": 4573,
+          "height": 1079
+        },
+        {
+          "id": "preparation",
+          "y": 5652,
+          "height": 1320
+        },
+        {
+          "id": "faq",
+          "y": 6971,
+          "height": 647
+        },
+        {
+          "id": "contacts",
+          "y": 7618,
+          "height": 743
+        }
+      ]
+    },
+    {
+      "width": 480,
+      "height": 9029,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1112
+        },
+        {
+          "id": "partnership",
+          "y": 1184,
+          "height": 855
+        },
+        {
+          "id": "machine",
+          "y": 2038,
+          "height": 777
+        },
+        {
+          "id": "equipment",
+          "y": 2815,
+          "height": 1661
+        },
+        {
+          "id": "support",
+          "y": 4477,
+          "height": 1115
+        },
+        {
+          "id": "preparation",
+          "y": 5592,
+          "height": 1435
+        },
+        {
+          "id": "faq",
+          "y": 7027,
+          "height": 590
+        },
+        {
+          "id": "contacts",
+          "y": 7617,
+          "height": 797
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 10038,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1341
+        },
+        {
+          "id": "partnership",
+          "y": 1413,
+          "height": 802
+        },
+        {
+          "id": "machine",
+          "y": 2215,
+          "height": 891
+        },
+        {
+          "id": "equipment",
+          "y": 3106,
+          "height": 1611
+        },
+        {
+          "id": "support",
+          "y": 4717,
+          "height": 1308
+        },
+        {
+          "id": "preparation",
+          "y": 6025,
+          "height": 1866
+        },
+        {
+          "id": "faq",
+          "y": 7891,
+          "height": 590
+        },
+        {
+          "id": "contacts",
+          "y": 8482,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 6221,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 876
+        },
+        {
+          "id": "partnership",
+          "y": 1008,
+          "height": 668
+        },
+        {
+          "id": "machine",
+          "y": 1676,
+          "height": 626
+        },
+        {
+          "id": "equipment",
+          "y": 2301,
+          "height": 1143
+        },
+        {
+          "id": "support",
+          "y": 3444,
+          "height": 716
+        },
+        {
+          "id": "preparation",
+          "y": 4160,
+          "height": 647
+        },
+        {
+          "id": "faq",
+          "y": 4807,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 5266,
+          "height": 541
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 5929,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 782
+        },
+        {
+          "id": "partnership",
+          "y": 914,
+          "height": 612
+        },
+        {
+          "id": "machine",
+          "y": 1525,
+          "height": 511
+        },
+        {
+          "id": "equipment",
+          "y": 2036,
+          "height": 1137
+        },
+        {
+          "id": "support",
+          "y": 3173,
+          "height": 710
+        },
+        {
+          "id": "preparation",
+          "y": 3883,
+          "height": 674
+        },
+        {
+          "id": "faq",
+          "y": 4557,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 5017,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 5825,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 718
+        },
+        {
+          "id": "partnership",
+          "y": 850,
+          "height": 584
+        },
+        {
+          "id": "machine",
+          "y": 1434,
+          "height": 511
+        },
+        {
+          "id": "equipment",
+          "y": 1944,
+          "height": 1137
+        },
+        {
+          "id": "support",
+          "y": 3082,
+          "height": 683
+        },
+        {
+          "id": "preparation",
+          "y": 3765,
+          "height": 689
+        },
+        {
+          "id": "faq",
+          "y": 4453,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 4913,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 5814,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 718
+        },
+        {
+          "id": "partnership",
+          "y": 850,
+          "height": 584
+        },
+        {
+          "id": "machine",
+          "y": 1434,
+          "height": 487
+        },
+        {
+          "id": "equipment",
+          "y": 1921,
+          "height": 1137
+        },
+        {
+          "id": "support",
+          "y": 3058,
+          "height": 683
+        },
+        {
+          "id": "preparation",
+          "y": 3741,
+          "height": 702
+        },
+        {
+          "id": "faq",
+          "y": 4442,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 4902,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1536,
+      "height": 5882,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 718
+        },
+        {
+          "id": "partnership",
+          "y": 850,
+          "height": 584
+        },
+        {
+          "id": "machine",
+          "y": 1434,
+          "height": 519
+        },
+        {
+          "id": "equipment",
+          "y": 1953,
+          "height": 1137
+        },
+        {
+          "id": "support",
+          "y": 3090,
+          "height": 718
+        },
+        {
+          "id": "preparation",
+          "y": 3808,
+          "height": 702
+        },
+        {
+          "id": "faq",
+          "y": 4510,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 4970,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 6323,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 850
+        },
+        {
+          "id": "partnership",
+          "y": 982,
+          "height": 584
+        },
+        {
+          "id": "machine",
+          "y": 1566,
+          "height": 649
+        },
+        {
+          "id": "equipment",
+          "y": 2215,
+          "height": 1137
+        },
+        {
+          "id": "support",
+          "y": 3352,
+          "height": 898
+        },
+        {
+          "id": "preparation",
+          "y": 4250,
+          "height": 702
+        },
+        {
+          "id": "faq",
+          "y": 4951,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 5411,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 6838,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 850
+        },
+        {
+          "id": "partnership",
+          "y": 982,
+          "height": 584
+        },
+        {
+          "id": "machine",
+          "y": 1566,
+          "height": 865
+        },
+        {
+          "id": "equipment",
+          "y": 2431,
+          "height": 1137
+        },
+        {
+          "id": "support",
+          "y": 3568,
+          "height": 1197
+        },
+        {
+          "id": "preparation",
+          "y": 4765,
+          "height": 702
+        },
+        {
+          "id": "faq",
+          "y": 5466,
+          "height": 460
+        },
+        {
+          "id": "contacts",
+          "y": 5926,
+          "height": 528
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "menuOpened": true,
+  "menuClosed": true,
+  "faq": true,
+  "manual": "3",
+  "paused": "paused",
+  "stableCarousel": true,
+  "heights": [
+    1057,
+    1057,
+    1057
+  ],
+  "slider": {
+    "initial": "1",
+    "after5seconds": "2",
+    "hoverPaused": true,
+    "resumeAfterHover": true,
+    "manualPaused": true,
+    "stableHeight": true,
+    "explicitResume": true,
+    "reducedMotionPaused": true
+  },
+  "preservation": {
+    "seoUnchanged": true,
+    "missingTexts": [],
+    "removedLinks": [],
+    "h1Unchanged": true
+  },
+  "lastScreens": [
+    {
+      "width": 1440,
+      "height": 5814,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 9018,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 10038,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "height": 6221,
+      "overflow": false
+    },
+    {
+      "width": 2560,
+      "height": 6838,
+      "overflow": false
+    }
+  ],
+  "lighthouse": {
+    "performance": 0.99,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 0.66
+  }
+}

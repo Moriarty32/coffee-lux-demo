@@ -1,0 +1,34 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "prompts": [
+    [
+      "hero",
+      "Use case: product-mockup. Generate ONE professional premium photographic asset for MSK espresso machine website. The first input is an approved webpage: use ONLY the relevant photograph as composition reference, NEVER include webpage, UI, typography, captions or watermarks. Warm-neutral realistic brushed steel highlights, black and graphite palette, realistic proportions, sharp photographic materials. Recreate top hero scene, landscape 2880x1440 (2:1): exact machine identity from input2, entirely on graphite marble counter at RIGHT x49%-96%, y16%-82%; LEFT46% empty nearly black negative space for HTML copy. Black sides, stainless rectangular body, THREE cream switches, blue timer, two end knobs, two recessed groups, left gauge, two steam wands, short metal feet. Two upside down white cups on top. Dark wood slats behind right, warm hanging lamp far right, subtle atmospheric steam. No cropping machine, no changes to hardware."
+    ],
+    [
+      "groups",
+      "Use case: product-mockup. Generate ONE professional premium photographic asset for MSK espresso machine website. The first input is an approved webpage: use ONLY the relevant photograph as composition reference, NEVER include webpage, UI, typography, captions or watermarks. Warm-neutral realistic brushed steel highlights, black and graphite palette, realistic proportions, sharp photographic materials. Recreate photo below partner section: landscape 1632x976. Tight straight-on view of two actual MSK steel brew groups, both fitted with black handled portafilters, two thin amber espresso streams into TWO white ceramic cups on perforated tray. Handles extend naturally toward left/right edges. Brushed steel background, perfect physical geometry, detailed crema, no extra cups or groups. Photo fills entire frame."
+    ],
+    [
+      "care",
+      "Use case: product-mockup. Generate ONE professional premium photographic asset for MSK espresso machine website. The first input is an approved webpage: use ONLY the relevant photograph as composition reference, NEVER include webpage, UI, typography, captions or watermarks. Warm-neutral realistic brushed steel highlights, black and graphite palette, realistic proportions, sharp photographic materials. Recreate support-section photo: portrait nearly square 1408x1344, two anatomically correct adult hands cleaning a stainless portafilter with a grey folded microfiber cloth, dark sleeve, black handle held with right hand, left hand uses cloth on rim, realistic fingers, nails and skin. Out-of-focus MSK machine behind. No faces. Natural neutral warm commercial photography."
+    ],
+    [
+      "heat",
+      "Use case: product-mockup. Generate ONE professional premium photographic asset for MSK espresso machine website. The first input is an approved webpage: use ONLY the relevant photograph as composition reference, NEVER include webpage, UI, typography, captions or watermarks. Warm-neutral realistic brushed steel highlights, black and graphite palette, realistic proportions, sharp photographic materials. Recreate middle image in three pre-shipment check cards: landscape 1408x816. Macro photograph of one stainless espresso steam wand tip at upper left, releasing natural white steam diagonally toward lower right on charcoal background. Correct tiny holes, precision metal, natural vapor, shallow depth, no hands or labels."
+    ],
+    [
+      "kit",
+      "Use case: product-mockup. Generate ONE professional premium photographic asset for MSK espresso machine website. The first input is an approved webpage: use ONLY the relevant photograph as composition reference, NEVER include webpage, UI, typography, captions or watermarks. Warm-neutral realistic brushed steel highlights, black and graphite palette, realistic proportions, sharp photographic materials. Recreate third pre-shipment card image: landscape 1408x816. Overhead close photograph open brown cardboard shipping box with black fitted protective foam containing two stainless espresso portafilters with black handles, a round blind basket and small cleaning brush. Correct solid steel geometry, natural metal highlights, neat realistic packing; no writing or watermark."
+    ]
+  ],
+  "references": [
+    "MSK-Glavnaya.png",
+    "public/images/heroes/contacts-1942.webp"
+  ],
+  "stationPrompt": "Use case: product-mockup. Generate ONE landscape 1536x900 premium catalogue photograph of the exact products from the two input photos together, machine at left 65% width and grinder right 30%. Preserve exact MSK machine construction: two end black knobs, THREE ivory square switches, central blue timer, left gauge, two recessed groups and two full metal steam wands, short round feet. Preserve JX650 grinder curved glossy black body, translucent empty hopper with flat black lid, silver adjustment collar, forward angled LCD, chrome portafilter fork, green button, projecting bottom tray. Neutral seamless pale grey RGB243,243,243 background and surface with subtle natural contact shadows. Full products visible with generous margins, approximately equal total height, photograph straight on slightly above, soft neutral commercial lighting. No added text, no labels, no filter, no cups, no decorations, no collage or rectangular backplates. Products sitting on one continuous surface, entirely in frame.",
+  "stationReferences": [
+    "public/images/premium/machine-light.webp",
+    "public/images/premium/grinder-jx650.webp"
+  ]
+}
