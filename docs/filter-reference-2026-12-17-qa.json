@@ -1,0 +1,2193 @@
+{
+  "date": "2026-12-17",
+  "route": "/filtr-dlya-vody/",
+  "reference": {
+    "file": "MSK-Filtry.png",
+    "width": 1440,
+    "height": 5675
+  },
+  "finalDesktopHeight": 5676,
+  "preservation": {
+    "mainText": true,
+    "seo": true,
+    "links": true,
+    "headings": true,
+    "ids": true,
+    "forms": true,
+    "faq": true
+  },
+  "browser": {
+    "results": [
+      {
+        "width": 320,
+        "height": 9591,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 758.390625
+          },
+          {
+            "id": "",
+            "y": 830.390625,
+            "height": 209
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1039.390625,
+            "height": 1599.8125
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2639.203125,
+            "height": 1308.390625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3947.59375,
+            "height": 1054.875
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 5002.46875,
+            "height": 1191.21875
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 6193.6875,
+            "height": 750.421875
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 6944.109375,
+            "height": 1131.21875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 8075.328125,
+            "height": 794.15625
+          },
+          {
+            "id": "",
+            "y": 8869.484375,
+            "height": 721.890625
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-480.webp",
+            "loaded": true,
+            "width": 320,
+            "height": 230.65625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 280,
+            "height": 254.53125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 280,
+            "height": 203.296875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-480.webp",
+            "loaded": true,
+            "width": 280,
+            "height": 261.625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 232,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 232,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+            "loaded": true,
+            "width": 320,
+            "height": 234.65625
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 360,
+        "height": 9233,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 736.09375
+          },
+          {
+            "id": "",
+            "y": 808.09375,
+            "height": 161
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 969.09375,
+            "height": 1585.390625
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2554.484375,
+            "height": 1313.4375
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3867.921875,
+            "height": 932.453125
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 4800.375,
+            "height": 1163.328125
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 5963.703125,
+            "height": 663.8125
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 6627.515625,
+            "height": 1108.828125
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 7736.34375,
+            "height": 797.453125
+          },
+          {
+            "id": "",
+            "y": 8533.796875,
+            "height": 698.796875
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-480.webp",
+            "loaded": true,
+            "width": 360,
+            "height": 259.5
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 320,
+            "height": 290.90625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 320,
+            "height": 232.34375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-480.webp",
+            "loaded": true,
+            "width": 320,
+            "height": 299.015625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 272,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 272,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+            "loaded": true,
+            "width": 360,
+            "height": 264
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 375,
+        "height": 9272,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 746.90625
+          },
+          {
+            "id": "",
+            "y": 818.90625,
+            "height": 161
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 979.90625,
+            "height": 1600.46875
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2580.375,
+            "height": 1303.25
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3883.625,
+            "height": 956.984375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 4840.609375,
+            "height": 1196.46875
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 6037.078125,
+            "height": 672.53125
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 6709.609375,
+            "height": 1117.546875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 7827.15625,
+            "height": 745.90625
+          },
+          {
+            "id": "",
+            "y": 8573.0625,
+            "height": 698.796875
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-480.webp",
+            "loaded": true,
+            "width": 375,
+            "height": 270.3125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 327,
+            "height": 297.265625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 327,
+            "height": 237.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-480.webp",
+            "loaded": true,
+            "width": 327,
+            "height": 305.546875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 279,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 279,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+            "loaded": true,
+            "width": 375,
+            "height": 275
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 390,
+        "height": 9117,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 757.71875
+          },
+          {
+            "id": "",
+            "y": 829.71875,
+            "height": 161
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 990.71875,
+            "height": 1614.109375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2604.828125,
+            "height": 1290.140625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3894.96875,
+            "height": 860.09375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 4755.0625,
+            "height": 1158.796875
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 5913.859375,
+            "height": 672.53125
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 6586.390625,
+            "height": 1117.546875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 7703.9375,
+            "height": 758.34375
+          },
+          {
+            "id": "",
+            "y": 8462.28125,
+            "height": 654.796875
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-480.webp",
+            "loaded": true,
+            "width": 390,
+            "height": 281.125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 342,
+            "height": 310.90625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 342,
+            "height": 248.328125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-480.webp",
+            "loaded": true,
+            "width": 342,
+            "height": 319.5625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 294,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 294,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+            "loaded": true,
+            "width": 390,
+            "height": 286
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 414,
+        "height": 9026,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 777.640625
+          },
+          {
+            "id": "",
+            "y": 849.640625,
+            "height": 113
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 962.640625,
+            "height": 1608.921875
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2571.5625,
+            "height": 1307.5625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3879.125,
+            "height": 808.90625
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 4688.03125,
+            "height": 1139.4375
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 5827.46875,
+            "height": 647.75
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 6475.21875,
+            "height": 1117.546875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 7592.765625,
+            "height": 778.25
+          },
+          {
+            "id": "",
+            "y": 8371.015625,
+            "height": 654.796875
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-480.webp",
+            "loaded": true,
+            "width": 414,
+            "height": 298.421875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 366,
+            "height": 332.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 366,
+            "height": 265.75
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-480.webp",
+            "loaded": true,
+            "width": 366,
+            "height": 342
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 318,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 318,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+            "loaded": true,
+            "width": 414,
+            "height": 303.59375
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 480,
+        "height": 8945,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 837.5625
+          },
+          {
+            "id": "",
+            "y": 909.5625,
+            "height": 113
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1022.5625,
+            "height": 1645.125
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2667.6875,
+            "height": 1283.484375
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3951.171875,
+            "height": 783.3125
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 4734.484375,
+            "height": 1149.21875
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 5883.703125,
+            "height": 568.5
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 6452.203125,
+            "height": 1117.546875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 7569.75,
+            "height": 764.578125
+          },
+          {
+            "id": "",
+            "y": 8334.328125,
+            "height": 610.796875
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-480.webp",
+            "loaded": true,
+            "width": 480,
+            "height": 346
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 432,
+            "height": 392.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 432,
+            "height": 313.671875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-480.webp",
+            "loaded": true,
+            "width": 432,
+            "height": 403.671875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 384,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 384,
+            "height": 172
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+            "loaded": true,
+            "width": 480,
+            "height": 352
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 768,
+        "height": 8185,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 72
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 72,
+            "height": 1064.421875
+          },
+          {
+            "id": "",
+            "y": 1136.421875,
+            "height": 65
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1201.421875,
+            "height": 1324.40625
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2525.828125,
+            "height": 899.875
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3425.703125,
+            "height": 514.5625
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 3940.265625,
+            "height": 1342.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 5282.90625,
+            "height": 568.5
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 5851.40625,
+            "height": 745.40625
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 6596.8125,
+            "height": 977.046875
+          },
+          {
+            "id": "",
+            "y": 7573.859375,
+            "height": 610.796875
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-800.webp",
+            "loaded": true,
+            "width": 768,
+            "height": 553.90625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 279.171875,
+            "height": 415.859375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-800.webp",
+            "loaded": true,
+            "width": 340,
+            "height": 246.875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 720,
+            "height": 672.78125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 269.59375,
+            "height": 230
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 269.59375,
+            "height": 230
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-800.webp",
+            "loaded": true,
+            "width": 768,
+            "height": 562.546875
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1024,
+        "height": 7708,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 110
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 110,
+            "height": 1270.6875
+          },
+          {
+            "id": "",
+            "y": 1380.6875,
+            "height": 65
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1445.6875,
+            "height": 788.5
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 2234.1875,
+            "height": 992.8125
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 3227,
+            "height": 437.78125
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 3664.78125,
+            "height": 1294.84375
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 4959.625,
+            "height": 568.5
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 5528.125,
+            "height": 485.40625
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 6013.53125,
+            "height": 1164.703125
+          },
+          {
+            "id": "",
+            "y": 7178.234375,
+            "height": 529.359375
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-mobile-1122.webp",
+            "loaded": true,
+            "width": 1024,
+            "height": 738.328125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 383.6875,
+            "height": 571.546875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-1200.webp",
+            "loaded": true,
+            "width": 468,
+            "height": 339.8125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-1200.webp",
+            "loaded": true,
+            "width": 720,
+            "height": 672.78125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 210.3125,
+            "height": 300
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 210.3125,
+            "height": 300
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-1036.webp",
+            "loaded": true,
+            "width": 1024,
+            "height": 750.203125
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1101,
+        "height": 6730,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 606
+          },
+          {
+            "id": "",
+            "y": 738,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 820,
+            "height": 829.453125
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1649.453125,
+            "height": 781
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2430.453125,
+            "height": 540.140625
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 2970.59375,
+            "height": 814.328125
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3784.921875,
+            "height": 1384
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 5168.921875,
+            "height": 603.765625
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 5772.6875,
+            "height": 572.8125
+          },
+          {
+            "id": "",
+            "y": 6345.5,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1200.webp",
+            "loaded": true,
+            "width": 1101,
+            "height": 606
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 335.234375,
+            "height": 499.375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-800.webp",
+            "loaded": true,
+            "width": 363.625,
+            "height": 264.03125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 471.515625,
+            "height": 440.59375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 197.109375,
+            "height": 197.109375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 197.109375,
+            "height": 197.109375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+            "loaded": true,
+            "width": 1101,
+            "height": 572.8125
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1200,
+        "height": 6682,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 606
+          },
+          {
+            "id": "",
+            "y": 738,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 820,
+            "height": 829.453125
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1649.453125,
+            "height": 757
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2406.453125,
+            "height": 540.140625
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 2946.59375,
+            "height": 790.53125
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3737.125,
+            "height": 1384
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 5121.125,
+            "height": 603.765625
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 5724.890625,
+            "height": 572.8125
+          },
+          {
+            "id": "",
+            "y": 6297.703125,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1200.webp",
+            "loaded": true,
+            "width": 1200,
+            "height": 606
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 366.671875,
+            "height": 546.203125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 398.015625,
+            "height": 289
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 516.109375,
+            "height": 482.265625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 218.234375,
+            "height": 218.234375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 218.234375,
+            "height": 218.234375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+            "loaded": true,
+            "width": 1200,
+            "height": 572.8125
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1280,
+        "height": 5773,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 606
+          },
+          {
+            "id": "",
+            "y": 738,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 820,
+            "height": 897.03125
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1717.03125,
+            "height": 709
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2426.03125,
+            "height": 563.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 2989.640625,
+            "height": 784.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3774.28125,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4246.28125,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 4860.953125,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5388.953125,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1600.webp",
+            "loaded": true,
+            "width": 1280,
+            "height": 606
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 384.234375,
+            "height": 572.375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 416.421875,
+            "height": 302.359375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 537.953125,
+            "height": 502.671875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 219.296875,
+            "height": 219.296875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 219.296875,
+            "height": 219.296875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+            "loaded": true,
+            "width": 1280,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1366,
+        "height": 5668,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 606
+          },
+          {
+            "id": "",
+            "y": 738,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 820,
+            "height": 840.359375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1660.359375,
+            "height": 685
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2345.359375,
+            "height": 563.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 2908.96875,
+            "height": 760.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3669.609375,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4141.609375,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 4756.28125,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5284.28125,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1600.webp",
+            "loaded": true,
+            "width": 1366,
+            "height": 606
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 411.515625,
+            "height": 613.015625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 446.296875,
+            "height": 324.0625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 576.6875,
+            "height": 538.859375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 237.640625,
+            "height": 237.640625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 237.640625,
+            "height": 237.640625
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+            "loaded": true,
+            "width": 1366,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1440,
+        "height": 5676,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 606.578125
+          },
+          {
+            "id": "",
+            "y": 738.578125,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 820.578125,
+            "height": 840.359375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1660.9375,
+            "height": 696.0625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2357,
+            "height": 559.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 2916.609375,
+            "height": 760.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3677.25,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4149.25,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 4763.921875,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5291.921875,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1600.webp",
+            "loaded": true,
+            "width": 1440,
+            "height": 606.578125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 435,
+            "height": 648
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 472,
+            "height": 342.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 610,
+            "height": 570
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+            "loaded": true,
+            "width": 1440,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1536,
+        "height": 5676,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 606.578125
+          },
+          {
+            "id": "",
+            "y": 738.578125,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 820.578125,
+            "height": 840.359375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1660.9375,
+            "height": 696.0625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2357,
+            "height": 559.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 2916.609375,
+            "height": 760.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3677.25,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4149.25,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 4763.921875,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5291.921875,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1600.webp",
+            "loaded": true,
+            "width": 1536,
+            "height": 606.578125
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 435,
+            "height": 648
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 472,
+            "height": 342.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 610,
+            "height": 570
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1920.webp",
+            "loaded": true,
+            "width": 1536,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 1920,
+        "height": 5919,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 850
+          },
+          {
+            "id": "",
+            "y": 982,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1064,
+            "height": 840.359375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1904.359375,
+            "height": 696.0625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2600.421875,
+            "height": 559.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 3160.03125,
+            "height": 760.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3920.671875,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4392.671875,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 5007.34375,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5535.34375,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-1920.webp",
+            "loaded": true,
+            "width": 1920,
+            "height": 850
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 435,
+            "height": 648
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 472,
+            "height": 342.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 610,
+            "height": 570
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-1920.webp",
+            "loaded": true,
+            "width": 1920,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 2560,
+        "height": 5919,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 850
+          },
+          {
+            "id": "",
+            "y": 982,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1064,
+            "height": 840.359375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1904.359375,
+            "height": 696.0625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2600.421875,
+            "height": 559.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 3160.03125,
+            "height": 760.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3920.671875,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4392.671875,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 5007.34375,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5535.34375,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-wide-2172.webp",
+            "loaded": true,
+            "width": 2560,
+            "height": 850
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 435,
+            "height": 648
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 472,
+            "height": 342.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 610,
+            "height": 570
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-2071.webp",
+            "loaded": true,
+            "width": 2560,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      },
+      {
+        "width": 3440,
+        "height": 5919,
+        "overflow": false,
+        "h1": 1,
+        "sections": [
+          {
+            "id": "",
+            "y": 0,
+            "height": 132
+          },
+          {
+            "id": "",
+            "title": "Фильтры OEM для кофемашины",
+            "y": 132,
+            "height": 850
+          },
+          {
+            "id": "",
+            "y": 982,
+            "height": 82
+          },
+          {
+            "id": "variants",
+            "title": "Две модели водоподготовки",
+            "y": 1064,
+            "height": 840.359375
+          },
+          {
+            "id": "specifications",
+            "title": "Условия работы и подключения",
+            "y": 1904.359375,
+            "height": 696.0625
+          },
+          {
+            "id": "capacity",
+            "title": "Своевременная замена картриджа",
+            "y": 2600.421875,
+            "height": 559.609375
+          },
+          {
+            "id": "purchase",
+            "title": "Подберём систему для вашей кофейни",
+            "y": 3160.03125,
+            "height": 760.640625
+          },
+          {
+            "id": "faq",
+            "title": "Вопросы о водоподготовке",
+            "y": 3920.671875,
+            "height": 472
+          },
+          {
+            "id": "",
+            "title": "Сопутствующее оборудование",
+            "y": 4392.671875,
+            "height": 614.671875
+          },
+          {
+            "id": "contacts",
+            "title": "Обсудим вашу задачу",
+            "y": 5007.34375,
+            "height": 528
+          },
+          {
+            "id": "",
+            "y": 5535.34375,
+            "height": 384
+          }
+        ],
+        "images": [
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hero-wide-2172.webp",
+            "loaded": true,
+            "width": 3440,
+            "height": 850
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+            "loaded": true,
+            "width": 435,
+            "height": 648
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/hose-480.webp",
+            "loaded": true,
+            "width": 472,
+            "height": 342.71875
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/filters/cafe-800.webp",
+            "loaded": true,
+            "width": 610,
+            "height": 570
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/premium/grinder-card-jx650-720.webp",
+            "loaded": true,
+            "width": 253.4375,
+            "height": 253.4375
+          },
+          {
+            "src": "http://127.0.0.1:4173/images/contacts/espresso-2071.webp",
+            "loaded": true,
+            "width": 3440,
+            "height": 528
+          }
+        ],
+        "outOfBounds": []
+      }
+    ],
+    "errors": [],
+    "badResponses": []
+  },
+  "interactions": {
+    "checks": {
+      "faq": [
+        {
+          "index": 0,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 1,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 2,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 3,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 4,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        }
+      ],
+      "faqKeyboard": true,
+      "anchors": [
+        {
+          "href": "#variants",
+          "hash": "#variants",
+          "targetExists": true
+        },
+        {
+          "href": "#specifications",
+          "hash": "#specifications",
+          "targetExists": true
+        },
+        {
+          "href": "#capacity",
+          "hash": "#capacity",
+          "targetExists": true
+        },
+        {
+          "href": "#purchase",
+          "hash": "#purchase",
+          "targetExists": true
+        },
+        {
+          "href": "#faq",
+          "hash": "#faq",
+          "targetExists": true
+        }
+      ],
+      "phoneLinks": true,
+      "products": [
+        {
+          "href": "../kofemashina/",
+          "status": 200
+        },
+        {
+          "href": "../kofemolka/",
+          "status": 200
+        }
+      ],
+      "mobileMenu": true,
+      "mobileMenuEscape": true,
+      "retina": {
+        "src": "http://127.0.0.1:4173/images/filters/hero-mobile-1122.webp",
+        "loaded": true,
+        "dpr": 3,
+        "width": 390,
+        "overflow": false
+      },
+      "noJavaScript": {
+        "faq": true,
+        "callLinks": 6,
+        "image": true
+      },
+      "homeCarousel": true,
+      "filterCssNotOnHome": true,
+      "machineGallery": true
+    },
+    "errors": []
+  },
+  "media": {
+    "hero": {
+      "master": "assets/filters-2026-12-17/hero.png",
+      "width": 1942,
+      "height": 809,
+      "variants": 6
+    },
+    "hero-wide": {
+      "master": "assets/filters-2026-12-17/hero-wide.png",
+      "width": 2172,
+      "height": 724,
+      "variants": 6
+    },
+    "hero-mobile": {
+      "master": "assets/filters-2026-12-17/hero.png",
+      "width": 1122,
+      "height": 809,
+      "variants": 3
+    },
+    "hose": {
+      "master": "assets/filters-2026-12-17/hose.png",
+      "width": 1472,
+      "height": 1069,
+      "variants": 4
+    },
+    "cafe": {
+      "master": "assets/filters-2026-12-17/cafe.png",
+      "width": 1297,
+      "height": 1212,
+      "variants": 4
+    },
+    "drop": {
+      "master": "assets/equipment-2026-12-17/water.png",
+      "width": 1045,
+      "height": 1505,
+      "variants": 3
+    }
+  },
+  "newWebPCount": 23,
+  "newWebPBytes": 1452250,
+  "lighthouse": {
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "metrics": {
+      "largest-contentful-paint": "1.9 s",
+      "cumulative-layout-shift": "0.001",
+      "total-blocking-time": "80 ms"
+    },
+    "INP": "Field data not measured",
+    "seoLimitation": "Existing demo noindex,nofollow preserved"
+  },
+  "commands": [
+    "npm run build -- --base=./",
+    "npm run check",
+    "git diff --check"
+  ],
+  "changedFiles": [
+    "assets/filters-2026-12-17/cafe.png",
+    "assets/filters-2026-12-17/hero-wide.png",
+    "assets/filters-2026-12-17/hero.png",
+    "assets/filters-2026-12-17/hose.png",
+    "assets/filters-2026-12-17/prompts.json",
+    "data/filter-media.json",
+    "docs/filter-reference-2026-12-17-qa.json",
+    "docs/filter-reference-2026-12-17.md",
+    "docs/filter-reference-2026-12-17/comparison.webp",
+    "docs/filter-reference-2026-12-17/desktop.webp",
+    "docs/filter-reference-2026-12-17/mobile.webp",
+    "docs/filter-reference-2026-12-17/tablet.webp",
+    "filter.css",
+    "filtr-dlya-vody/index.html",
+    "public/images/filters/cafe-1200.webp",
+    "public/images/filters/cafe-1297.webp",
+    "public/images/filters/cafe-480.webp",
+    "public/images/filters/cafe-800.webp",
+    "public/images/filters/hero-1200.webp",
+    "public/images/filters/hero-1600.webp",
+    "public/images/filters/hero-1920.webp",
+    "public/images/filters/hero-1942.webp",
+    "public/images/filters/hero-480.webp",
+    "public/images/filters/hero-800.webp",
+    "public/images/filters/hero-mobile-1122.webp",
+    "public/images/filters/hero-mobile-480.webp",
+    "public/images/filters/hero-mobile-800.webp",
+    "public/images/filters/hero-wide-1200.webp",
+    "public/images/filters/hero-wide-1600.webp",
+    "public/images/filters/hero-wide-1920.webp",
+    "public/images/filters/hero-wide-2172.webp",
+    "public/images/filters/hero-wide-480.webp",
+    "public/images/filters/hero-wide-800.webp",
+    "public/images/filters/hose-1200.webp",
+    "public/images/filters/hose-1472.webp",
+    "public/images/filters/hose-480.webp",
+    "public/images/filters/hose-800.webp",
+    "scripts/build-filter-media.py",
+    "scripts/filter-reference.mjs",
+    "scripts/premium-product.mjs",
+    "scripts/premium-shell.mjs"
+  ]
+}

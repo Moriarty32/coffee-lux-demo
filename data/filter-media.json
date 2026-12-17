@@ -1,0 +1,198 @@
+{
+  "hero": {
+    "master": "assets/filters-2026-12-17/hero.png",
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 200,
+        "bytes": 11196
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 333,
+        "bytes": 27168
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 500,
+        "bytes": 53640
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 667,
+        "bytes": 81934
+      },
+      {
+        "file": "hero-1920.webp",
+        "width": 1920,
+        "height": 800,
+        "bytes": 103160
+      },
+      {
+        "file": "hero-1942.webp",
+        "width": 1942,
+        "height": 809,
+        "bytes": 106090
+      }
+    ]
+  },
+  "hero-wide": {
+    "master": "assets/filters-2026-12-17/hero-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "hero-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 7094
+      },
+      {
+        "file": "hero-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 17560
+      },
+      {
+        "file": "hero-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 33984
+      },
+      {
+        "file": "hero-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 53200
+      },
+      {
+        "file": "hero-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 67744
+      },
+      {
+        "file": "hero-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 81004
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/filters-2026-12-17/hero.png",
+    "width": 1122,
+    "height": 809,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 346,
+        "bytes": 29858
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 577,
+        "bytes": 68324
+      },
+      {
+        "file": "hero-mobile-1122.webp",
+        "width": 1122,
+        "height": 809,
+        "bytes": 107918
+      }
+    ]
+  },
+  "hose": {
+    "master": "assets/filters-2026-12-17/hose.png",
+    "width": 1472,
+    "height": 1069,
+    "variants": [
+      {
+        "file": "hose-480.webp",
+        "width": 480,
+        "height": 349,
+        "bytes": 18866
+      },
+      {
+        "file": "hose-800.webp",
+        "width": 800,
+        "height": 581,
+        "bytes": 41528
+      },
+      {
+        "file": "hose-1200.webp",
+        "width": 1200,
+        "height": 871,
+        "bytes": 76576
+      },
+      {
+        "file": "hose-1472.webp",
+        "width": 1472,
+        "height": 1069,
+        "bytes": 102192
+      }
+    ]
+  },
+  "cafe": {
+    "master": "assets/filters-2026-12-17/cafe.png",
+    "width": 1297,
+    "height": 1212,
+    "variants": [
+      {
+        "file": "cafe-480.webp",
+        "width": 480,
+        "height": 449,
+        "bytes": 30708
+      },
+      {
+        "file": "cafe-800.webp",
+        "width": 800,
+        "height": 748,
+        "bytes": 68752
+      },
+      {
+        "file": "cafe-1200.webp",
+        "width": 1200,
+        "height": 1121,
+        "bytes": 124818
+      },
+      {
+        "file": "cafe-1297.webp",
+        "width": 1297,
+        "height": 1212,
+        "bytes": 138936
+      }
+    ]
+  },
+  "drop": {
+    "master": "assets/equipment-2026-12-17/water.png",
+    "width": 1045,
+    "height": 1505,
+    "variants": [
+      {
+        "file": "water-480.webp",
+        "width": 480,
+        "height": 691
+      },
+      {
+        "file": "water-800.webp",
+        "width": 800,
+        "height": 1152
+      },
+      {
+        "file": "water-1045.webp",
+        "width": 1045,
+        "height": 1505
+      }
+    ],
+    "directory": "equipment"
+  }
+}

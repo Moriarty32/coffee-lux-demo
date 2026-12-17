@@ -1,6 +1,7 @@
 import { decorateMachine } from './machine-reference.mjs';
 import { decorateEquipment } from './equipment-reference.mjs';
 import { decorateHome } from './home-reference.mjs';
+import { decorateFilter } from './filter-reference.mjs';
 import { partnerSummary, purchaseChoices, serviceRoutes, quickPurchase, delivery, orderSteps } from './marketing-components.mjs';
 import { accessories, button, call, heroPicture, picture, purchase, money, contacts, site, svg } from './premium-shell.mjs';
 import { cards, contact, filterOptions, preflight, dataSection, groupedTable, faq, gallery, grinderViews, heading, hero, list, metrics, section, sectionNav, split, table, textLink } from './premium-components.mjs';
@@ -129,7 +130,7 @@ export const filter = {
   title: 'Фильтры OEM 150 и OEM 300 для кофемашины — цены и подбор | МСК',
   description: 'Фильтры OEM для умягчения и фильтрации воды: OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Сменные картриджи, условия подключения и обслуживания.',
   art: 'steam',
-  content: hero(p, { art: null, title: 'Фильтры OEM для кофемашины', intro: 'Фильтрация и умягчение воды с OEM 150 и OEM 300. Подберём систему под условия вашей кофейни.', price: 'От 10 000 ₽', note: 'Головная часть + сменный картридж', action: call('Обсудить водоподготовку') }) +
+  content: decorateFilter(hero(p, { art: null, title: 'Фильтры OEM для кофемашины', intro: 'Фильтрация и умягчение воды с OEM 150 и OEM 300. Подберём систему под условия вашей кофейни.', price: 'От 10 000 ₽', note: 'Головная часть + сменный картридж', action: call('Обсудить водоподготовку') }) +
     sectionNav([['variants','Модели и цены'], ['specifications','Подключение'], ['capacity','Обслуживание'], ['purchase','Подбор'], ['faq','Вопросы']]) +
     filterOptions(p) +
     dataSection('Условия работы и подключения', `${table(accessories.filter.specifications)}<p class="note">Параметры фильтра указаны поставщиком. Исполнение, место установки и совместимость с кофемашиной проверяет специалист перед подключением.</p>`, { id: 'specifications', tone: 'soft' }) +
@@ -142,5 +143,5 @@ export const filter = {
       ['Можно ли подключить фильтр самостоятельно?', 'Установку выполняет квалифицированный специалист. Он проверяет давление, соединения, требования кофемашины и порядок обслуживания.'],
       ['Входит ли фильтр в стоимость кофемашины?', 'Нет. Фильтр приобретается отдельно или в согласованном составе кофейной станции.'],
     ], 'Вопросы о водоподготовке') +
-    cards(p, ['machine','grinder'], 'Сопутствующее оборудование') + contact(p),
+    cards(p, ['machine','grinder'], 'Сопутствующее оборудование') + contact(p)),
 };
