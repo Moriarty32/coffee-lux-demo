@@ -27,7 +27,7 @@ const run=args=>{
 };
 try{
  run(['open',origin,'--config='+config]);
- for(const name of ['site-browser','site-interactions','site-carousel','site-resilience']){
+ for(const name of ['site-browser','site-interactions','site-navigation','site-carousel','site-resilience','site-heroes']){
   const code=readFileSync(new URL('../checks/'+name+'.js',import.meta.url),'utf8').replaceAll('__MSK_ORIGIN__',origin).replaceAll('__MSK_OUTPUT__',output);
   const log=run(['run-code',code]);writeFileSync(join(output,name+'.log'),log);
   if(!log.includes('### Result\n'))throw new Error(name+': browser check did not complete; see '+join(output,name+'.log'));

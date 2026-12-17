@@ -1,0 +1,54 @@
+{
+  "chromium": {
+    "site-browser": {
+      "passed": 470,
+      "total": 470
+    },
+    "site-interactions": {
+      "passed": 304,
+      "total": 304
+    },
+    "site-navigation": {
+      "passed": 258,
+      "total": 258
+    },
+    "site-carousel": {
+      "passed": 10,
+      "total": 10
+    },
+    "site-resilience": {
+      "passed": 60,
+      "total": 60
+    },
+    "site-heroes": {
+      "passed": 105,
+      "total": 105
+    }
+  },
+  "firefox": {
+    "site-browser": {
+      "passed": 470,
+      "total": 470
+    },
+    "site-interactions": {
+      "passed": 304,
+      "total": 304
+    },
+    "site-navigation": {
+      "passed": 258,
+      "total": 258
+    },
+    "site-carousel": {
+      "passed": 10,
+      "total": 10
+    },
+    "site-resilience": {
+      "passed": 60,
+      "total": 60
+    },
+    "site-heroes": {
+      "passed": 105,
+      "total": 105
+    }
+  }
+}

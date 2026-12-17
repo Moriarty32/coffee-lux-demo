@@ -68,41 +68,43 @@
     ]
   },
   "parts": {
-    "master": "assets/service-2026-12-17/parts.png",
-    "width": 1919,
-    "height": 820,
+    "master": "assets/service-menu-2026-12-17/parts-correct-v2.png",
+    "width": 1920,
+    "height": 819,
     "variants": [
       {
-        "file": "parts-480.webp",
+        "file": "parts-correct-v2-480.webp",
         "width": 480,
         "height": 205,
-        "bytes": 13562
+        "bytes": 20072
       },
       {
-        "file": "parts-800.webp",
+        "file": "parts-correct-v2-800.webp",
         "width": 800,
-        "height": 342,
-        "bytes": 31342
+        "height": 341,
+        "bytes": 44562
       },
       {
-        "file": "parts-1200.webp",
+        "file": "parts-correct-v2-1200.webp",
         "width": 1200,
-        "height": 513,
-        "bytes": 65378
+        "height": 512,
+        "bytes": 85144
       },
       {
-        "file": "parts-1600.webp",
+        "file": "parts-correct-v2-1600.webp",
         "width": 1600,
-        "height": 684,
-        "bytes": 105768
+        "height": 682,
+        "bytes": 135106
       },
       {
-        "file": "parts-1919.webp",
-        "width": 1919,
-        "height": 820,
-        "bytes": 141052
+        "file": "parts-correct-v2-1920.webp",
+        "width": 1920,
+        "height": 819,
+        "bytes": 178874
       }
-    ]
+    ],
+    "promptFile": "assets/service-menu-2026-12-17/parts-correct-v2.prompt.txt",
+    "generation": "built-in image_gen; correct six-point flare-nut wrench"
   },
   "loan": {
     "master": "assets/service-2026-12-17/loan.png",

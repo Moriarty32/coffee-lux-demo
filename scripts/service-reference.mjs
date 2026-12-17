@@ -26,7 +26,7 @@ export function decorateService(html){
   return content.slice(0,start)+'<div class="service-process-footer">'+content.slice(start).replace('<p class="note">','<p class="note">'+svg('info',19)+'<span>').replace('</p>','</span></p>').replace(/<\/div>$/,'</div></div>');
  });
  html=changeSection(html,'service-address',content=>contactPicture('moscow',{sizes:'100vw'})+content.replace('<address>','<address>'+svg('pin',22)));
- html=changeSection(html,'parts',content=>content.replace('<h3>Запчасти и ремонт</h3>',servicePhoto('parts',{alt:'Ключ на латунном соединении — обслуживание кофейного оборудования'})+'<h3>Запчасти и ремонт</h3>').replace('<h3>Подменное оборудование</h3>',servicePhoto('loan',{alt:'Кофемашины МСК на рабочем столе сервисной мастерской'})+'<h3>Подменное оборудование</h3>'));
+ html=changeSection(html,'parts',content=>content.replace('<h3>Запчасти и ремонт</h3>',servicePhoto('parts',{alt:'Разрезной накидной ключ охватывает грани латунной гайки кофемашины'})+'<h3>Запчасти и ремонт</h3>').replace('<h3>Подменное оборудование</h3>',servicePhoto('loan',{alt:'Кофемашины МСК на рабочем столе сервисной мастерской'})+'<h3>Подменное оборудование</h3>'));
  html=changeSection(html,'care-products',content=>content.replace('</header>',servicePhoto('care',{alt:'Щётки, фильтры, салфетка и ёмкость для средств ухода'})+'</header>'));
  html=changeSection(html,'service-partners',content=>content.replace('<div class="data-layout">','<div class="data-layout">'+servicePhoto('technician',{alt:'Сервисный специалист работает с кофейным оборудованием'})));
  html=changeSection(html,'contacts',content=>contactPicture('espresso',{mobile:true})+content);

@@ -40,6 +40,7 @@ export const svg = (name, size = 20) => {
     play: '<path d="m8 5 11 7-11 7V5Z"/>',
     next: '<path d="m9 5 7 7-7 7"/>',
     prev: '<path d="m15 5-7 7 7 7"/>',
+    chevron: '<path d="m6 9 6 6 6-6"/>',
     zoom: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4m-12-9.5h5m-2.5-2.5v5"/>',
     download: '<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
     machine: '<rect x="3" y="4" width="18" height="14" rx="1"/><path d="M3 9h18M6 18v3m12-3v3M7 6h.01M12 6h.01M17 6h.01M8 11v3m8-3v3M6 16h12"/>',
@@ -80,8 +81,23 @@ export function picture(prefix, name, alt, { eager = false, mobile = false, size
     ${eager ? 'fetchpriority="high"' : 'decoding="async" loading="lazy" fetchpriority="low"'}></picture>`;
 }
 
-function nav(prefix, current) {
+function equipmentNav(prefix, current, context) {
+  const active = ['oborudovanie', ...categories].includes(current);
+  const items = [
+    ['oborudovanie', 'Всё оборудование', 'Комплект для кофейни', 'machine'],
+    ['kofemolka', 'Кофемолка JX-650', 'Помол для эспрессо', 'grinder'],
+    ['filtr-dlya-vody', 'Фильтры для воды', 'OEM 150 и OEM 300', 'drop'],
+  ];
+  return `<details class="equipment-nav" data-equipment-nav>
+    <summary${active ? ' class="nav-parent"' : ''} aria-controls="${context}-equipment-links">Оборудование${svg('chevron',14)}</summary>
+    <div class="equipment-menu" id="${context}-equipment-links"><div class="equipment-menu-inner">${items.map(([route,title,description,icon]) =>
+      `<a href="${pagePath(prefix,route)}"${route === current ? ' aria-current="page"' : ''}>${svg(icon,22)}<span>${title}<small>${description}</small></span>${svg('arrow',15)}</a>`
+    ).join('')}</div></div>
+  </details>`;
+}
+function nav(prefix, current, context = '') {
   return navigation.map(route => {
+    if (context && route === 'oborudovanie') return equipmentNav(prefix,current,context);
     const active = categories.includes(current) ? 'oborudovanie' : current;
     const attr = route === current ? ' aria-current="page"' : route === active ? ' class="nav-parent"' : '';
     return `<a href="${pagePath(prefix, route)}"${attr}>${labels[route]}</a>`;
@@ -92,9 +108,9 @@ function header(prefix, route, notFound = false) {
    <div class="topline"><div class="frame"><a href="${phone.uri}">${svg('phone',14)}${phone.display}</a><span>${svg('clock',14)}${hours}</span></div></div>
    <div class="frame header-main">
     <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-wordmark-160.webp" srcset="${prefix}brand/msk-wordmark-160.webp 160w, ${prefix}brand/msk-wordmark-320.webp 320w, ${prefix}brand/msk-wordmark-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="274" alt="МСК — кофемашины"></a>
-    <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route)}</nav>
+    <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route, 'desktop')}</nav>
     ${call()}
-    <details class="mobile-nav"><summary aria-label="Главное меню">${svg('menu')}${svg('close')}</summary><nav aria-label="Мобильное меню">${nav(prefix, route)}<div class="mobile-nav-contact"><a href="${phone.uri}">${phone.display}</a><p>${hours}</p></div></nav></details>
+    <details class="mobile-nav"><summary aria-label="Главное меню">${svg('menu')}${svg('close')}</summary><nav aria-label="Мобильное меню">${nav(prefix, route, 'mobile')}<div class="mobile-nav-contact"><a href="${phone.uri}">${phone.display}</a><p>${hours}</p></div></nav></details>
    </div>
   </header>`;
 }

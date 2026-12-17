@@ -21,6 +21,11 @@ for (const page of pages) {
     assert.ok(html.includes('Приём звонков: 12:00–20:00 МСК'));
     const topline = html.match(/<div class="topline">([\s\S]*?)<\/div><\/div>/)?.[1] || '';
     assert.equal((topline.match(/<svg\b/g) || []).length, 2, 'единые иконки телефона и часов в шапке');
+    assert.equal((html.match(/data-equipment-nav/g) || []).length, 2, 'категории оборудования в обеих версиях шапки');
+    for (const context of ['desktop','mobile']) {
+      const equipmentLinks = html.match(new RegExp(`id="${context}-equipment-links">([\\s\\S]*?)</details>`))?.[1] || '';
+      for (const route of ['oborudovanie','kofemolka','filtr-dlya-vody']) assert.ok(equipmentLinks.includes(route + '/'), 'ссылка категории: ' + context + '/' + route);
+    }
     assert.doesNotMatch(html, /дистриб|200(?:&nbsp;|\s)*000|proizvodstvo|<form\b|<input\b|feedback-modal|[Пп]одключение оборудования/iu);
     assert.ok(html.includes('aria-label="Правовые документы"'));
     const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];

@@ -11,7 +11,7 @@ async page => {
   for(const link of await page.locator('.section-nav a').all()){
    const href=await link.getAttribute('href');await link.click();check(await page.evaluate(()=>location.hash)===href&&await page.locator(href).count()===1,`Anchor ${route} ${href} @ ${width}`);
   }
-  if(width===390){const menu=page.locator('.mobile-nav');await menu.locator('summary').click();check(await menu.evaluate(e=>e.open),`Menu opens ${route}`);await page.keyboard.press('Escape');check(await menu.evaluate(e=>!e.open)&&await menu.locator('summary').evaluate(e=>e===document.activeElement),`Menu Escape restores focus ${route}`);}
+  if(width===390){const menu=page.locator('.mobile-nav');await menu.locator(':scope > summary').click();check(await menu.evaluate(e=>e.open),`Menu opens ${route}`);await page.keyboard.press('Escape');check(await menu.evaluate(e=>!e.open)&&await menu.locator(':scope > summary').evaluate(e=>e===document.activeElement),`Menu Escape restores focus ${route}`);}
   const gallery=page.locator('[data-gallery]');
   if(await gallery.count()){
    const views=await gallery.locator('[data-view]').all();

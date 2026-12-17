@@ -25,17 +25,44 @@
 @media(min-width:1800px) {
  .feature-hero:has(> .hero-panorama) { min-height:850px; }
 }
+/* A monitor-sized stage can grow with the copy; the product never has to fill a fixed crop. */
+@media(min-width:1101px) {
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama) {
+  min-height:clamp(620px,calc(100svh - 132px),900px);
+ }
+}
 @media(min-width:1101px) and (max-width:1799px) {
  .feature-hero > .hero-panorama img,
- .slide > .hero-panorama img { object-position:center 85%; }
+ .slide > .hero-panorama img { object-position:right 85%; }
 }
 @media(min-width:1800px) and (max-width:2199px) {
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama) {
+  min-height:min(clamp(620px,calc(100svh - 132px),900px),calc(100vw / 2.4));
+ }
  .feature-hero > .hero-panorama--bundle img,
  .slide > .hero-panorama--bundle img { object-position:center 85%; }
 }
 @media(min-width:2200px) {
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama) {
+  min-height:max(clamp(620px,calc(100svh - 132px),900px),calc(100vw / 3));
+ }
  .feature-hero > .hero-panorama img,
  .slide > .hero-panorama img { object-position:center 55%; }
+}
+/* A portrait monitor needs the same separate copy/product composition as a tablet. */
+@media(min-width:1101px) and (max-aspect-ratio:4/3) {
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama) {
+  display:flex;flex-direction:column;align-items:stretch;justify-content:start;min-height:0;
+ }
+ body[data-page] .feature-hero:has(> .hero-panorama) {padding:80px 0 0;}
+ body[data-page="home"] .slide.wide-hero:has(> .hero-panorama) {padding:0 0 110px;}
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama)::before {display:none;}
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama) .hero-grid {order:0;padding-block:0 36px;min-height:0;}
+ body[data-page="home"] .slide.wide-hero:has(> .hero-panorama) .hero-grid {padding-block:48px 36px;}
+ body[data-page] :is(.feature-hero,.slide.wide-hero):has(> .hero-panorama) .hero-copy {width:100%;max-width:900px;}
+ .feature-hero > .hero-panorama,.slide > .hero-panorama {position:static;order:2;width:100%;height:auto;z-index:auto;}
+ .slide > .hero-panorama {margin-top:auto;}
+ .feature-hero > .hero-panorama img,.slide > .hero-panorama img {height:auto;object-fit:contain;}
 }
 @media(max-width:1100px) {
  .feature-hero > .hero-panorama,

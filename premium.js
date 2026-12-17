@@ -1,4 +1,10 @@
 const mobileNav = document.querySelector('.mobile-nav');
+const siteHeader = document.querySelector('.site-header');
+if (siteHeader && 'ResizeObserver' in window) {
+  new ResizeObserver(() => {
+    siteHeader.style.setProperty('--header-block-size', `${siteHeader.getBoundingClientRect().height}px`);
+  }).observe(siteHeader);
+}
 if (mobileNav) {
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && mobileNav.open) {
@@ -10,6 +16,51 @@ if (mobileNav) {
     if (mobileNav.open && !mobileNav.contains(event.target)) mobileNav.open = false;
   });
 }
+
+const equipmentMenus = [...document.querySelectorAll('[data-equipment-nav]')];
+const hoverNavigation = matchMedia('(hover: hover) and (pointer: fine)');
+for (const menu of equipmentMenus) {
+  const trigger = menu.querySelector(':scope > summary');
+  let pointerTimer;
+  const close = () => { clearTimeout(pointerTimer); menu.open = false; };
+  menu.addEventListener('pointerenter', event => {
+    if (!hoverNavigation.matches || event.pointerType === 'touch' || menu.closest('.mobile-nav')) return;
+    clearTimeout(pointerTimer);
+    pointerTimer = setTimeout(() => { menu.open = true; }, 120);
+  });
+  menu.addEventListener('pointerleave', () => {
+    clearTimeout(pointerTimer);
+    if (hoverNavigation.matches && !menu.matches(':focus-within') && !menu.closest('.mobile-nav')) pointerTimer = setTimeout(close, 160);
+  });
+  menu.addEventListener('toggle', () => {
+    if (menu.open) for (const other of equipmentMenus) if (other !== menu) other.open = false;
+  });
+  menu.addEventListener('focusout', () => {
+    requestAnimationFrame(() => { if (!menu.contains(document.activeElement)) close(); });
+  });
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      event.preventDefault();
+      event.stopPropagation();
+      close();
+      trigger.focus();
+    } else if (event.target === trigger && ['ArrowDown', 'ArrowUp'].includes(event.key)) {
+      event.preventDefault();
+      clearTimeout(pointerTimer);
+      menu.open = true;
+      const links = [...menu.querySelectorAll('a')];
+      links[event.key === 'ArrowUp' ? links.length - 1 : 0].focus();
+    }
+  });
+  document.addEventListener('pointerdown', event => { if (!menu.contains(event.target)) close(); });
+}
+mobileNav?.addEventListener('toggle', () => {
+  if (!mobileNav.open) for (const menu of equipmentMenus) if (mobileNav.contains(menu)) menu.open = false;
+});
+matchMedia('(max-width: 875px)').addEventListener('change', () => {
+  for (const menu of equipmentMenus) menu.open = false;
+  if (mobileNav) mobileNav.open = false;
+});
 
 const carousel = document.querySelector('[data-carousel]');
 if (carousel) {
@@ -30,7 +81,7 @@ if (carousel) {
   let pointerPlaybackIntent;
   const playbackLabel = pause.querySelector('[data-playback-label]');
   const isPaused = () => userPaused || hovering;
-  const canRotate = () => !isPaused() && !document.hidden && inView && !start && !mobileNav?.open;
+  const canRotate = () => !isPaused() && !document.hidden && inView && !start && !mobileNav?.open && !equipmentMenus.some(menu => menu.open);
 
   function syncPlayback() {
     const stopped = isPaused();
@@ -123,6 +174,7 @@ if (carousel) {
   document.addEventListener('visibilitychange', schedule);
   reduce.addEventListener('change', () => { if (reduce.matches) stopReading(); });
   mobileNav?.addEventListener('toggle', schedule);
+  for (const menu of equipmentMenus) menu.addEventListener('toggle', schedule);
   new IntersectionObserver(([entry]) => {
     // Tall mobile heroes may never reach 50% visibility in landscape orientation.
     inView = entry.isIntersecting && entry.intersectionRect.height >= Math.min(120, innerHeight * .25);
