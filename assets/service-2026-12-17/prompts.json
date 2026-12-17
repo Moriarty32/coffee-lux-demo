@@ -1,0 +1,46 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "heroEditPrompt": "Edit target is this premium workshop banner. Fix composition ONLY, preserve exact MSK hardware and realistic worker hands. Recompose so the ENTIRE espresso machine is smaller and shifted right: bounding box approximately x47%-89% and y13%-79% of canvas, with original aspect ratio unchanged. Its front must begin to RIGHT of the image midpoint, not invade left45%. The left45% must be empty nearly black clear negative space for HTML heading and paragraph. Show the machine's whole mesh top, both end knobs, THREE ivory square switches and blue timer, both brewing groups, low-left gauge, both complete wands, tray and feet. Keep one technician at far right with TWO realistic black gloved hands wiping right wand with grey cloth; move their hands coherently with machine. Keep black reflective steel bench continuous across entire frame, warm dim workshop behind right, portafilter and brush at lower right. No text overlay or webpage. Do not crop machine. Output same panoramic ratio1913x822 or nearest max native.",
+  "heroEditSource": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-1e66c989-a3b0-4e86-9ae0-885bf4f94e92.png",
+  "careEditPrompt": "Edit target: this single photo of espresso cleaning accessories. Preserve the white unbranded canister, both black cleaning brushes, both metal baskets, stone counter, camera and sunlight exactly. Change ONLY the folded charcoal microfibre towel: make the whole folded towel about15% smaller, move it slightly left/down, so its FULL contour including all four corners lies completely within the image with at least45px clear margin on right and top. No clipped towel edge, no added objects or labels. Maintain natural realistic cloth texture and shadow. Output square1500x1500 nearest native resolution.",
+  "careEditSource": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-bee03a2e-3ed3-4de0-9efa-3db67795e6e5.png",
+  "references": [
+    "MSK-Servis.png",
+    "public/images/premium/product.webp"
+  ],
+  "common": "Generate ONE independent photorealistic commercial photograph, not a collage and not a webpage. Input1 is the approved full page design reference: extract only the scene specified below as composition guidance. Do NOT reproduce any website text, UI, navigation or borders. Input2 is the real approved product identity: rectangular brushed stainless MSK with black sidewalls and glossy black fascia, EXACTLY THREE ivory square switches, blue central timer, TWO black end knobs, TWO circular recessed high brewing groups, ONE low-left round gauge, TWO complete curved steam wands with ribbed black grips, perforated tray, mesh top and short round feet. Preserve construction and hardware whenever machine visible. Natural physical geometry and materials, high native detail, no plastic skin or artifacts, no watermark. ",
+  "jobs": [
+    [
+      "hero",
+      "Recreate ONLY the top photographic banner: ONE landscape photo approximately 2880x1240. An entire MSK espresso machine on a dark reflective steel service bench, almost frontal slightly from right. Machine at x47%-87%, y13%-87%, all four feet, tray and both wands in frame. A male technician at far right edge, only dark workshirt torso and TWO black nitrile-gloved hands visible, carefully wiping the right steam wand with a grey microfiber cloth. Natural anatomically correct grip, no extra hands, no detached parts. A loose chrome portafilter with black handle and a small tool lie on bench at bottom right. Left43% empty almost-black studio background for white HTML headings. Workshop shelves and warm lamp glow behind right, restrained natural neutral silver metal, premium cinematic real commercial photograph. Whole machine securely on bench."
+    ],
+    [
+      "manual",
+      "Recreate ONLY the illustration photograph beside instruction section: ONE square-ish landscape photograph approximately 1500x1400. A thick blank warm ivory unbranded paper booklet on a warm grey stone tabletop seen overhead obliquely. On cover is ONLY an elegant precise pencil line illustration of the identical MSK espresso machine from input2, correct 3 square switches, two end knobs, two groups, gauge and two wands, all machine in drawing intact. No words or document title, no fabricated certificate, no instructional text. A black pen lies diagonally to left of booklet, partial loose chrome portafilter basket at top right. Strong natural side daylight, soft shadows and tactile ivory paper, warm-neutral editorial still life."
+    ],
+    [
+      "parts",
+      "Recreate ONLY the wide macro photograph for spare parts and repair: ONE landscape 1920x820. Extreme close view of clean brass espresso machine valve fitting, copper piping, and hexagonal threaded union. One adult technician's black nitrile gloved hand enters from right naturally holding a steel open-ended spanner fitted around the hex nut. Correct plausible grip and one physical wrench, realistic metal geometry, shallow photographic depth of field, warm restrained highlights, dark background. Do not invent text or marks. Composition tightly focused on union at center-left and wrench across center-right, no face or extra hands."
+    ],
+    [
+      "loan",
+      "Recreate ONLY the wide photograph for replacement equipment: ONE landscape 1920x820. Two complete identical MSK espresso machines from input2 on a dark stainless service workshop counter receding diagonally from foreground left to background right. Main machine occupies left two thirds, front control bar and both steam wands intact; second machine fully recognizable in background. Keep top/tray/feet of primary machine in frame with 5% safe margins, high circular groups and correctly placed gauge, 3 ivory switches and two black end knobs. Warm workshop lighting and soft brown-black shelving, clean real stainless reflections, premium photographic detail, no people, no added lettering or overlay."
+    ],
+    [
+      "care",
+      "Recreate ONLY the care accessories still life photo: ONE square 1500x1500 image. Warm grey stone countertop in natural side daylight. A plain white cylindrical unbranded cleaning canister at top left, folded textured charcoal microfiber cloth top right, TWO narrow black espresso group cleaning brushes diagonally along left/bottom, TWO polished round stainless filter baskets resting separately lower center/right. Simple authentic accessories, every object intact inside frame, generous margin, no logos or labels, no coffee machine, no imaginary product labels. Premium restrained editorial still life, realistic reflections and shadows."
+    ],
+    [
+      "technician",
+      "Recreate ONLY regional service partnership photo: ONE landscape 1600x1200. Real male coffee technician aged35-45 with natural short brown hair and light stubble, dark navy cotton workshirt, crouching at right beside an opened espresso machine at left. Focused candid face in side profile, anatomically natural TWO hands holding screwdriver and stabilizing one brass fitting in exposed service compartment. Hands fully coherent, five fingers per hand with natural bending, no duplicated fingers, no floating tools. Stainless original MSK casing and black side edge visible, workshop softly out of focus with window light from left. Close editorial documentary photo, tasteful warm neutral grading, exact physical tool contact and realistic metallic pipes, no text or watermark."
+    ]
+  ],
+  "sources": {
+    "hero": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-108bc77c-ec74-43fa-b467-e123fa4c468d.png",
+    "manual": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-23f3b29f-5441-4316-8cb0-94337c86dcc3.png",
+    "parts": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-6eb68191-b273-4a48-9aca-3839d848cc8e.png",
+    "loan": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-4b7c564d-0f2b-46ae-bb8b-1f2ed308d766.png",
+    "care": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-68015161-7f86-41cd-af11-287e8185931e.png",
+    "technician": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-23acab45-6d14-4fca-8e19-f965ceeb0e30.png"
+  }
+}

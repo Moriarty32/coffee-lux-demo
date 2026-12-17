@@ -1,0 +1,237 @@
+{
+  "hero": {
+    "master": "assets/service-2026-12-17/hero.png",
+    "width": 1913,
+    "height": 822,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 206,
+        "bytes": 8624
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 344,
+        "bytes": 19182
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 516,
+        "bytes": 37484
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 688,
+        "bytes": 59198
+      },
+      {
+        "file": "hero-1913.webp",
+        "width": 1913,
+        "height": 822,
+        "bytes": 77728
+      }
+    ]
+  },
+  "manual": {
+    "master": "assets/service-2026-12-17/manual.png",
+    "width": 1298,
+    "height": 1212,
+    "variants": [
+      {
+        "file": "manual-480.webp",
+        "width": 480,
+        "height": 448,
+        "bytes": 20560
+      },
+      {
+        "file": "manual-800.webp",
+        "width": 800,
+        "height": 747,
+        "bytes": 58662
+      },
+      {
+        "file": "manual-1200.webp",
+        "width": 1200,
+        "height": 1120,
+        "bytes": 124864
+      },
+      {
+        "file": "manual-1298.webp",
+        "width": 1298,
+        "height": 1212,
+        "bytes": 141090
+      }
+    ]
+  },
+  "parts": {
+    "master": "assets/service-2026-12-17/parts.png",
+    "width": 1919,
+    "height": 820,
+    "variants": [
+      {
+        "file": "parts-480.webp",
+        "width": 480,
+        "height": 205,
+        "bytes": 13562
+      },
+      {
+        "file": "parts-800.webp",
+        "width": 800,
+        "height": 342,
+        "bytes": 31342
+      },
+      {
+        "file": "parts-1200.webp",
+        "width": 1200,
+        "height": 513,
+        "bytes": 65378
+      },
+      {
+        "file": "parts-1600.webp",
+        "width": 1600,
+        "height": 684,
+        "bytes": 105768
+      },
+      {
+        "file": "parts-1919.webp",
+        "width": 1919,
+        "height": 820,
+        "bytes": 141052
+      }
+    ]
+  },
+  "loan": {
+    "master": "assets/service-2026-12-17/loan.png",
+    "width": 1919,
+    "height": 820,
+    "variants": [
+      {
+        "file": "loan-480.webp",
+        "width": 480,
+        "height": 205,
+        "bytes": 14830
+      },
+      {
+        "file": "loan-800.webp",
+        "width": 800,
+        "height": 342,
+        "bytes": 31242
+      },
+      {
+        "file": "loan-1200.webp",
+        "width": 1200,
+        "height": 513,
+        "bytes": 59254
+      },
+      {
+        "file": "loan-1600.webp",
+        "width": 1600,
+        "height": 684,
+        "bytes": 92134
+      },
+      {
+        "file": "loan-1919.webp",
+        "width": 1919,
+        "height": 820,
+        "bytes": 118064
+      }
+    ]
+  },
+  "care": {
+    "master": "assets/service-2026-12-17/care.png",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "file": "care-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 19806
+      },
+      {
+        "file": "care-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 62236
+      },
+      {
+        "file": "care-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 123756
+      },
+      {
+        "file": "care-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 132254
+      }
+    ]
+  },
+  "technician": {
+    "master": "assets/service-2026-12-17/technician.png",
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "technician-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 19352
+      },
+      {
+        "file": "technician-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 40120
+      },
+      {
+        "file": "technician-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 73584
+      },
+      {
+        "file": "technician-1448.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 93886
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/service-2026-12-17/hero.png",
+    "width": 1313,
+    "height": 822,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 301,
+        "bytes": 15990
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 501,
+        "bytes": 35866
+      },
+      {
+        "file": "hero-mobile-1200.webp",
+        "width": 1200,
+        "height": 751,
+        "bytes": 67352
+      },
+      {
+        "file": "hero-mobile-1313.webp",
+        "width": 1313,
+        "height": 822,
+        "bytes": 78176
+      }
+    ]
+  }
+}

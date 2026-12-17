@@ -48,6 +48,7 @@ export const svg = (name, size = 20) => {
     external: '<path d="M6 18 18 6M6 6h12v12"/>',
     copy: '<rect x="8" y="8" width="12" height="13" rx="1"/><path d="M15 8V3H3v13h5"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/>',
+    pin: '<path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>',
     clock: '<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
   };
   return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]}</svg>`;
@@ -88,7 +89,7 @@ function nav(prefix, current) {
 }
 function header(prefix, route, notFound = false) {
   return `<header class="site-header">
-   <div class="topline"><div class="frame"><a href="${phone.uri}">${!notFound && ['kontakty','partneram','oborudovanie',''].includes(route) ? svg('phone',14) : ''}${phone.display}</a><span>${!notFound && ['kontakty','partneram','oborudovanie',''].includes(route) ? svg('clock',14) : ''}${hours}</span></div></div>
+   <div class="topline"><div class="frame"><a href="${phone.uri}">${!notFound && ['kontakty','partneram','oborudovanie','servis',''].includes(route) ? svg('phone',14) : ''}${phone.display}</a><span>${!notFound && ['kontakty','partneram','oborudovanie','servis',''].includes(route) ? svg('clock',14) : ''}${hours}</span></div></div>
    <div class="frame header-main">
     <a class="brand" href="${prefix}" aria-label="МСК — главная"><img src="${prefix}brand/msk-wordmark-160.webp" srcset="${prefix}brand/msk-wordmark-160.webp 160w, ${prefix}brand/msk-wordmark-320.webp 320w, ${prefix}brand/msk-wordmark-480.webp 480w" sizes="(max-width: 360px) 105px, (max-width: 1060px) 130px, 154px" width="800" height="274" alt="МСК — кофемашины"></a>
     <nav class="primary-nav" aria-label="Главное меню">${nav(prefix, route)}</nav>
@@ -169,7 +170,7 @@ export function documentPage(route, { title, description, art = 'flagship', cont
 <link rel="apple-touch-icon" href="${prefix}brand/msk-favicon-180.png" sizes="180x180">
 <link rel="manifest" href="${prefix}site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="МСК">
-<link rel="stylesheet" href="${prefix}premium.css">${route === 'kontakty' ? `\n<link rel="stylesheet" href="${prefix}contacts.css">` : route === 'oborudovanie' ? `\n<link rel="stylesheet" href="${prefix}equipment.css">` : route === 'partneram' ? `\n<link rel="stylesheet" href="${prefix}partners.css">` : route === '' && !notFound ? `\n<link rel="stylesheet" href="${prefix}home.css">` : ''}
+<link rel="stylesheet" href="${prefix}premium.css">${route === 'kontakty' ? `\n<link rel="stylesheet" href="${prefix}contacts.css">` : route === 'servis' ? `\n<link rel="stylesheet" href="${prefix}service.css">` : route === 'oborudovanie' ? `\n<link rel="stylesheet" href="${prefix}equipment.css">` : route === 'partneram' ? `\n<link rel="stylesheet" href="${prefix}partners.css">` : route === '' && !notFound ? `\n<link rel="stylesheet" href="${prefix}home.css">` : ''}
 <script type="module" src="${prefix}premium.js"></script>
 <script type="application/ld+json">${structuredData(route)}</script>
 </head><body data-page="${route || 'home'}">

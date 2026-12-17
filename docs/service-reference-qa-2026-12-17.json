@@ -1,0 +1,1465 @@
+{
+  "pdf": {
+    "status": 200,
+    "type": "application/pdf",
+    "signature": "%PDF-"
+  },
+  "servicePhone": true,
+  "widths": [
+    {
+      "width": 320,
+      "height": 12214,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 778
+        },
+        {
+          "id": "support",
+          "y": 947,
+          "height": 840
+        },
+        {
+          "id": "documents",
+          "y": 1787,
+          "height": 1017
+        },
+        {
+          "id": "warranty",
+          "y": 2804,
+          "height": 1207
+        },
+        {
+          "id": "process",
+          "y": 4011,
+          "height": 1213
+        },
+        {
+          "id": "service-address",
+          "y": 5224,
+          "height": 682
+        },
+        {
+          "id": "parts",
+          "y": 5906,
+          "height": 942
+        },
+        {
+          "id": "care",
+          "y": 6848,
+          "height": 959
+        },
+        {
+          "id": "care-products",
+          "y": 7807,
+          "height": 1417
+        },
+        {
+          "id": "faq",
+          "y": 9224,
+          "height": 779
+        },
+        {
+          "id": "service-partners",
+          "y": 10003,
+          "height": 719
+        },
+        {
+          "id": "contacts",
+          "y": 10722,
+          "height": 766
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 11611,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 716
+        },
+        {
+          "id": "support",
+          "y": 885,
+          "height": 761
+        },
+        {
+          "id": "documents",
+          "y": 1646,
+          "height": 998
+        },
+        {
+          "id": "warranty",
+          "y": 2644,
+          "height": 1157
+        },
+        {
+          "id": "process",
+          "y": 3801,
+          "height": 1166
+        },
+        {
+          "id": "service-address",
+          "y": 4967,
+          "height": 585
+        },
+        {
+          "id": "parts",
+          "y": 5552,
+          "height": 898
+        },
+        {
+          "id": "care",
+          "y": 6450,
+          "height": 983
+        },
+        {
+          "id": "care-products",
+          "y": 7433,
+          "height": 1387
+        },
+        {
+          "id": "faq",
+          "y": 8820,
+          "height": 700
+        },
+        {
+          "id": "service-partners",
+          "y": 9520,
+          "height": 724
+        },
+        {
+          "id": "contacts",
+          "y": 10244,
+          "height": 665
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 11670,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 725
+        },
+        {
+          "id": "support",
+          "y": 894,
+          "height": 761
+        },
+        {
+          "id": "documents",
+          "y": 1656,
+          "height": 1030
+        },
+        {
+          "id": "warranty",
+          "y": 2686,
+          "height": 1136
+        },
+        {
+          "id": "process",
+          "y": 3822,
+          "height": 1166
+        },
+        {
+          "id": "service-address",
+          "y": 4988,
+          "height": 585
+        },
+        {
+          "id": "parts",
+          "y": 5572,
+          "height": 904
+        },
+        {
+          "id": "care",
+          "y": 6477,
+          "height": 992
+        },
+        {
+          "id": "care-products",
+          "y": 7469,
+          "height": 1394
+        },
+        {
+          "id": "faq",
+          "y": 8863,
+          "height": 700
+        },
+        {
+          "id": "service-partners",
+          "y": 9562,
+          "height": 729
+        },
+        {
+          "id": "contacts",
+          "y": 10291,
+          "height": 676
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 11625,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 735
+        },
+        {
+          "id": "support",
+          "y": 904,
+          "height": 761
+        },
+        {
+          "id": "documents",
+          "y": 1665,
+          "height": 1044
+        },
+        {
+          "id": "warranty",
+          "y": 2709,
+          "height": 1146
+        },
+        {
+          "id": "process",
+          "y": 3855,
+          "height": 1124
+        },
+        {
+          "id": "service-address",
+          "y": 4980,
+          "height": 585
+        },
+        {
+          "id": "parts",
+          "y": 5564,
+          "height": 917
+        },
+        {
+          "id": "care",
+          "y": 6482,
+          "height": 948
+        },
+        {
+          "id": "care-products",
+          "y": 7430,
+          "height": 1409
+        },
+        {
+          "id": "faq",
+          "y": 8839,
+          "height": 700
+        },
+        {
+          "id": "service-partners",
+          "y": 9538,
+          "height": 740
+        },
+        {
+          "id": "contacts",
+          "y": 10279,
+          "height": 688
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "height": 11513,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 694
+        },
+        {
+          "id": "support",
+          "y": 863,
+          "height": 720
+        },
+        {
+          "id": "documents",
+          "y": 1583,
+          "height": 1066
+        },
+        {
+          "id": "warranty",
+          "y": 2649,
+          "height": 1137
+        },
+        {
+          "id": "process",
+          "y": 3786,
+          "height": 1104
+        },
+        {
+          "id": "service-address",
+          "y": 4889,
+          "height": 559
+        },
+        {
+          "id": "parts",
+          "y": 5449,
+          "height": 912
+        },
+        {
+          "id": "care",
+          "y": 6361,
+          "height": 936
+        },
+        {
+          "id": "care-products",
+          "y": 7297,
+          "height": 1392
+        },
+        {
+          "id": "faq",
+          "y": 8689,
+          "height": 700
+        },
+        {
+          "id": "service-partners",
+          "y": 9388,
+          "height": 758
+        },
+        {
+          "id": "contacts",
+          "y": 10146,
+          "height": 707
+        }
+      ]
+    },
+    {
+      "width": 480,
+      "height": 11392,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 707
+        },
+        {
+          "id": "support",
+          "y": 876,
+          "height": 669
+        },
+        {
+          "id": "documents",
+          "y": 1545,
+          "height": 996
+        },
+        {
+          "id": "warranty",
+          "y": 2541,
+          "height": 1100
+        },
+        {
+          "id": "process",
+          "y": 3642,
+          "height": 1008
+        },
+        {
+          "id": "service-address",
+          "y": 4649,
+          "height": 563
+        },
+        {
+          "id": "parts",
+          "y": 5212,
+          "height": 943
+        },
+        {
+          "id": "care",
+          "y": 6155,
+          "height": 976
+        },
+        {
+          "id": "care-products",
+          "y": 7131,
+          "height": 1433
+        },
+        {
+          "id": "faq",
+          "y": 8564,
+          "height": 670
+        },
+        {
+          "id": "service-partners",
+          "y": 9234,
+          "height": 782
+        },
+        {
+          "id": "contacts",
+          "y": 10016,
+          "height": 761
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 12043,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 923
+        },
+        {
+          "id": "support",
+          "y": 1092,
+          "height": 576
+        },
+        {
+          "id": "documents",
+          "y": 1668,
+          "height": 1239
+        },
+        {
+          "id": "warranty",
+          "y": 2908,
+          "height": 1108
+        },
+        {
+          "id": "process",
+          "y": 4016,
+          "height": 912
+        },
+        {
+          "id": "service-address",
+          "y": 4928,
+          "height": 546
+        },
+        {
+          "id": "parts",
+          "y": 5474,
+          "height": 1098
+        },
+        {
+          "id": "care",
+          "y": 6572,
+          "height": 975
+        },
+        {
+          "id": "care-products",
+          "y": 7547,
+          "height": 1301
+        },
+        {
+          "id": "faq",
+          "y": 8848,
+          "height": 670
+        },
+        {
+          "id": "service-partners",
+          "y": 9518,
+          "height": 933
+        },
+        {
+          "id": "contacts",
+          "y": 10451,
+          "height": 976
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 12456,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 110,
+          "height": 1086
+        },
+        {
+          "id": "support",
+          "y": 1293,
+          "height": 576
+        },
+        {
+          "id": "documents",
+          "y": 1869,
+          "height": 1479
+        },
+        {
+          "id": "warranty",
+          "y": 3348,
+          "height": 1108
+        },
+        {
+          "id": "process",
+          "y": 4456,
+          "height": 885
+        },
+        {
+          "id": "service-address",
+          "y": 5341,
+          "height": 546
+        },
+        {
+          "id": "parts",
+          "y": 5886,
+          "height": 1318
+        },
+        {
+          "id": "care",
+          "y": 7204,
+          "height": 843
+        },
+        {
+          "id": "care-products",
+          "y": 8047,
+          "height": 1291
+        },
+        {
+          "id": "faq",
+          "y": 9338,
+          "height": 670
+        },
+        {
+          "id": "service-partners",
+          "y": 10008,
+          "height": 1125
+        },
+        {
+          "id": "contacts",
+          "y": 11133,
+          "height": 789
+        }
+      ]
+    },
+    {
+      "width": 1101,
+      "height": 8194,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 620
+        },
+        {
+          "id": "support",
+          "y": 839,
+          "height": 522
+        },
+        {
+          "id": "documents",
+          "y": 1361,
+          "height": 648
+        },
+        {
+          "id": "warranty",
+          "y": 2009,
+          "height": 732
+        },
+        {
+          "id": "process",
+          "y": 2741,
+          "height": 720
+        },
+        {
+          "id": "service-address",
+          "y": 3462,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 3894,
+          "height": 710
+        },
+        {
+          "id": "care",
+          "y": 4604,
+          "height": 796
+        },
+        {
+          "id": "care-products",
+          "y": 5400,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6235,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 6842,
+          "height": 447
+        },
+        {
+          "id": "contacts",
+          "y": 7288,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1200,
+      "height": 8166,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 620
+        },
+        {
+          "id": "support",
+          "y": 839,
+          "height": 494
+        },
+        {
+          "id": "documents",
+          "y": 1333,
+          "height": 648
+        },
+        {
+          "id": "warranty",
+          "y": 1981,
+          "height": 732
+        },
+        {
+          "id": "process",
+          "y": 2713,
+          "height": 671
+        },
+        {
+          "id": "service-address",
+          "y": 3384,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 3816,
+          "height": 729
+        },
+        {
+          "id": "care",
+          "y": 4545,
+          "height": 796
+        },
+        {
+          "id": "care-products",
+          "y": 5341,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6176,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 6783,
+          "height": 477
+        },
+        {
+          "id": "contacts",
+          "y": 7260,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 8183,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 620
+        },
+        {
+          "id": "support",
+          "y": 839,
+          "height": 505
+        },
+        {
+          "id": "documents",
+          "y": 1344,
+          "height": 690
+        },
+        {
+          "id": "warranty",
+          "y": 2033,
+          "height": 755
+        },
+        {
+          "id": "process",
+          "y": 2789,
+          "height": 635
+        },
+        {
+          "id": "service-address",
+          "y": 3424,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 3856,
+          "height": 755
+        },
+        {
+          "id": "care",
+          "y": 4611,
+          "height": 734
+        },
+        {
+          "id": "care-products",
+          "y": 5345,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6180,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 6787,
+          "height": 490
+        },
+        {
+          "id": "contacts",
+          "y": 7277,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 8168,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 620
+        },
+        {
+          "id": "support",
+          "y": 839,
+          "height": 505
+        },
+        {
+          "id": "documents",
+          "y": 1344,
+          "height": 648
+        },
+        {
+          "id": "warranty",
+          "y": 1992,
+          "height": 755
+        },
+        {
+          "id": "process",
+          "y": 2747,
+          "height": 635
+        },
+        {
+          "id": "service-address",
+          "y": 3382,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 3814,
+          "height": 772
+        },
+        {
+          "id": "care",
+          "y": 4586,
+          "height": 718
+        },
+        {
+          "id": "care-products",
+          "y": 5304,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6138,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 6745,
+          "height": 516
+        },
+        {
+          "id": "contacts",
+          "y": 7262,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 8176,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 620
+        },
+        {
+          "id": "support",
+          "y": 839,
+          "height": 505
+        },
+        {
+          "id": "documents",
+          "y": 1344,
+          "height": 648
+        },
+        {
+          "id": "warranty",
+          "y": 1992,
+          "height": 755
+        },
+        {
+          "id": "process",
+          "y": 2747,
+          "height": 635
+        },
+        {
+          "id": "service-address",
+          "y": 3382,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 3814,
+          "height": 757
+        },
+        {
+          "id": "care",
+          "y": 4571,
+          "height": 718
+        },
+        {
+          "id": "care-products",
+          "y": 5289,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6124,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 6731,
+          "height": 539
+        },
+        {
+          "id": "contacts",
+          "y": 7270,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1536,
+      "height": 8213,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 620
+        },
+        {
+          "id": "support",
+          "y": 839,
+          "height": 505
+        },
+        {
+          "id": "documents",
+          "y": 1344,
+          "height": 686
+        },
+        {
+          "id": "warranty",
+          "y": 2029,
+          "height": 755
+        },
+        {
+          "id": "process",
+          "y": 2784,
+          "height": 635
+        },
+        {
+          "id": "service-address",
+          "y": 3420,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 3852,
+          "height": 757
+        },
+        {
+          "id": "care",
+          "y": 4609,
+          "height": 718
+        },
+        {
+          "id": "care-products",
+          "y": 5327,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6161,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 6768,
+          "height": 539
+        },
+        {
+          "id": "contacts",
+          "y": 7307,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 8564,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 800
+        },
+        {
+          "id": "support",
+          "y": 1019,
+          "height": 505
+        },
+        {
+          "id": "documents",
+          "y": 1524,
+          "height": 857
+        },
+        {
+          "id": "warranty",
+          "y": 2380,
+          "height": 755
+        },
+        {
+          "id": "process",
+          "y": 3135,
+          "height": 635
+        },
+        {
+          "id": "service-address",
+          "y": 3771,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 4203,
+          "height": 757
+        },
+        {
+          "id": "care",
+          "y": 4960,
+          "height": 718
+        },
+        {
+          "id": "care-products",
+          "y": 5678,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6512,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 7119,
+          "height": 539
+        },
+        {
+          "id": "contacts",
+          "y": 7658,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 8943,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 800
+        },
+        {
+          "id": "support",
+          "y": 1019,
+          "height": 505
+        },
+        {
+          "id": "documents",
+          "y": 1524,
+          "height": 1143
+        },
+        {
+          "id": "warranty",
+          "y": 2666,
+          "height": 755
+        },
+        {
+          "id": "process",
+          "y": 3421,
+          "height": 635
+        },
+        {
+          "id": "service-address",
+          "y": 4057,
+          "height": 432
+        },
+        {
+          "id": "parts",
+          "y": 4489,
+          "height": 757
+        },
+        {
+          "id": "care",
+          "y": 5246,
+          "height": 811
+        },
+        {
+          "id": "care-products",
+          "y": 6056,
+          "height": 835
+        },
+        {
+          "id": "faq",
+          "y": 6891,
+          "height": 607
+        },
+        {
+          "id": "service-partners",
+          "y": 7498,
+          "height": 539
+        },
+        {
+          "id": "contacts",
+          "y": 8037,
+          "height": 522
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "menuOpened": true,
+  "menuClosed": true,
+  "faqs": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "focus": {
+    "class": "skip",
+    "outline": "solid"
+  },
+  "skip": true,
+  "regression": [
+    {
+      "route": "",
+      "serviceCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kontakty",
+      "serviceCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kofemashina",
+      "serviceCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "oborudovanie",
+      "serviceCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "partneram",
+      "serviceCssAbsent": true,
+      "overflow": false
+    }
+  ],
+  "preservation": {
+    "seoUnchanged": true,
+    "missingTexts": [],
+    "removedLinks": [],
+    "h1Unchanged": true,
+    "faqCount": 6,
+    "headingsUnchanged": true,
+    "removedIds": [],
+    "formCounts": [
+      0,
+      0
+    ]
+  },
+  "lighthouse": {
+    "version": "13.9.0",
+    "url": "http://127.0.0.1:4173/servis/",
+    "labOnly": true,
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66
+    },
+    "metrics": {
+      "largest-contentful-paint": 1578.9867999999997,
+      "cumulative-layout-shift": 0.0004539246225683702,
+      "total-blocking-time": 0
+    },
+    "seoLimitation": "Existing demo noindex,nofollow policy retained.",
+    "inp": "Not measured; no field data."
+  },
+  "reference": {
+    "file": "MSK-Servis.png",
+    "width": 1440,
+    "height": 8122
+  },
+  "visualPasses": [
+    "1: composition; section rhythm, full bleed imagery and contents inventory",
+    "2: detail; recompose hero away from text, fix towel edge, heading wraps and mobile table",
+    "3: sixteen widths and interactions; remove320px overflow and1101px heading overlap"
+  ],
+  "media": {
+    "hero": {
+      "master": "assets/service-2026-12-17/hero.png",
+      "width": 1913,
+      "height": 822,
+      "variants": [
+        {
+          "file": "hero-480.webp",
+          "width": 480,
+          "height": 206,
+          "bytes": 8624
+        },
+        {
+          "file": "hero-800.webp",
+          "width": 800,
+          "height": 344,
+          "bytes": 19182
+        },
+        {
+          "file": "hero-1200.webp",
+          "width": 1200,
+          "height": 516,
+          "bytes": 37484
+        },
+        {
+          "file": "hero-1600.webp",
+          "width": 1600,
+          "height": 688,
+          "bytes": 59198
+        },
+        {
+          "file": "hero-1913.webp",
+          "width": 1913,
+          "height": 822,
+          "bytes": 77728
+        }
+      ]
+    },
+    "manual": {
+      "master": "assets/service-2026-12-17/manual.png",
+      "width": 1298,
+      "height": 1212,
+      "variants": [
+        {
+          "file": "manual-480.webp",
+          "width": 480,
+          "height": 448,
+          "bytes": 20560
+        },
+        {
+          "file": "manual-800.webp",
+          "width": 800,
+          "height": 747,
+          "bytes": 58662
+        },
+        {
+          "file": "manual-1200.webp",
+          "width": 1200,
+          "height": 1120,
+          "bytes": 124864
+        },
+        {
+          "file": "manual-1298.webp",
+          "width": 1298,
+          "height": 1212,
+          "bytes": 141090
+        }
+      ]
+    },
+    "parts": {
+      "master": "assets/service-2026-12-17/parts.png",
+      "width": 1919,
+      "height": 820,
+      "variants": [
+        {
+          "file": "parts-480.webp",
+          "width": 480,
+          "height": 205,
+          "bytes": 13562
+        },
+        {
+          "file": "parts-800.webp",
+          "width": 800,
+          "height": 342,
+          "bytes": 31342
+        },
+        {
+          "file": "parts-1200.webp",
+          "width": 1200,
+          "height": 513,
+          "bytes": 65378
+        },
+        {
+          "file": "parts-1600.webp",
+          "width": 1600,
+          "height": 684,
+          "bytes": 105768
+        },
+        {
+          "file": "parts-1919.webp",
+          "width": 1919,
+          "height": 820,
+          "bytes": 141052
+        }
+      ]
+    },
+    "loan": {
+      "master": "assets/service-2026-12-17/loan.png",
+      "width": 1919,
+      "height": 820,
+      "variants": [
+        {
+          "file": "loan-480.webp",
+          "width": 480,
+          "height": 205,
+          "bytes": 14830
+        },
+        {
+          "file": "loan-800.webp",
+          "width": 800,
+          "height": 342,
+          "bytes": 31242
+        },
+        {
+          "file": "loan-1200.webp",
+          "width": 1200,
+          "height": 513,
+          "bytes": 59254
+        },
+        {
+          "file": "loan-1600.webp",
+          "width": 1600,
+          "height": 684,
+          "bytes": 92134
+        },
+        {
+          "file": "loan-1919.webp",
+          "width": 1919,
+          "height": 820,
+          "bytes": 118064
+        }
+      ]
+    },
+    "care": {
+      "master": "assets/service-2026-12-17/care.png",
+      "width": 1254,
+      "height": 1254,
+      "variants": [
+        {
+          "file": "care-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 19806
+        },
+        {
+          "file": "care-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 62236
+        },
+        {
+          "file": "care-1200.webp",
+          "width": 1200,
+          "height": 1200,
+          "bytes": 123756
+        },
+        {
+          "file": "care-1254.webp",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 132254
+        }
+      ]
+    },
+    "technician": {
+      "master": "assets/service-2026-12-17/technician.png",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "file": "technician-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 19352
+        },
+        {
+          "file": "technician-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 40120
+        },
+        {
+          "file": "technician-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 73584
+        },
+        {
+          "file": "technician-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 93886
+        }
+      ]
+    },
+    "hero-mobile": {
+      "master": "assets/service-2026-12-17/hero.png",
+      "width": 1313,
+      "height": 822,
+      "variants": [
+        {
+          "file": "hero-mobile-480.webp",
+          "width": 480,
+          "height": 301,
+          "bytes": 15990
+        },
+        {
+          "file": "hero-mobile-800.webp",
+          "width": 800,
+          "height": 501,
+          "bytes": 35866
+        },
+        {
+          "file": "hero-mobile-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 67352
+        },
+        {
+          "file": "hero-mobile-1313.webp",
+          "width": 1313,
+          "height": 822,
+          "bytes": 78176
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Generated photographs differ in fine details from reference.",
+    "Chromium tested; physical iPhone and Safari not tested.",
+    "Phone links checked without making real calls.",
+    "The manual image is a decorative illustration; original PDF specifications link and instruction request route retained."
+  ]
+}
