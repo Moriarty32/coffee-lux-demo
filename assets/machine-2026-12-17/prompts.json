@@ -1,0 +1,117 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "extractionEditPrompt": "Edit target is this premium photo of two espresso cups under MSK groups. Keep the SAME two cups, two actual portafilters/groups, espresso streams, tray and realistic warm-neutral lighting. Recompose into a WIDER PANORAMIC photo with exact aspect ratio2.1:1, target2100x1000 or nearest maximum native. Widen the scene left and right with matching brushed steel and tray, pull back slightly, preserving natural proportions and both cups ENTIRELY within frame including handles and bases, with at least7% margin above cup rims and below bases. Do not crop or stretch cups. Upper machine fascia not needed. No extra cups, hands, labels, text or UI. Crisp authentic metal and crema, preserve original machine identity.",
+  "extractionEditSource": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-f2426196-4c52-4d8c-8a44-6f275aa4fb6e.png",
+  "milkEditPrompt": "Edit target is the barista steaming milk photo. Preserve machine, original wand, ONE real hand holding the handle, realistic fingers, lighting, chrome and overall visual style. Recompose only the pitcher and hand slightly smaller and upward, so the ENTIRE stainless pitcher including its curved bottom/base is visible inside the frame, with at least40px margin below it and on right. Keep steam wand naturally inside milk, hand gripping handle anatomically coherent. No cropped pitcher bottom, no second hand, no added text. Wider contextual crop, same panoramic ratio approximately1881x836, high native detail.",
+  "milkEditSource": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-32d99bcd-f60c-4c24-91d3-75149836d2fc.png",
+  "initialFullPageInputRejected": "invalid_image_file; retried with individual section crops",
+  "reference": "MSK-Kofemashina.png",
+  "identity": "public/images/premium/product.webp",
+  "referenceCrops": "output/playwright/machine-reference/reference-crops.json",
+  "common": "Generate ONE independent high quality photorealistic commercial photograph (not a collage/webpage). Input1 is the relevant section crop of the approved page: use ONLY the specified photograph from its relevant block as composition reference; do not generate website/UI/text/headings/buttons/borders. Input2 is approved exact MSK product identity. Preserve rectangular brushed steel front, black sidewalls, glossy black fascia with EXACTLY THREE ivory square switches, central blue timer, TWO black end knobs, TWO recessed high circular brewing groups, ONE low-left round gauge, TWO complete curved metal steam wands with ribbed black grips, perforated tray, mesh top, original round feet. Whenever complete machine is shown, preserve all original physical hardware, no redesign. Natural silver metal, warm-neutral premium brand color, physically accurate reflections and contacts, no plastic skin or impossible geometry, no watermark. ",
+  "jobs": [
+    [
+      "hero",
+      "Recreate ONLY the top photographic banner: ONE landscape photo approximately2880x1340. Complete exact MSK from input2 on a reflective dark brushed steel countertop. Machine entirely at x47%-95%, y12%-89%, all mesh top, both end knobs, THREE ivory square switches and central blue timer, BOTH group heads and wands, low-left gauge, tray and feet intact. Camera nearly frontal slightly from right. Left43% is empty nearly black negative space for white HTML text, no props or machine parts intruding there. Dramatic premium dark studio with one warm restrained softbox glow from right, natural silver metal, black backdrop, no cafe people or cups, realistic grounded feet/contact shadow. Keep full machine with safe margin on right and bottom."
+    ],
+    [
+      "extraction",
+      "Recreate ONLY upper photo of two groups extracting espresso. ONE landscape1800x1000, close frontal view of EXACT machine's two high round brewing groups with two complete black handled chrome portafilters installed, each double-spout pouring two thin amber streams into ONE white ceramic espresso cup below it, TWO cups total resting securely on original perforated tray. Both cups and coffee streams fully visible, realistic crema, chrome, black handles point outwards left and right. Upper control fascia may sit outside this deliberate macro frame. Warm natural cafe lighting and restrained stainless texture, photorealistic coherent streams, no people, no added text."
+    ],
+    [
+      "milk",
+      "Recreate ONLY lower milk steaming photograph: ONE wide1800x800 close candid photo of EXACT MSK steel steam wand with original black ribbed grip inserted into a stainless milk pitcher. ONE real adult barista's right hand at right naturally grasps the pitcher handle, five plausible fingers and thumb, no extra hand. Pitcher whole inside frame, correct silver reflective surface, milk visible as glossy fine microfoam near rim, small realistic steam wisps, no overflow. Warm coffee shop bokeh behind, body of MSK partially visible left. No labels or watermark."
+    ],
+    [
+      "kit",
+      "Recreate ONLY the base accessories still life photo: ONE landscape1600x1200 top-down photograph on neutral warm-grey stone counter. Neatly arranged coiled braided steel water hose with brass couplings on LEFT, TWO original black handled chrome58mm portafilters at CENTER (one double-spout and one single-spout), one separate round stainless blind filter basket to their right, a small round metal hose clamp near bottom right of baskets, ONE black espresso group cleaning brush at far right. All items whole with 8% margin inside frame, no overlapping impossible objects, no hands or extra text, understated warm daylight, authentic stainless and rubber."
+    ],
+    [
+      "counter",
+      "Recreate ONLY installation preparation photograph: ONE landscape1800x1120. Entire exact MSK from input2 securely on a pale stone cafe counter, camera near-frontal slightly from right. Warm vertical timber panels behind at right, soft daylight from large window at left, a tasteful beige vase with fine botanical stems at left, TWO clean white cups on machine top tray, one espresso cup on saucer at front-right and stainless milk pitcher behind cup. Whole machine all feet/tray/top/wands in frame, premium restrained cafe, clear realistic grounded shadows, no people or captions."
+    ],
+    [
+      "heating",
+      "Recreate ONLY close steam detail photo for pre-shipment heating check: ONE landscape1500x900. The actual MSK stainless steam wand's curved tip entering from upper left, releasing a delicate natural plume of white steam toward lower right against dark charcoal backdrop. Realistic smooth metal tip and small steam openings, ribbed black grip partly visible top left, premium macro photography, neutral silver highlights, understated warmth, natural coherent vapor and soft depth of field. No hands, no coffee, no typography or watermark."
+    ],
+    [
+      "packed",
+      "Recreate ONLY the pre-shipment completeness photo: ONE landscape1500x900. Top-down professional studio photograph of TWO black handled chrome espresso portafilters, one round stainless blind filter basket and one black cleaning brush, each lying separately in fitted dark charcoal protective foam on a subtle wooden tray. Whole accessories inside frame with margin, correctly shaped58mm metal baskets and black handles, realistic foam cutouts and soft natural side light. Premium restrained product packing visual, no invented text, no documents or logos, no hands."
+    ],
+    [
+      "care",
+      "Recreate ONLY the large photo beside after-purchase support: ONE square1500x1500 image. Close view of a real adult coffee technician's TWO anatomically natural bare hands cleaning a chrome portafilter: right hand holds the black handle at lower right, left hand at upper center wipes the circular basket rim with a folded dark-grey microfiber cloth. All fingers plausible, no duplicated limbs, natural grip and actual contact between cloth and polished steel. Dark workshirt torso at far right, entire basket and most handle inside frame. The same MSK blurred behind on service bench, warm-neutral lighting, premium authentic documentary photo, no captions or watermark."
+    ],
+    [
+      "faq",
+      "Recreate ONLY the landscape pencil illustration photograph beside FAQ: ONE landscape1600x1100. A cream sketchbook opened flat on warm grey desk with an elegant detailed graphite perspective drawing of the EXACT MSK from input2 on left/center page, correct three square buttons, blue-display region as pencil rectangle, two end knobs, two groups, left gauge, two wands, tray and feet. Drawing complete in frame with generous paper margins. A black pen lies diagonally to RIGHT of sketchbook, small partial white espresso cup on saucer at upper right. No text or printed headings, not a technical manual, no dimensions or numbers added outside tiny product details. Warm restrained daylight and tactile paper texture."
+    ]
+  ],
+  "sources": {
+    "hero": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-8e4cde11-32bd-470e-801a-a562ac7c0c08.png",
+    "extraction": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-05c9b245-9c01-4d31-b498-36d7677a874a.png",
+    "milk": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-c43a1ade-ec0d-4a4c-ae32-1d6db97055c1.png",
+    "kit": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-fc019ca5-a613-4184-8e6a-8dc228ac4a8a.png",
+    "counter": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-6ae54348-3a94-42c1-bddb-2d8ea74577b3.png",
+    "heating": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-38cd16f8-e19a-4933-831d-ec9f18dfc6e3.png",
+    "packed": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-310d96a2-2aff-4773-9b0d-dda15f2c32ad.png",
+    "care": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-138503db-a4ac-4f9d-b9e1-7b2d9e853289.png",
+    "faq": "/home/e_bogomazov/.codex/generated_images/01a23627-f2a7-7001-8584-aa70869dcc0e/exec-f805668c-50f8-4392-90ed-9967135a6d39.png"
+  },
+  "cropBounds": {
+    "hero": [
+      0,
+      0,
+      1440,
+      805
+    ],
+    "extraction": [
+      0,
+      1702,
+      1440,
+      833
+    ],
+    "milk": [
+      0,
+      1702,
+      1440,
+      833
+    ],
+    "kit": [
+      0,
+      3607,
+      1440,
+      1221
+    ],
+    "counter": [
+      0,
+      6557,
+      1440,
+      1018
+    ],
+    "heating": [
+      0,
+      7575,
+      1440,
+      696
+    ],
+    "packed": [
+      0,
+      7575,
+      1440,
+      696
+    ],
+    "care": [
+      0,
+      10230,
+      1440,
+      685
+    ],
+    "faq": [
+      0,
+      10915,
+      1440,
+      1085
+    ]
+  }
+}

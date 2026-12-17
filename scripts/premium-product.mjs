@@ -1,3 +1,4 @@
+import { decorateMachine } from './machine-reference.mjs';
 import { decorateEquipment } from './equipment-reference.mjs';
 import { decorateHome } from './home-reference.mjs';
 import { partnerSummary, purchaseChoices, serviceRoutes, quickPurchase, delivery, orderSteps } from './marketing-components.mjs';
@@ -60,7 +61,7 @@ export const machine = {
   title: `Кофемашина ${site.modelName} — характеристики и цена ${retail}`,
   description: `МСК: две высокие группы, бойлер 10 л, полная мощность 3800 Вт. ${retail}, НДС включён. Комплектация и доставка по России.`,
   art: 'product',
-  content: hero(p, { art: 'product', title: 'Профессиональная кофемашина МСК для кофейни', intro: 'Две высокие группы, бойлер 10 л и ручное управление проливом. Для кофеен и формата «кофе с собой».', price: retail, note: 'НДС включён · Гарантия ' + site.warranty, action: call('Обсудить покупку') + textLink('Партнёрам', '../partneram/') }) +
+  content: decorateMachine(hero(p, { art: 'product', title: 'Профессиональная кофемашина МСК для кофейни', intro: 'Две высокие группы, бойлер 10 л и ручное управление проливом. Для кофеен и формата «кофе с собой».', price: retail, note: 'НДС включён · Гарантия ' + site.warranty, action: call('Обсудить покупку') + textLink('Партнёрам', '../partneram/') }) +
     sectionNav([['purchase','Покупка'], ['technology','Возможности'], ['complect','Комплектация'], ['specifications','Параметры'], ['installation','Установка'], ['faq','Вопросы']]) +
     quickPurchase() + technology(p) + gallery(p, undefined, 'МСК в деталях') +
     section(`${heading('Комплектация МСК', `МСК — ${retail} в базовой комплектации. НДС включён.`)}
@@ -80,7 +81,7 @@ export const machine = {
       ['Кто может купить машину?', 'Работаем с организациями, ИП и частными покупателями. Способ оформления и документы согласуем для вашей покупки.'],
       ['Есть ли рассрочка, аренда или лизинг?', installments + ' Возможны аренда и лизинг: срок, платежи и состав услуг обсуждаем индивидуально. Выкуп старого оборудования не предлагаем.'],
       ['Как изменить или отменить заказ?', 'Свяжитесь с нами по телефону. Порядок действий, возврата или обмена определяется условиями вашей покупки и применимыми требованиями законодательства.'],
-    ], 'Вопросы о МСК') + contact(p, 'Обсудим МСК для вашей кофейни'),
+    ], 'Вопросы о МСК') + contact(p, 'Обсудим МСК для вашей кофейни')),
 };
 
 const accessoryNote = 'Изображения — визуализации. Комплектацию, наличие, стоимость и условия поставки согласуем до заказа.';

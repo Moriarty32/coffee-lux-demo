@@ -1,0 +1,330 @@
+{
+  "hero": {
+    "master": "assets/machine-2026-12-17/hero.png",
+    "width": 1837,
+    "height": 856,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 224,
+        "bytes": 7934
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 373,
+        "bytes": 17694
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 559,
+        "bytes": 34490
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 746,
+        "bytes": 53906
+      },
+      {
+        "file": "hero-1837.webp",
+        "width": 1837,
+        "height": 856,
+        "bytes": 66364
+      }
+    ]
+  },
+  "extraction": {
+    "master": "assets/machine-2026-12-17/extraction.png",
+    "width": 1817,
+    "height": 866,
+    "variants": [
+      {
+        "file": "extraction-480.webp",
+        "width": 480,
+        "height": 229,
+        "bytes": 14352
+      },
+      {
+        "file": "extraction-800.webp",
+        "width": 800,
+        "height": 381,
+        "bytes": 31554
+      },
+      {
+        "file": "extraction-1200.webp",
+        "width": 1200,
+        "height": 572,
+        "bytes": 58476
+      },
+      {
+        "file": "extraction-1600.webp",
+        "width": 1600,
+        "height": 763,
+        "bytes": 89452
+      },
+      {
+        "file": "extraction-1817.webp",
+        "width": 1817,
+        "height": 866,
+        "bytes": 107296
+      }
+    ]
+  },
+  "milk": {
+    "master": "assets/machine-2026-12-17/milk.png",
+    "width": 1881,
+    "height": 836,
+    "variants": [
+      {
+        "file": "milk-480.webp",
+        "width": 480,
+        "height": 213,
+        "bytes": 14382
+      },
+      {
+        "file": "milk-800.webp",
+        "width": 800,
+        "height": 356,
+        "bytes": 29706
+      },
+      {
+        "file": "milk-1200.webp",
+        "width": 1200,
+        "height": 533,
+        "bytes": 54078
+      },
+      {
+        "file": "milk-1600.webp",
+        "width": 1600,
+        "height": 711,
+        "bytes": 79840
+      },
+      {
+        "file": "milk-1881.webp",
+        "width": 1881,
+        "height": 836,
+        "bytes": 100016
+      }
+    ]
+  },
+  "kit": {
+    "master": "assets/machine-2026-12-17/kit.png",
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "file": "kit-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 14464
+      },
+      {
+        "file": "kit-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 43340
+      },
+      {
+        "file": "kit-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 100648
+      },
+      {
+        "file": "kit-1448.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 138778
+      }
+    ]
+  },
+  "counter": {
+    "master": "assets/machine-2026-12-17/counter.png",
+    "width": 1588,
+    "height": 990,
+    "variants": [
+      {
+        "file": "counter-480.webp",
+        "width": 480,
+        "height": 299,
+        "bytes": 22112
+      },
+      {
+        "file": "counter-800.webp",
+        "width": 800,
+        "height": 499,
+        "bytes": 47074
+      },
+      {
+        "file": "counter-1200.webp",
+        "width": 1200,
+        "height": 748,
+        "bytes": 84816
+      },
+      {
+        "file": "counter-1588.webp",
+        "width": 1588,
+        "height": 990,
+        "bytes": 125508
+      }
+    ]
+  },
+  "heating": {
+    "master": "assets/machine-2026-12-17/heating.png",
+    "width": 1619,
+    "height": 971,
+    "variants": [
+      {
+        "file": "heating-480.webp",
+        "width": 480,
+        "height": 288,
+        "bytes": 4142
+      },
+      {
+        "file": "heating-800.webp",
+        "width": 800,
+        "height": 480,
+        "bytes": 7912
+      },
+      {
+        "file": "heating-1200.webp",
+        "width": 1200,
+        "height": 720,
+        "bytes": 13646
+      },
+      {
+        "file": "heating-1600.webp",
+        "width": 1600,
+        "height": 960,
+        "bytes": 19772
+      },
+      {
+        "file": "heating-1619.webp",
+        "width": 1619,
+        "height": 971,
+        "bytes": 20438
+      }
+    ]
+  },
+  "packed": {
+    "master": "assets/machine-2026-12-17/packed.png",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "file": "packed-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 20448
+      },
+      {
+        "file": "packed-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 72250
+      },
+      {
+        "file": "packed-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 183734
+      },
+      {
+        "file": "packed-1536.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 304366
+      }
+    ]
+  },
+  "care": {
+    "master": "assets/machine-2026-12-17/care.png",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "file": "care-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 20048
+      },
+      {
+        "file": "care-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 46528
+      },
+      {
+        "file": "care-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 82904
+      },
+      {
+        "file": "care-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 89176
+      }
+    ]
+  },
+  "faq": {
+    "master": "assets/machine-2026-12-17/faq.png",
+    "width": 1568,
+    "height": 1003,
+    "variants": [
+      {
+        "file": "faq-480.webp",
+        "width": 480,
+        "height": 307,
+        "bytes": 16708
+      },
+      {
+        "file": "faq-800.webp",
+        "width": 800,
+        "height": 512,
+        "bytes": 48844
+      },
+      {
+        "file": "faq-1200.webp",
+        "width": 1200,
+        "height": 768,
+        "bytes": 125938
+      },
+      {
+        "file": "faq-1568.webp",
+        "width": 1568,
+        "height": 1003,
+        "bytes": 202904
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/machine-2026-12-17/hero.png",
+    "width": 1157,
+    "height": 856,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 355,
+        "bytes": 16404
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 592,
+        "bytes": 37792
+      },
+      {
+        "file": "hero-mobile-1157.webp",
+        "width": 1157,
+        "height": 856,
+        "bytes": 66534
+      }
+    ]
+  }
+}

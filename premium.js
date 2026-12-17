@@ -207,6 +207,10 @@ function enhanceGallery(gallery) {
     event.preventDefault();
     show(index);
   }));
+  gallery.querySelectorAll('[data-gallery-step]').forEach(button => {
+    button.addEventListener('click', () => show(requested + Number(button.dataset.galleryStep)));
+    button.hidden = false;
+  });
   zoom.addEventListener('click', async event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !dialog.showModal) return;
     event.preventDefault();

@@ -1,0 +1,334 @@
+/* MSK-Kofemashina.png — loaded exclusively for /kofemashina/. */
+body[data-page="kofemashina"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
+body[data-page="kofemashina"] .site-header{border:0;}
+body[data-page="kofemashina"] .topline .frame{min-height:38px;}
+body[data-page="kofemashina"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
+body[data-page="kofemashina"] .header-main{min-height:94px;}
+body[data-page="kofemashina"] .primary-nav{gap:39px;}
+body[data-page="kofemashina"] .primary-nav a{font-size:16px;}
+body[data-page="kofemashina"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="kofemashina"] h2{font-size:52px;font-weight:700;}
+body[data-page="kofemashina"] h3{font-weight:700;}
+body[data-page="kofemashina"] .section-heading p{font-size:18px;}
+body[data-page="kofemashina"] .site-footer{padding-top:68px;}
+body[data-page="kofemashina"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
+body[data-page="kofemashina"] .footer-grid .brand{margin-bottom:18px;}
+body[data-page="kofemashina"] .footer-grid nav{grid-template-columns:1fr;}
+body[data-page="kofemashina"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
+body[data-page="kofemashina"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
+body[data-page="kofemashina"] .footer-legal{margin-top:36px;font-size:13px;}
+body[data-page="kofemashina"] .footer-legal a{font-size:13px;}
+/* Approved product page: existing content, native gallery and independent photographs. */
+.machine-photo,.equipment-photo{display:block;min-width:0;}
+.machine-photo img,.equipment-photo img{width:100%;height:auto;}
+.machine-hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:672px;padding:80px 0 56px;background:#090909;}
+.machine-hero>.machine-photo{position:absolute;inset:auto 0 0 auto;width:min(calc(100% - 80px),1714px);height:auto;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 12%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%);}
+.machine-hero>.machine-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#090909,transparent 24%);pointer-events:none;}
+.machine-hero .breadcrumbs{position:absolute;left:0;right:0;top:15px;color:#ddd;}
+.machine-hero .hero-grid{display:block;min-height:0;}
+.machine-hero .hero-copy{display:block;width:43%;max-width:570px;padding:0;}
+.machine-hero h1{font-size:56px;font-weight:650;line-height:1.08;letter-spacing:-.04em;text-wrap:initial;}
+.machine-hero .lead{font-size:20px;line-height:1.55;margin-top:26px;color:#ddd;max-width:48ch;}
+.machine-hero .price{font-size:48px;margin-top:32px;}
+.machine-hero .actions{margin-top:28px;gap:28px;}
+.machine-hero .note{font-size:15px;margin-top:28px;color:#ccc;}
+body[data-page="kofemashina"] .section-nav .frame{gap:0;}
+body[data-page="kofemashina"] .section-nav a{position:relative;min-height:86px;justify-content:center;flex:1;gap:16px;font-size:16px;}
+body[data-page="kofemashina"] .section-nav a+a::before{content:"";height:20px;width:1px;background:var(--line);position:absolute;left:0;top:calc(50% - 10px);}
+body[data-page="kofemashina"] .section-nav svg{transform:rotate(90deg);}
+body[data-page="kofemashina"] #purchase{padding-block:90px 71px;}
+#purchase .purchase-glance{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:80px;}
+body[data-page="kofemashina"] #purchase h2{font-size:48px;max-width:none;}
+#purchase .section-heading{margin-bottom:52px;}
+#purchase .price{font-size:52px;color:var(--ink);}
+#purchase .purchase-glance .note{font-size:15px;margin-top:14px;}
+#purchase .actions{margin-top:36px;gap:24px;}
+#purchase .purchase-glance h3{font-size:26px;margin:0 0 20px;}
+#purchase .purchase-glance p{font-size:18px;line-height:1.6;}
+#purchase .purchase-glance .price{font-size:52px;line-height:1.2;color:var(--ink);}
+#purchase .purchase-glance>div:last-child>h3:not(:first-child){border-top:1px solid #d5d5da;margin-top:20px;padding-top:22px;}
+#purchase .purchase-glance>div:last-child>.text-link{font-size:16px;margin-block:12px 0;}
+#purchase .purchase-glance p+p{margin-top:22px;}
+#purchase .steps{margin-top:52px;}
+body[data-page="kofemashina"] :is(#purchase,#preparation) .steps{gap:52px;}
+body[data-page="kofemashina"] #purchase .steps li{border:0;padding:0;}
+body[data-page="kofemashina"] #purchase .steps li::before{font-size:56px;font-weight:400;line-height:1.2;margin-bottom:34px;color:var(--ink);background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
+body[data-page="kofemashina"] .steps h3{font-size:28px;}
+body[data-page="kofemashina"] .steps p{font-size:18px;line-height:1.5;margin-top:20px;}
+body[data-page="kofemashina"] #technology{padding-block:96px 79px;}
+#technology .split{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:72px;align-items:start;}
+#technology .section-heading{margin-bottom:34px;}
+#technology .section-heading h2{max-width:16ch;}
+#technology .split-copy>p{font-size:18px;line-height:1.6;}
+#technology .split-copy>p+p{margin-top:24px;}
+#technology .split-copy>.note{font-size:15px;margin-top:30px;}
+#technology .split-media{display:grid;gap:24px;border-radius:0;}
+#technology .machine-photo img{max-height:none;object-fit:contain;}
+body[data-page="kofemashina"] #gallery{padding-block:70px;}
+#gallery .gallery{max-width:none;}
+#gallery .gallery>figure{max-width:none;}
+#gallery>.frame>.section-heading{margin-bottom:32px;}
+.machine-gallery-stage{position:relative;}
+#gallery .gallery-main,#gallery .gallery-main picture{border-radius:0;}
+#gallery .gallery-main img{height:580px;max-height:none;aspect-ratio:auto;object-fit:contain;}
+.machine-gallery-stage>.icon-button{position:absolute;top:calc(50% - 22px);z-index:1;border:1px solid #bcbcc2;}
+.machine-gallery-prev{left:0;}
+.machine-gallery-next{right:0;}
+#gallery .gallery-zoom{bottom:auto;top:0;right:0;border:0;}
+#gallery .gallery figcaption{padding-bottom:20px;border-bottom:1px solid var(--line);margin-block:16px 24px;color:var(--ink);}
+#gallery .gallery-count{font-size:13px;color:var(--muted);}
+#gallery .gallery-choices{grid-template-columns:repeat(8,minmax(0,1fr));gap:16px;}
+#gallery .gallery-choices a{border-radius:0;padding:4px;gap:12px;font-size:12px;}
+#gallery .gallery-choices img{border-radius:0;height:96px;object-fit:contain;}
+#gallery .gallery-choices a span{padding:0;}
+#gallery .gallery-choices [aria-current=true]{background:transparent;}
+body[data-page="kofemashina"] #complect{padding-block:96px 75px;}
+#complect .section-heading{margin-bottom:56px;}
+.machine-kit-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:80px 60px;align-items:start;}
+.machine-kit-grid>.machine-photo img{aspect-ratio:4/3;object-fit:contain;}
+#complect .inventory{padding:0;border:0;}
+#complect h3{font-size:28px;}
+#complect .inventory .plain-list{display:block;margin-top:22px;}
+#complect .inventory .plain-list li{position:relative;padding:11px 0 11px 28px;font-size:16px;line-height:1.4;}
+#complect .inventory .plain-list li:first-child{border-top:1px solid #aaa;}
+#complect .inventory .plain-list li::before{content:"—";position:absolute;left:0;color:var(--muted);}
+.machine-documents .plain-list{list-style:none;padding:0;margin-top:22px;}
+.machine-documents .plain-list li{position:relative;padding-left:34px;font-size:18px;line-height:1.4;}
+.machine-documents .plain-list li+li{margin-top:10px;}
+.machine-documents .plain-list li::before{content:"✓";position:absolute;left:0;color:var(--muted);}
+.machine-documents .actions{margin-top:32px;}
+.machine-extra>p{font-size:18px;line-height:1.6;margin-top:22px;}
+.machine-extra>.text-link{font-size:16px;margin-top:18px;}
+.machine-extra>.note{font-size:15px;margin-top:40px;}
+body[data-page="kofemashina"] #specifications{padding-block:0 88px;}
+#specifications>.frame{padding-top:90px;border-top:1px solid var(--line);}
+#specifications .data-layout{grid-template-columns:minmax(0,448fr) minmax(0,744fr);gap:88px;}
+body[data-page="kofemashina"] #specifications .section-heading{position:static;}
+#specifications h2{max-width:14ch;}
+.machine-spec-photos{display:grid;gap:16px;margin-top:72px;}
+.machine-spec-photos picture{display:block;}
+.machine-spec-photos img{width:100%;height:auto;aspect-ratio:1.4;object-fit:contain;background:var(--soft);}
+.machine-spec-photos picture:first-child{margin-bottom:120px;}
+.machine-spec-photos picture:first-child img{aspect-ratio:1.15;object-fit:cover;background:#1c1c1e;}
+#specifications .spec-group+.spec-group{margin-top:44px;}
+#specifications .spec-group h3{font-size:27px;margin-bottom:18px;}
+#specifications .data-table{font-size:16px;line-height:1.5;}
+#specifications .data-table :is(th,td){padding-block:13px;}
+#specifications .data-body>.note{font-size:14px;line-height:1.6;margin-top:24px;}
+#specifications .data-body>.text-link{font-size:16px;margin-top:20px;}
+body[data-page="kofemashina"] #installation{padding-block:96px 132px;}
+.machine-install-intro{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:72px;align-items:start;}
+#installation .section-heading{margin-bottom:64px;}
+#installation .section-heading h2{max-width:13ch;}
+#installation h3{font-size:28px;}
+#installation p{font-size:18px;line-height:1.6;color:var(--muted);margin-top:22px;}
+.machine-install-intro .machine-photo img{aspect-ratio:1.6;object-fit:contain;}
+.machine-install-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:72px;}
+.machine-install-details>div{border-top:1px solid #ccc;padding-top:28px;}
+#installation .machine-install-details p{font-size:18px;}
+.machine-install-details .text-link{font-size:16px;margin-top:18px;}
+body[data-page="kofemashina"] #preparation{padding-block:96px 103px;background:#fff;--surface:#fff;}
+#preparation .section-heading{margin-bottom:50px;}
+body[data-page="kofemashina"] #preparation .steps{margin:0;gap:24px;}
+#preparation .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:24px 18px;border:0;padding:0;align-items:center;}
+#preparation .steps li>picture{grid-column:1 / -1;grid-row:1;}
+#preparation .steps img{width:100%;height:240px;object-fit:cover;}
+#preparation .steps li:last-child img{object-fit:contain;background:#171717;}
+#preparation .steps li::before{grid-column:1;grid-row:2;font-size:16px;font-weight:400;margin:0;line-height:1.3;border-right:1px solid var(--line);}
+#preparation .steps h3{grid-column:2;grid-row:2;font-size:26px;}
+#preparation .steps p{grid-column:1 / -1;grid-row:3;font-size:17px;margin:0;}
+body[data-page="kofemashina"] #delivery{padding-block:96px;}
+#delivery>.frame{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:0 84px;}
+#delivery .section-heading{grid-column:1;grid-row:1 / span 2;margin:0;}
+body[data-page="kofemashina"] #delivery h2{font-size:48px;max-width:18ch;}
+#delivery .equipment-photo{margin-top:64px;}
+#delivery .equipment-photo img{aspect-ratio:1.145;object-fit:cover;}
+#delivery .delivery-rows{display:block;}
+#delivery .delivery-rows>div{display:block;border-top:0;border-bottom:1px solid #d5d5da;padding:28px 0;}
+#delivery .delivery-rows>div:first-child{padding-top:0;}
+#delivery .delivery-rows h3{font-size:27px;}
+#delivery .delivery-rows p{font-size:18px;line-height:1.6;margin-top:18px;}
+#delivery .note{grid-column:2;margin-top:26px;font-size:15px;}
+body[data-page="kofemashina"] #payment{padding-block:90px;}
+#payment .data-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:100px;}
+#payment .data-layout>.section-heading{position:static;}
+body[data-page="kofemashina"] #payment h2{font-size:48px;max-width:none;}
+#payment .data-body>p{font-size:18px;line-height:1.6;margin-top:30px;}
+#payment .data-body>.machine-pickup{display:flex;gap:18px;align-items:start;margin:0;padding-bottom:34px;border-bottom:1px solid var(--line);font-size:17px;font-weight:650;}
+.machine-pickup svg{flex:none;margin-top:4px;}
+#payment .data-body>.text-link{font-size:16px;margin-top:20px;}
+body[data-page="kofemashina"] #accessories{background:#111214;padding-block:86px 99px;}
+#accessories .section-heading{margin-bottom:64px;}
+#accessories .cards{gap:46px;}
+#accessories .product-card{display:grid;grid-template-columns:42% minmax(0,1fr);gap:32px;background:transparent;border-radius:0;overflow:visible;color:white;}
+#accessories .product-card+.product-card{border-left:1px solid #44444a;padding-left:46px;}
+#accessories .card-media{aspect-ratio:auto;min-width:0;}
+#accessories .card-media>picture>img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;}
+#accessories .card-copy{padding:10px 0 62px;align-content:start;}
+#accessories .card-copy h3{font-size:26px;}
+#accessories .card-copy p{color:#bbb;font-size:16px;}
+#accessories .card-copy .card-price{color:#fff;font-size:28px;font-weight:700;margin-top:18px;}
+#accessories .card-copy .note{font-size:14px;}
+#accessories .card-arrow{bottom:8px;left:0;right:auto;}
+#accessories .oem-visual{position:relative;isolation:isolate;min-height:320px;height:100%;background:#000;color:#fff;padding:22px 10px 26px;justify-content:start;gap:0;}
+#accessories .oem-visual>.equipment-photo{position:absolute;inset:0;z-index:-1;}
+#accessories .oem-visual>.equipment-photo img{width:100%;height:100%;object-fit:cover;}
+#accessories .oem-visual>span:first-of-type{font-size:12px;letter-spacing:0;}
+#accessories .oem-visual strong{font-size:54px;line-height:1.2;letter-spacing:-.03em;}
+#accessories .oem-visual>span:last-child{margin-top:auto;font-size:17px;}
+body[data-page="kofemashina"] #support{padding:0;}
+#support>.frame{width:100%;max-width:none;display:grid;grid-template-columns:minmax(0,47fr) minmax(0,53fr);gap:0;min-height:686px;}
+.machine-support-copy{padding:64px 72px 64px max(var(--gutter),calc((100vw - 1280px)/2));}
+#support .section-heading{margin-bottom:40px;}
+#support h2{max-width:14ch;}
+#support .editorial-grid{display:block;}
+#support .editorial-grid>div{border:0;padding:0;}
+#support .editorial-grid>div+div{border-top:1px solid #d5d5da;margin-top:28px;padding-top:28px;}
+#support .editorial-grid h3{font-size:27px;}
+#support .editorial-grid p{font-size:17px;line-height:1.6;margin-top:16px;}
+#support .editorial-grid .text-link{font-size:16px;margin-top:6px;}
+#support>.frame>.machine-photo{height:100%;min-height:0;position:relative;}
+#support>.frame>.machine-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+body[data-page="kofemashina"] #faq{padding-block:96px 91px;}
+body[data-page="kofemashina"] .faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0 88px;}
+body[data-page="kofemashina"] .faq>.section-heading{position:static;}
+body[data-page="kofemashina"] .faq h2{max-width:none;}
+#faq .machine-photo{margin-top:82px;}
+#faq .machine-photo img{aspect-ratio:1.45;object-fit:contain;}
+body[data-page="kofemashina"] .faq summary{font-size:18px;padding-block:18px;min-height:68px;}
+body[data-page="kofemashina"] #contacts{position:relative;isolation:isolate;min-height:522px;background:#000;padding-block:56px;}
+#contacts>.contact-photo{position:absolute;inset:0;z-index:-1;}
+#contacts>.contact-photo img{width:100%;height:100%;object-fit:cover;}
+body[data-page="kofemashina"] #contacts .contact-band{display:block;width:47%;}
+body[data-page="kofemashina"] #contacts .contact-band>div:last-child{border:0;padding:0;margin-top:34px;}
+body[data-page="kofemashina"] #contacts h2{font-size:52px;max-width:none;text-wrap:initial;}
+body[data-page="kofemashina"] #contacts .section-heading p{color:#ddd;max-width:36ch;}
+body[data-page="kofemashina"] #contacts .display-phone{font-size:38px;font-weight:650;}
+@media(min-width:1800px){.machine-hero{min-height:800px;}}
+@media(min-width:1101px) and (max-width:1366px){.machine-hero h1{font-size:clamp(42px,3.8vw,52px);}.machine-hero .lead{font-size:18px;}.machine-hero .hero-copy{width:43%;}.machine-hero .button,.machine-hero .text-link{font-size:14px;}.machine-hero .actions{gap:18px;}}
+@media(max-width:1200px){
+ body[data-page="kofemashina"] .primary-nav{gap:20px;}
+ body[data-page="kofemashina"] h2{font-size:42px;}
+ body[data-page="kofemashina"] .footer-phone{font-size:22px;}
+ #purchase .purchase-glance,#technology .split,.machine-install-intro{gap:48px;}
+ body[data-page="kofemashina"] #purchase h2,body[data-page="kofemashina"] #delivery h2,body[data-page="kofemashina"] #payment h2{font-size:42px;}
+ #purchase .purchase-glance p{font-size:16px;}
+ #technology .split-copy>p{font-size:16px;}
+ #specifications .data-layout,#payment .data-layout{gap:48px;}
+ .machine-support-copy{padding:52px 44px 52px var(--gutter);}
+ #support .editorial-grid p{font-size:16px;}
+ #accessories .cards{gap:30px;}
+ #accessories .product-card{gap:24px;}
+ #accessories .product-card+.product-card{padding-left:30px;}
+ #accessories .card-copy h3{font-size:24px;}
+ #accessories .card-copy .card-price{font-size:25px;}
+}
+@media(max-width:1100px){
+ body[data-page="kofemashina"]{--gutter:24px;--section:56px;}
+ body[data-page="kofemashina"] .header-main{min-height:72px;gap:12px;}
+ body[data-page="kofemashina"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ .machine-hero{display:flex;flex-direction:column;min-height:0;padding:0;}
+ .machine-hero .breadcrumbs{position:static;order:0;padding-block:14px;font-size:12px;}
+ .machine-hero .hero-grid{order:1;padding-block:24px 32px;}
+ .machine-hero .hero-copy{width:100%;max-width:none;}
+ .machine-hero h1{font-size:clamp(34px,6.6vw,52px);max-width:24ch;}
+ .machine-hero .lead{font-size:18px;max-width:48ch;margin-top:22px;}
+ .machine-hero .price{font-size:42px;margin-top:26px;}
+ .machine-hero .actions{gap:12px 24px;margin-top:26px;}
+ .machine-hero .note{font-size:14px;margin-top:18px;}
+ .machine-hero>.machine-photo{position:static;order:2;width:100%;mask:none;-webkit-mask:none;}
+ .machine-hero>.machine-photo::after{display:none;}
+ body[data-page="kofemashina"] h2{font-size:38px;}
+ body[data-page="kofemashina"] .section-nav .frame{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+ body[data-page="kofemashina"] .section-nav a{font-size:13px;gap:10px;min-height:48px;}
+ body[data-page="kofemashina"] .section-nav a::before{display:none;}
+ body[data-page="kofemashina"] :is(#purchase,#technology,#gallery,#complect,#installation,#preparation,#delivery,#payment,#accessories,#faq){padding-block:52px;}
+ body[data-page="kofemashina"] #purchase h2,body[data-page="kofemashina"] #delivery h2,body[data-page="kofemashina"] #payment h2{font-size:36px;}
+ #purchase .purchase-glance{grid-template-columns:1fr;gap:36px;}
+ #purchase .section-heading{margin-bottom:28px;}
+ #purchase .price{font-size:42px;}
+ #purchase .purchase-glance .price{font-size:42px;}
+ #purchase .actions{margin-top:26px;gap:12px 24px;}
+ #purchase .purchase-glance .note{font-size:14px;}
+ #purchase .purchase-glance>div:last-child>.text-link{margin-block:8px 0;}
+ body[data-page="kofemashina"] #purchase .steps{grid-template-columns:1fr;gap:32px;margin-top:40px;}
+ body[data-page="kofemashina"] #purchase .steps li{display:block;}
+ body[data-page="kofemashina"] #purchase .steps li::before{font-size:44px;margin-bottom:20px;}
+ body[data-page="kofemashina"] .steps h3{font-size:26px;}
+ body[data-page="kofemashina"] .steps p{font-size:16px;margin-top:12px;}
+ #technology .split{display:flex;flex-direction:column;gap:32px;}
+ #technology .section-heading{margin-bottom:26px;}
+ #technology .split-media{order:1;gap:16px;width:100%;}
+ #technology .section-heading h2{max-width:20ch;}
+ #technology .split-copy>.note{font-size:14px;}
+ #gallery>.frame>.section-heading{margin-bottom:28px;}
+ #gallery .gallery-main img{height:420px;}
+ #gallery .gallery-choices{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+ #gallery .gallery-choices img{height:auto;}
+ .machine-kit-grid{grid-template-columns:1fr;gap:36px;}
+ #complect .section-heading{margin-bottom:32px;}
+ #complect h3{font-size:25px;}
+ #complect .inventory .plain-list li{font-size:15px;}
+ .machine-documents .plain-list li{font-size:16px;}
+ .machine-extra>p{font-size:16px;}
+ .machine-extra>.note{font-size:14px;margin-top:28px;}
+ body[data-page="kofemashina"] #specifications{padding-bottom:52px;}
+ #specifications>.frame{padding-top:52px;}
+ #specifications .data-layout{grid-template-columns:1fr;gap:36px;}
+ .machine-spec-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px;}
+ .machine-spec-photos picture:first-child{grid-column:1 / -1;margin-bottom:0;}
+ .machine-spec-photos picture:first-child img{aspect-ratio:1.5;object-fit:contain;}
+ .machine-spec-photos img{aspect-ratio:1.5;}
+ #specifications .spec-group h3{font-size:24px;}
+ #specifications .data-table{font-size:15px;}
+ #specifications .spec-group+.spec-group{margin-top:36px;}
+ .machine-install-intro{grid-template-columns:1fr;gap:32px;}
+ #installation .section-heading{margin-bottom:32px;}
+ #installation .section-heading h2{max-width:20ch;}
+ #installation h3{font-size:25px;}
+ #installation p{font-size:16px;margin-top:16px;}
+ .machine-install-details{grid-template-columns:1fr;gap:28px;margin-top:36px;}
+ #installation .machine-install-details p{font-size:16px;}
+ body[data-page="kofemashina"] #preparation .steps{grid-template-columns:1fr;gap:36px;}
+ #preparation .section-heading{margin-bottom:32px;}
+ #preparation .steps img{height:auto;aspect-ratio:1.7;object-fit:contain;}
+ #preparation .steps p{margin:0;}
+ #preparation .steps h3{font-size:25px;}
+ #delivery>.frame{display:block;}
+ #delivery .equipment-photo{margin-top:30px;margin-bottom:36px;}
+ #delivery .delivery-rows h3{font-size:25px;}
+ #delivery .delivery-rows p{font-size:16px;margin-top:16px;}
+ #delivery .note{font-size:14px;}
+ #payment .data-layout{grid-template-columns:1fr;gap:32px;}
+ #payment .data-body>p{font-size:16px;}
+ #payment .data-body>.machine-pickup{font-size:16px;}
+ #accessories .section-heading{margin-bottom:36px;}
+ #accessories .cards{grid-template-columns:1fr;gap:36px;}
+ #accessories .product-card+.product-card{border-left:0;border-top:1px solid #444;padding:36px 0 0;}
+ #accessories .product-card{grid-template-columns:38% minmax(0,1fr);gap:24px;}
+ #accessories .card-media{aspect-ratio:auto;min-height:270px;}
+ #accessories .card-media>picture,#accessories .card-media>.oem-visual{position:relative;inset:auto;}
+ #accessories .oem-visual{min-height:270px;}
+ #accessories .oem-visual strong{font-size:44px;}
+ #support>.frame{display:flex;flex-direction:column;min-height:0;}
+ .machine-support-copy{padding:44px var(--gutter);}
+ #support .section-heading{margin-bottom:32px;}
+ #support .editorial-grid h3{font-size:25px;}
+ #support>.frame>.machine-photo{position:static;height:auto;}
+ #support>.frame>.machine-photo img{position:static;height:auto;object-fit:contain;}
+ body[data-page="kofemashina"] .faq{display:block;}
+ body[data-page="kofemashina"] .faq>.section-heading{margin-bottom:32px;}
+ #faq .machine-photo{margin-top:32px;max-width:600px;}
+ body[data-page="kofemashina"] .faq summary{font-size:16px;min-height:64px;padding-block:20px;}
+ body[data-page="kofemashina"] #contacts{display:flex;flex-direction:column;padding:44px 0 0;min-height:0;}
+ #contacts>.contact-photo{position:static;order:1;margin-top:28px;width:100%;}
+ #contacts>.contact-photo img{height:auto;}
+ body[data-page="kofemashina"] #contacts .contact-band{width:100%;}
+ body[data-page="kofemashina"] #contacts h2{font-size:38px;}
+ body[data-page="kofemashina"] #contacts .display-phone{font-size:clamp(25px,6.7vw,38px);}
+ body[data-page="kofemashina"] .site-footer{padding-top:40px;}
+ body[data-page="kofemashina"] .footer-grid{grid-template-columns:1fr;gap:24px;}
+ body[data-page="kofemashina"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
+}
+@media(max-width:600px){#gallery .gallery-main img{height:300px;}#gallery .gallery-choices{grid-template-columns:repeat(2,minmax(0,1fr));}#specifications .data-table tr{padding-block:16px;gap:6px;}#specifications .data-table :is(th,td){width:auto;padding:0;font-size:15px;line-height:1.55;}#accessories .product-card{grid-template-columns:42% minmax(0,1fr);gap:18px;}#accessories .card-copy h3{font-size:21px;}#accessories .card-copy p{font-size:14px;}#accessories .oem-visual strong{font-size:38px;}#accessories .oem-visual>span:first-of-type{font-size:10px;}}
+@media(max-width:374px){body[data-page="kofemashina"]{--gutter:20px;}body[data-page="kofemashina"] .header-main{gap:8px;}body[data-page="kofemashina"] .header-main>.button{padding-inline:12px;gap:8px;}.machine-hero h1{font-size:30px;}body[data-page="kofemashina"] .section-nav a{gap:6px;font-size:12px;}}

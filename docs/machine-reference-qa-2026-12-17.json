@@ -1,0 +1,1804 @@
+{
+  "homeNext": true,
+  "accessoryGallery": true,
+  "gallery": [
+    {
+      "index": 0,
+      "label": "Вид спереди",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 1,
+      "label": "Вид в три четверти",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 2,
+      "label": "Вид сбоку",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 3,
+      "label": "Вид сзади",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 4,
+      "label": "Панель управления",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 5,
+      "label": "Рабочие группы",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 6,
+      "label": "Манометр",
+      "current": "true",
+      "loaded": true
+    },
+    {
+      "index": 7,
+      "label": "Паровая трубка",
+      "current": "true",
+      "loaded": true
+    }
+  ],
+  "nextWrap": true,
+  "previousWrap": true,
+  "modalOpened": true,
+  "modalClosed": true,
+  "focusRestored": true,
+  "pdf": {
+    "status": 200,
+    "type": "application/pdf",
+    "signature": "%PDF-"
+  },
+  "machinePhone": true,
+  "widths": [
+    {
+      "width": 320,
+      "height": 19456,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 827
+        },
+        {
+          "id": "purchase",
+          "y": 996,
+          "height": 1625
+        },
+        {
+          "id": "technology",
+          "y": 2621,
+          "height": 1185
+        },
+        {
+          "id": "gallery",
+          "y": 3806,
+          "height": 1189
+        },
+        {
+          "id": "complect",
+          "y": 4994,
+          "height": 1790
+        },
+        {
+          "id": "specifications",
+          "y": 6785,
+          "height": 2895
+        },
+        {
+          "id": "installation",
+          "y": 9680,
+          "height": 1556
+        },
+        {
+          "id": "preparation",
+          "y": 11236,
+          "height": 1267
+        },
+        {
+          "id": "delivery",
+          "y": 12503,
+          "height": 1330
+        },
+        {
+          "id": "payment",
+          "y": 13834,
+          "height": 651
+        },
+        {
+          "id": "accessories",
+          "y": 14484,
+          "height": 940
+        },
+        {
+          "id": "support",
+          "y": 15425,
+          "height": 1022
+        },
+        {
+          "id": "faq",
+          "y": 16447,
+          "height": 1487
+        },
+        {
+          "id": "contacts",
+          "y": 17934,
+          "height": 796
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 19050,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 829
+        },
+        {
+          "id": "purchase",
+          "y": 998,
+          "height": 1553
+        },
+        {
+          "id": "technology",
+          "y": 2551,
+          "height": 1129
+        },
+        {
+          "id": "gallery",
+          "y": 3680,
+          "height": 1212
+        },
+        {
+          "id": "complect",
+          "y": 4892,
+          "height": 1745
+        },
+        {
+          "id": "specifications",
+          "y": 6637,
+          "height": 2928
+        },
+        {
+          "id": "installation",
+          "y": 9566,
+          "height": 1505
+        },
+        {
+          "id": "preparation",
+          "y": 11070,
+          "height": 1241
+        },
+        {
+          "id": "delivery",
+          "y": 12312,
+          "height": 1314
+        },
+        {
+          "id": "payment",
+          "y": 13626,
+          "height": 599
+        },
+        {
+          "id": "accessories",
+          "y": 14225,
+          "height": 940
+        },
+        {
+          "id": "support",
+          "y": 15165,
+          "height": 1011
+        },
+        {
+          "id": "faq",
+          "y": 16177,
+          "height": 1435
+        },
+        {
+          "id": "contacts",
+          "y": 17612,
+          "height": 736
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 19075,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 853
+        },
+        {
+          "id": "purchase",
+          "y": 1022,
+          "height": 1553
+        },
+        {
+          "id": "technology",
+          "y": 2575,
+          "height": 1136
+        },
+        {
+          "id": "gallery",
+          "y": 3710,
+          "height": 1222
+        },
+        {
+          "id": "complect",
+          "y": 4932,
+          "height": 1750
+        },
+        {
+          "id": "specifications",
+          "y": 6682,
+          "height": 2880
+        },
+        {
+          "id": "installation",
+          "y": 9562,
+          "height": 1483
+        },
+        {
+          "id": "preparation",
+          "y": 11046,
+          "height": 1254
+        },
+        {
+          "id": "delivery",
+          "y": 12300,
+          "height": 1320
+        },
+        {
+          "id": "payment",
+          "y": 13620,
+          "height": 599
+        },
+        {
+          "id": "accessories",
+          "y": 14219,
+          "height": 940
+        },
+        {
+          "id": "support",
+          "y": 15160,
+          "height": 1026
+        },
+        {
+          "id": "faq",
+          "y": 16186,
+          "height": 1440
+        },
+        {
+          "id": "contacts",
+          "y": 17626,
+          "height": 747
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 18866,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 808
+        },
+        {
+          "id": "purchase",
+          "y": 977,
+          "height": 1553
+        },
+        {
+          "id": "technology",
+          "y": 2530,
+          "height": 1098
+        },
+        {
+          "id": "gallery",
+          "y": 3628,
+          "height": 1242
+        },
+        {
+          "id": "complect",
+          "y": 4870,
+          "height": 1741
+        },
+        {
+          "id": "specifications",
+          "y": 6610,
+          "height": 2840
+        },
+        {
+          "id": "installation",
+          "y": 9451,
+          "height": 1442
+        },
+        {
+          "id": "preparation",
+          "y": 10892,
+          "height": 1280
+        },
+        {
+          "id": "delivery",
+          "y": 12172,
+          "height": 1310
+        },
+        {
+          "id": "payment",
+          "y": 13483,
+          "height": 560
+        },
+        {
+          "id": "accessories",
+          "y": 14043,
+          "height": 940
+        },
+        {
+          "id": "support",
+          "y": 14983,
+          "height": 1041
+        },
+        {
+          "id": "faq",
+          "y": 16024,
+          "height": 1424
+        },
+        {
+          "id": "contacts",
+          "y": 17448,
+          "height": 759
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "height": 18653,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 826
+        },
+        {
+          "id": "purchase",
+          "y": 995,
+          "height": 1478
+        },
+        {
+          "id": "technology",
+          "y": 2472,
+          "height": 1098
+        },
+        {
+          "id": "gallery",
+          "y": 3570,
+          "height": 1274
+        },
+        {
+          "id": "complect",
+          "y": 4844,
+          "height": 1717
+        },
+        {
+          "id": "specifications",
+          "y": 6561,
+          "height": 2864
+        },
+        {
+          "id": "installation",
+          "y": 9425,
+          "height": 1405
+        },
+        {
+          "id": "preparation",
+          "y": 10831,
+          "height": 1323
+        },
+        {
+          "id": "delivery",
+          "y": 12153,
+          "height": 1241
+        },
+        {
+          "id": "payment",
+          "y": 13394,
+          "height": 535
+        },
+        {
+          "id": "accessories",
+          "y": 13929,
+          "height": 874
+        },
+        {
+          "id": "support",
+          "y": 14803,
+          "height": 1039
+        },
+        {
+          "id": "faq",
+          "y": 15842,
+          "height": 1414
+        },
+        {
+          "id": "contacts",
+          "y": 17257,
+          "height": 737
+        }
+      ]
+    },
+    {
+      "width": 480,
+      "height": 18795,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 874
+        },
+        {
+          "id": "purchase",
+          "y": 1043,
+          "height": 1359
+        },
+        {
+          "id": "technology",
+          "y": 2402,
+          "height": 1066
+        },
+        {
+          "id": "gallery",
+          "y": 3468,
+          "height": 1362
+        },
+        {
+          "id": "complect",
+          "y": 4830,
+          "height": 1739
+        },
+        {
+          "id": "specifications",
+          "y": 6569,
+          "height": 2861
+        },
+        {
+          "id": "installation",
+          "y": 9431,
+          "height": 1380
+        },
+        {
+          "id": "preparation",
+          "y": 10810,
+          "height": 1439
+        },
+        {
+          "id": "delivery",
+          "y": 12249,
+          "height": 1275
+        },
+        {
+          "id": "payment",
+          "y": 13525,
+          "height": 483
+        },
+        {
+          "id": "accessories",
+          "y": 14008,
+          "height": 872
+        },
+        {
+          "id": "support",
+          "y": 14880,
+          "height": 1080
+        },
+        {
+          "id": "faq",
+          "y": 15960,
+          "height": 1430
+        },
+        {
+          "id": "contacts",
+          "y": 17390,
+          "height": 791
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 19695,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1114
+        },
+        {
+          "id": "purchase",
+          "y": 1283,
+          "height": 1268
+        },
+        {
+          "id": "technology",
+          "y": 2551,
+          "height": 1255
+        },
+        {
+          "id": "gallery",
+          "y": 3806,
+          "height": 1026
+        },
+        {
+          "id": "complect",
+          "y": 4832,
+          "height": 1878
+        },
+        {
+          "id": "specifications",
+          "y": 6710,
+          "height": 2463
+        },
+        {
+          "id": "installation",
+          "y": 9173,
+          "height": 1432
+        },
+        {
+          "id": "preparation",
+          "y": 10605,
+          "height": 1876
+        },
+        {
+          "id": "delivery",
+          "y": 12481,
+          "height": 1424
+        },
+        {
+          "id": "payment",
+          "y": 13905,
+          "height": 458
+        },
+        {
+          "id": "accessories",
+          "y": 14363,
+          "height": 846
+        },
+        {
+          "id": "support",
+          "y": 15209,
+          "height": 1317
+        },
+        {
+          "id": "faq",
+          "y": 16526,
+          "height": 1546
+        },
+        {
+          "id": "contacts",
+          "y": 18072,
+          "height": 1008
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 21584,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 110,
+          "height": 1307
+        },
+        {
+          "id": "purchase",
+          "y": 1514,
+          "height": 1259
+        },
+        {
+          "id": "technology",
+          "y": 2774,
+          "height": 1491
+        },
+        {
+          "id": "gallery",
+          "y": 4264,
+          "height": 1112
+        },
+        {
+          "id": "complect",
+          "y": 5376,
+          "height": 2070
+        },
+        {
+          "id": "specifications",
+          "y": 7446,
+          "height": 2697
+        },
+        {
+          "id": "installation",
+          "y": 10142,
+          "height": 1592
+        },
+        {
+          "id": "preparation",
+          "y": 11734,
+          "height": 2328
+        },
+        {
+          "id": "delivery",
+          "y": 14062,
+          "height": 1648
+        },
+        {
+          "id": "payment",
+          "y": 15710,
+          "height": 458
+        },
+        {
+          "id": "accessories",
+          "y": 16168,
+          "height": 943
+        },
+        {
+          "id": "support",
+          "y": 17111,
+          "height": 1573
+        },
+        {
+          "id": "faq",
+          "y": 18684,
+          "height": 1546
+        },
+        {
+          "id": "contacts",
+          "y": 20230,
+          "height": 821
+        }
+      ]
+    },
+    {
+      "width": 1101,
+      "height": 13019,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 672
+        },
+        {
+          "id": "purchase",
+          "y": 891,
+          "height": 819
+        },
+        {
+          "id": "technology",
+          "y": 1710,
+          "height": 755
+        },
+        {
+          "id": "gallery",
+          "y": 2465,
+          "height": 1078
+        },
+        {
+          "id": "complect",
+          "y": 3543,
+          "height": 1219
+        },
+        {
+          "id": "specifications",
+          "y": 4762,
+          "height": 1825
+        },
+        {
+          "id": "installation",
+          "y": 6587,
+          "height": 997
+        },
+        {
+          "id": "preparation",
+          "y": 7584,
+          "height": 685
+        },
+        {
+          "id": "delivery",
+          "y": 8269,
+          "height": 894
+        },
+        {
+          "id": "payment",
+          "y": 9163,
+          "height": 507
+        },
+        {
+          "id": "accessories",
+          "y": 9671,
+          "height": 615
+        },
+        {
+          "id": "support",
+          "y": 10285,
+          "height": 686
+        },
+        {
+          "id": "faq",
+          "y": 10971,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 12056,
+          "height": 579
+        }
+      ]
+    },
+    {
+      "width": 1200,
+      "height": 12839,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 672
+        },
+        {
+          "id": "purchase",
+          "y": 891,
+          "height": 793
+        },
+        {
+          "id": "technology",
+          "y": 1684,
+          "height": 734
+        },
+        {
+          "id": "gallery",
+          "y": 2418,
+          "height": 1078
+        },
+        {
+          "id": "complect",
+          "y": 3496,
+          "height": 1219
+        },
+        {
+          "id": "specifications",
+          "y": 4715,
+          "height": 1777
+        },
+        {
+          "id": "installation",
+          "y": 6492,
+          "height": 997
+        },
+        {
+          "id": "preparation",
+          "y": 7489,
+          "height": 685
+        },
+        {
+          "id": "delivery",
+          "y": 8174,
+          "height": 865
+        },
+        {
+          "id": "payment",
+          "y": 9039,
+          "height": 507
+        },
+        {
+          "id": "accessories",
+          "y": 9547,
+          "height": 615
+        },
+        {
+          "id": "support",
+          "y": 10161,
+          "height": 686
+        },
+        {
+          "id": "faq",
+          "y": 10847,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 11932,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 12965,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 672
+        },
+        {
+          "id": "purchase",
+          "y": 891,
+          "height": 841
+        },
+        {
+          "id": "technology",
+          "y": 1732,
+          "height": 827
+        },
+        {
+          "id": "gallery",
+          "y": 2559,
+          "height": 1073
+        },
+        {
+          "id": "complect",
+          "y": 3631,
+          "height": 1221
+        },
+        {
+          "id": "specifications",
+          "y": 4852,
+          "height": 1777
+        },
+        {
+          "id": "installation",
+          "y": 6629,
+          "height": 1015
+        },
+        {
+          "id": "preparation",
+          "y": 7644,
+          "height": 696
+        },
+        {
+          "id": "delivery",
+          "y": 8340,
+          "height": 837
+        },
+        {
+          "id": "payment",
+          "y": 9177,
+          "height": 479
+        },
+        {
+          "id": "accessories",
+          "y": 9655,
+          "height": 626
+        },
+        {
+          "id": "support",
+          "y": 10281,
+          "height": 692
+        },
+        {
+          "id": "faq",
+          "y": 10973,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 12058,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 12888,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 672
+        },
+        {
+          "id": "purchase",
+          "y": 891,
+          "height": 821
+        },
+        {
+          "id": "technology",
+          "y": 1712,
+          "height": 827
+        },
+        {
+          "id": "gallery",
+          "y": 2539,
+          "height": 1073
+        },
+        {
+          "id": "complect",
+          "y": 3611,
+          "height": 1221
+        },
+        {
+          "id": "specifications",
+          "y": 4833,
+          "height": 1753
+        },
+        {
+          "id": "installation",
+          "y": 6585,
+          "height": 994
+        },
+        {
+          "id": "preparation",
+          "y": 7580,
+          "height": 696
+        },
+        {
+          "id": "delivery",
+          "y": 8276,
+          "height": 825
+        },
+        {
+          "id": "payment",
+          "y": 9100,
+          "height": 479
+        },
+        {
+          "id": "accessories",
+          "y": 9579,
+          "height": 626
+        },
+        {
+          "id": "support",
+          "y": 10205,
+          "height": 692
+        },
+        {
+          "id": "faq",
+          "y": 10897,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 11982,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 12906,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 672
+        },
+        {
+          "id": "purchase",
+          "y": 891,
+          "height": 812
+        },
+        {
+          "id": "technology",
+          "y": 1703,
+          "height": 833
+        },
+        {
+          "id": "gallery",
+          "y": 2537,
+          "height": 1073
+        },
+        {
+          "id": "complect",
+          "y": 3609,
+          "height": 1221
+        },
+        {
+          "id": "specifications",
+          "y": 4830,
+          "height": 1729
+        },
+        {
+          "id": "installation",
+          "y": 6559,
+          "height": 1018
+        },
+        {
+          "id": "preparation",
+          "y": 7577,
+          "height": 696
+        },
+        {
+          "id": "delivery",
+          "y": 8273,
+          "height": 852
+        },
+        {
+          "id": "payment",
+          "y": 9125,
+          "height": 479
+        },
+        {
+          "id": "accessories",
+          "y": 9603,
+          "height": 626
+        },
+        {
+          "id": "support",
+          "y": 10229,
+          "height": 686
+        },
+        {
+          "id": "faq",
+          "y": 10915,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 12000,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1536,
+      "height": 12913,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 672
+        },
+        {
+          "id": "purchase",
+          "y": 891,
+          "height": 812
+        },
+        {
+          "id": "technology",
+          "y": 1703,
+          "height": 833
+        },
+        {
+          "id": "gallery",
+          "y": 2537,
+          "height": 1073
+        },
+        {
+          "id": "complect",
+          "y": 3609,
+          "height": 1221
+        },
+        {
+          "id": "specifications",
+          "y": 4830,
+          "height": 1729
+        },
+        {
+          "id": "installation",
+          "y": 6559,
+          "height": 1018
+        },
+        {
+          "id": "preparation",
+          "y": 7577,
+          "height": 696
+        },
+        {
+          "id": "delivery",
+          "y": 8273,
+          "height": 852
+        },
+        {
+          "id": "payment",
+          "y": 9125,
+          "height": 479
+        },
+        {
+          "id": "accessories",
+          "y": 9603,
+          "height": 626
+        },
+        {
+          "id": "support",
+          "y": 10229,
+          "height": 692
+        },
+        {
+          "id": "faq",
+          "y": 10921,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 12006,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 13040,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 800
+        },
+        {
+          "id": "purchase",
+          "y": 1019,
+          "height": 812
+        },
+        {
+          "id": "technology",
+          "y": 1831,
+          "height": 833
+        },
+        {
+          "id": "gallery",
+          "y": 2664,
+          "height": 1073
+        },
+        {
+          "id": "complect",
+          "y": 3737,
+          "height": 1221
+        },
+        {
+          "id": "specifications",
+          "y": 4958,
+          "height": 1729
+        },
+        {
+          "id": "installation",
+          "y": 6687,
+          "height": 1018
+        },
+        {
+          "id": "preparation",
+          "y": 7705,
+          "height": 696
+        },
+        {
+          "id": "delivery",
+          "y": 8401,
+          "height": 852
+        },
+        {
+          "id": "payment",
+          "y": 9252,
+          "height": 479
+        },
+        {
+          "id": "accessories",
+          "y": 9731,
+          "height": 626
+        },
+        {
+          "id": "support",
+          "y": 10357,
+          "height": 692
+        },
+        {
+          "id": "faq",
+          "y": 11049,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 12134,
+          "height": 522
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 13041,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 800
+        },
+        {
+          "id": "purchase",
+          "y": 1019,
+          "height": 812
+        },
+        {
+          "id": "technology",
+          "y": 1831,
+          "height": 833
+        },
+        {
+          "id": "gallery",
+          "y": 2665,
+          "height": 1073
+        },
+        {
+          "id": "complect",
+          "y": 3737,
+          "height": 1221
+        },
+        {
+          "id": "specifications",
+          "y": 4958,
+          "height": 1729
+        },
+        {
+          "id": "installation",
+          "y": 6687,
+          "height": 1018
+        },
+        {
+          "id": "preparation",
+          "y": 7705,
+          "height": 696
+        },
+        {
+          "id": "delivery",
+          "y": 8401,
+          "height": 852
+        },
+        {
+          "id": "payment",
+          "y": 9253,
+          "height": 479
+        },
+        {
+          "id": "accessories",
+          "y": 9731,
+          "height": 626
+        },
+        {
+          "id": "support",
+          "y": 10357,
+          "height": 692
+        },
+        {
+          "id": "faq",
+          "y": 11049,
+          "height": 1085
+        },
+        {
+          "id": "contacts",
+          "y": 12134,
+          "height": 522
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "menuOpened": true,
+  "menuClosed": true,
+  "faqs": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "focus": {
+    "class": "skip",
+    "outline": "solid"
+  },
+  "skip": true,
+  "regression": [
+    {
+      "route": "",
+      "machineCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kontakty",
+      "machineCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "servis",
+      "machineCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "oborudovanie",
+      "machineCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "partneram",
+      "machineCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kofemolka",
+      "machineCssAbsent": true,
+      "overflow": false
+    }
+  ],
+  "preservation": {
+    "seoUnchanged": true,
+    "missingTexts": [],
+    "removedLinks": [],
+    "h1Unchanged": true,
+    "faqCount": 13,
+    "headingsUnchanged": true,
+    "removedIds": [],
+    "formCounts": [
+      0,
+      0
+    ]
+  },
+  "extra": {
+    "retina": {
+      "dpr": 3,
+      "width": 390,
+      "overflow": false,
+      "heroSource": "http://127.0.0.1:4173/images/machine/hero-mobile-1157.webp",
+      "densityCorrectedIntrinsicWidth": 390
+    },
+    "noJs": {
+      "h1": 1,
+      "faqCount": 13,
+      "galleryLinks": 8,
+      "extraButtonsHidden": true,
+      "imageLinkWorks": true
+    }
+  },
+  "lighthouse": {
+    "version": "13.9.0",
+    "url": "http://127.0.0.1:4173/kofemashina/",
+    "labOnly": true,
+    "scores": {
+      "performance": 0.96,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66
+    },
+    "metrics": {
+      "largest-contentful-paint": 1657.8560000000002,
+      "cumulative-layout-shift": 0.0012191891567171899,
+      "total-blocking-time": 218.5
+    },
+    "seoLimitation": "Original demo noindex,nofollow policy retained.",
+    "inp": "Not measured; no field data."
+  },
+  "reference": {
+    "file": "MSK-Kofemashina.png",
+    "width": 1440,
+    "height": 12907
+  },
+  "visualPasses": [
+    "1: composition and full content inventory",
+    "2: price specificity, gallery width, section geometry, white preflight surface, full pitcher and panoramic extraction photos",
+    "3: sixteen widths, gallery8 views, lightbox keyboard,13 FAQs,6 anchors, PDF, regressions, DPR3 and no-JS fallback"
+  ],
+  "media": {
+    "hero": {
+      "master": "assets/machine-2026-12-17/hero.png",
+      "width": 1837,
+      "height": 856,
+      "variants": [
+        {
+          "file": "hero-480.webp",
+          "width": 480,
+          "height": 224,
+          "bytes": 7934
+        },
+        {
+          "file": "hero-800.webp",
+          "width": 800,
+          "height": 373,
+          "bytes": 17694
+        },
+        {
+          "file": "hero-1200.webp",
+          "width": 1200,
+          "height": 559,
+          "bytes": 34490
+        },
+        {
+          "file": "hero-1600.webp",
+          "width": 1600,
+          "height": 746,
+          "bytes": 53906
+        },
+        {
+          "file": "hero-1837.webp",
+          "width": 1837,
+          "height": 856,
+          "bytes": 66364
+        }
+      ]
+    },
+    "extraction": {
+      "master": "assets/machine-2026-12-17/extraction.png",
+      "width": 1817,
+      "height": 866,
+      "variants": [
+        {
+          "file": "extraction-480.webp",
+          "width": 480,
+          "height": 229,
+          "bytes": 14352
+        },
+        {
+          "file": "extraction-800.webp",
+          "width": 800,
+          "height": 381,
+          "bytes": 31554
+        },
+        {
+          "file": "extraction-1200.webp",
+          "width": 1200,
+          "height": 572,
+          "bytes": 58476
+        },
+        {
+          "file": "extraction-1600.webp",
+          "width": 1600,
+          "height": 763,
+          "bytes": 89452
+        },
+        {
+          "file": "extraction-1817.webp",
+          "width": 1817,
+          "height": 866,
+          "bytes": 107296
+        }
+      ]
+    },
+    "milk": {
+      "master": "assets/machine-2026-12-17/milk.png",
+      "width": 1881,
+      "height": 836,
+      "variants": [
+        {
+          "file": "milk-480.webp",
+          "width": 480,
+          "height": 213,
+          "bytes": 14382
+        },
+        {
+          "file": "milk-800.webp",
+          "width": 800,
+          "height": 356,
+          "bytes": 29706
+        },
+        {
+          "file": "milk-1200.webp",
+          "width": 1200,
+          "height": 533,
+          "bytes": 54078
+        },
+        {
+          "file": "milk-1600.webp",
+          "width": 1600,
+          "height": 711,
+          "bytes": 79840
+        },
+        {
+          "file": "milk-1881.webp",
+          "width": 1881,
+          "height": 836,
+          "bytes": 100016
+        }
+      ]
+    },
+    "kit": {
+      "master": "assets/machine-2026-12-17/kit.png",
+      "width": 1448,
+      "height": 1086,
+      "variants": [
+        {
+          "file": "kit-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 14464
+        },
+        {
+          "file": "kit-800.webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 43340
+        },
+        {
+          "file": "kit-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 100648
+        },
+        {
+          "file": "kit-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 138778
+        }
+      ]
+    },
+    "counter": {
+      "master": "assets/machine-2026-12-17/counter.png",
+      "width": 1588,
+      "height": 990,
+      "variants": [
+        {
+          "file": "counter-480.webp",
+          "width": 480,
+          "height": 299,
+          "bytes": 22112
+        },
+        {
+          "file": "counter-800.webp",
+          "width": 800,
+          "height": 499,
+          "bytes": 47074
+        },
+        {
+          "file": "counter-1200.webp",
+          "width": 1200,
+          "height": 748,
+          "bytes": 84816
+        },
+        {
+          "file": "counter-1588.webp",
+          "width": 1588,
+          "height": 990,
+          "bytes": 125508
+        }
+      ]
+    },
+    "heating": {
+      "master": "assets/machine-2026-12-17/heating.png",
+      "width": 1619,
+      "height": 971,
+      "variants": [
+        {
+          "file": "heating-480.webp",
+          "width": 480,
+          "height": 288,
+          "bytes": 4142
+        },
+        {
+          "file": "heating-800.webp",
+          "width": 800,
+          "height": 480,
+          "bytes": 7912
+        },
+        {
+          "file": "heating-1200.webp",
+          "width": 1200,
+          "height": 720,
+          "bytes": 13646
+        },
+        {
+          "file": "heating-1600.webp",
+          "width": 1600,
+          "height": 960,
+          "bytes": 19772
+        },
+        {
+          "file": "heating-1619.webp",
+          "width": 1619,
+          "height": 971,
+          "bytes": 20438
+        }
+      ]
+    },
+    "packed": {
+      "master": "assets/machine-2026-12-17/packed.png",
+      "width": 1536,
+      "height": 1024,
+      "variants": [
+        {
+          "file": "packed-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 20448
+        },
+        {
+          "file": "packed-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 72250
+        },
+        {
+          "file": "packed-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 183734
+        },
+        {
+          "file": "packed-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 304366
+        }
+      ]
+    },
+    "care": {
+      "master": "assets/machine-2026-12-17/care.png",
+      "width": 1254,
+      "height": 1254,
+      "variants": [
+        {
+          "file": "care-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 20048
+        },
+        {
+          "file": "care-800.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 46528
+        },
+        {
+          "file": "care-1200.webp",
+          "width": 1200,
+          "height": 1200,
+          "bytes": 82904
+        },
+        {
+          "file": "care-1254.webp",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 89176
+        }
+      ]
+    },
+    "faq": {
+      "master": "assets/machine-2026-12-17/faq.png",
+      "width": 1568,
+      "height": 1003,
+      "variants": [
+        {
+          "file": "faq-480.webp",
+          "width": 480,
+          "height": 307,
+          "bytes": 16708
+        },
+        {
+          "file": "faq-800.webp",
+          "width": 800,
+          "height": 512,
+          "bytes": 48844
+        },
+        {
+          "file": "faq-1200.webp",
+          "width": 1200,
+          "height": 768,
+          "bytes": 125938
+        },
+        {
+          "file": "faq-1568.webp",
+          "width": 1568,
+          "height": 1003,
+          "bytes": 202904
+        }
+      ]
+    },
+    "hero-mobile": {
+      "master": "assets/machine-2026-12-17/hero.png",
+      "width": 1157,
+      "height": 856,
+      "variants": [
+        {
+          "file": "hero-mobile-480.webp",
+          "width": 480,
+          "height": 355,
+          "bytes": 16404
+        },
+        {
+          "file": "hero-mobile-800.webp",
+          "width": 800,
+          "height": 592,
+          "bytes": 37792
+        },
+        {
+          "file": "hero-mobile-1157.webp",
+          "width": 1157,
+          "height": 856,
+          "bytes": 66534
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Generated photographs differ in fine scene details from reference.",
+    "Chromium and Chromium mobile DPR3 tested; physical iPhone and Safari not tested.",
+    "Phone links checked without making real calls.",
+    "Illustrated accessories are not a replacement for the confirmed written specification."
+  ]
+}
