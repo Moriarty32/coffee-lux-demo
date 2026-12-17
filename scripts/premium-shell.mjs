@@ -188,10 +188,10 @@ ${notFound ? `<base href="${new URL(site.publicDemoUrl).pathname}">` : ''}
 <link rel="manifest" href="${prefix}site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="МСК">
 ${notFound ? `<link rel="preload" as="font" type="font/woff2" href="${prefix}fonts/manrope-cyrillic.woff2" crossorigin>\n<link rel="preload" as="font" type="font/woff2" href="${prefix}fonts/manrope-latin.woff2" crossorigin>\n` : ''}<link rel="stylesheet" href="${prefix}premium.css">${route === 'kontakty' ? `\n<link rel="stylesheet" href="${prefix}contacts.css">` : route === 'kofemashina' ? `\n<link rel="stylesheet" href="${prefix}machine.css">` : route === 'servis' ? `\n<link rel="stylesheet" href="${prefix}service.css">` : route === 'oborudovanie' ? `\n<link rel="stylesheet" href="${prefix}equipment.css">` : route === 'partneram' ? `\n<link rel="stylesheet" href="${prefix}partners.css">` : route === 'kofemolka' ? `\n<link rel="stylesheet" href="${prefix}grinder.css">` : route === 'filtr-dlya-vody' ? `\n<link rel="stylesheet" href="${prefix}filter.css">` : route === '' && !notFound ? `\n<link rel="stylesheet" href="${prefix}home.css">` : ''}
-${['','partneram','kofemashina','oborudovanie','servis','kontakty','kofemolka'].includes(route)&&!notFound?`<link rel="stylesheet" href="${prefix}panoramas.css">\n`:''}<link rel="stylesheet" href="${prefix}shared.css">
+${notFound ? `<link rel="stylesheet" href="${prefix}not-found.css">\n` : ''}${['','partneram','kofemashina','oborudovanie','servis','kontakty','kofemolka'].includes(route)&&!notFound?`<link rel="stylesheet" href="${prefix}panoramas.css">\n`:''}<link rel="stylesheet" href="${prefix}shared.css">
 <script type="module" src="${prefix}premium.js"></script>
 <script type="application/ld+json">${structuredData(route)}</script>
-</head><body data-page="${route || 'home'}">
+</head><body data-page="${notFound ? '404' : route || 'home'}">
 <a class="skip" href="#main">Перейти к содержанию</a>
 ${header(prefix, route, notFound)}
 <main id="main">${pageContent}</main>
