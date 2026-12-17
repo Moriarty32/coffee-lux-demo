@@ -1,4 +1,5 @@
 import { partner, responsibility } from './marketing-components.mjs';
+import { contactPicture } from './contact-media.mjs';
 import { button, call, company, contacts, escape, heroPicture, money, hours, phone, purchase, serviceCall, serviceContact, svg } from './premium-shell.mjs';
 import { cards, contact, dataSection, groupedTable, faq, heading, hero, list, section, sectionNav, split, table, textLink } from './premium-components.mjs';
 
@@ -69,12 +70,22 @@ const warehouse = contacts.places.find(place => place.id === 'pickup-warehouse')
 export const contactPage = {
   title: 'Контакты МСК — телефон, график и реквизиты ООО «Кофе-Люкс»',
   description: 'Телефон МСК +7 (985) 764-88-84. Продажи: 12:00–20:00 МСК. Сервис: +7 (999) 807-85-84, будни 10:00–18:00. Адреса и реквизиты компании.',
-  content: `<section class="feature-hero text-hero soft"><div class="frame"><p class="eyebrow">ООО «Кофе-Люкс»</p><h1>Контакты МСК</h1><p class="lead">Продажи, партнёрство и сервис — выберите тему обращения.</p><div class="contact-channels"><div><h2>Партнёрство и покупка</h2><a class="display-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p><div class="actions">${textLink('Условия партнёрам','../partneram/')}${textLink('Выбрать оборудование','../oborudovanie/')}</div></div><div><h2>Сервис и гарантия</h2><a class="display-phone" href="${serviceContact.phone.uri}">${serviceContact.phone.display}</a><p>${serviceContact.hours}</p>${textLink('Как обратиться в сервис','../servis/')}</div></div></div></section>` +
-  section(`<div class="contact-band"><div>${heading('Адрес компании')}<address>${escape(company.actualAddress)}</address><div class="actions">${button('Открыть в Яндекс Картах', contacts.places[0].searchUrl, true)}</div></div>
-   <div><h3>Сервис и склад самовывоза</h3><address>${escape(warehouse.address)}</address><p>${escape(warehouse.visitNote)}</p>${textLink('Склад на карте', warehouse.searchUrl)}<p>${textLink('Согласовать самовывоз', phone.uri)}</p><p>${textLink('Передать машину в сервис', serviceContact.phone.uri)}</p><p class="note">Время визита в компанию и возможность передачи машины в сервис также согласуйте заранее. Не привозите оборудование без согласования.</p></div></div>`, { tone: 'soft', id: 'address' }) +
-  dataSection('Реквизиты компании', `${groupedTable([['Организация и адреса', companyRows.slice(0,4)], ['Регистрационные данные', companyRows.slice(4,10)], ['Банковские реквизиты', companyRows.slice(10)]])}<div class="actions">
+  content: `<section class="feature-hero contacts-hero dark">
+   ${contactPicture('hero', { eager: true, mobile: true })}
+   <div class="frame contacts-hero-content"><p class="eyebrow">ООО «Кофе-Люкс»</p><h1>Контакты МСК</h1><p class="lead">Продажи, партнёрство и сервис — выберите тему обращения.</p></div></section>
+   <section class="contacts-routing" aria-label="Телефоны отделов"><div class="frame contacts-routing-grid">
+    <div><h2>Партнёрство и покупка</h2><a class="contacts-phone" href="${phone.uri}"><span>${phone.display}</span><span class="contacts-phone-icon">${svg('phone',22)}</span></a><p>${hours}</p><div class="actions">${textLink('Условия партнёрам','../partneram/')}${textLink('Выбрать оборудование','../oborudovanie/')}</div></div>
+    <div><h2>Сервис и гарантия</h2><a class="contacts-phone" href="${serviceContact.phone.uri}"><span>${serviceContact.phone.display}</span><span class="contacts-phone-icon">${svg('phone',22)}</span></a><p>${serviceContact.hours}</p><div class="actions">${textLink('Как обратиться в сервис','../servis/')}</div></div>
+   </div></section>
+   <section class="contacts-address soft" id="address"><div class="contacts-address-copy">
+    <div>${heading('Адрес компании')}<address>${escape(company.actualAddress)}</address><div class="actions">${button('Открыть в Яндекс Картах', contacts.places[0].searchUrl, true, 'external')}</div></div>
+    <div class="contacts-warehouse"><h3>Сервис и склад самовывоза</h3><address>${escape(warehouse.address)}</address><p>${escape(warehouse.visitNote)}</p><div class="contacts-address-links">${textLink('Склад на карте', warehouse.searchUrl)}${textLink('Согласовать самовывоз', phone.uri)}${textLink('Передать машину в сервис', serviceContact.phone.uri)}</div><p class="contacts-visit-note">${svg('info',18)}<span>Время визита в компанию и возможность передачи машины в сервис также согласуйте заранее. Не привозите оборудование без согласования.</span></p></div>
+   </div>${contactPicture('moscow', { alt: 'Панорама Москвы: деловой район и набережная', sizes: '(max-width: 900px) 100vw, 50vw' })}</section>
+   <section class="contacts-requisites" id="requisites"><div class="frame contacts-requisites-grid"><div class="contacts-requisites-aside">${heading('Реквизиты компании')}${contactPicture('gauge', { alt: 'Крупный план манометра на стальном корпусе кофемашины МСК', sizes: '(max-width: 900px) 100vw, (max-width: 1440px) 28vw, 392px' })}</div><div class="contacts-requisites-data">
+   ${groupedTable([['Организация и адреса', companyRows.slice(0,4)], ['Регистрационные данные', companyRows.slice(4,10)], ['Банковские реквизиты', companyRows.slice(10)]])}<div class="actions">
    <a class="button" download href="../${company.card.url}">Скачать карточку предприятия${svg('download',17)}</a>
-   <button class="button button--outline" type="button" data-copy="company-rows" hidden>Скопировать реквизиты</button></div>
+   <button class="button button--outline" type="button" data-copy="company-rows" hidden>Скопировать реквизиты${svg('copy',17)}</button></div>
    <div class="visually-hidden" id="company-rows">${escape(companyRows.map(([name,value]) => name + ': ' + value).join('\n'))}</div>
-   <p role="status" class="copy-status"></p>`, { id: 'requisites' }) + contact(p,'Поможем с вашим вопросом','Если не уверены, какое направление выбрать, позвоните по общему номеру.',false),
+   <p role="status" class="copy-status"></p></div></div></section>
+   <section class="contacts-help dark" id="contacts">${contactPicture('espresso', { mobile: true })}<div class="frame"><div class="contacts-help-copy">${heading('Поможем с вашим вопросом','Если не уверены, какое направление выбрать, позвоните по общему номеру.')}<a class="display-phone" href="${phone.uri}">${phone.display}</a><p>${hours}</p><div class="actions">${call()}</div></div></div></section>`,
 };

@@ -104,9 +104,9 @@ assert.ok(homeHtml.split('id="slide-2"')[0].includes('Обсудить парт�
 assert.ok(machineHtml.indexOf('id="purchase"') < machineHtml.indexOf('id="gallery"'), 'покупка доступна до галереи');
 assert.ok(serviceHtml.indexOf('id="documents"') < serviceHtml.indexOf('id="care"'), 'инструкция до ухода');
 for (const fact of ['Начните с одной машины', 'опыт обслуживания', 'Без жёсткого плана', 'Рекомендованная розница', 'Партнёр может устанавливать свою цену', 'Гарантийное обслуживание', 'Консультации по ремонту']) assert.ok(partnerHtml.includes(fact), fact);
-for (const route of ['politika-konfidencialnosti','soglasie-na-obrabotku-personalnyh-dannyh','cookies','pravovaya-informatsiya','kontakty']) {
+for (const route of ['politika-konfidencialnosti','soglasie-na-obrabotku-personalnyh-dannyh','cookies','pravovaya-informatsiya']) {
  const html = await readFile(join(root,route,'index.html'),'utf8');
- assert.ok(!html.includes('class="hero-backdrop"'), 'контактная и документные страницы без большого фотоблока');
+ assert.ok(!html.includes('class="hero-backdrop"'), 'документные страницы без большого фотоблока');
 }
 const grinderGraph = JSON.parse((await readFile(join(root,'kofemolka/index.html'),'utf8')).match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
 assert.equal(grinderGraph['@graph'].find(item=>item['@type']==='Product').offers.price, 50000);

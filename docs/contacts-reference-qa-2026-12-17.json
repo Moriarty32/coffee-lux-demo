@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-17",
+  "reference": "MSK-Kontakty.png",
+  "referenceDimensions": [
+    1440,
+    3968
+  ],
+  "finalDimensions": [
+    1440,
+    3974
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 414,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 1.5404878725089333e-05
+    },
+    {
+      "width": 480,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 1.6608398867301588e-05
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 7.473888103426418e-05
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 1366,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 3.7350713865347274e-05
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 1536,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 3.3216797734603176e-05
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    },
+    {
+      "width": 2560,
+      "overflow": false,
+      "linkCollisions": [],
+      "brokenImages": [],
+      "heroAspectError": 0
+    }
+  ],
+  "browserErrors": [],
+  "failedResponses": [],
+  "interactions": {
+    "menuOpened": true,
+    "menuClosed": true,
+    "copy": true,
+    "copyStatus": "Реквизиты скопированы.",
+    "download": {
+      "name": "kofe-lux-company-card.txt",
+      "error": null
+    },
+    "skip": true,
+    "regression": [
+      {
+        "route": "",
+        "contactsCssAbsent": true,
+        "overflow": false
+      },
+      {
+        "route": "partneram",
+        "contactsCssAbsent": true,
+        "overflow": false
+      },
+      {
+        "route": "kofemashina",
+        "contactsCssAbsent": true,
+        "overflow": false
+      },
+      {
+        "route": "oborudovanie",
+        "contactsCssAbsent": true,
+        "overflow": false
+      },
+      {
+        "route": "servis",
+        "contactsCssAbsent": true,
+        "overflow": false
+      },
+      {
+        "route": "politika-konfidencialnosti",
+        "contactsCssAbsent": true,
+        "overflow": false
+      }
+    ]
+  },
+  "preservation": {
+    "seoUnchanged": true,
+    "h1Unchanged": true,
+    "missingTextNodes": [],
+    "removedLinks": [],
+    "rowsBefore": 14,
+    "rowsAfter": 14
+  },
+  "lighthouse": {
+    "performance": 1,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 0.66
+  },
+  "labMetrics": {
+    "largest-contentful-paint": "1.6 s",
+    "cumulative-layout-shift": "0.001",
+    "total-blocking-time": "50 ms"
+  },
+  "limitations": [
+    "Chromium viewport testing, not physical iPhone/Safari testing",
+    "INP not measured; Lighthouse is a lab test",
+    "Demo noindex/nofollow preserved",
+    "Generated photographs differ in fine details from reference"
+  ]
+}

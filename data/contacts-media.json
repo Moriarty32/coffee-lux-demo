@@ -1,0 +1,176 @@
+{
+  "hero": {
+    "master": "assets/contacts-2026-12-17/hero.png",
+    "crop": null,
+    "width": 2120,
+    "height": 742,
+    "variants": [
+      {
+        "file": "hero-960.webp",
+        "width": 960,
+        "height": 336,
+        "bytes": 15784
+      },
+      {
+        "file": "hero-1440.webp",
+        "width": 1440,
+        "height": 504,
+        "bytes": 31460
+      },
+      {
+        "file": "hero-1920.webp",
+        "width": 1920,
+        "height": 672,
+        "bytes": 50668
+      },
+      {
+        "file": "hero-2120.webp",
+        "width": 2120,
+        "height": 742,
+        "bytes": 59766
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/contacts-2026-12-17/hero.png",
+    "crop": "1060x742+1060+0",
+    "width": 1060,
+    "height": 742,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 336,
+        "bytes": 14514
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 560,
+        "bytes": 34010
+      },
+      {
+        "file": "hero-mobile-1060.webp",
+        "width": 1060,
+        "height": 742,
+        "bytes": 53014
+      }
+    ]
+  },
+  "moscow": {
+    "master": "assets/contacts-2026-12-17/moscow.png",
+    "crop": null,
+    "width": 1233,
+    "height": 1276,
+    "variants": [
+      {
+        "file": "moscow-480.webp",
+        "width": 480,
+        "height": 497,
+        "bytes": 42846
+      },
+      {
+        "file": "moscow-720.webp",
+        "width": 720,
+        "height": 745,
+        "bytes": 92458
+      },
+      {
+        "file": "moscow-960.webp",
+        "width": 960,
+        "height": 993,
+        "bytes": 153480
+      },
+      {
+        "file": "moscow-1233.webp",
+        "width": 1233,
+        "height": 1276,
+        "bytes": 225000
+      }
+    ]
+  },
+  "gauge": {
+    "master": "assets/premium/gauge.png",
+    "crop": "736x1024+400+0",
+    "width": 736,
+    "height": 1024,
+    "variants": [
+      {
+        "file": "gauge-392.webp",
+        "width": 392,
+        "height": 545,
+        "bytes": 23390
+      },
+      {
+        "file": "gauge-600.webp",
+        "width": 600,
+        "height": 835,
+        "bytes": 49086
+      },
+      {
+        "file": "gauge-736.webp",
+        "width": 736,
+        "height": 1024,
+        "bytes": 70038
+      }
+    ]
+  },
+  "espresso": {
+    "master": "assets/contacts-2026-12-17/espresso.png",
+    "crop": null,
+    "width": 2071,
+    "height": 759,
+    "variants": [
+      {
+        "file": "espresso-960.webp",
+        "width": 960,
+        "height": 352,
+        "bytes": 8330
+      },
+      {
+        "file": "espresso-1440.webp",
+        "width": 1440,
+        "height": 528,
+        "bytes": 14940
+      },
+      {
+        "file": "espresso-1920.webp",
+        "width": 1920,
+        "height": 704,
+        "bytes": 22842
+      },
+      {
+        "file": "espresso-2071.webp",
+        "width": 2071,
+        "height": 759,
+        "bytes": 25684
+      }
+    ]
+  },
+  "espresso-mobile": {
+    "master": "assets/contacts-2026-12-17/espresso.png",
+    "crop": "1036x760+1035+0",
+    "width": 1036,
+    "height": 759,
+    "variants": [
+      {
+        "file": "espresso-mobile-480.webp",
+        "width": 480,
+        "height": 352,
+        "bytes": 8224
+      },
+      {
+        "file": "espresso-mobile-800.webp",
+        "width": 800,
+        "height": 586,
+        "bytes": 16904
+      },
+      {
+        "file": "espresso-mobile-1036.webp",
+        "width": 1036,
+        "height": 759,
+        "bytes": 24734
+      }
+    ]
+  }
+}
