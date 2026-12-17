@@ -91,7 +91,7 @@ function equipmentNav(prefix, current, context) {
   return `<details class="equipment-nav" data-equipment-nav>
     <summary${active ? ' class="nav-parent"' : ''} aria-controls="${context}-equipment-links">Оборудование${svg('chevron',14)}</summary>
     <div class="equipment-menu" id="${context}-equipment-links"><div class="equipment-menu-inner">${items.map(([route,title,description,icon]) =>
-      `<a href="${pagePath(prefix,route)}"${route === current ? ' aria-current="page"' : ''}>${svg(icon,22)}<span>${title}<small>${description}</small></span>${svg('arrow',15)}</a>`
+      `<a href="${pagePath(prefix,route)}"${route === current ? ' aria-current="page"' : ''}>${svg(icon,22)}<span>${title}<small>${description}</small></span></a>`
     ).join('')}</div></div>
   </details>`;
 }
