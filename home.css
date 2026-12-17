@@ -112,12 +112,10 @@ body[data-page="home"] .footer-grid nav a { min-height:38px; font-size:16px; fon
 body[data-page="home"] .footer-phone { font-size:28px; letter-spacing:-.025em; white-space:nowrap; }
 body[data-page="home"] .footer-legal { margin-top:36px; font-size:13px; }
 body[data-page="home"] .footer-legal a { font-size:13px; }
-@media(min-width:1800px){body[data-page="home"] .slide.wide-hero{min-height:850px;} .slide > .home-photo img{object-fit:contain;background:#090909;} }
+@media(min-width:1800px){body[data-page="home"] .slide.wide-hero{min-height:850px;} }
 @media(max-width:1200px){body[data-page="home"] .primary-nav{gap:20px;}body[data-page="home"] .slide .hero-copy :is(h1,h2){font-size:48px;}body[data-page="home"] .slide .hero-facts{white-space:normal;}body[data-page="home"] h2{font-size:42px;}.home-machine .split-copy{padding:40px;}body[data-page="home"] .home-machine h2{font-size:38px;}body[data-page="home"] .footer-phone{font-size:22px;} }
-@media(max-width:900px){
- body[data-page="home"]{--section:56px;--gutter:24px;}
- body[data-page="home"] .header-main{min-height:72px;gap:12px;}
- body[data-page="home"] .button{min-height:48px;font-size:14px;padding:12px 20px;}
+@media(max-width:1100px){
+ body[data-page="home"] .slide .button{min-height:48px;font-size:14px;padding:12px 20px;}
  body[data-page="home"] .slide.wide-hero{display:flex;flex-direction:column;justify-content:start;padding:0 0 145px;min-height:0;}
  body[data-page="home"] .slide.wide-hero::before{display:none;}
  .slide > .home-photo,.slide > .hero-backdrop{position:static!important;height:auto!important;width:100%;order:1;z-index:auto;}
@@ -138,6 +136,11 @@ body[data-page="home"] .footer-legal a { font-size:13px; }
  body[data-page="home"] .slide-index{gap:12px;}
  body[data-page="home"] .slide-label{font-size:12px;}
  body[data-page="home"] .slide-pause{height:36px;min-height:36px;margin-left:auto;}
+}
+@media(max-width:900px){
+ body[data-page="home"]{--section:56px;--gutter:24px;}
+ body[data-page="home"] .header-main{min-height:72px;gap:12px;}
+ body[data-page="home"] .button{min-height:48px;font-size:14px;padding:12px 20px;}
  body[data-page="home"] h2,body[data-page="home"] .partner-opening h2{font-size:38px;}
  body[data-page="home"] .partner-opening{grid-template-columns:1fr;gap:38px;}
  body[data-page="home"] .partner-opening .eyebrow{margin-bottom:20px;}

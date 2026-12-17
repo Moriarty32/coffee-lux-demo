@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs';
 import {picture,svg} from './premium-shell.mjs';
+import {panoramaPicture} from './panorama-media.mjs';
 const media=()=>JSON.parse(readFileSync(new URL('../data/home-media.json',import.meta.url),'utf8'));
 export function homePhoto(name,{eager=false,mobile=false}={}) {
  const m=media(),a=m[name],base='./images/home/';
@@ -13,9 +14,11 @@ const icons=[
 ];
 export function decorateHome(html) {
  // Keep the existing content and URLs; add the photographic structure from the approved design.
- const heroStart=html.indexOf('<picture class="hero-backdrop"');
- const heroEnd=html.indexOf('</picture>',heroStart)+10;
- html=html.slice(0,heroStart)+homePhoto('hero',{eager:true,mobile:true})+html.slice(heroEnd);
+ let slide=0;
+ html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/g,()=>{
+  const index=slide++;
+  return panoramaPicture('./',['partners','machine','bundle'][index],{className:'home-photo',eager:index===0});
+ });
  let i=0;
  html=html.replace(/<div><h3>(Оптовая скидка|Без жёсткого плана продаж|Запчасти и консультации)<\/h3>/g,(_,label)=>`<div><svg class="commitment-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${icons[i++]}</svg><h3>${label}</h3>`);
  const start=html.indexOf('<section',html.indexOf('id="partnership"')+1);

@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs';
 import {picture} from './premium-shell.mjs';
+import {panoramaPicture} from './panorama-media.mjs';
 const media=()=>JSON.parse(readFileSync(new URL('../data/partners-media.json',import.meta.url),'utf8'));
 export function partnerPhoto(name,{eager=false,mobile=false}={}){
  const m=media(),a=m[name],base='../images/partners/';
@@ -14,7 +15,7 @@ function changeSection(html,id,change){
  return html.replace(pattern,(_,start,content,end)=>start+change(content)+end);
 }
 export function decoratePartners(html){
- html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,partnerPhoto('hero',{eager:true,mobile:true}));
+ html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,panoramaPicture('../','partners',{className:'partner-photo'}));
  html=html.replace('class="feature-hero wide-hero dark ', 'class="feature-hero partner-hero dark ');
  const audiences=['dealers','roasters','rental','service'];let i=0;
  html=changeSection(html,'audiences',content=>content.replace(/<li><h3>/g,()=>`<li>${partnerPhoto(audiences[i++])}<h3>`));

@@ -171,7 +171,7 @@ export function documentPage(route, { title, description, art = 'flagship', cont
 <link rel="manifest" href="${prefix}site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="МСК">
 <link rel="stylesheet" href="${prefix}premium.css">${route === 'kontakty' ? `\n<link rel="stylesheet" href="${prefix}contacts.css">` : route === 'kofemashina' ? `\n<link rel="stylesheet" href="${prefix}machine.css">` : route === 'servis' ? `\n<link rel="stylesheet" href="${prefix}service.css">` : route === 'oborudovanie' ? `\n<link rel="stylesheet" href="${prefix}equipment.css">` : route === 'partneram' ? `\n<link rel="stylesheet" href="${prefix}partners.css">` : route === '' && !notFound ? `\n<link rel="stylesheet" href="${prefix}home.css">` : ''}
-<script type="module" src="${prefix}premium.js"></script>
+${['','partneram','kofemashina','oborudovanie','servis','kontakty','kofemolka'].includes(route)&&!notFound?`<link rel="stylesheet" href="${prefix}panoramas.css">\n`:''}<script type="module" src="${prefix}premium.js"></script>
 <script type="application/ld+json">${structuredData(route)}</script>
 </head><body data-page="${route || 'home'}">
 <a class="skip" href="#main">Перейти к содержанию</a>

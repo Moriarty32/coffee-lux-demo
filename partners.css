@@ -107,7 +107,7 @@ body[data-page="partneram"] .footer-grid nav a{min-height:38px;font-size:16px;fo
 body[data-page="partneram"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
 body[data-page="partneram"] .footer-legal{margin-top:36px;font-size:13px;}
 body[data-page="partneram"] .footer-legal a{font-size:13px;}
-@media(min-width:1800px){.partner-hero{min-height:780px;}.partner-hero>.partner-photo img{object-fit:contain;background:#090909;}}
+@media(min-width:1800px){.partner-hero{min-height:780px;}}
 @media(max-width:1200px){
  body[data-page="partneram"] .primary-nav{gap:20px;}
  .partner-hero h1{font-size:46px;}.partner-hero .lead{font-size:19px;}

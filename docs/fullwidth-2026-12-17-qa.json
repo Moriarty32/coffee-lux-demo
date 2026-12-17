@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-17",
+  "views": 209,
+  "widths": [
+    320,
+    360,
+    375,
+    390,
+    414,
+    480,
+    768,
+    901,
+    1024,
+    1100,
+    1101,
+    1200,
+    1280,
+    1366,
+    1440,
+    1536,
+    1799,
+    1800,
+    1920,
+    2200,
+    2560,
+    3440
+  ],
+  "routes": [
+    "/",
+    "/partneram/",
+    "/kofemashina/",
+    "/oborudovanie/",
+    "/servis/",
+    "/kontakty/",
+    "/kofemolka/",
+    "/filtr-dlya-vody/"
+  ],
+  "overflow": [],
+  "desktopBackgroundGaps": [],
+  "browserErrors": [],
+  "interactions": {
+    "checks": {
+      "beforeFiveSeconds": true,
+      "autoplay": true,
+      "autoplayEvents": [
+        {
+          "slide": "2",
+          "elapsed": 4999.800000190735
+        }
+      ],
+      "hoverPause": true,
+      "leavingResumes": true,
+      "focusPause": true,
+      "nextWrap": true,
+      "previousWrap": true,
+      "keyboard": true,
+      "aria": true,
+      "resumeButton": true,
+      "retina": {
+        "src": "http://127.0.0.1:4173/images/panoramas/partners-mobile-1086.webp",
+        "complete": true,
+        "dpr": 3,
+        "width": 390,
+        "viewport": 390,
+        "overflow": false
+      },
+      "noJavaScript": {
+        "visibleSlide": 1,
+        "callLinks": 9,
+        "imageLoaded": true
+      }
+    },
+    "errors": []
+  },
+  "preservation": [
+    {
+      "page": "index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "oborudovanie/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "kontakty/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "partneram/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "cookies/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "politika-konfidencialnosti/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "soglasie-na-obrabotku-personalnyh-dannyh/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "kofemashina/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "pravovaya-informatsiya/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "servis/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "filtr-dlya-vody/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    },
+    {
+      "page": "kofemolka/index.html",
+      "text": true,
+      "headings": true,
+      "links": true,
+      "seo": true,
+      "ids": true
+    }
+  ],
+  "assets": {
+    "partners": {
+      "width": 1939,
+      "height": 811,
+      "variants": 6
+    },
+    "partners-wide": {
+      "width": 2172,
+      "height": 724,
+      "variants": 6
+    },
+    "partners-compact": {
+      "width": 1586,
+      "height": 992,
+      "variants": 4
+    },
+    "partners-mobile": {
+      "width": 1086,
+      "height": 811,
+      "variants": 3
+    },
+    "machine": {
+      "width": 1942,
+      "height": 809,
+      "variants": 6
+    },
+    "machine-wide": {
+      "width": 2172,
+      "height": 724,
+      "variants": 6
+    },
+    "machine-compact": {
+      "width": 1586,
+      "height": 992,
+      "variants": 4
+    },
+    "machine-mobile": {
+      "width": 1088,
+      "height": 809,
+      "variants": 3
+    },
+    "bundle": {
+      "width": 1942,
+      "height": 809,
+      "variants": 6
+    },
+    "bundle-wide": {
+      "width": 2172,
+      "height": 724,
+      "variants": 6
+    },
+    "bundle-compact": {
+      "width": 1586,
+      "height": 992,
+      "variants": 4
+    },
+    "bundle-mobile": {
+      "width": 1166,
+      "height": 809,
+      "variants": 3
+    },
+    "service": {
+      "width": 1913,
+      "height": 822,
+      "variants": 5
+    },
+    "service-wide": {
+      "width": 2172,
+      "height": 724,
+      "variants": 6
+    },
+    "service-compact": {
+      "width": 1586,
+      "height": 992,
+      "variants": 4
+    },
+    "service-mobile": {
+      "width": 1053,
+      "height": 822,
+      "variants": 3
+    }
+  },
+  "webpBytes": 2987050,
+  "lighthouse": {
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "metrics": {
+      "largest-contentful-paint": "1.7 s",
+      "cumulative-layout-shift": "0",
+      "total-blocking-time": "150 ms"
+    },
+    "seoLimitation": "Existing demo noindex,nofollow preserved"
+  },
+  "commands": [
+    "npm run build -- --base=./",
+    "npm run check",
+    "git diff --check"
+  ],
+  "tabletFinal": [
+    {
+      "width": 901,
+      "slide": "slide-1",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/partners-mobile-1086.webp",
+      "photoWidth": 901,
+      "copyWidth": 800.875
+    },
+    {
+      "width": 901,
+      "slide": "slide-2",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/machine-mobile-1088.webp",
+      "photoWidth": 901,
+      "copyWidth": 800.875
+    },
+    {
+      "width": 901,
+      "slide": "slide-3",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/bundle-mobile-1166.webp",
+      "photoWidth": 901,
+      "copyWidth": 800.875
+    },
+    {
+      "width": 1024,
+      "slide": "slide-1",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/partners-mobile-1086.webp",
+      "photoWidth": 1024,
+      "copyWidth": 910.21875
+    },
+    {
+      "width": 1024,
+      "slide": "slide-2",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/machine-mobile-1088.webp",
+      "photoWidth": 1024,
+      "copyWidth": 910.21875
+    },
+    {
+      "width": 1024,
+      "slide": "slide-3",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/bundle-mobile-1166.webp",
+      "photoWidth": 1024,
+      "copyWidth": 910.21875
+    },
+    {
+      "width": 1100,
+      "slide": "slide-1",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/partners-mobile-1086.webp",
+      "photoWidth": 1100,
+      "copyWidth": 977.765625
+    },
+    {
+      "width": 1100,
+      "slide": "slide-2",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/machine-mobile-1088.webp",
+      "photoWidth": 1100,
+      "copyWidth": 977.765625
+    },
+    {
+      "width": 1100,
+      "slide": "slide-3",
+      "overflow": false,
+      "src": "http://127.0.0.1:4173/images/panoramas/bundle-mobile-1166.webp",
+      "photoWidth": 1100,
+      "copyWidth": 977.765625
+    }
+  ],
+  "fullHome": [
+    {
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "broken": []
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "broken": []
+    }
+  ]
+}

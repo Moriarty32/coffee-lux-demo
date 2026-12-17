@@ -1,6 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {escape,picture,svg} from './premium-shell.mjs';
 import {contactPicture} from './contact-media.mjs';
+import {panoramaPicture} from './panorama-media.mjs';
 
 const media=()=>JSON.parse(readFileSync(new URL('../data/service-media.json',import.meta.url),'utf8'));
 export function servicePhoto(name,{eager=false,mobile=false,alt='',sizes='(max-width: 800px) 90vw, 48vw'}={}){
@@ -14,7 +15,7 @@ function changeSection(html,id,change){
  return html.replace(pattern,(_,start,content,end)=>start+change(content)+end);
 }
 export function decorateService(html){
- html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,servicePhoto('hero',{eager:true,mobile:true,sizes:'100vw'})).replace('class="feature-hero wide-hero dark hero--service"','class="feature-hero service-hero dark hero--service"');
+ html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,panoramaPicture('../','service',{className:'service-photo'})).replace('class="feature-hero wide-hero dark hero--service"','class="feature-hero service-hero dark hero--service"');
  html=html.replace('Сервис МСК в Москве и области</h1>','Сервис МСК <br>в Москве и области</h1>');
  html=html.replace(/(<nav class="section-nav"[\s\S]*?<\/nav>)/,nav=>nav.replace(/<\/a>/g,svg('arrow',16)+'</a>'));
  html=changeSection(html,'documents',content=>content.replace('<div class="data-layout">','<div class="data-layout">'+servicePhoto('manual',{alt:'Иллюстрация кофемашины МСК на обложке блокнота'})));

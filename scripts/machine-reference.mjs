@@ -2,6 +2,7 @@ import {readFileSync} from 'node:fs';
 import {escape,picture,svg} from './premium-shell.mjs';
 import {contactPicture} from './contact-media.mjs';
 import {equipmentPhoto} from './equipment-reference.mjs';
+import {panoramaPicture} from './panorama-media.mjs';
 
 const media=()=>JSON.parse(readFileSync(new URL('../data/machine-media.json',import.meta.url),'utf8'));
 export function machinePhoto(name,{eager=false,mobile=false,alt='',sizes='(max-width: 800px) 90vw, 48vw'}={}){
@@ -33,7 +34,7 @@ function installation(content){
  return `<div class="frame"><div class="machine-install-intro"><div>${header}${rows[0]}</div>${machinePhoto('counter',{alt:'Кофемашина МСК на подготовленной стойке кофейни'})}</div><div class="machine-install-details">${rows.slice(1).join('')}</div></div>`;
 }
 export function decorateMachine(html){
- html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,machinePhoto('hero',{eager:true,mobile:true,sizes:'100vw'})).replace('class="feature-hero wide-hero dark "','class="feature-hero machine-hero dark"');
+ html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,panoramaPicture('../','machine',{className:'machine-photo'})).replace('class="feature-hero wide-hero dark "','class="feature-hero machine-hero dark"');
  html=html.replace('Профессиональная кофемашина МСК для кофейни</h1>','Профессиональная <br>кофемашина МСК <br>для кофейни</h1>');
  html=html.replace(/(<nav class="section-nav"[\s\S]*?<\/nav>)/,nav=>nav.replace(/<\/a>/g,svg('arrow',16)+'</a>'));
  html=changeSection(html,'technology',content=>content.replace(/(<div class="split-media">)[\s\S]*?(<\/div>)/,(_,start,end)=>start+machinePhoto('extraction',{alt:'Эспрессо готовится параллельно на двух группах МСК'})+machinePhoto('milk',{alt:'Бариста взбивает молоко в питчере паровой трубкой МСК'})+end));

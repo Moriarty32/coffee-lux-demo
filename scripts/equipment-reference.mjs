@@ -1,4 +1,5 @@
 import {readFileSync} from 'node:fs';
+import {panoramaPicture} from './panorama-media.mjs';
 import {picture,purchase,money,call,svg} from './premium-shell.mjs';
 import {heading} from './premium-components.mjs';
 const media=()=>JSON.parse(readFileSync(new URL('../data/equipment-media.json',import.meta.url),'utf8'));
@@ -10,7 +11,7 @@ export function equipmentPhoto(name,{eager=false,mobile=false}={}){
 function changeSection(html,id,change){const p=new RegExp(`(<section[^>]*id="${id}">)([\\s\\S]*?)(</section>)`);if(!p.test(html))throw new Error(`Missing equipment section ${id}`);return html.replace(p,(_,start,content,end)=>start+change(content)+end);}
 function bundle(){return `<div class="frame"><div class="bundle-layout"><div class="bundle-offer">${heading('Вся кофейная станция')}<p class="bundle-price">${money(purchase.bundlePriceRub)}</p><p class="note">Стоимость комплекта</p><div class="actions">${call('Обсудить комплект')}</div></div><div class="bundle-content"><h3>Что входит в комплект</h3><dl class="bundle-items">${purchase.bundleItems.map((item,i)=>`<div><dt><span class="bundle-item-icon">${svg(['machine','grinder','drop'][i],28)}</span>${item.name}</dt><dd>${money(item.priceRub)}</dd></div>`).join('')}</dl><p class="note">${purchase.bundleNote}</p></div></div><div class="bundle-terms"><div>${equipmentPhoto('station')}<h3>Установка в Москве</h3><p>${purchase.bundleInstallationText}</p></div><div>${equipmentPhoto('shipping')}<h3>Доставка по России</h3><p>${purchase.deliveryText}</p></div></div></div>`;}
 export function decorateEquipment(html){
- html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,equipmentPhoto('hero',{eager:true,mobile:true})).replace('class="feature-hero wide-hero dark ', 'class="feature-hero equipment-hero dark ');
+ html=html.replace(/<picture class="hero-backdrop"[\s\S]*?<\/picture>/,panoramaPicture('../','bundle',{className:'equipment-photo'})).replace('class="feature-hero wide-hero dark ', 'class="feature-hero equipment-hero dark ');
  html=changeSection(html,'bundle',()=>bundle());
  html=html.replace('<p class="choice-price">',picture('../','machine-light','Кофемашина МСК на светлом фоне',{sizes:'(max-width: 800px) 90vw, 44vw'})+'<p class="choice-price">');
  const title='<h3>Кофейная станция</h3>';const pos=html.indexOf(title)+title.length;

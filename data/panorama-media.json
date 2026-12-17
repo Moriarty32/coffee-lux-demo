@@ -1,0 +1,564 @@
+{
+  "partners": {
+    "master": "assets/panoramas-2026-12-17/partners.png",
+    "width": 1939,
+    "height": 811,
+    "variants": [
+      {
+        "file": "partners-480.webp",
+        "width": 480,
+        "height": 201,
+        "bytes": 7770
+      },
+      {
+        "file": "partners-800.webp",
+        "width": 800,
+        "height": 335,
+        "bytes": 16870
+      },
+      {
+        "file": "partners-1200.webp",
+        "width": 1200,
+        "height": 502,
+        "bytes": 32276
+      },
+      {
+        "file": "partners-1600.webp",
+        "width": 1600,
+        "height": 669,
+        "bytes": 50054
+      },
+      {
+        "file": "partners-1920.webp",
+        "width": 1920,
+        "height": 803,
+        "bytes": 64784
+      },
+      {
+        "file": "partners-1939.webp",
+        "width": 1939,
+        "height": 811,
+        "bytes": 66430
+      }
+    ]
+  },
+  "partners-wide": {
+    "master": "assets/panoramas-2026-12-17/partners-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "partners-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 6376
+      },
+      {
+        "file": "partners-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 14698
+      },
+      {
+        "file": "partners-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 27610
+      },
+      {
+        "file": "partners-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 43106
+      },
+      {
+        "file": "partners-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 55860
+      },
+      {
+        "file": "partners-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 67138
+      }
+    ]
+  },
+  "partners-compact": {
+    "master": "assets/panoramas-2026-12-17/partners-compact.png",
+    "width": 1586,
+    "height": 992,
+    "variants": [
+      {
+        "file": "partners-compact-480.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 8248
+      },
+      {
+        "file": "partners-compact-800.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 19284
+      },
+      {
+        "file": "partners-compact-1200.webp",
+        "width": 1200,
+        "height": 751,
+        "bytes": 36356
+      },
+      {
+        "file": "partners-compact-1586.webp",
+        "width": 1586,
+        "height": 992,
+        "bytes": 55134
+      }
+    ]
+  },
+  "partners-mobile": {
+    "master": "assets/panoramas-2026-12-17/partners.png",
+    "width": 1086,
+    "height": 811,
+    "variants": [
+      {
+        "file": "partners-mobile-480.webp",
+        "width": 480,
+        "height": 358,
+        "bytes": 17016
+      },
+      {
+        "file": "partners-mobile-800.webp",
+        "width": 800,
+        "height": 597,
+        "bytes": 38440
+      },
+      {
+        "file": "partners-mobile-1086.webp",
+        "width": 1086,
+        "height": 811,
+        "bytes": 58828
+      }
+    ]
+  },
+  "machine": {
+    "master": "assets/panoramas-2026-12-17/machine.png",
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "machine-480.webp",
+        "width": 480,
+        "height": 200,
+        "bytes": 8294
+      },
+      {
+        "file": "machine-800.webp",
+        "width": 800,
+        "height": 333,
+        "bytes": 18416
+      },
+      {
+        "file": "machine-1200.webp",
+        "width": 1200,
+        "height": 500,
+        "bytes": 35660
+      },
+      {
+        "file": "machine-1600.webp",
+        "width": 1600,
+        "height": 667,
+        "bytes": 55366
+      },
+      {
+        "file": "machine-1920.webp",
+        "width": 1920,
+        "height": 800,
+        "bytes": 72116
+      },
+      {
+        "file": "machine-1942.webp",
+        "width": 1942,
+        "height": 809,
+        "bytes": 74058
+      }
+    ]
+  },
+  "machine-wide": {
+    "master": "assets/panoramas-2026-12-17/machine-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "machine-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 6664
+      },
+      {
+        "file": "machine-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 15866
+      },
+      {
+        "file": "machine-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 30356
+      },
+      {
+        "file": "machine-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 48130
+      },
+      {
+        "file": "machine-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 63204
+      },
+      {
+        "file": "machine-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 75398
+      }
+    ]
+  },
+  "machine-compact": {
+    "master": "assets/panoramas-2026-12-17/machine-compact.png",
+    "width": 1586,
+    "height": 992,
+    "variants": [
+      {
+        "file": "machine-compact-480.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 8846
+      },
+      {
+        "file": "machine-compact-800.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 20510
+      },
+      {
+        "file": "machine-compact-1200.webp",
+        "width": 1200,
+        "height": 751,
+        "bytes": 39820
+      },
+      {
+        "file": "machine-compact-1586.webp",
+        "width": 1586,
+        "height": 992,
+        "bytes": 62788
+      }
+    ]
+  },
+  "machine-mobile": {
+    "master": "assets/panoramas-2026-12-17/machine.png",
+    "width": 1088,
+    "height": 809,
+    "variants": [
+      {
+        "file": "machine-mobile-480.webp",
+        "width": 480,
+        "height": 357,
+        "bytes": 19080
+      },
+      {
+        "file": "machine-mobile-800.webp",
+        "width": 800,
+        "height": 595,
+        "bytes": 42688
+      },
+      {
+        "file": "machine-mobile-1088.webp",
+        "width": 1088,
+        "height": 809,
+        "bytes": 66968
+      }
+    ]
+  },
+  "bundle": {
+    "master": "assets/panoramas-2026-12-17/bundle.png",
+    "width": 1942,
+    "height": 809,
+    "variants": [
+      {
+        "file": "bundle-480.webp",
+        "width": 480,
+        "height": 200,
+        "bytes": 8756
+      },
+      {
+        "file": "bundle-800.webp",
+        "width": 800,
+        "height": 333,
+        "bytes": 19100
+      },
+      {
+        "file": "bundle-1200.webp",
+        "width": 1200,
+        "height": 500,
+        "bytes": 36578
+      },
+      {
+        "file": "bundle-1600.webp",
+        "width": 1600,
+        "height": 667,
+        "bytes": 56804
+      },
+      {
+        "file": "bundle-1920.webp",
+        "width": 1920,
+        "height": 800,
+        "bytes": 73188
+      },
+      {
+        "file": "bundle-1942.webp",
+        "width": 1942,
+        "height": 809,
+        "bytes": 75272
+      }
+    ]
+  },
+  "bundle-wide": {
+    "master": "assets/panoramas-2026-12-17/bundle-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "bundle-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 6758
+      },
+      {
+        "file": "bundle-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 15336
+      },
+      {
+        "file": "bundle-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 30390
+      },
+      {
+        "file": "bundle-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 47686
+      },
+      {
+        "file": "bundle-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 61130
+      },
+      {
+        "file": "bundle-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 74216
+      }
+    ]
+  },
+  "bundle-compact": {
+    "master": "assets/panoramas-2026-12-17/bundle-compact.png",
+    "width": 1586,
+    "height": 992,
+    "variants": [
+      {
+        "file": "bundle-compact-480.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 8826
+      },
+      {
+        "file": "bundle-compact-800.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 20456
+      },
+      {
+        "file": "bundle-compact-1200.webp",
+        "width": 1200,
+        "height": 751,
+        "bytes": 38284
+      },
+      {
+        "file": "bundle-compact-1586.webp",
+        "width": 1586,
+        "height": 992,
+        "bytes": 59156
+      }
+    ]
+  },
+  "bundle-mobile": {
+    "master": "assets/panoramas-2026-12-17/bundle.png",
+    "width": 1166,
+    "height": 809,
+    "variants": [
+      {
+        "file": "bundle-mobile-480.webp",
+        "width": 480,
+        "height": 333,
+        "bytes": 18598
+      },
+      {
+        "file": "bundle-mobile-800.webp",
+        "width": 800,
+        "height": 555,
+        "bytes": 40572
+      },
+      {
+        "file": "bundle-mobile-1166.webp",
+        "width": 1166,
+        "height": 809,
+        "bytes": 70538
+      }
+    ]
+  },
+  "service": {
+    "master": "assets/service-2026-12-17/hero.png",
+    "width": 1913,
+    "height": 822,
+    "variants": [
+      {
+        "file": "service-480.webp",
+        "width": 480,
+        "height": 206,
+        "bytes": 8624
+      },
+      {
+        "file": "service-800.webp",
+        "width": 800,
+        "height": 344,
+        "bytes": 19182
+      },
+      {
+        "file": "service-1200.webp",
+        "width": 1200,
+        "height": 516,
+        "bytes": 37484
+      },
+      {
+        "file": "service-1600.webp",
+        "width": 1600,
+        "height": 688,
+        "bytes": 59198
+      },
+      {
+        "file": "service-1913.webp",
+        "width": 1913,
+        "height": 822,
+        "bytes": 77728
+      }
+    ]
+  },
+  "service-wide": {
+    "master": "assets/panoramas-2026-12-17/service-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "service-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 7500
+      },
+      {
+        "file": "service-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 17278
+      },
+      {
+        "file": "service-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 33120
+      },
+      {
+        "file": "service-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 53414
+      },
+      {
+        "file": "service-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 70008
+      },
+      {
+        "file": "service-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 85298
+      }
+    ]
+  },
+  "service-compact": {
+    "master": "assets/panoramas-2026-12-17/service-compact.png",
+    "width": 1586,
+    "height": 992,
+    "variants": [
+      {
+        "file": "service-compact-480.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 11880
+      },
+      {
+        "file": "service-compact-800.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 25982
+      },
+      {
+        "file": "service-compact-1200.webp",
+        "width": 1200,
+        "height": 751,
+        "bytes": 48008
+      },
+      {
+        "file": "service-compact-1586.webp",
+        "width": 1586,
+        "height": 992,
+        "bytes": 73514
+      }
+    ]
+  },
+  "service-mobile": {
+    "master": "assets/service-2026-12-17/hero.png",
+    "width": 1053,
+    "height": 822,
+    "variants": [
+      {
+        "file": "service-mobile-480.webp",
+        "width": 480,
+        "height": 375,
+        "bytes": 21740
+      },
+      {
+        "file": "service-mobile-800.webp",
+        "width": 800,
+        "height": 625,
+        "bytes": 49804
+      },
+      {
+        "file": "service-mobile-1053.webp",
+        "width": 1053,
+        "height": 822,
+        "bytes": 75138
+      }
+    ]
+  }
+}
