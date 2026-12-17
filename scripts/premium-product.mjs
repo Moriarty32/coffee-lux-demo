@@ -1,3 +1,4 @@
+import { decorateEquipment } from './equipment-reference.mjs';
 import { decorateHome } from './home-reference.mjs';
 import { partnerSummary, purchaseChoices, serviceRoutes, quickPurchase, delivery, orderSteps } from './marketing-components.mjs';
 import { accessories, button, call, heroPicture, picture, purchase, money, contacts, site, svg } from './premium-shell.mjs';
@@ -87,7 +88,7 @@ export const equipment = {
   title: 'Профессиональное кофейное оборудование — кофемашина, кофемолка и фильтр | МСК',
   description: `Кофейная станция МСК за ${bundlePrice}: кофемашина МСК, кофемолка и фильтр воды. Состав, доставка и установка комплекта.`,
   art: 'product',
-  content: hero(p, { art: 'product', title: 'Кофейное оборудование для вашей кофейни', intro: 'Кофемашина, кофемолка и фильтр воды для вашей кофейни. Модели аксессуаров и состав поставки фиксируем до оплаты.', price: bundlePrice, action: call('Обсудить комплект') + textLink('Состав и стоимость', '#bundle'), note: 'Доставка и установка комплекта по Москве — без доплаты. Условия для МО согласуем отдельно.' }) +
+  content: decorateEquipment(hero(p, { art: 'product', title: 'Кофейное оборудование для вашей кофейни', intro: 'Кофемашина, кофемолка и фильтр воды для вашей кофейни. Модели аксессуаров и состав поставки фиксируем до оплаты.', price: bundlePrice, action: call('Обсудить комплект') + textLink('Состав и стоимость', '#bundle'), note: 'Доставка и установка комплекта по Москве — без доплаты. Условия для МО согласуем отдельно.' }) +
     section(`<div class="bundle-layout"><div class="bundle-offer">${heading('Вся кофейная станция')}<p class="bundle-price">${bundlePrice}</p><p class="note">Стоимость комплекта</p><div class="actions">${call('Обсудить комплект')}</div></div><div class="bundle-content"><h3>Что входит в комплект</h3><dl class="bundle-items">${purchase.bundleItems.map(item => `<div><dt>${item.name}</dt><dd>${money(item.priceRub)}</dd></div>`).join('')}</dl><p class="note">${purchase.bundleNote}</p><div class="bundle-terms"><div><h3>Установка в Москве</h3><p>${purchase.bundleInstallationText}</p></div><div><h3>Доставка по России</h3><p>${purchase.deliveryText}</p></div></div></div></div>`, { id: 'bundle', tone: 'soft' }) +
     purchaseChoices(p) +
     cards(p, ['grinder','filter'], 'Комплектующие под вашу задачу', 'categories') + filterOptions(p,true) + delivery() +
@@ -99,7 +100,7 @@ export const equipment = {
      ['Какая гарантия на оборудование?', 'На кофемашину и кофемолку — 1 год. На головную часть системы водоподготовки — 1 год. Ресурс картриджа зависит от воды и условий работы.'],
      ['Можно купить оборудование для перепродажи?', 'Да. Для партнёров предусмотрены индивидуальные условия. <a href="../partneram/">Условия сотрудничества</a>.']
     ], 'Вопросы о комплекте') +
-    contact(p, 'Подберём оборудование для вашей кофейни', 'Расскажите о меню, потоке заказов и условиях работы. Обсудим, что нужно для вашей кофейной станции.'),
+    contact(p, 'Подберём оборудование для вашей кофейни', 'Расскажите о меню, потоке заказов и условиях работы. Обсудим, что нужно для вашей кофейной станции.')),
 };
 
 export const grinder = {

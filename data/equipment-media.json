@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "master": "assets/equipment-2026-12-17/hero.png",
+    "width": 1836,
+    "height": 857,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 224
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 373
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 560
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 747
+      },
+      {
+        "file": "hero-1836.webp",
+        "width": 1836,
+        "height": 857
+      }
+    ]
+  },
+  "station": {
+    "master": "assets/equipment-2026-12-17/station-rear.png",
+    "width": 2025,
+    "height": 776,
+    "variants": [
+      {
+        "file": "station-480.webp",
+        "width": 480,
+        "height": 184
+      },
+      {
+        "file": "station-800.webp",
+        "width": 800,
+        "height": 307
+      },
+      {
+        "file": "station-1200.webp",
+        "width": 1200,
+        "height": 460
+      },
+      {
+        "file": "station-1600.webp",
+        "width": 1600,
+        "height": 613
+      },
+      {
+        "file": "station-2025.webp",
+        "width": 2025,
+        "height": 776
+      }
+    ]
+  },
+  "shipping": {
+    "master": "assets/equipment-2026-12-17/shipping.png",
+    "width": 2025,
+    "height": 776,
+    "variants": [
+      {
+        "file": "shipping-480.webp",
+        "width": 480,
+        "height": 184
+      },
+      {
+        "file": "shipping-800.webp",
+        "width": 800,
+        "height": 307
+      },
+      {
+        "file": "shipping-1200.webp",
+        "width": 1200,
+        "height": 460
+      },
+      {
+        "file": "shipping-1600.webp",
+        "width": 1600,
+        "height": 613
+      },
+      {
+        "file": "shipping-2025.webp",
+        "width": 2025,
+        "height": 776
+      }
+    ]
+  },
+  "water": {
+    "master": "assets/equipment-2026-12-17/water.png",
+    "width": 1045,
+    "height": 1505,
+    "variants": [
+      {
+        "file": "water-480.webp",
+        "width": 480,
+        "height": 691
+      },
+      {
+        "file": "water-800.webp",
+        "width": 800,
+        "height": 1152
+      },
+      {
+        "file": "water-1045.webp",
+        "width": 1045,
+        "height": 1505
+      }
+    ]
+  },
+  "installation": {
+    "master": "assets/equipment-2026-12-17/installation.png",
+    "width": 1341,
+    "height": 1173,
+    "variants": [
+      {
+        "file": "installation-480.webp",
+        "width": 480,
+        "height": 420
+      },
+      {
+        "file": "installation-800.webp",
+        "width": 800,
+        "height": 700
+      },
+      {
+        "file": "installation-1200.webp",
+        "width": 1200,
+        "height": 1050
+      },
+      {
+        "file": "installation-1341.webp",
+        "width": 1341,
+        "height": 1173
+      }
+    ]
+  },
+  "water-dark": {
+    "master": "assets/equipment-2026-12-17/water-dark.png",
+    "width": 1145,
+    "height": 1374,
+    "variants": [
+      {
+        "file": "water-dark-480.webp",
+        "width": 480,
+        "height": 576
+      },
+      {
+        "file": "water-dark-800.webp",
+        "width": 800,
+        "height": 960
+      },
+      {
+        "file": "water-dark-1145.webp",
+        "width": 1145,
+        "height": 1374
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/equipment-2026-12-17/hero.png",
+    "width": 1186,
+    "height": 857,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 347
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 578
+      },
+      {
+        "file": "hero-mobile-1186.webp",
+        "width": 1186,
+        "height": 857
+      }
+    ]
+  }
+}

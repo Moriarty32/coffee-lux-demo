@@ -1,0 +1,1162 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "height": 12086,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 940
+        },
+        {
+          "id": "bundle",
+          "y": 1012,
+          "height": 1596
+        },
+        {
+          "id": "equipment",
+          "y": 2608,
+          "height": 1949
+        },
+        {
+          "id": "categories",
+          "y": 4557,
+          "height": 950
+        },
+        {
+          "id": "variants",
+          "y": 5507,
+          "height": 1806
+        },
+        {
+          "id": "delivery",
+          "y": 7313,
+          "height": 1354
+        },
+        {
+          "id": "order",
+          "y": 8667,
+          "height": 1114
+        },
+        {
+          "id": "faq",
+          "y": 9782,
+          "height": 738
+        },
+        {
+          "id": "contacts",
+          "y": 10519,
+          "height": 841
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 11589,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 903
+        },
+        {
+          "id": "bundle",
+          "y": 975,
+          "height": 1545
+        },
+        {
+          "id": "equipment",
+          "y": 2521,
+          "height": 1827
+        },
+        {
+          "id": "categories",
+          "y": 4348,
+          "height": 909
+        },
+        {
+          "id": "variants",
+          "y": 5256,
+          "height": 1811
+        },
+        {
+          "id": "delivery",
+          "y": 7067,
+          "height": 1360
+        },
+        {
+          "id": "order",
+          "y": 8427,
+          "height": 992
+        },
+        {
+          "id": "faq",
+          "y": 9420,
+          "height": 685
+        },
+        {
+          "id": "contacts",
+          "y": 10105,
+          "height": 782
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 11533,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 914
+        },
+        {
+          "id": "bundle",
+          "y": 986,
+          "height": 1528
+        },
+        {
+          "id": "equipment",
+          "y": 2514,
+          "height": 1777
+        },
+        {
+          "id": "categories",
+          "y": 4290,
+          "height": 909
+        },
+        {
+          "id": "variants",
+          "y": 5199,
+          "height": 1821
+        },
+        {
+          "id": "delivery",
+          "y": 7020,
+          "height": 1339
+        },
+        {
+          "id": "order",
+          "y": 8359,
+          "height": 992
+        },
+        {
+          "id": "faq",
+          "y": 9351,
+          "height": 685
+        },
+        {
+          "id": "contacts",
+          "y": 10036,
+          "height": 794
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 11514,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 904
+        },
+        {
+          "id": "bundle",
+          "y": 976,
+          "height": 1539
+        },
+        {
+          "id": "equipment",
+          "y": 2515,
+          "height": 1777
+        },
+        {
+          "id": "categories",
+          "y": 4292,
+          "height": 909
+        },
+        {
+          "id": "variants",
+          "y": 5200,
+          "height": 1842
+        },
+        {
+          "id": "delivery",
+          "y": 7043,
+          "height": 1329
+        },
+        {
+          "id": "order",
+          "y": 8371,
+          "height": 992
+        },
+        {
+          "id": "faq",
+          "y": 9364,
+          "height": 685
+        },
+        {
+          "id": "contacts",
+          "y": 10049,
+          "height": 806
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "height": 11298,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 894
+        },
+        {
+          "id": "bundle",
+          "y": 966,
+          "height": 1532
+        },
+        {
+          "id": "equipment",
+          "y": 2498,
+          "height": 1716
+        },
+        {
+          "id": "categories",
+          "y": 4214,
+          "height": 884
+        },
+        {
+          "id": "variants",
+          "y": 5098,
+          "height": 1847
+        },
+        {
+          "id": "delivery",
+          "y": 6945,
+          "height": 1282
+        },
+        {
+          "id": "order",
+          "y": 8227,
+          "height": 968
+        },
+        {
+          "id": "faq",
+          "y": 9196,
+          "height": 659
+        },
+        {
+          "id": "contacts",
+          "y": 9854,
+          "height": 785
+        }
+      ]
+    },
+    {
+      "width": 480,
+      "height": 11203,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 890
+        },
+        {
+          "id": "bundle",
+          "y": 962,
+          "height": 1557
+        },
+        {
+          "id": "equipment",
+          "y": 2519,
+          "height": 1661
+        },
+        {
+          "id": "categories",
+          "y": 4181,
+          "height": 861
+        },
+        {
+          "id": "variants",
+          "y": 5041,
+          "height": 1897
+        },
+        {
+          "id": "delivery",
+          "y": 6939,
+          "height": 1287
+        },
+        {
+          "id": "order",
+          "y": 8225,
+          "height": 921
+        },
+        {
+          "id": "faq",
+          "y": 9147,
+          "height": 602
+        },
+        {
+          "id": "contacts",
+          "y": 9749,
+          "height": 839
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 11181,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1154
+        },
+        {
+          "id": "bundle",
+          "y": 1226,
+          "height": 1186
+        },
+        {
+          "id": "equipment",
+          "y": 2413,
+          "height": 1611
+        },
+        {
+          "id": "categories",
+          "y": 4024,
+          "height": 854
+        },
+        {
+          "id": "variants",
+          "y": 4878,
+          "height": 1828
+        },
+        {
+          "id": "delivery",
+          "y": 6706,
+          "height": 1418
+        },
+        {
+          "id": "order",
+          "y": 8124,
+          "height": 857
+        },
+        {
+          "id": "faq",
+          "y": 8981,
+          "height": 602
+        },
+        {
+          "id": "contacts",
+          "y": 9583,
+          "height": 983
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 11413,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 110,
+          "height": 1344
+        },
+        {
+          "id": "bundle",
+          "y": 1454,
+          "height": 1189
+        },
+        {
+          "id": "equipment",
+          "y": 2643,
+          "height": 1611
+        },
+        {
+          "id": "categories",
+          "y": 4254,
+          "height": 991
+        },
+        {
+          "id": "variants",
+          "y": 5245,
+          "height": 1383
+        },
+        {
+          "id": "delivery",
+          "y": 6628,
+          "height": 1631
+        },
+        {
+          "id": "order",
+          "y": 8259,
+          "height": 848
+        },
+        {
+          "id": "faq",
+          "y": 9107,
+          "height": 602
+        },
+        {
+          "id": "contacts",
+          "y": 9709,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "width": 1101,
+      "height": 7364,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 691
+        },
+        {
+          "id": "bundle",
+          "y": 823,
+          "height": 993
+        },
+        {
+          "id": "equipment",
+          "y": 1816,
+          "height": 1045
+        },
+        {
+          "id": "categories",
+          "y": 2862,
+          "height": 602
+        },
+        {
+          "id": "variants",
+          "y": 3464,
+          "height": 855
+        },
+        {
+          "id": "delivery",
+          "y": 4319,
+          "height": 840
+        },
+        {
+          "id": "order",
+          "y": 5159,
+          "height": 681
+        },
+        {
+          "id": "faq",
+          "y": 5840,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6378,
+          "height": 601
+        }
+      ]
+    },
+    {
+      "width": 1200,
+      "height": 7200,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 670
+        },
+        {
+          "id": "bundle",
+          "y": 802,
+          "height": 983
+        },
+        {
+          "id": "equipment",
+          "y": 1785,
+          "height": 1045
+        },
+        {
+          "id": "categories",
+          "y": 2830,
+          "height": 602
+        },
+        {
+          "id": "variants",
+          "y": 3432,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4239,
+          "height": 786
+        },
+        {
+          "id": "order",
+          "y": 5025,
+          "height": 681
+        },
+        {
+          "id": "faq",
+          "y": 5706,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6245,
+          "height": 572
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 7179,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 670
+        },
+        {
+          "id": "bundle",
+          "y": 802,
+          "height": 997
+        },
+        {
+          "id": "equipment",
+          "y": 1799,
+          "height": 1067
+        },
+        {
+          "id": "categories",
+          "y": 2866,
+          "height": 613
+        },
+        {
+          "id": "variants",
+          "y": 3479,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4286,
+          "height": 786
+        },
+        {
+          "id": "order",
+          "y": 5072,
+          "height": 657
+        },
+        {
+          "id": "faq",
+          "y": 5728,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6267,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 7202,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 670
+        },
+        {
+          "id": "bundle",
+          "y": 802,
+          "height": 1011
+        },
+        {
+          "id": "equipment",
+          "y": 1813,
+          "height": 1067
+        },
+        {
+          "id": "categories",
+          "y": 2881,
+          "height": 613
+        },
+        {
+          "id": "variants",
+          "y": 3493,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4301,
+          "height": 795
+        },
+        {
+          "id": "order",
+          "y": 5095,
+          "height": 657
+        },
+        {
+          "id": "faq",
+          "y": 5752,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6290,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 7252,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 681
+        },
+        {
+          "id": "bundle",
+          "y": 813,
+          "height": 1024
+        },
+        {
+          "id": "equipment",
+          "y": 1837,
+          "height": 1067
+        },
+        {
+          "id": "categories",
+          "y": 2904,
+          "height": 613
+        },
+        {
+          "id": "variants",
+          "y": 3517,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4324,
+          "height": 820
+        },
+        {
+          "id": "order",
+          "y": 5144,
+          "height": 657
+        },
+        {
+          "id": "faq",
+          "y": 5801,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6340,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1536,
+      "height": 7252,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 681
+        },
+        {
+          "id": "bundle",
+          "y": 813,
+          "height": 1024
+        },
+        {
+          "id": "equipment",
+          "y": 1837,
+          "height": 1067
+        },
+        {
+          "id": "categories",
+          "y": 2904,
+          "height": 613
+        },
+        {
+          "id": "variants",
+          "y": 3517,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4324,
+          "height": 820
+        },
+        {
+          "id": "order",
+          "y": 5144,
+          "height": 657
+        },
+        {
+          "id": "faq",
+          "y": 5801,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6340,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 7371,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 800
+        },
+        {
+          "id": "bundle",
+          "y": 932,
+          "height": 1024
+        },
+        {
+          "id": "equipment",
+          "y": 1956,
+          "height": 1067
+        },
+        {
+          "id": "categories",
+          "y": 3023,
+          "height": 613
+        },
+        {
+          "id": "variants",
+          "y": 3636,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4443,
+          "height": 820
+        },
+        {
+          "id": "order",
+          "y": 5263,
+          "height": 657
+        },
+        {
+          "id": "faq",
+          "y": 5920,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6459,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 7371,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 800
+        },
+        {
+          "id": "bundle",
+          "y": 932,
+          "height": 1024
+        },
+        {
+          "id": "equipment",
+          "y": 1956,
+          "height": 1067
+        },
+        {
+          "id": "categories",
+          "y": 3023,
+          "height": 613
+        },
+        {
+          "id": "variants",
+          "y": 3636,
+          "height": 807
+        },
+        {
+          "id": "delivery",
+          "y": 4443,
+          "height": 820
+        },
+        {
+          "id": "order",
+          "y": 5263,
+          "height": 657
+        },
+        {
+          "id": "faq",
+          "y": 5920,
+          "height": 538
+        },
+        {
+          "id": "contacts",
+          "y": 6459,
+          "height": 528
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "menuOpened": true,
+  "menuClosed": true,
+  "faqs": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "anchors": [
+    true
+  ],
+  "focus": {
+    "class": "skip",
+    "outline": "solid"
+  },
+  "skip": true,
+  "regression": [
+    {
+      "route": "",
+      "equipmentCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kontakty",
+      "equipmentCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kofemashina",
+      "equipmentCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "partneram",
+      "equipmentCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "servis",
+      "equipmentCssAbsent": true,
+      "overflow": false
+    }
+  ],
+  "preservation": {
+    "seoUnchanged": true,
+    "missingTexts": [],
+    "removedLinks": [],
+    "h1Unchanged": true,
+    "faqCount": 5
+  },
+  "lighthouse": {
+    "version": "13.9.0",
+    "url": "http://127.0.0.1:4173/oborudovanie/",
+    "labOnly": true,
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66
+    },
+    "metrics": {
+      "largest-contentful-paint": 1805.7929999999997,
+      "cumulative-layout-shift": 0.0012581026142671175,
+      "total-blocking-time": 87
+    },
+    "seoLimitation": "Existing noindex,nofollow demo policy retained; not a production SEO score.",
+    "inp": "Not measured: no field data."
+  },
+  "visualPasses": [
+    "1: composition; fixed section spacing, card heights, image layout",
+    "2: detail; corrected heading wraps, rear view, water card and delivery typography",
+    "3: responsive and functional; fixed hero cropping at1280, blended background edges, checked16 widths"
+  ],
+  "reference": {
+    "file": "MSK-Oborudovanie.png",
+    "width": 1440,
+    "height": 7264
+  },
+  "media": {
+    "hero": {
+      "master": "assets/equipment-2026-12-17/hero.png",
+      "width": 1836,
+      "height": 857,
+      "variants": [
+        {
+          "file": "hero-480.webp",
+          "width": 480,
+          "height": 224
+        },
+        {
+          "file": "hero-800.webp",
+          "width": 800,
+          "height": 373
+        },
+        {
+          "file": "hero-1200.webp",
+          "width": 1200,
+          "height": 560
+        },
+        {
+          "file": "hero-1600.webp",
+          "width": 1600,
+          "height": 747
+        },
+        {
+          "file": "hero-1836.webp",
+          "width": 1836,
+          "height": 857
+        }
+      ]
+    },
+    "station": {
+      "master": "assets/equipment-2026-12-17/station-rear.png",
+      "width": 2025,
+      "height": 776,
+      "variants": [
+        {
+          "file": "station-480.webp",
+          "width": 480,
+          "height": 184
+        },
+        {
+          "file": "station-800.webp",
+          "width": 800,
+          "height": 307
+        },
+        {
+          "file": "station-1200.webp",
+          "width": 1200,
+          "height": 460
+        },
+        {
+          "file": "station-1600.webp",
+          "width": 1600,
+          "height": 613
+        },
+        {
+          "file": "station-2025.webp",
+          "width": 2025,
+          "height": 776
+        }
+      ]
+    },
+    "shipping": {
+      "master": "assets/equipment-2026-12-17/shipping.png",
+      "width": 2025,
+      "height": 776,
+      "variants": [
+        {
+          "file": "shipping-480.webp",
+          "width": 480,
+          "height": 184
+        },
+        {
+          "file": "shipping-800.webp",
+          "width": 800,
+          "height": 307
+        },
+        {
+          "file": "shipping-1200.webp",
+          "width": 1200,
+          "height": 460
+        },
+        {
+          "file": "shipping-1600.webp",
+          "width": 1600,
+          "height": 613
+        },
+        {
+          "file": "shipping-2025.webp",
+          "width": 2025,
+          "height": 776
+        }
+      ]
+    },
+    "water": {
+      "master": "assets/equipment-2026-12-17/water.png",
+      "width": 1045,
+      "height": 1505,
+      "variants": [
+        {
+          "file": "water-480.webp",
+          "width": 480,
+          "height": 691
+        },
+        {
+          "file": "water-800.webp",
+          "width": 800,
+          "height": 1152
+        },
+        {
+          "file": "water-1045.webp",
+          "width": 1045,
+          "height": 1505
+        }
+      ]
+    },
+    "installation": {
+      "master": "assets/equipment-2026-12-17/installation.png",
+      "width": 1341,
+      "height": 1173,
+      "variants": [
+        {
+          "file": "installation-480.webp",
+          "width": 480,
+          "height": 420
+        },
+        {
+          "file": "installation-800.webp",
+          "width": 800,
+          "height": 700
+        },
+        {
+          "file": "installation-1200.webp",
+          "width": 1200,
+          "height": 1050
+        },
+        {
+          "file": "installation-1341.webp",
+          "width": 1341,
+          "height": 1173
+        }
+      ]
+    },
+    "water-dark": {
+      "master": "assets/equipment-2026-12-17/water-dark.png",
+      "width": 1145,
+      "height": 1374,
+      "variants": [
+        {
+          "file": "water-dark-480.webp",
+          "width": 480,
+          "height": 576
+        },
+        {
+          "file": "water-dark-800.webp",
+          "width": 800,
+          "height": 960
+        },
+        {
+          "file": "water-dark-1145.webp",
+          "width": 1145,
+          "height": 1374
+        }
+      ]
+    },
+    "hero-mobile": {
+      "master": "assets/equipment-2026-12-17/hero.png",
+      "width": 1186,
+      "height": 857,
+      "variants": [
+        {
+          "file": "hero-mobile-480.webp",
+          "width": 480,
+          "height": 347
+        },
+        {
+          "file": "hero-mobile-800.webp",
+          "width": 800,
+          "height": 578
+        },
+        {
+          "file": "hero-mobile-1186.webp",
+          "width": 1186,
+          "height": 857
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "New generated photos differ in fine scene details from the reference.",
+    "Chromium only; physical iPhone/Safari not tested.",
+    "Calls were checked as tel links; no real calls were made.",
+    "Existing demo noindex and contact capabilities preserved."
+  ]
+}
