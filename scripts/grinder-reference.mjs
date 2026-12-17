@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 import {escape,svg} from './premium-shell.mjs';
 import {contactPicture} from './contact-media.mjs';
 
-// Presentation only: original product copy, links, metadata and gallery hooks are retained.
+// Presentation only: product copy, links and metadata are retained.
 export function grinderPhoto(name,{eager=false,alt='',sizes}={}){
  const media=JSON.parse(readFileSync(new URL('../data/grinder-media.json',import.meta.url),'utf8'));
  const asset=media[name];
@@ -40,7 +40,6 @@ export function decorateGrinder(html){
   if(section.includes('id="specifications"'))return section
    .replace('class="section soft"','class="section grinder-specifications"')
    .replace('Характеристики JX-650</h2></header>','Характеристики <br>JX-650</h2>'+grinderPhoto('detail',{alt:'Панель, регулировка и держатель холдера кофемолки JX-650'})+'</header>');
-  if(section.includes('id="gallery"'))return section.replace(/(<header class="section-heading">[\s\S]*?<\/header>)\s*(<div class="gallery" data-gallery>)/,'$2$1');
   if(section.includes('<h2>В составе кофейной станции'))return section
    .replace('class="section "','class="section dark grinder-station"')
    .replace('<div class="frame">',grinderPhoto('station',{alt:'Кофемашина МСК и кофемолка JX-650 на кофейной стойке'})+'<div class="frame">')
@@ -54,6 +53,6 @@ export function decorateGrinder(html){
    .replace('<div class="frame">',contactPicture('espresso',{mobile:true}).replace('(max-width: 900px)','(max-width: 1100px)')+'<div class="frame">');
   throw new Error('Unrecognised grinder section: '+count);
  });
- if(count!==10)throw new Error(`Expected 10 grinder sections, got ${count}`);
+ if(count!==9)throw new Error(`Expected 9 grinder sections, got ${count}`);
  return html;
 }

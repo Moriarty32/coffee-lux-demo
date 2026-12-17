@@ -59,21 +59,6 @@ body[data-page="kofemolka"] #specifications .data-body{margin-top:-14px;}
 body[data-page="kofemolka"] .data-table :is(th,td){font-size:16px;line-height:24px;padding:19px 0;font-weight:500;}
 body[data-page="kofemolka"] .data-table th{width:43%;padding-right:24px;font-weight:400;}
 body[data-page="kofemolka"] #specifications .note{font-size:16px;line-height:1.5;margin-top:32px;max-width:none;}
-body[data-page="kofemolka"] #gallery{padding-block:80px 67px;}
-body[data-page="kofemolka"] #gallery .gallery{display:grid;grid-template-columns:minmax(0,455fr) minmax(0,710fr);gap:0 115px;align-items:start;}
-body[data-page="kofemolka"] #gallery .section-heading{grid-column:1;grid-row:1;margin:78px 0 32px;}
-body[data-page="kofemolka"] #gallery .section-heading h2{max-width:12ch;}
-body[data-page="kofemolka"] #gallery .section-heading p{font-size:18px;line-height:1.5;max-width:30ch;margin-top:24px;}
-body[data-page="kofemolka"] #gallery .gallery>figure{grid-column:2;grid-row:1 / span 3;}
-body[data-page="kofemolka"] #gallery .gallery-main{max-width:none;background:#eef0f3;border-radius:0;}
-body[data-page="kofemolka"] #gallery .gallery-main picture{border-radius:0;}
-body[data-page="kofemolka"] #gallery .gallery-main img{max-height:none;height:auto;aspect-ratio:710/560;object-fit:contain;background:#eef0f3;}
-body[data-page="kofemolka"] #gallery .gallery-choices{grid-column:1;grid-row:2;grid-template-columns:1fr;gap:16px;width:100%;max-width:none;margin:0;}
-body[data-page="kofemolka"] #gallery .gallery-choices a{min-height:104px;display:grid;grid-template-columns:80px minmax(0,1fr) 20px;gap:24px;align-items:center;padding:12px 20px 12px 12px;border:1px solid #c3c4ca;border-radius:14px;font-size:16px;line-height:1.4;font-weight:500;}
-body[data-page="kofemolka"] #gallery .gallery-choices a::after{content:"";width:18px;height:18px;border:1px solid #8e8e93;border-radius:50%;}
-body[data-page="kofemolka"] #gallery .gallery-choices [aria-current="true"]{border-color:var(--ink);background:#fff;}
-body[data-page="kofemolka"] #gallery .gallery-choices [aria-current="true"]::after{border:6px solid var(--ink);background:white;}
-body[data-page="kofemolka"] #gallery .gallery-status{grid-column:1;grid-row:3;}
 .grinder-station{position:relative;isolation:isolate;min-height:576px;display:grid;align-items:center;background:#060505;}
 .grinder-station>.grinder-photo{position:absolute;inset:0;z-index:-1;}
 .grinder-station>.grinder-photo img{width:100%;height:100%;object-fit:cover;}
@@ -123,8 +108,6 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  .grinder-purchase,.grinder-intro .split{gap:48px;}
  .grinder-purchase-notes>div{gap:0 20px;}.grinder-purchase-notes p{font-size:16px;}
  body[data-page="kofemolka"] #specifications .data-layout,body[data-page="kofemolka"] .faq{gap:48px;}
- body[data-page="kofemolka"] #gallery .gallery{gap:0 48px;}
- body[data-page="kofemolka"] #gallery .gallery-choices a{gap:12px;font-size:14px;}
  .grinder-related .card-copy{padding-right:18px;}.grinder-related .card-copy h3{font-size:22px;}
  .grinder-related .card-media{padding:16px;}.grinder-related .card-copy .card-price{font-size:20px;}
  body[data-page="kofemolka"] .section-nav a+a::before{left:-40px;}
@@ -168,15 +151,6 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  body[data-page="kofemolka"] #specifications .section-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:center;}
  #specifications .grinder-photo--detail{margin-top:0;}
  body[data-page="kofemolka"] #specifications .data-body{margin-top:0;}
- body[data-page="kofemolka"] #gallery{padding-block:56px;}
- body[data-page="kofemolka"] #gallery .gallery{grid-template-columns:1fr;gap:0;}
- body[data-page="kofemolka"] #gallery .section-heading{grid-column:auto;grid-row:auto;margin:0 0 28px;}
- body[data-page="kofemolka"] #gallery .section-heading h2{max-width:none;}
- body[data-page="kofemolka"] #gallery .section-heading p{max-width:none;}
- body[data-page="kofemolka"] #gallery .gallery>figure{grid-column:auto;grid-row:2;}
- body[data-page="kofemolka"] #gallery .gallery-main{width:100%;max-width:710px;margin:auto;}
- body[data-page="kofemolka"] #gallery .gallery-choices{grid-column:auto;grid-row:3;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px;gap:20px;}
- body[data-page="kofemolka"] #gallery .gallery-status{grid-column:auto;grid-row:4;}
  .grinder-station{display:flex;flex-direction:column;min-height:0;padding:0;}
  .grinder-station>.frame{order:1;padding-block:56px;}.grinder-station .data-layout{width:100%;}
  .grinder-station p{max-width:55ch;}
@@ -211,8 +185,6 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  body[data-page="kofemolka"] .data-table :is(th,td){display:block;width:auto;padding:0;}
  body[data-page="kofemolka"] .data-table th{font-size:14px;}
  .grinder-settings .detail-rows{grid-template-columns:1fr;gap:28px;}
- body[data-page="kofemolka"] #gallery .gallery-choices{grid-template-columns:1fr;gap:12px;}
- body[data-page="kofemolka"] #gallery .gallery-choices a{font-size:16px;padding:10px 16px 10px 10px;gap:16px;}
  .grinder-related .product-card{grid-template-columns:1fr;}.grinder-related .card-media{height:250px;padding:24px;}
  .grinder-related .oem-visual{min-height:0;}.grinder-related .card-copy{padding:0 24px 76px;}
  .grinder-related .card-copy h3{font-size:26px;}.grinder-related .card-copy .card-price{font-size:24px;}.grinder-related .card-arrow{left:24px;}
