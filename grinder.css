@@ -1,0 +1,251 @@
+/* MSK-Kofemolka.png — loaded exclusively for /kofemolka/. */
+body[data-page="kofemolka"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
+body[data-page="kofemolka"] .site-header{border:0;}
+body[data-page="kofemolka"] .topline .frame{min-height:38px;}
+body[data-page="kofemolka"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
+body[data-page="kofemolka"] .header-main{min-height:94px;}
+body[data-page="kofemolka"] .primary-nav{gap:39px;}
+body[data-page="kofemolka"] .primary-nav a{font-size:16px;}
+body[data-page="kofemolka"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="kofemolka"] h2{font-size:52px;font-weight:700;}
+body[data-page="kofemolka"] h3{font-weight:700;}
+body[data-page="kofemolka"] .section-heading p{font-size:18px;}
+body[data-page="kofemolka"] .site-footer{padding-top:68px;}
+body[data-page="kofemolka"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
+body[data-page="kofemolka"] .footer-grid .brand{margin-bottom:18px;}
+body[data-page="kofemolka"] .footer-grid nav{grid-template-columns:1fr;}
+body[data-page="kofemolka"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
+body[data-page="kofemolka"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
+body[data-page="kofemolka"] .footer-legal{margin-top:36px;font-size:13px;}
+body[data-page="kofemolka"] .footer-legal a{font-size:13px;}
+.grinder-photo{display:block;min-width:0;}
+.grinder-photo img{width:100%;height:auto;}
+.grinder-hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:658px;padding:110px 0 64px;background:#0a0a0c;}
+.grinder-hero>.grinder-photo{position:absolute;inset:0;z-index:-1;}
+.grinder-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0009,transparent 65%);pointer-events:none;}
+.grinder-hero>.grinder-photo img{width:100%;height:100%;object-fit:cover;}
+.grinder-hero .breadcrumbs{position:absolute;top:24px;left:0;right:0;color:#ddd;}
+.grinder-hero .hero-grid{display:block;min-height:0;}
+.grinder-hero .hero-copy{display:block;width:52%;max-width:660px;padding:0;}
+.grinder-hero .hero-copy h1{font-size:60px;font-weight:650;line-height:1.15;letter-spacing:-.043em;text-wrap:initial;max-width:none;}
+.grinder-hero .lead{font-size:20px;line-height:1.6;margin-top:22px;color:#ddd;max-width:470px;}
+.grinder-hero .price{font-size:46px;font-weight:500;line-height:1.2;margin-top:30px;}
+.grinder-hero .actions{margin-top:24px;}
+.grinder-hero .note{font-size:14px;line-height:1.6;color:#bbb;margin-top:22px;max-width:none;}
+body[data-page="kofemolka"] .section-nav .frame{justify-content:space-between;gap:0;}
+body[data-page="kofemolka"] .section-nav a{min-height:81px;font-size:16px;gap:16px;}
+body[data-page="kofemolka"] .section-nav a+a{position:relative;}
+body[data-page="kofemolka"] .section-nav a+a::before{content:"";height:24px;width:1px;background:var(--line);position:absolute;left:-68px;}
+body[data-page="kofemolka"] .section-nav svg{transform:rotate(90deg);}
+body[data-page="kofemolka"] #purchase{padding-bottom:105px;}
+.grinder-purchase{display:grid;grid-template-columns:minmax(0,620fr) minmax(0,573fr);gap:87px;}
+.grinder-purchase-copy>.section-heading{margin:0;}
+.grinder-purchase-copy>.section-heading p{font-size:18px;line-height:1.5;margin-top:24px;color:var(--ink);max-width:none;}
+.grinder-purchase-copy>.actions{margin-top:28px;}
+.grinder-purchase-notes>div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 28px;border-top:1px solid #c3c4ca;padding:28px 0;}
+.grinder-purchase-notes>div:first-child{border-top:0;padding-top:0;padding-bottom:38px;}
+.grinder-purchase-notes>div:last-child{padding-bottom:0;}
+.grinder-purchase-notes p{font-size:18px;line-height:1.55;max-width:none;}
+.grinder-purchase-notes svg{stroke-width:1.3;}
+.grinder-purchase-notes .text-link{grid-column:2;font-size:16px;margin-top:18px;}
+body[data-page="kofemolka"] .grinder-intro{padding-bottom:96px;}
+.grinder-intro .split{grid-template-columns:minmax(0,620fr) minmax(0,573fr);gap:87px;align-items:center;}
+.grinder-intro .split-media{grid-column:1;grid-row:1;border-radius:0;background:#eef0f3;}
+.grinder-intro .split-copy{grid-column:2;grid-row:1;}
+.grinder-intro .section-heading{margin-bottom:28px;}
+.grinder-intro .split-copy>p{font-size:18px;line-height:1.5;color:var(--muted);max-width:none;}
+.grinder-intro .split-copy>p:first-of-type{font-size:20px;line-height:1.6;color:var(--ink);}
+.grinder-intro .split-copy>p+p{margin-top:24px;}
+.grinder-intro .split-media img{width:100%;aspect-ratio:620/518;object-fit:contain;max-height:none;}
+.grinder-settings{position:relative;isolation:isolate;min-height:620px;background:#040404;}
+.grinder-settings>.grinder-photo{position:absolute;inset:0 0 0 51.6667%;z-index:-1;}
+.grinder-settings>.grinder-photo img{width:100%;height:100%;object-fit:cover;}
+.grinder-settings .data-layout{display:block;width:46%;}
+.grinder-settings .section-heading{margin-bottom:30px;}
+.grinder-settings .detail-rows>div{padding-block:26px;border-color:#39393d;}
+.grinder-settings .detail-rows>div:first-child{padding-top:0;}
+.grinder-settings .detail-rows h3{font-size:26px;line-height:1.3;margin-bottom:12px;}
+.grinder-settings .detail-rows p{font-size:18px;line-height:1.5;color:#bbb;}
+body[data-page="kofemolka"] #specifications .data-layout{grid-template-columns:minmax(0,475fr) minmax(0,727fr);gap:78px;}
+body[data-page="kofemolka"] .data-layout>.section-heading{position:static;}
+#specifications .grinder-photo--detail{margin-top:48px;}
+.grinder-photo--detail img{aspect-ratio:475/448;object-fit:cover;}
+body[data-page="kofemolka"] #specifications .data-body{margin-top:-14px;}
+body[data-page="kofemolka"] .data-table :is(th,td){font-size:16px;line-height:24px;padding:19px 0;font-weight:500;}
+body[data-page="kofemolka"] .data-table th{width:43%;padding-right:24px;font-weight:400;}
+body[data-page="kofemolka"] #specifications .note{font-size:16px;line-height:1.5;margin-top:32px;max-width:none;}
+body[data-page="kofemolka"] #gallery{padding-block:80px 67px;}
+body[data-page="kofemolka"] #gallery .gallery{display:grid;grid-template-columns:minmax(0,455fr) minmax(0,710fr);gap:0 115px;align-items:start;}
+body[data-page="kofemolka"] #gallery .section-heading{grid-column:1;grid-row:1;margin:78px 0 32px;}
+body[data-page="kofemolka"] #gallery .section-heading h2{max-width:12ch;}
+body[data-page="kofemolka"] #gallery .section-heading p{font-size:18px;line-height:1.5;max-width:30ch;margin-top:24px;}
+body[data-page="kofemolka"] #gallery .gallery>figure{grid-column:2;grid-row:1 / span 3;}
+body[data-page="kofemolka"] #gallery .gallery-main{max-width:none;background:#eef0f3;border-radius:0;}
+body[data-page="kofemolka"] #gallery .gallery-main picture{border-radius:0;}
+body[data-page="kofemolka"] #gallery .gallery-main img{max-height:none;height:auto;aspect-ratio:710/560;object-fit:contain;background:#eef0f3;}
+body[data-page="kofemolka"] #gallery .gallery-choices{grid-column:1;grid-row:2;grid-template-columns:1fr;gap:16px;width:100%;max-width:none;margin:0;}
+body[data-page="kofemolka"] #gallery .gallery-choices a{min-height:104px;display:grid;grid-template-columns:80px minmax(0,1fr) 20px;gap:24px;align-items:center;padding:12px 20px 12px 12px;border:1px solid #c3c4ca;border-radius:14px;font-size:16px;line-height:1.4;font-weight:500;}
+body[data-page="kofemolka"] #gallery .gallery-choices a::after{content:"";width:18px;height:18px;border:1px solid #8e8e93;border-radius:50%;}
+body[data-page="kofemolka"] #gallery .gallery-choices [aria-current="true"]{border-color:var(--ink);background:#fff;}
+body[data-page="kofemolka"] #gallery .gallery-choices [aria-current="true"]::after{border:6px solid var(--ink);background:white;}
+body[data-page="kofemolka"] #gallery .gallery-status{grid-column:1;grid-row:3;}
+.grinder-station{position:relative;isolation:isolate;min-height:576px;display:grid;align-items:center;background:#060505;}
+.grinder-station>.grinder-photo{position:absolute;inset:0;z-index:-1;}
+.grinder-station>.grinder-photo img{width:100%;height:100%;object-fit:cover;}
+.grinder-station .data-layout{display:block;width:37%;}
+.grinder-station .section-heading{margin-bottom:28px;}
+.grinder-station p{font-size:18px;line-height:1.5;color:#ccc;max-width:none;}
+.grinder-station .text-link{font-size:16px;margin-top:28px;}
+body[data-page="kofemolka"] #faq{padding-block:96px 0;}
+body[data-page="kofemolka"] .faq{grid-template-columns:minmax(0,475fr) minmax(0,727fr);gap:0 78px;}
+body[data-page="kofemolka"] .faq>.section-heading{position:static;}
+body[data-page="kofemolka"] .faq .section-heading p{font-size:18px;margin-top:24px;max-width:27ch;}
+body[data-page="kofemolka"] .faq summary{min-height:74px;font-size:16px;padding-block:22px;}
+body[data-page="kofemolka"] .faq details p{font-size:16px;}
+body[data-page="kofemolka"] #faq+.grinder-related{padding-top:96px;}
+.grinder-related .section-heading{margin-bottom:48px;}
+.grinder-related .cards{gap:24px;}
+.grinder-related .product-card{grid-template-columns:minmax(0,48fr) minmax(0,52fr);grid-template-rows:auto;min-height:273px;border-radius:20px;}
+.grinder-related .product-card .card-media{position:relative;min-height:0;aspect-ratio:auto;padding:24px;}
+.grinder-related .card-media>picture{position:absolute;inset:24px;width:calc(100% - 48px);height:calc(100% - 48px);}
+.grinder-related .product-card .oem-visual{position:absolute;inset:0;min-height:0;}
+.grinder-related .card-media img{width:100%;height:100%;object-fit:contain;mix-blend-mode:normal;}
+.grinder-related .card-copy{display:block;padding:36px 24px 76px 16px;}
+.grinder-related .card-copy h3{font-size:26px;font-weight:650;line-height:1.2;}
+.grinder-related .card-copy>p{font-size:14px;line-height:1.6;margin-top:10px;}
+.grinder-related .card-copy .card-price{font-size:22px;font-weight:650;margin-top:28px;color:var(--ink);}
+.grinder-related .card-arrow{position:absolute;left:16px;right:auto;bottom:24px;width:44px;height:44px;border:1px solid #c3c4ca;background:transparent;}
+.grinder-related .card-media:has(.oem-visual){padding:0;}
+.grinder-related .oem-visual{position:relative;isolation:isolate;width:100%;height:100%;min-height:273px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:20px;padding:28px 24px;color:#fff;background:#05080c;overflow:hidden;border-radius:0;}
+.grinder-related .oem-visual::before{content:"";position:absolute;inset:0;z-index:-1;background:#0006;}
+.grinder-related .oem-visual>.grinder-photo{position:absolute;inset:0;z-index:-1;}
+.grinder-related .oem-visual img{width:100%;height:100%;object-fit:cover;filter:brightness(.6);}
+.grinder-related .oem-visual span{font-size:14px;}.grinder-related .oem-visual strong{font-size:52px;}.grinder-related .oem-visual>span:last-child{font-size:18px;margin-top:auto;}
+body[data-page="kofemolka"] .grinder-contact{position:relative;isolation:isolate;min-height:528px;padding-block:96px 84px;background:#000;}
+.grinder-contact>.contact-photo{position:absolute;inset:0;z-index:-1;}
+.grinder-contact>.contact-photo img{width:100%;height:100%;object-fit:cover;}
+.grinder-contact .contact-band{display:block;width:50%;}
+.grinder-contact .section-heading h2{font-size:54px;max-width:none;}
+.grinder-contact .section-heading p{font-size:18px;line-height:1.5;margin-top:20px;color:#ddd;}
+.grinder-contact .contact-band>div:last-child{padding:0;border:0;margin-top:36px;}
+body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin-bottom:12px;}
+.grinder-contact .contact-band>div:last-child>p{font-size:14px;}
+.grinder-contact .actions{margin-top:28px;gap:20px;}
+@media(min-width:1800px){.grinder-hero{min-height:850px;}}
+@media(min-width:2200px){.grinder-hero>.grinder-photo img{object-position:center 65%;}}
+@media(min-width:1101px) and (max-width:1366px){.grinder-hero .hero-copy h1{font-size:50px;}.grinder-hero .lead{font-size:18px;}}
+@media(max-width:1200px){
+ body[data-page="kofemolka"] .primary-nav{gap:20px;}
+ body[data-page="kofemolka"] h2{font-size:42px;}
+ body[data-page="kofemolka"] .footer-phone{font-size:22px;}
+ .grinder-purchase,.grinder-intro .split{gap:48px;}
+ .grinder-purchase-notes>div{gap:0 20px;}.grinder-purchase-notes p{font-size:16px;}
+ body[data-page="kofemolka"] #specifications .data-layout,body[data-page="kofemolka"] .faq{gap:48px;}
+ body[data-page="kofemolka"] #gallery .gallery{gap:0 48px;}
+ body[data-page="kofemolka"] #gallery .gallery-choices a{gap:12px;font-size:14px;}
+ .grinder-related .card-copy{padding-right:18px;}.grinder-related .card-copy h3{font-size:22px;}
+ .grinder-related .card-media{padding:16px;}.grinder-related .card-copy .card-price{font-size:20px;}
+ body[data-page="kofemolka"] .section-nav a+a::before{left:-40px;}
+}
+@media(max-width:1100px){
+ body[data-page="kofemolka"]{--gutter:24px;--section:56px;}
+ body[data-page="kofemolka"] .header-main{min-height:72px;gap:12px;}
+ body[data-page="kofemolka"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ body[data-page="kofemolka"] h2{font-size:38px;}
+ body[data-page="kofemolka"] #purchase{padding-bottom:56px;}
+ .grinder-hero{display:flex;flex-direction:column;min-height:0;padding:0;}
+ .grinder-hero::before{display:none;}
+ .grinder-hero .breadcrumbs{position:static;order:0;padding-block:14px;font-size:12px;}
+ .grinder-hero .hero-grid{order:1;padding-block:24px 32px;}
+ .grinder-hero .hero-copy{width:100%;max-width:none;}
+ .grinder-hero .hero-copy h1{font-size:clamp(38px,6vw,56px);line-height:1.1;}
+ .grinder-hero .lead{font-size:18px;margin-top:22px;max-width:38ch;}
+ .grinder-hero .price{font-size:42px;margin-top:26px;}
+ .grinder-hero .actions{margin-top:24px;}.grinder-hero .note{font-size:14px;margin-top:18px;}
+ .grinder-hero>.grinder-photo{position:static;order:2;width:100%;z-index:auto;}
+ .grinder-hero>.grinder-photo img{height:auto;object-fit:contain;}
+ body[data-page="kofemolka"] .section-nav .frame{justify-content:start;gap:0 30px;padding-block:8px;}
+ body[data-page="kofemolka"] .section-nav a{min-height:48px;font-size:14px;gap:10px;}
+ body[data-page="kofemolka"] .section-nav a+a::before{display:none;}
+ .grinder-purchase{grid-template-columns:1fr;gap:36px;}
+ .grinder-purchase-copy>.section-heading p{font-size:17px;max-width:60ch;}
+ .grinder-purchase-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;}
+ .grinder-purchase-notes>div,.grinder-purchase-notes>div:first-child{padding-block:24px 28px;border-top:1px solid #c3c4ca;}
+ .grinder-purchase-notes>div:last-child{padding-bottom:28px;}
+ body[data-page="kofemolka"] .grinder-intro{padding-block:0 56px;}
+ .grinder-intro .split{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;}
+ .grinder-intro :is(h2,p) br{display:none;}.grinder-intro .split-copy>p:first-of-type{font-size:18px;}.grinder-intro .split-copy>p{font-size:16px;}
+ .grinder-settings{display:flex;flex-direction:column;min-height:0;padding:0;}
+ .grinder-settings>.frame{order:1;padding-block:56px;}.grinder-settings .data-layout{width:100%;}
+ .grinder-settings .section-heading h2 br{display:none;}
+ .grinder-settings .detail-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;}
+ .grinder-settings .detail-rows>div{padding:24px 0 0;border-top:1px solid #39393d;}
+ .grinder-settings .detail-rows>div:first-child{padding-top:24px;}
+ .grinder-settings .detail-rows h3{font-size:24px;}.grinder-settings .detail-rows p{font-size:17px;}
+ .grinder-settings>.grinder-photo{position:static;order:2;z-index:auto;width:min(100%,720px);align-self:center;}
+ .grinder-settings>.grinder-photo img{height:auto;}
+ body[data-page="kofemolka"] #specifications .data-layout{grid-template-columns:1fr;gap:34px;}
+ body[data-page="kofemolka"] #specifications .section-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:center;}
+ #specifications .grinder-photo--detail{margin-top:0;}
+ body[data-page="kofemolka"] #specifications .data-body{margin-top:0;}
+ body[data-page="kofemolka"] #gallery{padding-block:56px;}
+ body[data-page="kofemolka"] #gallery .gallery{grid-template-columns:1fr;gap:0;}
+ body[data-page="kofemolka"] #gallery .section-heading{grid-column:auto;grid-row:auto;margin:0 0 28px;}
+ body[data-page="kofemolka"] #gallery .section-heading h2{max-width:none;}
+ body[data-page="kofemolka"] #gallery .section-heading p{max-width:none;}
+ body[data-page="kofemolka"] #gallery .gallery>figure{grid-column:auto;grid-row:2;}
+ body[data-page="kofemolka"] #gallery .gallery-main{width:100%;max-width:710px;margin:auto;}
+ body[data-page="kofemolka"] #gallery .gallery-choices{grid-column:auto;grid-row:3;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px;gap:20px;}
+ body[data-page="kofemolka"] #gallery .gallery-status{grid-column:auto;grid-row:4;}
+ .grinder-station{display:flex;flex-direction:column;min-height:0;padding:0;}
+ .grinder-station>.frame{order:1;padding-block:56px;}.grinder-station .data-layout{width:100%;}
+ .grinder-station p{max-width:55ch;}
+ .grinder-station>.grinder-photo{position:static;order:2;z-index:auto;width:100%;}
+ .grinder-station>.grinder-photo img{height:auto;object-fit:contain;}
+ body[data-page="kofemolka"] #faq{padding-block:56px 0;}
+ body[data-page="kofemolka"] .faq{grid-template-columns:1fr;gap:0;}
+ body[data-page="kofemolka"] .faq>.section-heading{grid-column:auto;grid-row:auto;margin-bottom:30px;}
+ body[data-page="kofemolka"] .faq h2 br{display:none;}
+ body[data-page="kofemolka"] .faq details{grid-column:auto;}
+ body[data-page="kofemolka"] .faq summary{min-height:68px;font-size:16px;padding-block:20px;}
+ body[data-page="kofemolka"] #faq+.grinder-related{padding-top:56px;}
+ .grinder-related .section-heading{margin-bottom:32px;}.grinder-related .cards{gap:20px;}
+ .grinder-related .product-card{grid-template-columns:minmax(0,44fr) minmax(0,56fr);min-height:300px;}
+ .grinder-related .card-copy{padding-left:12px;}.grinder-related .card-arrow{left:12px;}
+ body[data-page="kofemolka"] .grinder-contact{display:flex;flex-direction:column;min-height:0;padding:0;}
+ .grinder-contact>.frame{order:1;padding-block:52px;}.grinder-contact .contact-band{width:100%;}
+ .grinder-contact .section-heading h2{font-size:38px;}.grinder-contact .section-heading p{font-size:17px;max-width:46ch;}
+ .grinder-contact>.contact-photo{order:2;position:static;z-index:auto;width:100%;}
+ .grinder-contact>.contact-photo img{height:auto;object-fit:contain;}
+ body[data-page="kofemolka"] .site-footer{padding-top:40px;}
+ body[data-page="kofemolka"] .footer-grid{grid-template-columns:1fr;gap:24px;}
+ body[data-page="kofemolka"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
+ body[data-page="kofemolka"] .footer-legal{margin-top:32px;}
+}
+@media(max-width:800px){
+ .grinder-intro .split{grid-template-columns:1fr;gap:32px;}.grinder-intro .split-copy{grid-column:auto;grid-row:1;}.grinder-intro .split-media{grid-column:auto;grid-row:2;}
+ .grinder-related .cards{grid-template-columns:1fr;}.grinder-related .product-card{grid-template-columns:minmax(0,43fr) minmax(0,57fr);min-height:270px;}
+ .grinder-related .card-copy{padding:28px 20px 70px 12px;}.grinder-related .card-copy h3{font-size:24px;}.grinder-related .card-copy .card-price{font-size:23px;margin-top:22px;}
+}
+@media(max-width:600px){
+ .grinder-hero .hero-copy h1{font-size:clamp(34px,8.5vw,46px);}.grinder-hero .lead{font-size:17px;line-height:1.55;}
+ .grinder-purchase-notes{grid-template-columns:1fr;gap:0;}.grinder-purchase-notes p{font-size:16px;}
+ body[data-page="kofemolka"] #specifications .section-heading{grid-template-columns:1fr;gap:28px;}
+ body[data-page="kofemolka"] #specifications h2 br{display:none;}
+ body[data-page="kofemolka"] .data-table tr{display:grid;grid-template-columns:1fr;gap:6px;padding-block:16px;}
+ body[data-page="kofemolka"] .data-table :is(th,td){display:block;width:auto;padding:0;}
+ body[data-page="kofemolka"] .data-table th{font-size:14px;}
+ .grinder-settings .detail-rows{grid-template-columns:1fr;gap:28px;}
+ body[data-page="kofemolka"] #gallery .gallery-choices{grid-template-columns:1fr;gap:12px;}
+ body[data-page="kofemolka"] #gallery .gallery-choices a{font-size:16px;padding:10px 16px 10px 10px;gap:16px;}
+ .grinder-related .product-card{grid-template-columns:1fr;}.grinder-related .card-media{height:250px;padding:24px;}
+ .grinder-related .oem-visual{min-height:0;}.grinder-related .card-copy{padding:0 24px 76px;}
+ .grinder-related .card-copy h3{font-size:26px;}.grinder-related .card-copy .card-price{font-size:24px;}.grinder-related .card-arrow{left:24px;}
+ body[data-page="kofemolka"] .display-phone{font-size:clamp(28px,8vw,40px);}
+}
+@media(max-width:374px){
+ body[data-page="kofemolka"]{--gutter:20px;}
+ body[data-page="kofemolka"] .header-main{gap:8px;}
+ body[data-page="kofemolka"] .header-main>.button{padding-inline:12px;gap:8px;}
+ body[data-page="kofemolka"] h2{font-size:34px;}
+}

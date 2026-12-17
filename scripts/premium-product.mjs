@@ -2,6 +2,7 @@ import { decorateMachine } from './machine-reference.mjs';
 import { decorateEquipment } from './equipment-reference.mjs';
 import { decorateHome } from './home-reference.mjs';
 import { decorateFilter } from './filter-reference.mjs';
+import { decorateGrinder } from './grinder-reference.mjs';
 import { partnerSummary, purchaseChoices, serviceRoutes, quickPurchase, delivery, orderSteps } from './marketing-components.mjs';
 import { accessories, button, call, heroPicture, picture, purchase, money, contacts, site, svg } from './premium-shell.mjs';
 import { cards, contact, filterOptions, preflight, dataSection, groupedTable, faq, gallery, grinderViews, heading, hero, list, metrics, section, sectionNav, split, table, textLink } from './premium-components.mjs';
@@ -109,7 +110,7 @@ export const grinder = {
   title: 'Кофемолка Jiehui JX-650 — жернова 64 мм, характеристики и покупка | МСК',
   description: 'Профессиональная кофемолка Jiehui JX-650: плоские жернова 64 мм, бункер 1,5 кг, мощность 350 Вт. Цена 50 000 ₽, гарантия 1 год. Микрометрическая регулировка и автоматические порции.',
   art: 'grinder-dark',
-  content: hero(p, { art: 'grinder-dark', title: 'Кофемолка <span class="nowrap">JX-650</span> для эспрессо', intro: 'Плоские жернова 64 мм и бункер 1,5 кг для работы с эспрессо в вашей кофейне.', price: money(accessories.grinder.priceRub), note: 'Jiehui · Гарантия 1 год' }) +
+  content: decorateGrinder(hero(p, { art: 'grinder-dark', title: 'Кофемолка <span class="nowrap">JX-650</span> для эспрессо', intro: 'Плоские жернова 64 мм и бункер 1,5 кг для работы с эспрессо в вашей кофейне.', price: money(accessories.grinder.priceRub), note: 'Jiehui · Гарантия 1 год' }) +
     sectionNav([['specifications','Характеристики'], ['gallery','Изображения'], ['purchase','Покупка'], ['faq','Вопросы']]) +
     section(`${heading('Условия приобретения', 'JX-650 — 50 000 ₽. Гарантия — 1 год. По данным компании, кофемолка есть в наличии; доступность и срок отгрузки подтвердим при обращении. Кофемолка приобретается отдельно от кофемашины.')}<div class="actions">${call('Обсудить покупку JX-650')}</div><p>Запасные жернова доступны к заказу. Наличие нужной детали и условия замены согласуем отдельно.</p><p>Кофемолку можно подобрать отдельно или в составе кофейной станции за ${bundlePrice}. Конкретный состав фиксируем до оплаты.</p>${textLink('Состав комплекта', '../oborudovanie/#bundle')}`, { id: 'purchase' }) +
     split(p, { title: 'Помол под ваше зерно и рецепт', text: '<p>JX-650 оснащена плоскими жерновами диаметром 64 мм и бункером на 1,5 кг зерна. Номинальная мощность двигателя — 350 Вт.</p><p>Размер помола влияет на скорость пролива. Бариста подбирает его под зерно, дозу и рецепт, а затем проверяет результат по напитку. При подборе учитывают поток заказов и рабочее место.</p>', art: 'grinder' }) +
@@ -123,7 +124,7 @@ export const grinder = {
       ['Как оценить нагрузку?', 'Расскажите о зерне, рецептах и пиковом потоке заказов. Подтверждённую производительность для конкретного исполнения уточним до покупки.'],
       ['Входит ли кофемолка в стоимость кофемашины?', 'Нет. Цена отдельной JX-650 — 50 000 ₽. Модель кофемолки в составе комплекта фиксируем в предложении до оплаты.'],
     ], 'Вопросы о кофемолке') +
-    cards(p, ['machine','filter'], 'Сопутствующее оборудование') + contact(p),
+    cards(p, ['machine','filter'], 'Сопутствующее оборудование') + contact(p)),
 };
 
 export const filter = {

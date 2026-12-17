@@ -1,0 +1,291 @@
+{
+  "hero": {
+    "master": "assets/grinder-2026-12-17/hero.png",
+    "width": 1860,
+    "height": 845,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 218,
+        "bytes": 4492
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 363,
+        "bytes": 9792
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 545,
+        "bytes": 18502
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 727,
+        "bytes": 28872
+      },
+      {
+        "file": "hero-1860.webp",
+        "width": 1860,
+        "height": 845,
+        "bytes": 35570
+      }
+    ]
+  },
+  "hero-wide": {
+    "master": "assets/grinder-2026-12-17/hero-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "hero-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 2690
+      },
+      {
+        "file": "hero-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 6092
+      },
+      {
+        "file": "hero-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 11412
+      },
+      {
+        "file": "hero-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 18670
+      },
+      {
+        "file": "hero-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 24758
+      },
+      {
+        "file": "hero-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 30146
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/grinder-2026-12-17/hero.png",
+    "width": 940,
+    "height": 844,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 431,
+        "bytes": 8688
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 718,
+        "bytes": 19260
+      },
+      {
+        "file": "hero-mobile-940.webp",
+        "width": 940,
+        "height": 844,
+        "bytes": 24444
+      }
+    ]
+  },
+  "grounds": {
+    "master": "assets/grinder-2026-12-17/grounds.png",
+    "width": 1327,
+    "height": 1185,
+    "variants": [
+      {
+        "file": "grounds-480.webp",
+        "width": 480,
+        "height": 429,
+        "bytes": 34566
+      },
+      {
+        "file": "grounds-800.webp",
+        "width": 800,
+        "height": 714,
+        "bytes": 90536
+      },
+      {
+        "file": "grounds-1200.webp",
+        "width": 1200,
+        "height": 1072,
+        "bytes": 172852
+      },
+      {
+        "file": "grounds-1327.webp",
+        "width": 1327,
+        "height": 1185,
+        "bytes": 201128
+      }
+    ]
+  },
+  "detail": {
+    "master": "assets/grinder-2026-12-17/detail.png",
+    "width": 1217,
+    "height": 1293,
+    "variants": [
+      {
+        "file": "detail-480.webp",
+        "width": 480,
+        "height": 510,
+        "bytes": 14842
+      },
+      {
+        "file": "detail-800.webp",
+        "width": 800,
+        "height": 850,
+        "bytes": 30274
+      },
+      {
+        "file": "detail-1200.webp",
+        "width": 1200,
+        "height": 1275,
+        "bytes": 50868
+      },
+      {
+        "file": "detail-1217.webp",
+        "width": 1217,
+        "height": 1293,
+        "bytes": 52634
+      }
+    ]
+  },
+  "station-wide": {
+    "master": "assets/grinder-2026-12-17/station-wide.png",
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "file": "station-wide-480.webp",
+        "width": 480,
+        "height": 160,
+        "bytes": 6836
+      },
+      {
+        "file": "station-wide-800.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 15366
+      },
+      {
+        "file": "station-wide-1200.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 29106
+      },
+      {
+        "file": "station-wide-1600.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 45434
+      },
+      {
+        "file": "station-wide-1920.webp",
+        "width": 1920,
+        "height": 640,
+        "bytes": 59194
+      },
+      {
+        "file": "station-wide-2172.webp",
+        "width": 2172,
+        "height": 724,
+        "bytes": 70862
+      }
+    ]
+  },
+  "station": {
+    "master": "assets/equipment-2026-12-17/hero.png",
+    "width": 1836,
+    "height": 857,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 224
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 373
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 560
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 747
+      },
+      {
+        "file": "hero-1836.webp",
+        "width": 1836,
+        "height": 857
+      }
+    ],
+    "directory": "equipment"
+  },
+  "station-mobile": {
+    "master": "assets/equipment-2026-12-17/hero.png",
+    "width": 1186,
+    "height": 857,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 347
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 578
+      },
+      {
+        "file": "hero-mobile-1186.webp",
+        "width": 1186,
+        "height": 857
+      }
+    ],
+    "directory": "equipment"
+  },
+  "water": {
+    "master": "assets/equipment-2026-12-17/water.png",
+    "width": 1045,
+    "height": 1505,
+    "variants": [
+      {
+        "file": "water-480.webp",
+        "width": 480,
+        "height": 691
+      },
+      {
+        "file": "water-800.webp",
+        "width": 800,
+        "height": 1152
+      },
+      {
+        "file": "water-1045.webp",
+        "width": 1045,
+        "height": 1505
+      }
+    ],
+    "directory": "equipment"
+  }
+}

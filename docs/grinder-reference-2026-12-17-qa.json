@@ -1,0 +1,4399 @@
+{
+  "date": "2026-12-17",
+  "route": "/kofemolka/",
+  "reference": {
+    "file": "MSK-Kofemolka.png",
+    "width": 1440,
+    "height": 6639
+  },
+  "passes": {
+    "composition": {
+      "results": [
+        {
+          "width": 1440,
+          "height": 6741,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 479.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1351.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1965.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2585.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3434.453125,
+              "height": 807.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4241.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4817.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5214.546875,
+              "height": 614.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5829.21875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6357.21875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1600.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 696,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1600.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 253.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 270
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 528
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 390,
+          "height": 9736,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 800.4375
+            },
+            {
+              "id": "",
+              "y": 872.4375,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 985.4375,
+              "height": 859.1875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1844.625,
+              "height": 743.734375
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2588.359375,
+              "height": 921.9375
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3510.296875,
+              "height": 1538.359375
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5048.65625,
+              "height": 861.640625
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5910.296875,
+              "height": 711.75
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6622.046875,
+              "height": 553.96875
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7176.015625,
+              "height": 1146.75
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8322.765625,
+              "height": 758.34375
+            },
+            {
+              "id": "",
+              "y": 9081.109375,
+              "height": 654.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 350.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 285.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 348.5625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 322.546875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 269.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 281.9375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 294,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 294,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 286
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 768,
+          "height": 9661,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 1170.984375
+            },
+            {
+              "id": "",
+              "y": 1242.984375,
+              "height": 65
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1307.984375,
+              "height": 584.59375
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1892.578125,
+              "height": 912.546875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2805.125,
+              "height": 1001.875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3807,
+              "height": 1137.671875
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 4944.671875,
+              "height": 952.65625
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5897.328125,
+              "height": 930.6875
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6828.015625,
+              "height": 487.78125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7315.796875,
+              "height": 757.40625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8073.203125,
+              "height": 977.046875
+            },
+            {
+              "id": "",
+              "y": 9050.25,
+              "height": 610.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-800.webp",
+              "loaded": true,
+              "width": 768,
+              "height": 689.265625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 601.546875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 642.59375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 340,
+              "height": 320.671875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 691.1875,
+              "height": 545.15625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-800.webp",
+              "loaded": true,
+              "width": 768,
+              "height": 554.875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 277.59375,
+              "height": 238
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 277.59375,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-800.webp",
+              "loaded": true,
+              "width": 768,
+              "height": 562.546875
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 1024,
+          "height": 9581,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 110
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 110,
+              "height": 1422.96875
+            },
+            {
+              "id": "",
+              "y": 1532.96875,
+              "height": 65
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1597.96875,
+              "height": 559.796875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 2157.765625,
+              "height": 448.671875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2606.4375,
+              "height": 987.1875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3593.625,
+              "height": 1234.390625
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 4828.015625,
+              "height": 969.5
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5797.515625,
+              "height": 1115.75
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6913.265625,
+              "height": 487.78125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7401.046875,
+              "height": 485.40625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 7886.453125,
+              "height": 1164.703125
+            },
+            {
+              "id": "",
+              "y": 9051.15625,
+              "height": 529.359375
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-940.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 919.40625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 470,
+              "height": 392.671875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-1200.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 643.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 468,
+              "height": 441.390625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-1186.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 739.9375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 210.3125,
+              "height": 300
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 210.3125,
+              "height": 300
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-1036.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 750.203125
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        }
+      ],
+      "errors": []
+    },
+    "detail": {
+      "results": [
+        {
+          "width": 1440,
+          "height": 6661,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 460.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1332.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1946.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2566.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3415.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4177.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4753.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5150.546875,
+              "height": 598.109375
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5748.65625,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6276.65625,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1600.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 696,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1600.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 253.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 301.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 528
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 390,
+          "height": 9736,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 800.4375
+            },
+            {
+              "id": "",
+              "y": 872.4375,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 985.4375,
+              "height": 859.1875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1844.625,
+              "height": 743.734375
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2588.359375,
+              "height": 921.9375
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3510.296875,
+              "height": 1538.359375
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5048.65625,
+              "height": 861.640625
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5910.296875,
+              "height": 711.75
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6622.046875,
+              "height": 553.96875
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7176.015625,
+              "height": 1146.75
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8322.765625,
+              "height": 758.34375
+            },
+            {
+              "id": "",
+              "y": 9081.109375,
+              "height": 654.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 350.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 285.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 348.5625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 322.546875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 269.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 281.9375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 294,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 286
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 1024,
+          "height": 9581,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 110
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 110,
+              "height": 1422.96875
+            },
+            {
+              "id": "",
+              "y": 1532.96875,
+              "height": 65
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1597.96875,
+              "height": 559.796875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 2157.765625,
+              "height": 448.671875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2606.4375,
+              "height": 987.1875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3593.625,
+              "height": 1234.390625
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 4828.015625,
+              "height": 969.5
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5797.515625,
+              "height": 1115.75
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6913.265625,
+              "height": 487.78125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7401.046875,
+              "height": 485.40625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 7886.453125,
+              "height": 1164.703125
+            },
+            {
+              "id": "",
+              "y": 9051.15625,
+              "height": 529.359375
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-940.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 919.40625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 470,
+              "height": 392.671875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-1200.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 643.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 468,
+              "height": 441.390625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-1186.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 739.9375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 210.3125,
+              "height": 300
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 210.3125,
+              "height": 300
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-1036.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 750.203125
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 2560,
+          "height": 6853,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 850
+            },
+            {
+              "id": "",
+              "y": 982,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1064,
+              "height": 460.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1524.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2138.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2758.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3607.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4369.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4945.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5342.546875,
+              "height": 598.109375
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5940.65625,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6468.65625,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-wide-2172.webp",
+              "loaded": true,
+              "width": 2560,
+              "height": 850
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 1237.34375,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/station-wide-2172.webp",
+              "loaded": true,
+              "width": 2560,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 253.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 301.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-2071.webp",
+              "loaded": true,
+              "width": 2560,
+              "height": 528
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        },
+        {
+          "width": 3440,
+          "height": 6853,
+          "overflow": false,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 850
+            },
+            {
+              "id": "",
+              "y": 982,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1064,
+              "height": 460.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1524.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2138.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2758.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3607.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4369.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4945.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5342.546875,
+              "height": 598.109375
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5940.65625,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6468.65625,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-wide-2172.webp",
+              "loaded": true,
+              "width": 3440,
+              "height": 850
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 1662.671875,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/station-wide-2172.webp",
+              "loaded": true,
+              "width": 3440,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 253.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 301.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-2071.webp",
+              "loaded": true,
+              "width": 3440,
+              "height": 528
+            }
+          ],
+          "h1": 1,
+          "faq": 4
+        }
+      ],
+      "errors": []
+    },
+    "final": {
+      "results": [
+        {
+          "width": 320,
+          "height": 9967,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 801.3125
+            },
+            {
+              "id": "",
+              "y": 873.3125,
+              "height": 161
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1034.3125,
+              "height": 951.859375
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1986.171875,
+              "height": 736
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2722.171875,
+              "height": 876.15625
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3598.328125,
+              "height": 1495.171875
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5093.5,
+              "height": 854.828125
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5948.328125,
+              "height": 743.46875
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6691.796875,
+              "height": 594.8125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7286.609375,
+              "height": 1160.421875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8447.03125,
+              "height": 798.15625
+            },
+            {
+              "id": "",
+              "y": 9245.1875,
+              "height": 721.890625
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 287.328125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 280,
+              "height": 233.921875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 286
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 280,
+              "height": 264.078125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 280,
+              "height": 220.84375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 231.328125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 232,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 280,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 234.65625
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 360,
+          "height": 9827,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 799.84375
+            },
+            {
+              "id": "",
+              "y": 871.84375,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 984.84375,
+              "height": 902.265625
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1887.109375,
+              "height": 769.421875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2656.53125,
+              "height": 911.90625
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3568.4375,
+              "height": 1508.890625
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5077.328125,
+              "height": 835.578125
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5912.90625,
+              "height": 708.34375
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6621.25,
+              "height": 545.25
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7166.5,
+              "height": 1160.421875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8326.921875,
+              "height": 801.453125
+            },
+            {
+              "id": "",
+              "y": 9128.375,
+              "height": 698.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 360,
+              "height": 323.25
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 267.34375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 360,
+              "height": 321.75
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 301.796875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 252.390625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 360,
+              "height": 260.25
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 272,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 360,
+              "height": 264
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 375,
+          "height": 9836,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 813.3125
+            },
+            {
+              "id": "",
+              "y": 885.3125,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 998.3125,
+              "height": 859.1875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1857.5,
+              "height": 760
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2617.5,
+              "height": 934.03125
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3551.53125,
+              "height": 1524.21875
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5075.75,
+              "height": 849.8125
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5925.5625,
+              "height": 742.3125
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6667.875,
+              "height": 553.96875
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7221.84375,
+              "height": 1169.140625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8390.984375,
+              "height": 745.90625
+            },
+            {
+              "id": "",
+              "y": 9136.890625,
+              "height": 698.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 375,
+              "height": 336.71875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 327,
+              "height": 273.203125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 375,
+              "height": 335.15625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 327,
+              "height": 308.40625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 327,
+              "height": 257.90625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 375,
+              "height": 271.09375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 279,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 327,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 375,
+              "height": 275
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 390,
+          "height": 9736,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 800.4375
+            },
+            {
+              "id": "",
+              "y": 872.4375,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 985.4375,
+              "height": 859.1875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1844.625,
+              "height": 743.734375
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2588.359375,
+              "height": 921.9375
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3510.296875,
+              "height": 1538.359375
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5048.65625,
+              "height": 861.640625
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5910.296875,
+              "height": 711.75
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6622.046875,
+              "height": 553.96875
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7176.015625,
+              "height": 1146.75
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8322.765625,
+              "height": 758.34375
+            },
+            {
+              "id": "",
+              "y": 9081.109375,
+              "height": 654.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 350.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 285.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 348.5625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 322.546875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 269.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 281.9375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 294,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 342,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 286
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 414,
+          "height": 9803,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 824.609375
+            },
+            {
+              "id": "",
+              "y": 896.609375,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1009.609375,
+              "height": 807.390625
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1817,
+              "height": 763.78125
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2580.78125,
+              "height": 917.875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3498.65625,
+              "height": 1561
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5059.65625,
+              "height": 880.578125
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5940.234375,
+              "height": 729.09375
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6669.328125,
+              "height": 553.96875
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7223.296875,
+              "height": 1146.75
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8370.046875,
+              "height": 778.25
+            },
+            {
+              "id": "",
+              "y": 9148.296875,
+              "height": 654.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 414,
+              "height": 371.734375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 366,
+              "height": 305.78125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 414,
+              "height": 370
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 366,
+              "height": 345.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 366,
+              "height": 288.671875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 414,
+              "height": 299.28125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 318,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 366,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 414,
+              "height": 303.59375
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 480,
+          "height": 9695,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 896.21875
+            },
+            {
+              "id": "",
+              "y": 968.21875,
+              "height": 113
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1081.21875,
+              "height": 741.1875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1822.40625,
+              "height": 766.125
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2588.53125,
+              "height": 945.6875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3534.21875,
+              "height": 1509.84375
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 5044.0625,
+              "height": 891.203125
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5935.265625,
+              "height": 749.8125
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6685.078125,
+              "height": 487.78125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7172.859375,
+              "height": 1146.75
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8319.609375,
+              "height": 764.578125
+            },
+            {
+              "id": "",
+              "y": 9084.1875,
+              "height": 610.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 480,
+              "height": 431
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 432,
+              "height": 360.921875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-480.webp",
+              "loaded": true,
+              "width": 480,
+              "height": 429
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 432,
+              "height": 407.4375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 431.96875,
+              "height": 340.703125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-480.webp",
+              "loaded": true,
+              "width": 480,
+              "height": 347
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 384,
+              "height": 202
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 432,
+              "height": 250
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-480.webp",
+              "loaded": true,
+              "width": 480,
+              "height": 352
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 768,
+          "height": 9649,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 72
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 72,
+              "height": 1170.984375
+            },
+            {
+              "id": "",
+              "y": 1242.984375,
+              "height": 65
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1307.984375,
+              "height": 584.59375
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1892.578125,
+              "height": 912.546875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2805.125,
+              "height": 1001.875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3807,
+              "height": 1137.671875
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 4944.671875,
+              "height": 952.65625
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5897.328125,
+              "height": 930.6875
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6828.015625,
+              "height": 487.78125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7315.796875,
+              "height": 745.40625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 8061.203125,
+              "height": 977.046875
+            },
+            {
+              "id": "",
+              "y": 9038.25,
+              "height": 610.796875
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-800.webp",
+              "loaded": true,
+              "width": 768,
+              "height": 689.265625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 601.546875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 642.59375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 340,
+              "height": 320.671875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-720.webp",
+              "loaded": true,
+              "width": 691.1875,
+              "height": 545.15625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 72,
+              "height": 72
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-800.webp",
+              "loaded": true,
+              "width": 768,
+              "height": 554.875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 261.59375,
+              "height": 222
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 309.59375,
+              "height": 270
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-800.webp",
+              "loaded": true,
+              "width": 768,
+              "height": 562.546875
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1024,
+          "height": 9581,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 110
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 110,
+              "height": 1422.96875
+            },
+            {
+              "id": "",
+              "y": 1532.96875,
+              "height": 65
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1597.96875,
+              "height": 559.796875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 2157.765625,
+              "height": 448.671875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2606.4375,
+              "height": 987.1875
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 3593.625,
+              "height": 1234.390625
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 4828.015625,
+              "height": 969.5
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 5797.515625,
+              "height": 1115.75
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 6913.265625,
+              "height": 487.78125
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 7401.046875,
+              "height": 485.40625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 7886.453125,
+              "height": 1164.703125
+            },
+            {
+              "id": "",
+              "y": 9051.15625,
+              "height": 529.359375
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-940.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 919.40625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 470,
+              "height": 392.671875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-1200.webp",
+              "loaded": true,
+              "width": 720,
+              "height": 643.1875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 468,
+              "height": 441.390625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-mobile-1186.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 739.9375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 162.3125,
+              "height": 252
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 210.3125,
+              "height": 300
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-mobile-1036.webp",
+              "loaded": true,
+              "width": 1024,
+              "height": 750.203125
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1101,
+          "height": 7423,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 478.78125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1350.78125,
+              "height": 500.078125
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1850.859375,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2470.859375,
+              "height": 897
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3367.859375,
+              "height": 654.53125
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4022.390625,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4598.390625,
+              "height": 1309
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5907.390625,
+              "height": 558.765625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 6466.15625,
+              "height": 572.8125
+            },
+            {
+              "id": "",
+              "y": 7038.96875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1200.webp",
+              "loaded": true,
+              "width": 1101,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 483.65625,
+              "height": 404.078125
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 532.15625,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 367.765625,
+              "height": 346.859375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 567.1875,
+              "height": 447.34375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1200.webp",
+              "loaded": true,
+              "width": 1101,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 181.109375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 229.109375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1101,
+              "height": 572.8125
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1200,
+          "height": 7480,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 460.765625
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1332.765625,
+              "height": 538.296875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1871.0625,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2491.0625,
+              "height": 897
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3388.0625,
+              "height": 691.734375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4079.796875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4655.796875,
+              "height": 1309
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5964.796875,
+              "height": 558.765625
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 6523.5625,
+              "height": 572.8125
+            },
+            {
+              "id": "",
+              "y": 7096.375,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1200.webp",
+              "loaded": true,
+              "width": 1200,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 529.390625,
+              "height": 442.296875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 580,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 402.546875,
+              "height": 379.65625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 620.8125,
+              "height": 489.640625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1200.webp",
+              "loaded": true,
+              "width": 1200,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 202.234375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 250.234375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1200,
+              "height": 572.8125
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1280,
+          "height": 6618,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 528.34375
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1400.34375,
+              "height": 552.234375
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1952.578125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2572.578125,
+              "height": 897
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3469.578125,
+              "height": 693.71875
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4163.296875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4739.296875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5136.296875,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5705.96875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6233.96875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1600.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 546.078125,
+              "height": 456.234375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 618.671875,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 418.78125,
+              "height": 394.96875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 623.328125,
+              "height": 491.625
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1600.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 219.296875,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 267.296875,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1366,
+          "height": 6631,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 471.671875
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1343.671875,
+              "height": 585.421875
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1929.09375,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2549.09375,
+              "height": 897
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3446.09375,
+              "height": 730.46875
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4176.5625,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4752.5625,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5149.5625,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5719.234375,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6247.234375,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1600.webp",
+              "loaded": true,
+              "width": 1366,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 585.8125,
+              "height": 489.421875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 660.234375,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 449,
+              "height": 423.46875
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 669.90625,
+              "height": 528.375
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1600.webp",
+              "loaded": true,
+              "width": 1366,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 237.640625,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 285.640625,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1366,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1440,
+          "height": 6641,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 469.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1341.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1955.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2575.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3424.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4186.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4762.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5159.546875,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5729.21875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6257.21875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1600.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 696,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1600.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1440.webp",
+              "loaded": true,
+              "width": 1440,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1536,
+          "height": 6641,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 658
+            },
+            {
+              "id": "",
+              "y": 790,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 872,
+              "height": 469.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1341.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 1955.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2575.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3424.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4186.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4762.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5159.546875,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5729.21875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6257.21875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1600.webp",
+              "loaded": true,
+              "width": 1536,
+              "height": 658
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 742.40625,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1600.webp",
+              "loaded": true,
+              "width": 1536,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1920.webp",
+              "loaded": true,
+              "width": 1536,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 1920,
+          "height": 6833,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 850
+            },
+            {
+              "id": "",
+              "y": 982,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1064,
+              "height": 469.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1533.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2147.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2767.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3616.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4378.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4954.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5351.546875,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5921.21875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6449.21875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-1860.webp",
+              "loaded": true,
+              "width": 1920,
+              "height": 850
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 928,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-1024.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/hero-1836.webp",
+              "loaded": true,
+              "width": 1920,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-1920.webp",
+              "loaded": true,
+              "width": 1920,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 2560,
+          "height": 6833,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 850
+            },
+            {
+              "id": "",
+              "y": 982,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1064,
+              "height": 469.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1533.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2147.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2767.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3616.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4378.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4954.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5351.546875,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5921.21875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6449.21875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-wide-2172.webp",
+              "loaded": true,
+              "width": 2560,
+              "height": 850
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 1237.34375,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/station-wide-2172.webp",
+              "loaded": true,
+              "width": 2560,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-2071.webp",
+              "loaded": true,
+              "width": 2560,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        },
+        {
+          "width": 3440,
+          "height": 6833,
+          "overflow": false,
+          "h1": 1,
+          "sections": [
+            {
+              "id": "",
+              "y": 0,
+              "height": 132
+            },
+            {
+              "id": "",
+              "title": "Кофемолка JX-650 для эспрессо",
+              "y": 132,
+              "height": 850
+            },
+            {
+              "id": "",
+              "y": 982,
+              "height": 82
+            },
+            {
+              "id": "purchase",
+              "title": "Условия приобретения",
+              "y": 1064,
+              "height": 469.453125
+            },
+            {
+              "id": "",
+              "title": "Помол под ваше зерно и рецепт",
+              "y": 1533.453125,
+              "height": 614
+            },
+            {
+              "id": "",
+              "title": "Настройка под ваш эспрессо",
+              "y": 2147.453125,
+              "height": 620
+            },
+            {
+              "id": "specifications",
+              "title": "Характеристики JX-650",
+              "y": 2767.453125,
+              "height": 849
+            },
+            {
+              "id": "gallery",
+              "title": "Кофемолка в деталях",
+              "y": 3616.453125,
+              "height": 762.09375
+            },
+            {
+              "id": "",
+              "title": "В составе кофейной станции",
+              "y": 4378.546875,
+              "height": 576
+            },
+            {
+              "id": "faq",
+              "title": "Вопросы о кофемолке",
+              "y": 4954.546875,
+              "height": 397
+            },
+            {
+              "id": "",
+              "title": "Сопутствующее оборудование",
+              "y": 5351.546875,
+              "height": 569.671875
+            },
+            {
+              "id": "contacts",
+              "title": "Обсудим вашу задачу",
+              "y": 5921.21875,
+              "height": 528
+            },
+            {
+              "id": "",
+              "y": 6449.21875,
+              "height": 384
+            }
+          ],
+          "images": [
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/hero-wide-2172.webp",
+              "loaded": true,
+              "width": 3440,
+              "height": 850
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 620,
+              "height": 518
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/grounds-800.webp",
+              "loaded": true,
+              "width": 1662.671875,
+              "height": 620
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/detail-480.webp",
+              "loaded": true,
+              "width": 475,
+              "height": 448
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650.webp",
+              "loaded": true,
+              "width": 710,
+              "height": 560
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/grinder-dark-jx650-160.webp",
+              "loaded": true,
+              "width": 80,
+              "height": 80
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/grinder/station-wide-2172.webp",
+              "loaded": true,
+              "width": 3440,
+              "height": 576
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/premium/machine-light-720.webp",
+              "loaded": true,
+              "width": 253.4375,
+              "height": 225
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/equipment/water-480.webp",
+              "loaded": true,
+              "width": 301.4375,
+              "height": 273
+            },
+            {
+              "src": "http://127.0.0.1:4173/images/contacts/espresso-2071.webp",
+              "loaded": true,
+              "width": 3440,
+              "height": 528
+            }
+          ],
+          "outOfBounds": []
+        }
+      ],
+      "errors": [],
+      "badResponses": []
+    }
+  },
+  "interactions": {
+    "checks": {
+      "faq": [
+        {
+          "index": 0,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 1,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 2,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        },
+        {
+          "index": 3,
+          "open": true,
+          "answerVisible": true,
+          "openCount": 1
+        }
+      ],
+      "faqKeyboard": true,
+      "anchors": [
+        {
+          "href": "#specifications",
+          "hash": "#specifications",
+          "targetExists": true
+        },
+        {
+          "href": "#gallery",
+          "hash": "#gallery",
+          "targetExists": true
+        },
+        {
+          "href": "#purchase",
+          "hash": "#purchase",
+          "targetExists": true
+        },
+        {
+          "href": "#faq",
+          "hash": "#faq",
+          "targetExists": true
+        }
+      ],
+      "gallery": [
+        {
+          "index": 0,
+          "caption": "Кофемолка на светлом фоне",
+          "loaded": true
+        },
+        {
+          "index": 1,
+          "caption": "Кофемолка на графитовом фоне",
+          "loaded": true
+        }
+      ],
+      "lightboxOpen": true,
+      "lightboxArrowRight": true,
+      "lightboxArrowLeft": true,
+      "lightboxButton": true,
+      "lightboxEscape": true,
+      "lightboxRestoresFocus": true,
+      "galleryKeyboard": true,
+      "phoneLinks": true,
+      "products": [
+        {
+          "href": "../kofemashina/",
+          "status": 200
+        },
+        {
+          "href": "../filtr-dlya-vody/",
+          "status": 200
+        }
+      ],
+      "mobileMenu": true,
+      "mobileMenuEscape": true,
+      "retina": {
+        "src": "http://127.0.0.1:4173/images/grinder/hero-mobile-940.webp",
+        "loaded": true,
+        "dpr": 3,
+        "width": 390,
+        "overflow": false
+      },
+      "noJavaScript": {
+        "faq": true,
+        "galleryLinks": 2,
+        "callLinks": 4,
+        "image": true
+      },
+      "homeCarousel": true,
+      "grinderCssNotOnHome": true,
+      "machineGallery": true
+    },
+    "errors": []
+  },
+  "preservation": {
+    "checks": {
+      "headings": true,
+      "paragraphs": true,
+      "links": true,
+      "ids": true,
+      "meta": true,
+      "table": true,
+      "forms": true
+    },
+    "differences": {}
+  },
+  "lighthouse": {
+    "environment": "Local Chromium mobile simulated throttling; not field data",
+    "categories": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCP": "1.4 s",
+    "CLS": "0.001",
+    "TBT": "70 ms",
+    "fieldINP": null,
+    "SEO_note": "Demo remains noindex, nofollow"
+  },
+  "images": {
+    "hero": {
+      "master": "assets/grinder-2026-12-17/hero.png",
+      "width": 1860,
+      "height": 845,
+      "variants": [
+        {
+          "file": "hero-480.webp",
+          "width": 480,
+          "height": 218,
+          "bytes": 4492
+        },
+        {
+          "file": "hero-800.webp",
+          "width": 800,
+          "height": 363,
+          "bytes": 9792
+        },
+        {
+          "file": "hero-1200.webp",
+          "width": 1200,
+          "height": 545,
+          "bytes": 18502
+        },
+        {
+          "file": "hero-1600.webp",
+          "width": 1600,
+          "height": 727,
+          "bytes": 28872
+        },
+        {
+          "file": "hero-1860.webp",
+          "width": 1860,
+          "height": 845,
+          "bytes": 35570
+        }
+      ]
+    },
+    "hero-wide": {
+      "master": "assets/grinder-2026-12-17/hero-wide.png",
+      "width": 2172,
+      "height": 724,
+      "variants": [
+        {
+          "file": "hero-wide-480.webp",
+          "width": 480,
+          "height": 160,
+          "bytes": 2690
+        },
+        {
+          "file": "hero-wide-800.webp",
+          "width": 800,
+          "height": 267,
+          "bytes": 6092
+        },
+        {
+          "file": "hero-wide-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 11412
+        },
+        {
+          "file": "hero-wide-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 18670
+        },
+        {
+          "file": "hero-wide-1920.webp",
+          "width": 1920,
+          "height": 640,
+          "bytes": 24758
+        },
+        {
+          "file": "hero-wide-2172.webp",
+          "width": 2172,
+          "height": 724,
+          "bytes": 30146
+        }
+      ]
+    },
+    "hero-mobile": {
+      "master": "assets/grinder-2026-12-17/hero.png",
+      "width": 940,
+      "height": 844,
+      "variants": [
+        {
+          "file": "hero-mobile-480.webp",
+          "width": 480,
+          "height": 431,
+          "bytes": 8688
+        },
+        {
+          "file": "hero-mobile-800.webp",
+          "width": 800,
+          "height": 718,
+          "bytes": 19260
+        },
+        {
+          "file": "hero-mobile-940.webp",
+          "width": 940,
+          "height": 844,
+          "bytes": 24444
+        }
+      ]
+    },
+    "grounds": {
+      "master": "assets/grinder-2026-12-17/grounds.png",
+      "width": 1327,
+      "height": 1185,
+      "variants": [
+        {
+          "file": "grounds-480.webp",
+          "width": 480,
+          "height": 429,
+          "bytes": 34566
+        },
+        {
+          "file": "grounds-800.webp",
+          "width": 800,
+          "height": 714,
+          "bytes": 90536
+        },
+        {
+          "file": "grounds-1200.webp",
+          "width": 1200,
+          "height": 1072,
+          "bytes": 172852
+        },
+        {
+          "file": "grounds-1327.webp",
+          "width": 1327,
+          "height": 1185,
+          "bytes": 201128
+        }
+      ]
+    },
+    "detail": {
+      "master": "assets/grinder-2026-12-17/detail.png",
+      "width": 1217,
+      "height": 1293,
+      "variants": [
+        {
+          "file": "detail-480.webp",
+          "width": 480,
+          "height": 510,
+          "bytes": 14842
+        },
+        {
+          "file": "detail-800.webp",
+          "width": 800,
+          "height": 850,
+          "bytes": 30274
+        },
+        {
+          "file": "detail-1200.webp",
+          "width": 1200,
+          "height": 1275,
+          "bytes": 50868
+        },
+        {
+          "file": "detail-1217.webp",
+          "width": 1217,
+          "height": 1293,
+          "bytes": 52634
+        }
+      ]
+    },
+    "station-wide": {
+      "master": "assets/grinder-2026-12-17/station-wide.png",
+      "width": 2172,
+      "height": 724,
+      "variants": [
+        {
+          "file": "station-wide-480.webp",
+          "width": 480,
+          "height": 160,
+          "bytes": 6836
+        },
+        {
+          "file": "station-wide-800.webp",
+          "width": 800,
+          "height": 267,
+          "bytes": 15366
+        },
+        {
+          "file": "station-wide-1200.webp",
+          "width": 1200,
+          "height": 400,
+          "bytes": 29106
+        },
+        {
+          "file": "station-wide-1600.webp",
+          "width": 1600,
+          "height": 533,
+          "bytes": 45434
+        },
+        {
+          "file": "station-wide-1920.webp",
+          "width": 1920,
+          "height": 640,
+          "bytes": 59194
+        },
+        {
+          "file": "station-wide-2172.webp",
+          "width": 2172,
+          "height": 724,
+          "bytes": 70862
+        }
+      ]
+    },
+    "station": {
+      "master": "assets/equipment-2026-12-17/hero.png",
+      "width": 1836,
+      "height": 857,
+      "variants": [
+        {
+          "file": "hero-480.webp",
+          "width": 480,
+          "height": 224
+        },
+        {
+          "file": "hero-800.webp",
+          "width": 800,
+          "height": 373
+        },
+        {
+          "file": "hero-1200.webp",
+          "width": 1200,
+          "height": 560
+        },
+        {
+          "file": "hero-1600.webp",
+          "width": 1600,
+          "height": 747
+        },
+        {
+          "file": "hero-1836.webp",
+          "width": 1836,
+          "height": 857
+        }
+      ],
+      "directory": "equipment"
+    },
+    "station-mobile": {
+      "master": "assets/equipment-2026-12-17/hero.png",
+      "width": 1186,
+      "height": 857,
+      "variants": [
+        {
+          "file": "hero-mobile-480.webp",
+          "width": 480,
+          "height": 347
+        },
+        {
+          "file": "hero-mobile-800.webp",
+          "width": 800,
+          "height": 578
+        },
+        {
+          "file": "hero-mobile-1186.webp",
+          "width": 1186,
+          "height": 857
+        }
+      ],
+      "directory": "equipment"
+    },
+    "water": {
+      "master": "assets/equipment-2026-12-17/water.png",
+      "width": 1045,
+      "height": 1505,
+      "variants": [
+        {
+          "file": "water-480.webp",
+          "width": 480,
+          "height": 691
+        },
+        {
+          "file": "water-800.webp",
+          "width": 800,
+          "height": 1152
+        },
+        {
+          "file": "water-1045.webp",
+          "width": 1045,
+          "height": 1505
+        }
+      ],
+      "directory": "equipment"
+    }
+  }
+}
