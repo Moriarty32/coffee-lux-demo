@@ -1,0 +1,74 @@
+[
+  {
+    "Браузер": "chromium",
+    "Набор": "site-browser",
+    "Проверок": 470,
+    "Пройдено": 470,
+    "Статус": "Пройдено",
+    "Команда": "npm run check:browser",
+    "Доказательство": "evidence/site-browser-chromium.json"
+  },
+  {
+    "Браузер": "chromium",
+    "Набор": "site-interactions",
+    "Проверок": 304,
+    "Пройдено": 304,
+    "Статус": "Пройдено",
+    "Команда": "npm run check:browser",
+    "Доказательство": "evidence/site-interactions-chromium.json"
+  },
+  {
+    "Браузер": "chromium",
+    "Набор": "site-carousel",
+    "Проверок": 10,
+    "Пройдено": 10,
+    "Статус": "Пройдено",
+    "Команда": "npm run check:browser",
+    "Доказательство": "evidence/site-carousel-chromium.json"
+  },
+  {
+    "Браузер": "chromium",
+    "Набор": "site-resilience",
+    "Проверок": 60,
+    "Пройдено": 60,
+    "Статус": "Пройдено",
+    "Команда": "npm run check:browser",
+    "Доказательство": "evidence/site-resilience-chromium.json"
+  },
+  {
+    "Браузер": "firefox",
+    "Набор": "site-browser",
+    "Проверок": 470,
+    "Пройдено": 470,
+    "Статус": "Пройдено",
+    "Команда": "MSK_BROWSER=firefox npm run check:browser",
+    "Доказательство": "evidence/site-browser-firefox.json"
+  },
+  {
+    "Браузер": "firefox",
+    "Набор": "site-interactions",
+    "Проверок": 304,
+    "Пройдено": 304,
+    "Статус": "Пройдено",
+    "Команда": "MSK_BROWSER=firefox npm run check:browser",
+    "Доказательство": "evidence/site-interactions-firefox.json"
+  },
+  {
+    "Браузер": "firefox",
+    "Набор": "site-carousel",
+    "Проверок": 10,
+    "Пройдено": 10,
+    "Статус": "Пройдено",
+    "Команда": "MSK_BROWSER=firefox npm run check:browser",
+    "Доказательство": "evidence/site-carousel-firefox.json"
+  },
+  {
+    "Браузер": "firefox",
+    "Набор": "site-resilience",
+    "Проверок": 60,
+    "Пройдено": 60,
+    "Статус": "Пройдено",
+    "Команда": "MSK_BROWSER=firefox npm run check:browser",
+    "Доказательство": "evidence/site-resilience-firefox.json"
+  }
+]

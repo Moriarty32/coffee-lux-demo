@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "route": "home",
+      "title": "МСК — профессиональные кофемашины и партнёрство"
+    },
+    {
+      "route": "partneram",
+      "title": "Кофемашины МСК для дилеров — условия партнёрства"
+    },
+    {
+      "route": "kofemashina",
+      "title": "Купить кофемашину МСК — 240 000 ₽, Москва и область"
+    },
+    {
+      "route": "oborudovanie",
+      "title": "Комплект оборудования для кофейни — станция МСК за 300 000 ₽"
+    },
+    {
+      "route": "servis",
+      "title": "Сервис МСК в Москве и МО — гарантия, ремонт и запчасти"
+    },
+    {
+      "route": "kontakty",
+      "title": "Контакты МСК — продажи, партнёрство и сервис в Москве"
+    },
+    {
+      "route": "kofemolka",
+      "title": "Кофемолка JX-650 — 64 мм, цена 50 000 ₽"
+    },
+    {
+      "route": "filtr-dlya-vody",
+      "title": "Фильтры OEM 150 и OEM 300 — системы и картриджи"
+    },
+    {
+      "route": "cookies",
+      "title": "Cookies и хранение данных — МСК"
+    },
+    {
+      "route": "politika-konfidencialnosti",
+      "title": "Политика обработки данных — МСК"
+    },
+    {
+      "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+      "title": "Согласие на обработку данных — МСК"
+    },
+    {
+      "route": "pravovaya-informatsiya",
+      "title": "Правовая информация — МСК / ООО «Кофе-Люкс»"
+    },
+    {
+      "route": "404.html",
+      "title": "Страница не найдена — МСК"
+    }
+  ],
+  "errors": [],
+  "requests": []
+}

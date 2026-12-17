@@ -1,0 +1,871 @@
+﻿Ключ,Модель,Параметр,Контекст,Исходная запись,Единица,Нормализовано,Источник,Статус,Решение,Места использования
+msk.machine.1,МСК,Количество групп,Конкретное предлагаемое исполнение,2 высокие,,2 высокие,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: 2 высокие
+msk.machine.2,МСК,Объём бойлера,Конкретное предлагаемое исполнение,10 л,л,10 л,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+filtr-dlya-vody/index.html#main [p]: Две высокие группы и бойлер 10 л.
+index.html#slide-2 [p]: Две высокие группы, бойлер 10 л и ручное управление. Покупка и сервис в Москве и области.
+index.html#machine [p]: Две высокие группы, бойлер 10 литров и независимые таймеры экстракции. Бариста запускает и останавливает пролив — управление остаётся в его руках.
+index.html#equipment [p]: НДС включён. Две высокие группы, бойлер 10 л и базовые принадлежности.
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html#main [p]: Две высокие группы, бойлер 10 л и ручное управление проливом. Для кофеен и формата «кофе с собой».
+kofemashina/index.html#technology [p]: Две высокие группы позволяют организовать параллельное приготовление. Можно готовить эспрессо и взбивать молоко одновременно. Бойлер из нержавеющей стали вмещает 10 литров.
+kofemashina/index.html#specifications [td]: 10 л
+kofemolka/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+kofemolka/index.html#main [p]: Две высокие группы и бойлер 10 л.
+oborudovanie/index.html#equipment [p]: НДС включён. Две высокие группы, бойлер 10 л и базовые принадлежности.
+partneram/index.html#equipment [p]: Две высокие группы, бойлер 10 литров, ручное управление проливом и независимые таймеры. Корпус из нержавеющей стали, чёрные боковые панели из ABS-пластика."
+msk.machine.3,МСК,Материал бойлера,Конкретное предлагаемое исполнение,Нержавеющая сталь,,Нержавеющая сталь,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: Нержавеющая сталь
+kofemashina/index.html#specifications [td]: Нержавеющая сталь, боковые панели из ABS-пластика"
+msk.machine.4,МСК,Управление,Конкретное предлагаемое исполнение,Полуавтоматическое,,Полуавтоматическое,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: Полуавтоматическое
+msk.machine.5,МСК,Система нагрева,Конкретное предлагаемое исполнение,"Бойлер с теплообменниками, регулирование прессостатом",,"Бойлер с теплообменниками, регулирование прессостатом","МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: Бойлер с теплообменниками, регулирование прессостатом"
+msk.machine.6,МСК,Таймеры экстракции,Конкретное предлагаемое исполнение,Независимые для каждой группы; последнее время сохраняется до следующего пролива,,Независимые для каждой группы; последнее время сохраняется до следующего пролива,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: Независимые для каждой группы; последнее время сохраняется до следующего пролива
+msk.machine.7,МСК,Экономайзер,Конкретное предлагаемое исполнение,Подмешивание холодной воды к горячей из бойлера,,Подмешивание холодной воды к горячей из бойлера,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: Подмешивание холодной воды к горячей из бойлера
+msk.machine.8,МСК,Полная мощность,Конкретное предлагаемое исполнение,3800 Вт,Вт,3800 Вт,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: 3800 Вт
+kofemashina/index.html#specifications [p]: Порядок размеров по осям требует подтверждения. Перед подготовкой места согласуйте монтажную схему. 3500 Вт — мощность ТЭНа, 3800 Вт — полная мощность машины.
+kofemashina/index.html#installation [p]: 220 В, 50 Гц, одна фаза. Полная мощность — 3800 Вт. Отдельную линию, защиту и заземление подбирает квалифицированный специалист по согласованной схеме."
+msk.machine.9,МСК,Мощность ТЭНа,Конкретное предлагаемое исполнение,3500 Вт,Вт,3500 Вт,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: 3500 Вт
+kofemashina/index.html#specifications [p]: Порядок размеров по осям требует подтверждения. Перед подготовкой места согласуйте монтажную схему. 3500 Вт — мощность ТЭНа, 3800 Вт — полная мощность машины."
+msk.machine.10,МСК,Питание,Конкретное предлагаемое исполнение,"220 В, 50 Гц, одна фаза",В; Гц,"220 В, 50 Гц, одна фаза","МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: 220 В, 50 Гц, одна фаза
+kofemashina/index.html#installation [p]: 220 В, 50 Гц, одна фаза. Полная мощность — 3800 Вт. Отдельную линию, защиту и заземление подбирает квалифицированный специалист по согласованной схеме."
+msk.machine.11,МСК,Габариты,Конкретное предлагаемое исполнение,625 × 425 × 495 мм,мм,625 × 425 × 495 мм,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Нужна утверждённая схема,Сохранён порядок 625 × 425 × 495 и предупреждение об осях,kofemashina/index.html#specifications [td]: 625 × 425 × 495 мм
+msk.machine.12,МСК,Масса без воды,Конкретное предлагаемое исполнение,46 кг,кг,46 кг,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: 46 кг
+msk.machine.13,МСК,Диаметр портафильтра,Конкретное предлагаемое исполнение,58 мм,мм,58 мм,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: 58 мм
+kofemashina/index.html#faq [p]: Совместимость зависит от высоты стакана и установленного холдера. Обсудим вашу посуду до покупки. Диаметр портафильтра — 58 мм."
+msk.machine.14,МСК,Паровые трубки,Конкретное предлагаемое исполнение,2,,2,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"404.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/404.html
+404.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+404.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+404.html# [p]: Приём звонков: 12:00–20:00 МСК
+404.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+cookies/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/cookies/
+cookies/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+cookies/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+cookies/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+filtr-dlya-vody/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/filtr-dlya-vody/
+filtr-dlya-vody/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/steam.webp
+filtr-dlya-vody/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+filtr-dlya-vody/index.html#specifications [td]: 2–8 бар; параметры машины проверяются отдельно
+filtr-dlya-vody/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+filtr-dlya-vody/index.html#main [p]: 240 000 ₽ с НДС
+filtr-dlya-vody/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/
+index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+index.html# [p]: Приём звонков: 12:00–20:00 МСК
+index.html#slide-2 [p]: 240 000 ₽ за кофемашину · НДС включён
+index.html#equipment [p]: 240 000 ₽
+index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [meta]: Купить кофемашину МСК — 240 000 ₽, Москва и область
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/kofemashina/
+kofemashina/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/product.webp
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kofemashina/index.html#main [p]: 240 000 ₽
+kofemashina/index.html#purchase [p]: 240 000 ₽
+kofemashina/index.html#purchase [p]: Безналичная предоплата. Для постоянных заказчиков возможна рассрочка до 12 месяцев. Аренду и лизинг обсудим индивидуально.
+kofemashina/index.html#complect [p]: МСК — 240 000 ₽ в базовой комплектации. НДС включён.
+kofemashina/index.html#specifications [td]: 2 высокие
+kofemashina/index.html#specifications [td]: 220 В, 50 Гц, одна фаза
+kofemashina/index.html#specifications [td]: 625 × 425 × 495 мм
+kofemashina/index.html#specifications [td]: 2
+kofemashina/index.html#specifications [td]: 200 л/ч; Италия — по данным производителя машины. Настройку выполняет техник
+kofemashina/index.html#installation [p]: 220 В, 50 Гц, одна фаза. Полная мощность — 3800 Вт. Отдельную линию, защиту и заземление подбирает квалифицированный специалист по согласованной схеме.
+kofemashina/index.html#payment [p]: Оплата по безналичному расчёту. Для постоянных заказчиков возможна рассрочка до 12 месяцев — по индивидуальному согласованию. Размер предоплаты и порядок расчётов фиксируем до заказа. Аренду и лизинг обсудим индивидуально.
+kofemashina/index.html#faq [p]: Кофемашина в базовой комплектации стоит 240 000 ₽. НДС включён. Кофемолка и фильтр воды в эту цену не входят.
+kofemashina/index.html#faq [p]: Двойной и одинарный холдеры, слепой фильтр, щётка, сливной шланг с хомутом, подводка к водопроводу, кабель с вилкой, руководство и средство PUROCAFF #2, 500 г.
+kofemashina/index.html#faq [p]: По данным производителя, ориентировочно 15–20 минут. Фактическое время зависит от исходных условий; готовность проверяют по инструкции.
+kofemashina/index.html#faq [p]: Для постоянных заказчиков возможна рассрочка до 12 месяцев — по индивидуальному согласованию. Размер предоплаты и порядок расчётов фиксируем до заказа. Возможны аренда и лизинг: срок, платежи и состав услуг обсуждаем индивидуально. Выкуп ст
+kofemashina/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemolka/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/kofemolka/
+kofemolka/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/grinder-dark-jx650.webp
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kofemolka/index.html#specifications [td]: 330 × 240 × 640 мм; размещение уточняем до заказа
+kofemolka/index.html#specifications [td]: 220 В
+kofemolka/index.html#faq [p]: Клиентом указаны размеры 330 × 240 × 640 мм. Оси и размещение уточним перед заказом. Дополнительно нужен доступ к бункеру для загрузки зерна и к узлам для обслуживания.
+kofemolka/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+kofemolka/index.html#main [p]: 240 000 ₽ с НДС
+kofemolka/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/kontakty/
+kontakty/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+kontakty/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html#main [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 52.27.36
+kontakty/index.html#requisites [td]: 40702810300120011756
+kontakty/index.html#requisites [td]: 30101810145250000411
+kontakty/index.html#requisites [td]: 044525411
+kontakty/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+oborudovanie/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/oborudovanie/
+oborudovanie/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/product.webp
+oborudovanie/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+oborudovanie/index.html#bundle [dd]: 240 000 ₽
+oborudovanie/index.html#equipment [p]: 240 000 ₽
+oborudovanie/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+partneram/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/partneram/
+partneram/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/showroom.webp
+partneram/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+partneram/index.html#conditions [td]: 240 000 ₽. Партнёр может устанавливать свою цену.
+partneram/index.html#faq [p]: 240 000 ₽ — рекомендованная розничная цена. Партнёр может устанавливать свою цену.
+partneram/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/politika-konfidencialnosti/
+politika-konfidencialnosti/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+politika-konfidencialnosti/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+politika-konfidencialnosti/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+politika-konfidencialnosti/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html#main [p]: Запрос об обработке ваших данных, их уточнении, удалении или отзыве ранее предоставленного согласия можно направить письменно по адресу оператора. Для справок используйте телефон +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/pravovaya-informatsiya/
+pravovaya-informatsiya/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+pravovaya-informatsiya/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+pravovaya-informatsiya/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 52.27.36
+pravovaya-informatsiya/index.html#main [td]: 40702810300120011756
+pravovaya-informatsiya/index.html#main [td]: 30101810145250000411
+pravovaya-informatsiya/index.html#main [td]: 044525411
+pravovaya-informatsiya/index.html#main [p]: Стоимость кофемашины МСК — 240 000 ₽, НДС включён. Комплектация, порядок оплаты, поставки и гарантийного обращения фиксируются в документах сделки. Партнёрская цена обсуждается индивидуально; рекомендованная розничная цена не ограничивает п
+pravovaya-informatsiya/index.html#main [p]: Для вопросов по оборудованию и условиям сотрудничества позвоните по номеру +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+servis/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/servis/
+servis/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/service.webp
+servis/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+servis/index.html#care-products [td]: Кофейные масла · арт. 1000002
+servis/index.html#care-products [p]: PUROCAFF #2, 500 г входит в базовую комплектацию машины. Другие средства и принадлежности можно обсудить при обращении.
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/soglasie-na-obrabotku-personalnyh-dannyh/
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [meta]: https://moriarty32.github.io/coffee-lux-demo/images/premium/flagship.webp
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Письменное обращение направляется оператору по указанному выше адресу. Телефон компании +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
+msk.machine.15,МСК,Выход горячей воды,Конкретное предлагаемое исполнение,1,,1,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"404.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+404.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+404.html# [p]: Приём звонков: 12:00–20:00 МСК
+404.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+404.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+cookies/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+cookies/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+cookies/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+cookies/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+filtr-dlya-vody/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+filtr-dlya-vody/index.html# [meta]: Системы OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Фильтрация и умягчение воды. Цены сменных картриджей, установка и сроки замены.
+filtr-dlya-vody/index.html# [meta]: Фильтры OEM 150 и OEM 300 — системы и картриджи
+filtr-dlya-vody/index.html# [meta]: Системы OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Фильтрация и умягчение воды. Цены сменных картриджей, установка и сроки замены.
+filtr-dlya-vody/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+filtr-dlya-vody/index.html#main [p]: Фильтрация и умягчение воды с OEM 150 и OEM 300. Подберём систему под условия вашей кофейни.
+filtr-dlya-vody/index.html#main [p]: От 10 000 ₽
+filtr-dlya-vody/index.html#variants [h3]: OEM 150
+filtr-dlya-vody/index.html#variants [p]: 10 000 ₽ головная часть + картридж
+filtr-dlya-vody/index.html#variants [dd]: 1 год
+filtr-dlya-vody/index.html#variants [a]: Обсудить OEM 150
+filtr-dlya-vody/index.html#variants [p]: 16 000 ₽ головная часть + картридж
+filtr-dlya-vody/index.html#variants [dd]: 14 000 ₽
+filtr-dlya-vody/index.html#variants [dd]: 1 год
+filtr-dlya-vody/index.html#specifications [td]: 1 год
+filtr-dlya-vody/index.html#capacity [h3]: Гарантия на головную часть — 1 год
+filtr-dlya-vody/index.html#faq [p]: Головная часть и сменный картридж. OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Принадлежности и точный состав поставки согласуем до заказа.
+filtr-dlya-vody/index.html#faq [p]: Картридж OEM 150 — 8 000 ₽, OEM 300 — 14 000 ₽. При замене нужно проверить совместимость с установленной системой.
+filtr-dlya-vody/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+filtr-dlya-vody/index.html#main [p]: Две высокие группы и бойлер 10 л.
+filtr-dlya-vody/index.html#main [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+filtr-dlya-vody/index.html#main [p]: Плоские жернова 64 мм. Бункер 1,5 кг.
+filtr-dlya-vody/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+filtr-dlya-vody/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+index.html# [p]: Приём звонков: 12:00–20:00 МСК
+index.html#slide-2 [p]: Две высокие группы, бойлер 10 л и ручное управление. Покупка и сервис в Москве и области.
+index.html#slide-2 [p]: Гарантия — 1 год с даты покупки.
+index.html#machine [p]: Две высокие группы, бойлер 10 литров и независимые таймеры экстракции. Бариста запускает и останавливает пролив — управление остаётся в его руках.
+index.html#equipment [p]: НДС включён. Две высокие группы, бойлер 10 л и базовые принадлежности.
+index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemashina/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kofemashina/index.html#main [p]: Две высокие группы, бойлер 10 л и ручное управление проливом. Для кофеен и формата «кофе с собой».
+kofemashina/index.html#main [p]: НДС включён · Гарантия 1 год
+kofemashina/index.html#purchase [p]: НДС включён · Гарантия 1 год с даты покупки
+kofemashina/index.html#purchase [p]: Безналичная предоплата. Для постоянных заказчиков возможна рассрочка до 12 месяцев. Аренду и лизинг обсудим индивидуально.
+kofemashina/index.html#technology [p]: Две высокие группы позволяют организовать параллельное приготовление. Можно готовить эспрессо и взбивать молоко одновременно. Бойлер из нержавеющей стали вмещает 10 литров.
+kofemashina/index.html#specifications [td]: 10 л
+kofemashina/index.html#specifications [td]: 1
+kofemashina/index.html#specifications [td]: 1 год с даты покупки
+kofemashina/index.html#installation [p]: Для машины производитель указывает давление водопровода выше 1,5 бар и слив в канализацию с подключением 3/4″. Параметры выбранного фильтра учитываются отдельно.
+kofemashina/index.html#installation [p]: По данным производителя, стойка должна выдерживать не менее 60 кг. Поверхность — сухая, ровная и устойчивая; оставьте не менее 10 см свободного пространства с каждой стороны. Монтажную схему и доступ для обслуживания согласуйте перед устано
+kofemashina/index.html#payment [p]: Самовывоз: г. Москва, ул. Самаринская, д. 1. Перед поездкой согласуйте время выдачи.
+kofemashina/index.html#payment [p]: Оплата по безналичному расчёту. Для постоянных заказчиков возможна рассрочка до 12 месяцев — по индивидуальному согласованию. Размер предоплаты и порядок расчётов фиксируем до заказа. Аренду и лизинг обсудим индивидуально.
+kofemashina/index.html#accessories [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+kofemashina/index.html#accessories [p]: Плоские жернова 64 мм. Бункер 1,5 кг.
+kofemashina/index.html#accessories [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+kofemashina/index.html#accessories [p]: От 10 000 ₽
+kofemashina/index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#faq [p]: Гарантия на кофемашину — 1 год с даты покупки. Условия и порядок обращения — в документах поставки и на странице «Сервис».
+kofemashina/index.html#faq [p]: По данным производителя, ориентировочно 15–20 минут. Фактическое время зависит от исходных условий; готовность проверяют по инструкции.
+kofemashina/index.html#faq [p]: Для постоянных заказчиков возможна рассрочка до 12 месяцев — по индивидуальному согласованию. Размер предоплаты и порядок расчётов фиксируем до заказа. Возможны аренда и лизинг: срок, платежи и состав услуг обсуждаем индивидуально. Выкуп ст
+kofemashina/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kofemashina/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemolka/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kofemolka/index.html#main [p]: Плоские жернова 64 мм и бункер 1,5 кг для работы с эспрессо в вашей кофейне.
+kofemolka/index.html#main [p]: Jiehui · Гарантия 1 год
+kofemolka/index.html#purchase [p]: JX-650 — 50 000 ₽. Гарантия — 1 год. По данным компании, кофемолка есть в наличии; доступность и срок отгрузки подтвердим при обращении. Кофемолка приобретается отдельно от кофемашины.
+kofemolka/index.html#main [p]: JX-650 оснащена плоскими жерновами диаметром 64 мм и бункером на 1,5 кг зерна. Номинальная мощность двигателя — 350 Вт .
+kofemolka/index.html#specifications [td]: 1,5 кг
+kofemolka/index.html#specifications [td]: 14,5 кг
+kofemolka/index.html#specifications [td]: 1 год
+kofemolka/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+kofemolka/index.html#main [p]: Две высокие группы и бойлер 10 л.
+kofemolka/index.html#main [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+kofemolka/index.html#main [p]: От 10 000 ₽
+kofemolka/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kofemolka/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+kontakty/index.html# [meta]: Телефоны МСК для покупки и партнёрства, контакты сервиса, адреса ООО «Кофе-Люкс» и склада на Самаринской, 1. Реквизиты компании.
+kontakty/index.html# [meta]: Телефоны МСК для покупки и партнёрства, контакты сервиса, адреса ООО «Кофе-Люкс» и склада на Самаринской, 1. Реквизиты компании.
+kontakty/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html#main [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html#main [p]: По будням, 10:00–18:00 МСК
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 7703711699
+kontakty/index.html#requisites [td]: 770301001
+kontakty/index.html#requisites [td]: 1097746776896
+kontakty/index.html#requisites [td]: 40702810300120011756
+kontakty/index.html#requisites [td]: 30101810145250000411
+kontakty/index.html#requisites [td]: 044525411
+kontakty/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+oborudovanie/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+oborudovanie/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+oborudovanie/index.html#bundle [dd]: 10 000 ₽
+oborudovanie/index.html#equipment [p]: НДС включён. Две высокие группы, бойлер 10 л и базовые принадлежности.
+oborudovanie/index.html#categories [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+oborudovanie/index.html#categories [p]: Плоские жернова 64 мм. Бункер 1,5 кг.
+oborudovanie/index.html#categories [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+oborudovanie/index.html#categories [p]: От 10 000 ₽
+oborudovanie/index.html#variants [h3]: OEM 150
+oborudovanie/index.html#variants [p]: 10 000 ₽ головная часть + картридж
+oborudovanie/index.html#variants [dd]: 1 год
+oborudovanie/index.html#variants [p]: 16 000 ₽ головная часть + картридж
+oborudovanie/index.html#variants [dd]: 14 000 ₽
+oborudovanie/index.html#variants [dd]: 1 год
+oborudovanie/index.html#faq [p]: На кофемашину и кофемолку — 1 год. На головную часть системы водоподготовки — 1 год. Ресурс картриджа зависит от воды и условий работы.
+oborudovanie/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+oborudovanie/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+partneram/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+partneram/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+partneram/index.html#conditions [p]: От 1 машины
+partneram/index.html#equipment [p]: Две высокие группы, бойлер 10 литров, ручное управление проливом и независимые таймеры. Корпус из нержавеющей стали, чёрные боковые панели из ABS-пластика.
+partneram/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+partneram/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+politika-konfidencialnosti/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+politika-konfidencialnosti/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+politika-konfidencialnosti/index.html#main [td]: 7703711699
+politika-konfidencialnosti/index.html#main [td]: 1097746776896
+politika-konfidencialnosti/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html#main [p]: Запрос об обработке ваших данных, их уточнении, удалении или отзыве ранее предоставленного согласия можно направить письменно по адресу оператора. Для справок используйте телефон +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+politika-konfidencialnosti/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+pravovaya-informatsiya/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+pravovaya-informatsiya/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 7703711699
+pravovaya-informatsiya/index.html#main [td]: 770301001
+pravovaya-informatsiya/index.html#main [td]: 1097746776896
+pravovaya-informatsiya/index.html#main [td]: 40702810300120011756
+pravovaya-informatsiya/index.html#main [td]: 30101810145250000411
+pravovaya-informatsiya/index.html#main [td]: 044525411
+pravovaya-informatsiya/index.html#main [p]: Для вопросов по оборудованию и условиям сотрудничества позвоните по номеру +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+pravovaya-informatsiya/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+servis/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+servis/index.html# [meta]: Обслуживание МСК в Москве и Московской области. Гарантия 1 год от покупки, ремонт и запчасти после гарантии. Контакты сервиса и руководство.
+servis/index.html# [meta]: Обслуживание МСК в Москве и Московской области. Гарантия 1 год от покупки, ремонт и запчасти после гарантии. Контакты сервиса и руководство.
+servis/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+servis/index.html#main [p]: +7 (999) 807-85-84 · Будни, 10:00–18:00 МСК
+servis/index.html#warranty [h2]: 1 год с даты покупки
+servis/index.html#service-address [p]: По будням, 10:00–18:00 МСК
+servis/index.html#care-products [td]: Кофейные масла · арт. 1000001
+servis/index.html#care-products [td]: Кофейные масла · арт. 1000002
+servis/index.html#care-products [td]: Таблетки для кофемолок · арт. 1000004
+servis/index.html#care-products [td]: Молочная система · арт. 1000005
+servis/index.html#care-products [td]: Удаление накипи специалистом · арт. 1000006
+servis/index.html#care-products [td]: Чистка кофейной группы · арт. 1000011
+servis/index.html#faq [p]: Гарантия на кофемашину МСК — 1 год с даты покупки. Сохраните документы о приобретении.
+servis/index.html#faq [p]: Сервис работает по будням с 10:00 до 18:00 МСК. В выходные сервисная команда не работает.
+servis/index.html#contacts [p]: По будням, 10:00–18:00 МСК
+servis/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [meta]: width=device-width, initial-scale=1, viewport-fit=cover
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Редакция от 16 декабря 2026 года . Проект документа для демонстрационной версии.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 7703711699
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 1097746776896
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Письменное обращение направляется оператору по указанному выше адресу. Телефон компании +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
+msk.machine.16,МСК,Помпа,Конкретное предлагаемое исполнение,200 л/ч; Италия — по данным производителя машины. Настройку выполняет техник,л/ч,200 л/ч; Италия — по данным производителя машины. Настройку выполняет техник,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: 200 л/ч; Италия — по данным производителя машины. Настройку выполняет техник
+msk.machine.17,МСК,Корпус,Конкретное предлагаемое исполнение,"Нержавеющая сталь, боковые панели из ABS-пластика",,"Нержавеющая сталь, боковые панели из ABS-пластика","МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: Нержавеющая сталь, боковые панели из ABS-пластика"
+msk.machine.18,МСК,Цвет боковых панелей,Конкретное предлагаемое исполнение,Чёрный,,Чёрный,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,kofemashina/index.html#specifications [td]: Чёрный
+msk.machine.19,МСК,Гарантия,Конкретное предлагаемое исполнение,1 год с даты покупки,год,1 год с даты покупки,"МСК Классика вопросы (2).xlsx, раздел 02; PDF из архива; data/site.json",Подтверждено ответами клиента,Сохранено,"index.html#slide-2 [p]: Гарантия — 1 год с даты покупки.
+index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#purchase [p]: НДС включён · Гарантия 1 год с даты покупки
+kofemashina/index.html#specifications [td]: 1 год с даты покупки
+kofemashina/index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#faq [p]: Гарантия на кофемашину — 1 год с даты покупки. Условия и порядок обращения — в документах поставки и на странице «Сервис».
+servis/index.html#warranty [h2]: 1 год с даты покупки
+servis/index.html#faq [p]: Гарантия на кофемашину МСК — 1 год с даты покупки. Сохраните документы о приобретении."
+grinder.spec.1,Jiehui JX-650,Жернова,Конкретное предлагаемое исполнение,"Плоские, диаметр 64 мм",мм,"Плоские, диаметр 64 мм","МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"kofemolka/index.html#specifications [td]: Плоские, диаметр 64 мм"
+grinder.spec.2,Jiehui JX-650,Номинальная мощность,Конкретное предлагаемое исполнение,350 Вт,Вт,350 Вт,"МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"kofemolka/index.html#main [p]: JX-650 оснащена плоскими жерновами диаметром 64 мм и бункером на 1,5 кг зерна. Номинальная мощность двигателя — 350 Вт .
+kofemolka/index.html#specifications [td]: 350 Вт"
+grinder.spec.3,Jiehui JX-650,Бункер для зерна,Конкретное предлагаемое исполнение,"1,5 кг",кг,"1,5 кг","МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#main [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+filtr-dlya-vody/index.html#main [p]: Плоские жернова 64 мм. Бункер 1,5 кг.
+kofemashina/index.html#accessories [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+kofemashina/index.html#accessories [p]: Плоские жернова 64 мм. Бункер 1,5 кг.
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html#main [p]: Плоские жернова 64 мм и бункер 1,5 кг для работы с эспрессо в вашей кофейне.
+kofemolka/index.html#main [p]: JX-650 оснащена плоскими жерновами диаметром 64 мм и бункером на 1,5 кг зерна. Номинальная мощность двигателя — 350 Вт .
+kofemolka/index.html#specifications [td]: 1,5 кг
+oborudovanie/index.html#categories [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+oborudovanie/index.html#categories [p]: Плоские жернова 64 мм. Бункер 1,5 кг."
+grinder.spec.4,Jiehui JX-650,Размеры по данным клиента,Конкретное предлагаемое исполнение,330 × 240 × 640 мм; размещение уточняем до заказа,мм,330 × 240 × 640 мм; размещение уточняем до заказа,"МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,kofemolka/index.html#specifications [td]: 330 × 240 × 640 мм; размещение уточняем до заказа
+grinder.spec.5,Jiehui JX-650,Масса нетто,Конкретное предлагаемое исполнение,"14,5 кг",кг,"14,5 кг","МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"kofemolka/index.html#specifications [td]: 14,5 кг"
+grinder.spec.6,Jiehui JX-650,Питание предлагаемого исполнения,Конкретное предлагаемое исполнение,220 В,В,220 В,"МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#specifications [td]: 220 В, 50 Гц, одна фаза
+kofemashina/index.html#installation [p]: 220 В, 50 Гц, одна фаза. Полная мощность — 3800 Вт. Отдельную линию, защиту и заземление подбирает квалифицированный специалист по согласованной схеме.
+kofemolka/index.html#specifications [td]: 220 В"
+grinder.spec.7,Jiehui JX-650,Регулировка помола,Конкретное предлагаемое исполнение,Микрометрическая,,Микрометрическая,"МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html#main [h3]: Микрометрическая регулировка
+kofemolka/index.html#specifications [td]: Микрометрическая"
+grinder.spec.8,Jiehui JX-650,Порции,Конкретное предлагаемое исполнение,Автоматический помол на одну и две порции эспрессо,,Автоматический помол на одну и две порции эспрессо,"МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"kofemolka/index.html#main [p]: Автоматический помол на одну и две порции эспрессо. Настройку дозирования выполняют под ваш рецепт.
+kofemolka/index.html#specifications [td]: Автоматический помол на одну и две порции эспрессо"
+grinder.spec.9,Jiehui JX-650,Гарантия,Конкретное предлагаемое исполнение,1 год,год,1 год,"МСК Классика вопросы (2).xlsx, раздел 04; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#variants [dd]: 1 год
+filtr-dlya-vody/index.html#variants [dd]: 1 год
+filtr-dlya-vody/index.html#specifications [td]: 1 год
+filtr-dlya-vody/index.html#capacity [h3]: Гарантия на головную часть — 1 год
+index.html#slide-2 [p]: Гарантия — 1 год с даты покупки.
+index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#main [p]: НДС включён · Гарантия 1 год
+kofemashina/index.html#purchase [p]: НДС включён · Гарантия 1 год с даты покупки
+kofemashina/index.html#specifications [td]: 1 год с даты покупки
+kofemashina/index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#faq [p]: Гарантия на кофемашину — 1 год с даты покупки. Условия и порядок обращения — в документах поставки и на странице «Сервис».
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html#main [p]: Jiehui · Гарантия 1 год
+kofemolka/index.html#purchase [p]: JX-650 — 50 000 ₽. Гарантия — 1 год. По данным компании, кофемолка есть в наличии; доступность и срок отгрузки подтвердим при обращении. Кофемолка приобретается отдельно от кофемашины.
+kofemolka/index.html#specifications [td]: 1 год
+oborudovanie/index.html#variants [dd]: 1 год
+oborudovanie/index.html#variants [dd]: 1 год
+oborudovanie/index.html#faq [p]: На кофемашину и кофемолку — 1 год. На головную часть системы водоподготовки — 1 год. Ресурс картриджа зависит от воды и условий работы.
+servis/index.html# [meta]: Обслуживание МСК в Москве и Московской области. Гарантия 1 год от покупки, ремонт и запчасти после гарантии. Контакты сервиса и руководство.
+servis/index.html# [meta]: Обслуживание МСК в Москве и Московской области. Гарантия 1 год от покупки, ремонт и запчасти после гарантии. Контакты сервиса и руководство.
+servis/index.html#warranty [h2]: 1 год с даты покупки
+servis/index.html#faq [p]: Гарантия на кофемашину МСК — 1 год с даты покупки. Сохраните документы о приобретении."
+filter.spec.1,OEM 150 / OEM 300,Назначение,Конкретное предлагаемое исполнение,Умягчение и фильтрация воды,,Умягчение и фильтрация воды,"МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#specifications [td]: Умягчение и фильтрация воды
+kofemashina/index.html#accessories [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+kofemashina/index.html#accessories [p]: Умягчение и фильтрация воды. Две модели.
+kofemolka/index.html#main [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+kofemolka/index.html#main [p]: Умягчение и фильтрация воды. Две модели.
+oborudovanie/index.html#categories [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+oborudovanie/index.html#categories [p]: Умягчение и фильтрация воды. Две модели."
+filter.spec.2,OEM 150 / OEM 300,Система,Конкретное предлагаемое исполнение,Головная часть и сменный картридж,,Головная часть и сменный картридж,"МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#specifications [td]: Головная часть и сменный картридж
+filtr-dlya-vody/index.html#faq [p]: Головная часть и сменный картридж. OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Принадлежности и точный состав поставки согласуем до заказа."
+filter.spec.3,OEM 150 / OEM 300,Очистка,Конкретное предлагаемое исполнение,Четыре ступени — по данным поставщика,,Четыре ступени — по данным поставщика,"МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,filtr-dlya-vody/index.html#specifications [td]: Четыре ступени — по данным поставщика
+filter.spec.4,OEM 150 / OEM 300,Давление фильтра,Конкретное предлагаемое исполнение,2–8 бар; параметры машины проверяются отдельно,бар,2–8 бар; параметры машины проверяются отдельно,"МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,filtr-dlya-vody/index.html#specifications [td]: 2–8 бар; параметры машины проверяются отдельно
+filter.spec.5,OEM 150 / OEM 300,Соединения,Конкретное предлагаемое исполнение,3/8″,,3/8″,"МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,filtr-dlya-vody/index.html#specifications [td]: 3/8″
+filter.spec.6,OEM 150 / OEM 300,Замена картриджа,Конкретное предлагаемое исполнение,"По условиям эксплуатации, не реже одного раза в год",,"По условиям эксплуатации, не реже одного раза в год","МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#specifications [td]: По условиям эксплуатации, не реже одного раза в год"
+filter.spec.7,OEM 150 / OEM 300,Гарантия на головную часть,Конкретное предлагаемое исполнение,1 год,год,1 год,"МСК Классика вопросы (2).xlsx, раздел 05; data/accessory-specifications.json",Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#variants [dd]: 1 год
+filtr-dlya-vody/index.html#variants [dd]: 1 год
+filtr-dlya-vody/index.html#specifications [td]: 1 год
+filtr-dlya-vody/index.html#capacity [h3]: Гарантия на головную часть — 1 год
+index.html#slide-2 [p]: Гарантия — 1 год с даты покупки.
+index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#main [p]: НДС включён · Гарантия 1 год
+kofemashina/index.html#purchase [p]: НДС включён · Гарантия 1 год с даты покупки
+kofemashina/index.html#specifications [td]: 1 год с даты покупки
+kofemashina/index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#faq [p]: Гарантия на кофемашину — 1 год с даты покупки. Условия и порядок обращения — в документах поставки и на странице «Сервис».
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html#main [p]: Jiehui · Гарантия 1 год
+kofemolka/index.html#purchase [p]: JX-650 — 50 000 ₽. Гарантия — 1 год. По данным компании, кофемолка есть в наличии; доступность и срок отгрузки подтвердим при обращении. Кофемолка приобретается отдельно от кофемашины.
+kofemolka/index.html#specifications [td]: 1 год
+oborudovanie/index.html#variants [dd]: 1 год
+oborudovanie/index.html#variants [dd]: 1 год
+oborudovanie/index.html#faq [p]: На кофемашину и кофемолку — 1 год. На головную часть системы водоподготовки — 1 год. Ресурс картриджа зависит от воды и условий работы.
+servis/index.html# [meta]: Обслуживание МСК в Москве и Московской области. Гарантия 1 год от покупки, ремонт и запчасти после гарантии. Контакты сервиса и руководство.
+servis/index.html# [meta]: Обслуживание МСК в Москве и Московской области. Гарантия 1 год от покупки, ремонт и запчасти после гарантии. Контакты сервиса и руководство.
+servis/index.html#warranty [h2]: 1 год с даты покупки
+servis/index.html#faq [p]: Гарантия на кофемашину МСК — 1 год с даты покупки. Сохраните документы о приобретении."
+msk.retail,МСК,Розничная цена,Базовая машина; НДС включён; без кофемолки и фильтра,240 000 ₽,₽,240 000 ₽,Ответ 03.01; data/site.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+filtr-dlya-vody/index.html#main [p]: 240 000 ₽ с НДС
+index.html#slide-2 [p]: 240 000 ₽ за кофемашину · НДС включён
+index.html#equipment [p]: 240 000 ₽
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [meta]: Купить кофемашину МСК — 240 000 ₽, Москва и область
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html#main [p]: 240 000 ₽
+kofemashina/index.html#purchase [p]: 240 000 ₽
+kofemashina/index.html#complect [p]: МСК — 240 000 ₽ в базовой комплектации. НДС включён.
+kofemashina/index.html#faq [p]: Кофемашина в базовой комплектации стоит 240 000 ₽. НДС включён. Кофемолка и фильтр воды в эту цену не входят.
+kofemolka/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+kofemolka/index.html#main [p]: 240 000 ₽ с НДС
+oborudovanie/index.html#bundle [dd]: 240 000 ₽
+oborudovanie/index.html#equipment [p]: 240 000 ₽
+partneram/index.html#conditions [td]: 240 000 ₽. Партнёр может устанавливать свою цену.
+partneram/index.html#faq [p]: 240 000 ₽ — рекомендованная розничная цена. Партнёр может устанавливать свою цену.
+pravovaya-informatsiya/index.html#main [p]: Стоимость кофемашины МСК — 240 000 ₽, НДС включён. Комплектация, порядок оплаты, поставки и гарантийного обращения фиксируются в документах сделки. Партнёрская цена обсуждается индивидуально; рекомендованная розничная цена не ограничивает п"
+msk.recommended,МСК,Рекомендованная розница,Перепродажа партнёром; собственная цена разрешена,240 000 ₽,₽,240 000 ₽,Раздел 08; data/partners.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+filtr-dlya-vody/index.html#main [p]: 240 000 ₽ с НДС
+index.html#slide-2 [p]: 240 000 ₽ за кофемашину · НДС включён
+index.html#equipment [p]: 240 000 ₽
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html# [meta]: Купить кофемашину МСК — 240 000 ₽, Москва и область
+kofemashina/index.html# [meta]: МСК: две высокие группы, бойлер 10 л и ручное управление проливом. 240 000 ₽ с НДС. Комплектация, установка и сервис в Москве и области.
+kofemashina/index.html#main [p]: 240 000 ₽
+kofemashina/index.html#purchase [p]: 240 000 ₽
+kofemashina/index.html#complect [p]: МСК — 240 000 ₽ в базовой комплектации. НДС включён.
+kofemashina/index.html#faq [p]: Кофемашина в базовой комплектации стоит 240 000 ₽. НДС включён. Кофемолка и фильтр воды в эту цену не входят.
+kofemolka/index.html#main [a]: Кофемашина МСК Две высокие группы и бойлер 10 л. 240 000 ₽ с НДС
+kofemolka/index.html#main [p]: 240 000 ₽ с НДС
+oborudovanie/index.html#bundle [dd]: 240 000 ₽
+oborudovanie/index.html#equipment [p]: 240 000 ₽
+partneram/index.html#conditions [td]: 240 000 ₽. Партнёр может устанавливать свою цену.
+partneram/index.html#faq [p]: 240 000 ₽ — рекомендованная розничная цена. Партнёр может устанавливать свою цену.
+pravovaya-informatsiya/index.html#main [p]: Стоимость кофемашины МСК — 240 000 ₽, НДС включён. Комплектация, порядок оплаты, поставки и гарантийного обращения фиксируются в документах сделки. Партнёрская цена обсуждается индивидуально; рекомендованная розничная цена не ограничивает п"
+msk.wholesale,МСК,Партнёрская цена,Закупка партнёра; закрытая коммерческая информация,Обсуждается индивидуально,,Обсуждается индивидуально,Ответ 08.05,Подтверждено ответами клиента,Сохранено,"partneram/index.html#faq [p]: Партнёрская цена и условия сотрудничества обсуждаются лично. Позвоните, чтобы согласовать предложение для вашей компании.
+pravovaya-informatsiya/index.html#main [p]: Стоимость кофемашины МСК — 240 000 ₽, НДС включён. Комплектация, порядок оплаты, поставки и гарантийного обращения фиксируются в документах сделки. Партнёрская цена обсуждается индивидуально; рекомендованная розничная цена не ограничивает п"
+station.price,Кофейная станция,Цена,"240 000 + 50 000 + 10 000; категории, точные модели до оплаты",300 000 ₽,₽,300 000 ₽,Ответ 03.05; data/purchase.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#purchase [p]: Фильтр можно заказать отдельно или в составе кофейной станции за 300 000 ₽. Конкретную модель и принадлежности фиксируем до оплаты.
+index.html#slide-3 [p]: 300 000 ₽ за комплект
+index.html#equipment [p]: 300 000 ₽
+kofemashina/index.html#complect [a]: Комплект за 300 000 ₽
+kofemolka/index.html#purchase [p]: Кофемолку можно подобрать отдельно или в составе кофейной станции за 300 000 ₽. Конкретный состав фиксируем до оплаты.
+oborudovanie/index.html# [meta]: Кофемашина, кофемолка и фильтр воды — комплект за 300 000 ₽. Доставка и установка по Москве без доплаты. Состав и условия для области согласуем.
+oborudovanie/index.html# [meta]: Комплект оборудования для кофейни — станция МСК за 300 000 ₽
+oborudovanie/index.html# [meta]: Кофемашина, кофемолка и фильтр воды — комплект за 300 000 ₽. Доставка и установка по Москве без доплаты. Состав и условия для области согласуем.
+oborudovanie/index.html#main [p]: 300 000 ₽
+oborudovanie/index.html#bundle [p]: 300 000 ₽
+oborudovanie/index.html#equipment [p]: 300 000 ₽"
+grinder.price,JX-650,Цена,Отдельная кофемолка; НДС аксессуара не подтверждён,50 000 ₽,₽,50 000 ₽,Ответ 04.07; data/accessory-specifications.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#main [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+filtr-dlya-vody/index.html#main [p]: 50 000 ₽
+kofemashina/index.html#accessories [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+kofemashina/index.html#accessories [p]: 50 000 ₽
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html# [meta]: Кофемолка JX-650 — 64 мм, цена 50 000 ₽
+kofemolka/index.html# [meta]: JX-650: плоские жернова 64 мм, микрометрическая настройка, помол на одну и две порции. Цена 50 000 ₽, гарантия 1 год. Условия покупки по телефону.
+kofemolka/index.html#main [p]: 50 000 ₽
+kofemolka/index.html#purchase [p]: JX-650 — 50 000 ₽. Гарантия — 1 год. По данным компании, кофемолка есть в наличии; доступность и срок отгрузки подтвердим при обращении. Кофемолка приобретается отдельно от кофемашины.
+kofemolka/index.html#faq [p]: Нет. Цена отдельной JX-650 — 50 000 ₽. Модель кофемолки в составе комплекта фиксируем в предложении до оплаты.
+oborudovanie/index.html#bundle [dd]: 50 000 ₽
+oborudovanie/index.html#categories [a]: Кофемолка JX-650 Плоские жернова 64 мм. Бункер 1,5 кг. 50 000 ₽ Предварительная визуализация
+oborudovanie/index.html#categories [p]: 50 000 ₽"
+OEM 150.priceRub,OEM 150,Цена системы,Головная часть + картридж,10 000 ₽,₽,10 000 ₽,Ответ 05.06; data/accessory-specifications.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html# [meta]: Системы OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Фильтрация и умягчение воды. Цены сменных картриджей, установка и сроки замены.
+filtr-dlya-vody/index.html# [meta]: Системы OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Фильтрация и умягчение воды. Цены сменных картриджей, установка и сроки замены.
+filtr-dlya-vody/index.html#main [p]: От 10 000 ₽
+filtr-dlya-vody/index.html#variants [p]: 10 000 ₽ головная часть + картридж
+filtr-dlya-vody/index.html#faq [p]: Головная часть и сменный картридж. OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Принадлежности и точный состав поставки согласуем до заказа.
+kofemashina/index.html#accessories [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+kofemashina/index.html#accessories [p]: От 10 000 ₽
+kofemolka/index.html#main [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+kofemolka/index.html#main [p]: От 10 000 ₽
+oborudovanie/index.html#bundle [dd]: 10 000 ₽
+oborudovanie/index.html#categories [a]: Водоподготовка OEM 150 / 300 Фильтры OEM Умягчение и фильтрация воды. Две модели. От 10 000 ₽
+oborudovanie/index.html#categories [p]: От 10 000 ₽
+oborudovanie/index.html#variants [p]: 10 000 ₽ головная часть + картридж"
+OEM 150.cartridgePriceRub,OEM 150,Сменный картридж,Отдельный сменный картридж,8 000 ₽,₽,8 000 ₽,Ответ 05.06; data/accessory-specifications.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#variants [dd]: 8 000 ₽
+filtr-dlya-vody/index.html#faq [p]: Картридж OEM 150 — 8 000 ₽, OEM 300 — 14 000 ₽. При замене нужно проверить совместимость с установленной системой.
+oborudovanie/index.html#variants [dd]: 8 000 ₽"
+OEM 300.priceRub,OEM 300,Цена системы,Головная часть + картридж,16 000 ₽,₽,16 000 ₽,Ответ 05.06; data/accessory-specifications.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html# [meta]: Системы OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Фильтрация и умягчение воды. Цены сменных картриджей, установка и сроки замены.
+filtr-dlya-vody/index.html# [meta]: Системы OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Фильтрация и умягчение воды. Цены сменных картриджей, установка и сроки замены.
+filtr-dlya-vody/index.html#variants [p]: 16 000 ₽ головная часть + картридж
+filtr-dlya-vody/index.html#faq [p]: Головная часть и сменный картридж. OEM 150 — 10 000 ₽, OEM 300 — 16 000 ₽. Принадлежности и точный состав поставки согласуем до заказа.
+oborudovanie/index.html#variants [p]: 16 000 ₽ головная часть + картридж"
+OEM 300.cartridgePriceRub,OEM 300,Сменный картридж,Отдельный сменный картридж,14 000 ₽,₽,14 000 ₽,Ответ 05.06; data/accessory-specifications.json,Подтверждено ответами клиента,Сохранено,"filtr-dlya-vody/index.html#variants [dd]: 14 000 ₽
+filtr-dlya-vody/index.html#faq [p]: Картридж OEM 150 — 8 000 ₽, OEM 300 — 14 000 ₽. При замене нужно проверить совместимость с установленной системой.
+oborudovanie/index.html#variants [dd]: 14 000 ₽"
+company.Наименование,ООО «Кофе-Люкс»,Наименование,Реквизиты организации; числовые идентификаторы хранятся строками,ООО «Кофе-Люкс»,,ООО «Кофе-Люкс»,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"404.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+404.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+cookies/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+cookies/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+filtr-dlya-vody/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+filtr-dlya-vody/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html#support [p]: ООО «Кофе-Люкс» обслуживает Москву и Московскую область. Гарантия МСК — 1 год с даты покупки. После гарантии доступны ТО, ремонт и запчасти.
+kofemashina/index.html#faq [p]: Кофемашину МСК предлагает ООО «Кофе-Люкс», Москва.
+kofemashina/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kontakty/index.html# [meta]: Телефоны МСК для покупки и партнёрства, контакты сервиса, адреса ООО «Кофе-Люкс» и склада на Самаринской, 1. Реквизиты компании.
+kontakty/index.html# [meta]: Телефоны МСК для покупки и партнёрства, контакты сервиса, адреса ООО «Кофе-Люкс» и склада на Самаринской, 1. Реквизиты компании.
+kontakty/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kontakty/index.html#main [p]: ООО «Кофе-Люкс»
+kontakty/index.html#requisites [td]: ООО «Кофе-Люкс»
+kontakty/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+oborudovanie/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+oborudovanie/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+partneram/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+partneram/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+politika-konfidencialnosti/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+politika-konfidencialnosti/index.html#main [td]: ООО «Кофе-Люкс»
+politika-konfidencialnosti/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+pravovaya-informatsiya/index.html# [meta]: Владелец сайта МСК, статус материалов и сведения об ООО «Кофе-Люкс».
+pravovaya-informatsiya/index.html# [meta]: Правовая информация — МСК / ООО «Кофе-Люкс»
+pravovaya-informatsiya/index.html# [meta]: Владелец сайта МСК, статус материалов и сведения об ООО «Кофе-Люкс».
+pravovaya-informatsiya/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+pravovaya-informatsiya/index.html#main [td]: ООО «Кофе-Люкс»
+pravovaya-informatsiya/index.html#main [p]: На демонстрационном сайте МСК представлено ООО «Кофе-Люкс». Предметные иллюстрации показывают оборудование в виде визуализаций. Изображения кофемолки предварительные. Системы OEM представлены описаниями и ценами; фотографии конкретных испол
+pravovaya-informatsiya/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+servis/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+servis/index.html#main [p]: Гарантийная поддержка, техническое обслуживание и ремонт после гарантии. С вашей машиной работает ООО «Кофе-Люкс».
+servis/index.html#faq [p]: ООО «Кофе-Люкс» обслуживает всю Москву и Московскую область. В других регионах местной сервисной сети пока нет. Порядок обращения и передачи машины согласуйте по телефону до отправки.
+servis/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: ООО «Кофе-Люкс»
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896"
+company.Юридический адрес,ООО «Кофе-Люкс»,Юридический адрес,Реквизиты организации; числовые идентификаторы хранятся строками,"123022, г. Москва, ул. 1905 года, д. 19, оф. 84",года,"123022, г. Москва, ул. 1905 года, д. 19, оф. 84",Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"404.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
+company.Фактический адрес,ООО «Кофе-Люкс»,Фактический адрес,Реквизиты организации; числовые идентификаторы хранятся строками,"123022, г. Москва, ул. 1905 года, д. 19, оф. 84",года,"123022, г. Москва, ул. 1905 года, д. 19, оф. 84",Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"404.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html#requisites [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
+company.Телефон,ООО «Кофе-Люкс»,Телефон,Реквизиты организации; числовые идентификаторы хранятся строками,+7 (985) 764-88-84,,+7 (985) 764-88-84,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"404.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+404.html# [a]: +7 (985) 764-88-84
+404.html# [a]: +7 (985) 764-88-84
+404.html# [a]: +7 (985) 764-88-84
+cookies/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+cookies/index.html# [a]: +7 (985) 764-88-84
+cookies/index.html# [a]: +7 (985) 764-88-84
+cookies/index.html# [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+filtr-dlya-vody/index.html# [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html# [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html#contacts [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html# [a]: +7 (985) 764-88-84
+index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+index.html# [a]: +7 (985) 764-88-84
+index.html# [a]: +7 (985) 764-88-84
+index.html#contacts [a]: +7 (985) 764-88-84
+index.html# [a]: +7 (985) 764-88-84
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html# [a]: +7 (985) 764-88-84
+kofemashina/index.html# [a]: +7 (985) 764-88-84
+kofemashina/index.html#contacts [a]: +7 (985) 764-88-84
+kofemashina/index.html# [a]: +7 (985) 764-88-84
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html# [a]: +7 (985) 764-88-84
+kofemolka/index.html# [a]: +7 (985) 764-88-84
+kofemolka/index.html#contacts [a]: +7 (985) 764-88-84
+kofemolka/index.html# [a]: +7 (985) 764-88-84
+kontakty/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kontakty/index.html# [a]: +7 (985) 764-88-84
+kontakty/index.html# [a]: +7 (985) 764-88-84
+kontakty/index.html#main [a]: +7 (985) 764-88-84
+kontakty/index.html#requisites [td]: +7 (985) 764-88-84
+kontakty/index.html#contacts [a]: +7 (985) 764-88-84
+kontakty/index.html# [a]: +7 (985) 764-88-84
+oborudovanie/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+oborudovanie/index.html# [a]: +7 (985) 764-88-84
+oborudovanie/index.html# [a]: +7 (985) 764-88-84
+oborudovanie/index.html#contacts [a]: +7 (985) 764-88-84
+oborudovanie/index.html# [a]: +7 (985) 764-88-84
+partneram/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+partneram/index.html# [a]: +7 (985) 764-88-84
+partneram/index.html# [a]: +7 (985) 764-88-84
+partneram/index.html#contacts [a]: +7 (985) 764-88-84
+partneram/index.html# [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+politika-konfidencialnosti/index.html# [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html# [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html#main [p]: Запрос об обработке ваших данных, их уточнении, удалении или отзыве ранее предоставленного согласия можно направить письменно по адресу оператора. Для справок используйте телефон +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+politika-konfidencialnosti/index.html#main [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html# [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+pravovaya-informatsiya/index.html# [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html# [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html#main [td]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html#main [p]: Для вопросов по оборудованию и условиям сотрудничества позвоните по номеру +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+pravovaya-informatsiya/index.html#main [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html# [a]: +7 (985) 764-88-84
+servis/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+servis/index.html# [a]: +7 (985) 764-88-84
+servis/index.html# [a]: +7 (985) 764-88-84
+servis/index.html#process [a]: +7 (985) 764-88-84
+servis/index.html# [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Письменное обращение направляется оператору по указанному выше адресу. Телефон компании +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [a]: +7 (985) 764-88-84"
+company.ИНН,ООО «Кофе-Люкс»,ИНН,Реквизиты организации; числовые идентификаторы хранятся строками,7703711699,,7703711699,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"404.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+404.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+cookies/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+cookies/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+filtr-dlya-vody/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+filtr-dlya-vody/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kontakty/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kontakty/index.html#requisites [td]: 7703711699
+kontakty/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+oborudovanie/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+oborudovanie/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+partneram/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+partneram/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+politika-konfidencialnosti/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+politika-konfidencialnosti/index.html#main [td]: 7703711699
+politika-konfidencialnosti/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+pravovaya-informatsiya/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+pravovaya-informatsiya/index.html#main [td]: 7703711699
+pravovaya-informatsiya/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+servis/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+servis/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 7703711699
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896"
+company.КПП,ООО «Кофе-Люкс»,КПП,Реквизиты организации; числовые идентификаторы хранятся строками,770301001,,770301001,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: 770301001
+pravovaya-informatsiya/index.html#main [td]: 770301001"
+company.ОГРН,ООО «Кофе-Люкс»,ОГРН,Реквизиты организации; числовые идентификаторы хранятся строками,1097746776896,,1097746776896,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"404.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+cookies/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+filtr-dlya-vody/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemashina/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kofemolka/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+kontakty/index.html#requisites [td]: 1097746776896
+kontakty/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+oborudovanie/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+partneram/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+politika-konfidencialnosti/index.html#main [td]: 1097746776896
+politika-konfidencialnosti/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+pravovaya-informatsiya/index.html#main [td]: 1097746776896
+pravovaya-informatsiya/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+servis/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [td]: 1097746776896
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: ООО «Кофе-Люкс» ИНН 7703711699 · ОГРН 1097746776896"
+company.ОКПО,ООО «Кофе-Люкс»,ОКПО,Реквизиты организации; числовые идентификаторы хранятся строками,64446408,,64446408,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: 64446408
+pravovaya-informatsiya/index.html#main [td]: 64446408"
+company.ОКВЭД,ООО «Кофе-Люкс»,ОКВЭД,Реквизиты организации; числовые идентификаторы хранятся строками,52.27.36,,52.27.36,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: 52.27.36
+pravovaya-informatsiya/index.html#main [td]: 52.27.36"
+company.Генеральный директор,ООО «Кофе-Люкс»,Генеральный директор,Реквизиты организации; числовые идентификаторы хранятся строками,Кудрявцев Сергей Николаевич,,Кудрявцев Сергей Николаевич,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: Кудрявцев Сергей Николаевич
+pravovaya-informatsiya/index.html#main [td]: Кудрявцев Сергей Николаевич"
+company.Банк,ООО «Кофе-Люкс»,Банк,Реквизиты организации; числовые идентификаторы хранятся строками,Филиал «Центральный» Банка ВТБ (ПАО) в г. Москве,,Филиал «Центральный» Банка ВТБ (ПАО) в г. Москве,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: Филиал «Центральный» Банка ВТБ (ПАО) в г. Москве
+pravovaya-informatsiya/index.html#main [td]: Филиал «Центральный» Банка ВТБ (ПАО) в г. Москве"
+company.Расчётный счёт,ООО «Кофе-Люкс»,Расчётный счёт,Реквизиты организации; числовые идентификаторы хранятся строками,40702810300120011756,,40702810300120011756,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: 40702810300120011756
+pravovaya-informatsiya/index.html#main [td]: 40702810300120011756"
+company.Корреспондентский счёт,ООО «Кофе-Люкс»,Корреспондентский счёт,Реквизиты организации; числовые идентификаторы хранятся строками,30101810145250000411,,30101810145250000411,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: 30101810145250000411
+pravovaya-informatsiya/index.html#main [td]: 30101810145250000411"
+company.БИК,ООО «Кофе-Люкс»,БИК,Реквизиты организации; числовые идентификаторы хранятся строками,044525411,,044525411,Карточка предприятия пользователя; data/contact-page.json,Подтверждено ответами клиента,Сохранено,"kontakty/index.html#requisites [td]: 044525411
+pravovaya-informatsiya/index.html#main [td]: 044525411"
+contacts.general,Продажи и партнёрство,Телефон,Общий контакт компании,+7 (985) 764-88-84,,+7 (985) 764-88-84,Карточка предприятия; раздел 10,Подтверждено ответами клиента,Сохранено,"404.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+404.html# [a]: +7 (985) 764-88-84
+404.html# [a]: +7 (985) 764-88-84
+404.html# [a]: +7 (985) 764-88-84
+cookies/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+cookies/index.html# [a]: +7 (985) 764-88-84
+cookies/index.html# [a]: +7 (985) 764-88-84
+cookies/index.html# [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+filtr-dlya-vody/index.html# [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html# [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html#contacts [a]: +7 (985) 764-88-84
+filtr-dlya-vody/index.html# [a]: +7 (985) 764-88-84
+index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+index.html# [a]: +7 (985) 764-88-84
+index.html# [a]: +7 (985) 764-88-84
+index.html#contacts [a]: +7 (985) 764-88-84
+index.html# [a]: +7 (985) 764-88-84
+kofemashina/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemashina/index.html# [a]: +7 (985) 764-88-84
+kofemashina/index.html# [a]: +7 (985) 764-88-84
+kofemashina/index.html#contacts [a]: +7 (985) 764-88-84
+kofemashina/index.html# [a]: +7 (985) 764-88-84
+kofemolka/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kofemolka/index.html# [a]: +7 (985) 764-88-84
+kofemolka/index.html# [a]: +7 (985) 764-88-84
+kofemolka/index.html#contacts [a]: +7 (985) 764-88-84
+kofemolka/index.html# [a]: +7 (985) 764-88-84
+kontakty/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+kontakty/index.html# [a]: +7 (985) 764-88-84
+kontakty/index.html# [a]: +7 (985) 764-88-84
+kontakty/index.html#main [a]: +7 (985) 764-88-84
+kontakty/index.html#requisites [td]: +7 (985) 764-88-84
+kontakty/index.html#contacts [a]: +7 (985) 764-88-84
+kontakty/index.html# [a]: +7 (985) 764-88-84
+oborudovanie/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+oborudovanie/index.html# [a]: +7 (985) 764-88-84
+oborudovanie/index.html# [a]: +7 (985) 764-88-84
+oborudovanie/index.html#contacts [a]: +7 (985) 764-88-84
+oborudovanie/index.html# [a]: +7 (985) 764-88-84
+partneram/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+partneram/index.html# [a]: +7 (985) 764-88-84
+partneram/index.html# [a]: +7 (985) 764-88-84
+partneram/index.html#contacts [a]: +7 (985) 764-88-84
+partneram/index.html# [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+politika-konfidencialnosti/index.html# [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html# [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html#main [p]: Запрос об обработке ваших данных, их уточнении, удалении или отзыве ранее предоставленного согласия можно направить письменно по адресу оператора. Для справок используйте телефон +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+politika-konfidencialnosti/index.html#main [a]: +7 (985) 764-88-84
+politika-konfidencialnosti/index.html# [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+pravovaya-informatsiya/index.html# [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html# [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html#main [td]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html#main [p]: Для вопросов по оборудованию и условиям сотрудничества позвоните по номеру +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+pravovaya-informatsiya/index.html#main [a]: +7 (985) 764-88-84
+pravovaya-informatsiya/index.html# [a]: +7 (985) 764-88-84
+servis/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+servis/index.html# [a]: +7 (985) 764-88-84
+servis/index.html# [a]: +7 (985) 764-88-84
+servis/index.html#process [a]: +7 (985) 764-88-84
+servis/index.html# [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [script]: {""@context"":""https://schema.org"",""@graph"":[{""@type"":""Organization"",""@id"":""https://moriarty32.github.io/coffee-lux-demo/#company"",""name"":""ООО «Кофе-Люкс»"",""alternateName"":""МСК"",""url"":""https://moriarty32.github.io/coffee-lux-demo/"",""logo"":""ht
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Письменное обращение направляется оператору по указанному выше адресу. Телефон компании +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [a]: +7 (985) 764-88-84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [a]: +7 (985) 764-88-84"
+contacts.service,Сервис,Телефон,Сервисный канал; не подменяет общий номер,+7 (999) 807-85-84,,+7 (999) 807-85-84,"Ответ 07.06; инструкция, стр. 31",Подтверждено ответами клиента,Сохранено,"kontakty/index.html#main [a]: +7 (999) 807-85-84
+servis/index.html#main [p]: +7 (999) 807-85-84 · Будни, 10:00–18:00 МСК
+servis/index.html#service-address [a]: +7 (999) 807-85-84
+servis/index.html#contacts [a]: +7 (999) 807-85-84"
+hours.general,Продажи и партнёрство,Время звонков,Дни недели не подтверждены,12:00–20:00 МСК,,12:00–20:00 МСК,ТЗ и data/contact-page.json,Подтверждено время; дни требуют источника,Сохранено,"404.html# [p]: Приём звонков: 12:00–20:00 МСК
+404.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+cookies/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+filtr-dlya-vody/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+filtr-dlya-vody/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+index.html# [p]: Приём звонков: 12:00–20:00 МСК
+index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kofemashina/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kofemashina/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kofemolka/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kofemolka/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html#main [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+kontakty/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+oborudovanie/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+oborudovanie/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+partneram/index.html#contacts [p]: Приём звонков: 12:00–20:00 МСК
+partneram/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+politika-konfidencialnosti/index.html#main [p]: Запрос об обработке ваших данных, их уточнении, удалении или отзыве ранее предоставленного согласия можно направить письменно по адресу оператора. Для справок используйте телефон +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+politika-konfidencialnosti/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+pravovaya-informatsiya/index.html#main [p]: Для вопросов по оборудованию и условиям сотрудничества позвоните по номеру +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+pravovaya-informatsiya/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+servis/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК
+soglasie-na-obrabotku-personalnyh-dannyh/index.html#main [p]: Письменное обращение направляется оператору по указанному выше адресу. Телефон компании +7 (985) 764-88-84 . Приём звонков: 12:00–20:00 МСК.
+soglasie-na-obrabotku-personalnyh-dannyh/index.html# [p]: Приём звонков: 12:00–20:00 МСК 123022, г. Москва, ул. 1905 года, д. 19, оф. 84"
+hours.service,Сервис,График,Сервисный канал,"По будням, 10:00–18:00 МСК",,"По будням, 10:00–18:00 МСК","Инструкция, стр. 31; data/contact-page.json",Подтверждено ответами клиента,Сохранено,"kontakty/index.html#main [p]: По будням, 10:00–18:00 МСК
+servis/index.html#service-address [p]: По будням, 10:00–18:00 МСК
+servis/index.html#contacts [p]: По будням, 10:00–18:00 МСК"
+warehouse,Сервис и самовывоз,Адрес,Сервис и выдача; визит по согласованию,"г. Москва, ул. Самаринская, д. 1",,"г. Москва, ул. Самаринская, д. 1","Ответы 03.14, 07.04–07.12",Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#payment [p]: Самовывоз: г. Москва, ул. Самаринская, д. 1. Перед поездкой согласуйте время выдачи."
+station.installation,Кофейная станция,Установка в Москве,Только комплект и Москва; обучение отдельно,При покупке комплекта доставка и установка в Москве — без отдельной оплаты. Объём работ и условия выезда согласуем до заказа. Обучение бариста возможно и оплачивается отдельно.,,При покупке комплекта доставка и установка в Москве — без отдельной оплаты. Объём работ и условия выезда согласуем до заказа. Обучение бариста возможно и оплачивается отдельно.,Ответы 03.05–03.08; data/purchase.json,Подтверждено ответами клиента,Сохранено,oborudovanie/index.html#bundle [p]: При покупке комплекта доставка и установка в Москве — без отдельной оплаты. Объём работ и условия выезда согласуем до заказа. Обучение бариста возможно и оплачивается отдельно.
+delivery.regions,МСК / комплект,Доставка по России,До терминала; дополнительные услуги отдельно,"Доставка по России до терминала транспортной компании — за наш счёт. Подъём, разгрузку и дополнительные услуги согласуем отдельно.",,"Доставка по России до терминала транспортной компании — за наш счёт. Подъём, разгрузку и дополнительные услуги согласуем отдельно.",Раздел 03; data/purchase.json,Подтверждено ответами клиента,Сохранено,"kofemashina/index.html#delivery [p]: Доставка по России до терминала транспортной компании — за наш счёт. Подъём, разгрузку и дополнительные услуги согласуем отдельно. Доставку от терминала до объекта и монтаж нужно согласовать отдельно.
+kofemashina/index.html#faq [p]: Позвоните, чтобы согласовать комплект и условия. Выставим счёт и организуем поставку. Доставка по России до терминала транспортной компании — за наш счёт. Подъём, разгрузку и дополнительные услуги согласуем отдельно.
+oborudovanie/index.html#bundle [p]: Доставка по России до терминала транспортной компании — за наш счёт. Подъём, разгрузку и дополнительные услуги согласуем отдельно.
+oborudovanie/index.html#delivery [p]: Доставка по России до терминала транспортной компании — за наш счёт. Подъём, разгрузку и дополнительные услуги согласуем отдельно. Доставку от терминала до объекта и монтаж нужно согласовать отдельно."
+station.vat,Кофейная станция,НДС,Нельзя переносить условие НДС отдельной машины на весь комплект,Не подтверждён,,Не подтверждён,Пустое уточнение в анкете; data/purchase.json,Нужен источник,Новый налоговый статус не добавлен,Источник данных; проверено совместно с соответствующей таблицей
+filter.unknown,OEM 150 / OEM 300,Размеры и ресурс,Размер 117 × 117 × 410 не привязан к двум моделям; B100K не отождествлён с OEM,Не назначены каждой модели,,Не назначены каждой модели,Ответ 05.05; паспортов обоих исполнений нет,Нужен источник,Неподтверждённые параметры и фото B100K не перенесены,Источник данных; проверено совместно с соответствующей таблицей

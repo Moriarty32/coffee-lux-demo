@@ -1,14 +1,5 @@
 /* MSK-Kontakty.png: scoped to Contacts; shared pages keep their existing layout. */
-body[data-page="kontakty"] { --max: 1280px; --gutter: clamp(20px, 5.5556vw, 80px); }
-body[data-page="kontakty"] .site-header { border-bottom: 0; }
-body[data-page="kontakty"] .topline .frame { min-height: 38px; }
-body[data-page="kontakty"] .topline :is(a, span) { display: inline-flex; align-items: center; gap: 12px; }
-body[data-page="kontakty"] .header-main { min-height: 94px; }
-body[data-page="kontakty"] .primary-nav { gap: clamp(18px, 2.7vw, 39px); }
-body[data-page="kontakty"] .primary-nav a { font-size: 16px; }
-body[data-page="kontakty"] .button { min-height: 54px; padding: 14px 24px; font-size: 16px; font-weight: 700; gap: 14px; }
-body[data-page="kontakty"] .header-main > .button { min-width: 166px; }
-body[data-page="kontakty"] .text-link { font-weight: 650; gap: 12px; text-decoration-thickness: 1px; text-decoration-color: #858589; }
+body[data-page="kontakty"] .text-link { text-decoration-thickness: 1px; text-decoration-color: #858589; }
 body[data-page="kontakty"] h2 { font-size: clamp(36px, 3.62vw, 52px); font-weight: 700; }
 body[data-page="kontakty"] h3 { font-weight: 700; }
 
@@ -76,15 +67,6 @@ body[data-page="kontakty"] .contacts-routing h2 { font-size: 26px; line-height: 
 .contacts-help-copy > p { margin-top: 10px; color: #ddd; }
 .contacts-help .actions { margin-top: 24px; }
 
-body[data-page="kontakty"] .site-footer { padding-top: 68px; }
-body[data-page="kontakty"] .footer-grid { grid-template-columns: 1.38fr .85fr 1.1fr; gap: 48px; }
-body[data-page="kontakty"] .footer-grid .brand { margin-bottom: 18px; }
-body[data-page="kontakty"] .footer-grid p { line-height: 2; }
-body[data-page="kontakty"] .footer-grid nav a { min-height: 38px; font-size: 16px; font-weight: 400; }
-body[data-page="kontakty"] .footer-phone { font-size: 28px; font-weight: 700; letter-spacing: -.025em; white-space: nowrap; }
-body[data-page="kontakty"] .footer-legal { margin-top: 36px; padding-top: 22px; font-size: 13px; }
-body[data-page="kontakty"] .footer-legal a { font-size: 13px; }
-
 @media (min-width: 1800px) {
  .contacts-hero h1 { font-size: 88px; }
  .contacts-hero .lead { font-size: 26px; }
@@ -100,12 +82,8 @@ body[data-page="kontakty"] .footer-legal a { font-size: 13px; }
  .contacts-address-copy { padding-right: 40px; }
  .contacts-requisites-grid { gap: 48px; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); }
  .contacts-requisites .actions .button { font-size: 14px; }
- body[data-page="kontakty"] .footer-grid { gap: 30px; }
- body[data-page="kontakty"] .footer-phone { font-size: 22px; }
 }
 @media (max-width: 1060px) {
- body[data-page="kontakty"] .header-main { min-height: 76px; }
- body[data-page="kontakty"] .header-main > .button { min-width: 0; }
  .contacts-hero { min-height: 0; padding-block: 76px 32px; }
  .contacts-hero h1 { font-size: clamp(42px, 5.6vw, 60px); }
  .contacts-hero .lead { width: 45%; font-size: 20px; }
@@ -124,12 +102,6 @@ body[data-page="kontakty"] .footer-legal a { font-size: 13px; }
  .contacts-help-copy { width: 50%; }
 }
 @media (max-width: 900px) {
- body[data-page="kontakty"] { --gutter: 24px; }
- body[data-page="kontakty"] .topline .frame { min-height: 34px; }
- body[data-page="kontakty"] .topline :is(a,span) { gap: 6px; }
- body[data-page="kontakty"] .button { min-height: 48px; padding: 12px 20px; font-size: 14px; }
- body[data-page="kontakty"] .header-main { min-height: 72px; gap: 12px; }
- body[data-page="kontakty"] .header-main > .button { padding-inline: 16px; }
  .contacts-hero { padding: 0; aspect-ratio: auto; display: flex; flex-direction: column; min-height: 0; }
  .contacts-hero .breadcrumbs { position: static; order: 0; padding-block: 14px; font-size: 12px; }
  .contacts-hero-content { order: 1; padding-block: 28px 30px; }
@@ -176,16 +148,8 @@ body[data-page="kontakty"] .footer-legal a { font-size: 13px; }
  .contacts-help .section-heading p { font-size: 16px; margin-top: 20px; }
  .contacts-help .display-phone { font-size: clamp(26px, 7.4vw, 38px); }
  .contacts-help-copy > p { font-size: 14px; }
- body[data-page="kontakty"] .site-footer { padding-top: 40px; }
- body[data-page="kontakty"] .footer-grid { grid-template-columns: minmax(0,1fr); gap: 24px; }
- body[data-page="kontakty"] .footer-grid nav { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 4px 20px; }
- body[data-page="kontakty"] .footer-grid .brand { margin-bottom: 8px; }
- body[data-page="kontakty"] .footer-legal { margin-top: 32px; }
 }
 @media (max-width: 374px) {
- body[data-page="kontakty"] { --gutter: 20px; }
- body[data-page="kontakty"] .header-main { gap: 8px; }
- body[data-page="kontakty"] .header-main > .button { padding-inline: 12px; gap: 8px; }
  .contacts-phone { font-size: 22px; gap: 6px; }
  .contacts-requisites-aside { grid-template-columns: 1fr 80px; gap: 14px; }
  .contacts-requisites .data-table :is(th,td) { display: block; width: 100%; padding: 0; border: 0; }

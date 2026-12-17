@@ -1,0 +1,717 @@
+[
+  {
+    "route": "home",
+    "trials": [
+      {
+        "scores": {
+          "performance": 0.99,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1728.9047999999998,
+        "CLS": 0.0004591421469657078,
+        "TBTms": 96,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.99,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1729.6204000000002,
+        "CLS": 0.00047242425835219943,
+        "TBTms": 105,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1728.5907000000002,
+        "CLS": 0.0004591421469657078,
+        "TBTms": 2.204650000000015,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1728.9047999999998,
+    "CLS": 0.0004591421469657078,
+    "TBTms": 96,
+    "pass": true
+  },
+  {
+    "route": "partneram",
+    "trials": [
+      {
+        "scores": {
+          "performance": 0.97,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1730.9532,
+        "CLS": 0.0006626255984618737,
+        "TBTms": 183,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1732.3134999999997,
+        "CLS": 0.0006626255984618737,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1732.8849,
+        "CLS": 0.0006626255984618737,
+        "TBTms": 5,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1732.3134999999997,
+    "CLS": 0.0006626255984618737,
+    "TBTms": 5,
+    "pass": true
+  },
+  {
+    "route": "kofemashina",
+    "trials": [
+      {
+        "scores": {
+          "performance": 0.92,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1805.0684999999999,
+        "CLS": 0.0012173520712145643,
+        "TBTms": 342.46575000000007,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.95,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1807.6106,
+        "CLS": 0.0012173520712145643,
+        "TBTms": 242.1947,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.95,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1804.3804999999998,
+        "CLS": 0.0012173520712145643,
+        "TBTms": 242.80975000000035,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 0.95,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1805.0684999999999,
+    "CLS": 0.0012173520712145643,
+    "TBTms": 242.80975000000035,
+    "pass": true
+  },
+  {
+    "route": "oborudovanie",
+    "trials": [
+      {
+        "scores": {
+          "performance": 0.83,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1821.377,
+        "CLS": 0,
+        "TBTms": 662.3115,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.96,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1804.3725,
+        "CLS": 0.001252205855361022,
+        "TBTms": 214.81375000000003,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.93,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1805.1894999999997,
+        "CLS": 0.001252205855361022,
+        "TBTms": 298.40525,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 0.93,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1805.1894999999997,
+    "CLS": 0.001252205855361022,
+    "TBTms": 298.40525,
+    "pass": true
+  },
+  {
+    "route": "servis",
+    "trials": [
+      {
+        "scores": {
+          "performance": 0.96,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1730.1835,
+        "CLS": 0.0004539246225683702,
+        "TBTms": 201.40824999999995,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1729.9510999999998,
+        "CLS": 0.0004539246225683702,
+        "TBTms": 25,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1730.3533000000002,
+        "CLS": 0.0004539246225683702,
+        "TBTms": 0,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1730.1835,
+    "CLS": 0.0004539246225683702,
+    "TBTms": 25,
+    "pass": true
+  },
+  {
+    "route": "kontakty",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1503.5946250000002,
+        "CLS": 0.000570720482927178,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1503.2932999999998,
+        "CLS": 0.000570720482927178,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.99,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1653.5071000000003,
+        "CLS": 0.000570720482927178,
+        "TBTms": 70,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1503.5946250000002,
+    "CLS": 0.000570720482927178,
+    "TBTms": 0,
+    "pass": true
+  },
+  {
+    "route": "kofemolka",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1353.6664999999998,
+        "CLS": 0.001004373446487486,
+        "TBTms": 34,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1353.9405000000002,
+        "CLS": 0.001046514989696751,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1354.9919,
+        "CLS": 0.001046514989696751,
+        "TBTms": 0,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1353.9405000000002,
+    "CLS": 0.001046514989696751,
+    "TBTms": 0,
+    "pass": true
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1878.1838000000002,
+        "CLS": 0.001401528823518341,
+        "TBTms": 2,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1878.7620000000002,
+        "CLS": 0.001401528823518341,
+        "TBTms": 5,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 1878.0539000000003,
+        "CLS": 0.001343333359086499,
+        "TBTms": 51,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 1878.1838000000002,
+    "CLS": 0.001401528823518341,
+    "TBTms": 5,
+    "pass": true
+  },
+  {
+    "route": "cookies",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.4164000000001,
+        "CLS": 0.001027551295252582,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 754.1007999999999,
+        "CLS": 0.001027551295252582,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.2955999999999,
+        "CLS": 0.001027551295252582,
+        "TBTms": 6.352200000000039,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 752.4164000000001,
+    "CLS": 0.001027551295252582,
+    "TBTms": 0,
+    "pass": true
+  },
+  {
+    "route": "politika-konfidencialnosti",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.1348,
+        "CLS": 0.0008292853681537533,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.509,
+        "CLS": 0.0008292853681537533,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 751.7697000000001,
+        "CLS": 0.0014563654058344566,
+        "TBTms": 6,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 752.1348,
+    "CLS": 0.0008292853681537533,
+    "TBTms": 0,
+    "pass": true
+  },
+  {
+    "route": "soglasie-na-obrabotku-personalnyh-dannyh",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.7996,
+        "CLS": 0.0016327014257007254,
+        "TBTms": 1,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.2538,
+        "CLS": 0.0009753760512792057,
+        "TBTms": 16.5,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.4029,
+        "CLS": 0.0009753760512792057,
+        "TBTms": 17,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 752.4029,
+    "CLS": 0.0009753760512792057,
+    "TBTms": 16.5,
+    "pass": true
+  },
+  {
+    "route": "pravovaya-informatsiya",
+    "trials": [
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 752.6704,
+        "CLS": 0.0014563654058344566,
+        "TBTms": 4,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 753.4584,
+        "CLS": 0.0008292853681537533,
+        "TBTms": 0,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 753.1822999999999,
+        "CLS": 0.0008292853681537533,
+        "TBTms": 22.5,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 753.1822999999999,
+    "CLS": 0.0008292853681537533,
+    "TBTms": 4,
+    "pass": true
+  },
+  {
+    "route": "404.html",
+    "trials": [
+      {
+        "scores": {
+          "performance": 0.99,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 755.8449,
+        "CLS": 0,
+        "TBTms": 148,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 0.99,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 784.5585999999998,
+        "CLS": 0,
+        "TBTms": 101.99999999999989,
+        "a11yFailures": []
+      },
+      {
+        "scores": {
+          "performance": 1,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 0.66,
+          "agentic-browsing": 1
+        },
+        "LCPms": 814.63225,
+        "CLS": 0,
+        "TBTms": 55,
+        "a11yFailures": []
+      }
+    ],
+    "medianScores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.66,
+      "agentic-browsing": 1
+    },
+    "LCPms": 784.5585999999998,
+    "CLS": 0,
+    "TBTms": 101.99999999999989,
+    "pass": true
+  }
+]

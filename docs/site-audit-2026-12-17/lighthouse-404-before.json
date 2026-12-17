@@ -1,0 +1,54 @@
+{
+  "route": "404.html",
+  "trials": [
+    {
+      "scores": {
+        "performance": 0.89,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 0.78
+      },
+      "LCPms": 753.1123,
+      "CLS": 0.2192726353158144,
+      "TBTms": 0,
+      "a11yFailures": []
+    },
+    {
+      "scores": {
+        "performance": 0.91,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 0.83
+      },
+      "LCPms": 753.3631,
+      "CLS": 0.18832994382976637,
+      "TBTms": 6.5,
+      "a11yFailures": []
+    },
+    {
+      "scores": {
+        "performance": 0.91,
+        "accessibility": 1,
+        "best-practices": 1,
+        "seo": 0.66,
+        "agentic-browsing": 0.83
+      },
+      "LCPms": 752.2754,
+      "CLS": 0.18832994382976637,
+      "TBTms": 10.5,
+      "a11yFailures": []
+    }
+  ],
+  "medianScores": {
+    "performance": 0.91,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 0.66,
+    "agentic-browsing": 0.83
+  },
+  "LCPms": 753.1123,
+  "CLS": 0.18832994382976637,
+  "TBTms": 6.5
+}

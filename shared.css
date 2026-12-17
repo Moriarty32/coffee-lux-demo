@@ -1,0 +1,62 @@
+/* Shared MSK roles. Page styles own composition; this file owns repeated components. */
+:root{
+ --control-height:54px;--control-font:16px;--control-pad-block:14px;--control-pad-inline:25px;
+ --role-h2:52px;--faq-font:18px;--faq-line:28px;--faq-height:70px;
+ --header-height:94px;--topline-height:38px;--nav-gap:39px;
+ --footer-pad:68px;--footer-phone-size:28px;
+}
+body[data-page]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);}
+body[data-page] .site-header{border-bottom:0;}
+body[data-page] .topline .frame{min-height:var(--topline-height);}
+body[data-page] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
+body[data-page] .header-main{min-height:var(--header-height);gap:30px;}
+body[data-page] .primary-nav{gap:var(--nav-gap);}
+body[data-page] .primary-nav a{font-size:16px;}
+body[data-page] .button{min-height:var(--control-height);padding:var(--control-pad-block) var(--control-pad-inline);gap:10px;font-size:var(--control-font);font-weight:700;}
+body[data-page] .header-main>.button{min-width:0;}
+body[data-page] .site-footer{padding-top:var(--footer-pad);}
+body[data-page] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
+body[data-page] .footer-grid .brand{margin-bottom:18px;}
+body[data-page] .footer-grid p{line-height:1.65;}
+body[data-page] .footer-grid nav{grid-template-columns:1fr;}
+body[data-page] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
+body[data-page] .footer-phone{font-size:var(--footer-phone-size);font-weight:800;letter-spacing:-.025em;}
+body[data-page] .footer-legal{margin-top:36px;padding-top:16px;font-size:13px;}
+body[data-page] .footer-legal a{font-size:13px;}
+body[data-page] .faq summary{font-size:var(--faq-font);line-height:var(--faq-line);min-height:var(--faq-height);padding-block:20px;}
+body[data-page] .faq .section-heading p{font-size:18px;line-height:1.5;}
+body[data-page] #contacts .section-heading h2{font-size:var(--role-h2);line-height:1.09;}
+.feature-hero:not(.text-hero) .breadcrumbs{top:24px;}
+/* Allow user text settings to grow content instead of growing grid tracks. */
+:where(.frame,.hero-grid,.hero-copy,.split,.data-layout,.data-body,.cards,.purchase-choices,.detail-rows,.oem-options,.contact-band,.contacts-requisites-grid,.filter-options-layout,.filter-options-copy,.filter-purchase-layout,.grinder-purchase,.grinder-purchase-notes,.gallery)>*{min-width:0;}
+.button,.text-link{max-width:100%;overflow-wrap:anywhere;white-space:normal;}
+body[data-page] :is(.display-phone,.footer-phone,.contacts-phone,.secondary-phone .text-link){max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+body[data-page] :is(.price,.choice-price,.card-price,.oem-price){max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+@media(max-width:1200px){:root{--nav-gap:20px;--footer-phone-size:22px;}}
+@media(max-width:1100px){
+ :root{--header-height:72px;--control-height:48px;--control-font:14px;--control-pad-block:12px;--control-pad-inline:20px;--role-h2:38px;--faq-font:16px;--faq-line:24px;--faq-height:64px;--footer-pad:40px;}
+ body[data-page]{--gutter:24px;}
+ body[data-page] .header-main{gap:12px;}
+ body[data-page] .footer-grid{grid-template-columns:1fr;gap:24px;}
+ body[data-page] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
+ body[data-page] .footer-legal{margin-top:32px;}
+}
+@media(max-width:374px){
+ body[data-page]{--gutter:20px;}
+ body[data-page] .header-main{gap:8px;}
+ body[data-page] .header-main>.button{padding-inline:12px;gap:8px;}
+}
+/* Native grid/flex minimums must not force text outside the reading area. */
+:where(main) *{min-width:0;}
+h1,h2,h3{overflow-wrap:anywhere;}
+.button:focus-visible{outline-color:var(--text);}
+body[data-page] .footer-grid nav a{min-width:0;max-width:100%;overflow-wrap:anywhere;}
+.gallery-choices a span{overflow-wrap:anywhere;}
+body[data-page] .text-link{font-weight:700;gap:8px;}
+body[data-page] :is(#purchase,#order,#start,#process) .steps li::before{font-size:var(--step-size);font-weight:400;line-height:1.2;margin-bottom:var(--step-gap);}
+:root{--step-size:56px;--step-gap:36px;}
+.section-nav a,.bundle-items dt{overflow-wrap:anywhere;}
+body[data-page] :is(.bundle-price,.bundle-items dd){white-space:normal;overflow-wrap:anywhere;}
+@media(max-width:1100px){:root{--step-size:44px;--step-gap:20px;}}
+/* Keep labels readable over water highlights without changing the product image. */
+body[data-page] .oem-visual>picture::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,#000c);pointer-events:none;}

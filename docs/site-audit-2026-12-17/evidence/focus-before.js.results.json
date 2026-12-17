@@ -1,0 +1,82 @@
+[
+  {
+    "width": 390,
+    "route": "kofemashina",
+    "text": "Позвонить",
+    "focus": true,
+    "outline": "rgb(255, 255, 255)",
+    "background": "rgb(23, 23, 23)",
+    "parentText": "#171717",
+    "color": "rgb(255, 255, 255)"
+  },
+  {
+    "width": 390,
+    "route": "kofemashina",
+    "text": "Обсудить покупку",
+    "focus": true,
+    "outline": "rgb(17, 18, 20)",
+    "background": "rgb(255, 255, 255)",
+    "parentText": "#fff",
+    "color": "rgb(17, 18, 20)"
+  },
+  {
+    "width": 390,
+    "route": "servis",
+    "text": "Позвонить",
+    "focus": true,
+    "outline": "rgb(255, 255, 255)",
+    "background": "rgb(23, 23, 23)",
+    "parentText": "#171717",
+    "color": "rgb(255, 255, 255)"
+  },
+  {
+    "width": 390,
+    "route": "servis",
+    "text": "Позвонить в сервис",
+    "focus": true,
+    "outline": "rgb(17, 18, 20)",
+    "background": "rgb(255, 255, 255)",
+    "parentText": "#fff",
+    "color": "rgb(17, 18, 20)"
+  },
+  {
+    "width": 1440,
+    "route": "kofemashina",
+    "text": "Позвонить",
+    "focus": true,
+    "outline": "rgb(255, 255, 255)",
+    "background": "rgb(23, 23, 23)",
+    "parentText": "#171717",
+    "color": "rgb(255, 255, 255)"
+  },
+  {
+    "width": 1440,
+    "route": "kofemashina",
+    "text": "Обсудить покупку",
+    "focus": true,
+    "outline": "rgb(17, 18, 20)",
+    "background": "rgb(255, 255, 255)",
+    "parentText": "#fff",
+    "color": "rgb(17, 18, 20)"
+  },
+  {
+    "width": 1440,
+    "route": "servis",
+    "text": "Позвонить",
+    "focus": true,
+    "outline": "rgb(255, 255, 255)",
+    "background": "rgb(23, 23, 23)",
+    "parentText": "#171717",
+    "color": "rgb(255, 255, 255)"
+  },
+  {
+    "width": 1440,
+    "route": "servis",
+    "text": "Позвонить в сервис",
+    "focus": true,
+    "outline": "rgb(17, 18, 20)",
+    "background": "rgb(255, 255, 255)",
+    "parentText": "#fff",
+    "color": "rgb(17, 18, 20)"
+  }
+]

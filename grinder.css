@@ -1,23 +1,8 @@
 /* MSK-Kofemolka.png — loaded exclusively for /kofemolka/. */
-body[data-page="kofemolka"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
-body[data-page="kofemolka"] .site-header{border:0;}
-body[data-page="kofemolka"] .topline .frame{min-height:38px;}
-body[data-page="kofemolka"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
-body[data-page="kofemolka"] .header-main{min-height:94px;}
-body[data-page="kofemolka"] .primary-nav{gap:39px;}
-body[data-page="kofemolka"] .primary-nav a{font-size:16px;}
-body[data-page="kofemolka"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="kofemolka"]{--section:96px;}
 body[data-page="kofemolka"] h2{font-size:52px;font-weight:700;}
 body[data-page="kofemolka"] h3{font-weight:700;}
 body[data-page="kofemolka"] .section-heading p{font-size:18px;}
-body[data-page="kofemolka"] .site-footer{padding-top:68px;}
-body[data-page="kofemolka"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
-body[data-page="kofemolka"] .footer-grid .brand{margin-bottom:18px;}
-body[data-page="kofemolka"] .footer-grid nav{grid-template-columns:1fr;}
-body[data-page="kofemolka"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
-body[data-page="kofemolka"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
-body[data-page="kofemolka"] .footer-legal{margin-top:36px;font-size:13px;}
-body[data-page="kofemolka"] .footer-legal a{font-size:13px;}
 .grinder-photo{display:block;min-width:0;}
 .grinder-photo img{width:100%;height:auto;}
 .grinder-hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:658px;padding:110px 0 64px;background:#0a0a0c;}
@@ -99,8 +84,6 @@ body[data-page="kofemolka"] #gallery .gallery-status{grid-column:1;grid-row:3;}
 body[data-page="kofemolka"] #faq{padding-block:96px 0;}
 body[data-page="kofemolka"] .faq{grid-template-columns:minmax(0,475fr) minmax(0,727fr);gap:0 78px;}
 body[data-page="kofemolka"] .faq>.section-heading{position:static;}
-body[data-page="kofemolka"] .faq .section-heading p{font-size:18px;margin-top:24px;max-width:27ch;}
-body[data-page="kofemolka"] .faq summary{min-height:74px;font-size:16px;padding-block:22px;}
 body[data-page="kofemolka"] .faq details p{font-size:16px;}
 body[data-page="kofemolka"] #faq+.grinder-related{padding-top:96px;}
 .grinder-related .section-heading{margin-bottom:48px;}
@@ -117,7 +100,8 @@ body[data-page="kofemolka"] #faq+.grinder-related{padding-top:96px;}
 .grinder-related .card-arrow{position:absolute;left:16px;right:auto;bottom:24px;width:44px;height:44px;border:1px solid #c3c4ca;background:transparent;}
 .grinder-related .card-media:has(.oem-visual){padding:0;}
 .grinder-related .oem-visual{position:relative;isolation:isolate;width:100%;height:100%;min-height:273px;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:20px;padding:28px 24px;color:#fff;background:#05080c;overflow:hidden;border-radius:0;}
-.grinder-related .oem-visual::before{content:"";position:absolute;inset:0;z-index:-1;background:#0006;}
+.grinder-related .oem-visual::before{content:"";position:absolute;inset:0;z-index:0;background:#0006;}
+.grinder-related .oem-visual>:is(span,strong){position:relative;z-index:1;}
 .grinder-related .oem-visual>.grinder-photo{position:absolute;inset:0;z-index:-1;}
 .grinder-related .oem-visual img{width:100%;height:100%;object-fit:cover;filter:brightness(.6);}
 .grinder-related .oem-visual span{font-size:14px;}.grinder-related .oem-visual strong{font-size:52px;}.grinder-related .oem-visual>span:last-child{font-size:18px;margin-top:auto;}
@@ -135,9 +119,7 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
 @media(min-width:2200px){.grinder-hero>.grinder-photo img{object-position:center 65%;}}
 @media(min-width:1101px) and (max-width:1366px){.grinder-hero .hero-copy h1{font-size:50px;}.grinder-hero .lead{font-size:18px;}}
 @media(max-width:1200px){
- body[data-page="kofemolka"] .primary-nav{gap:20px;}
  body[data-page="kofemolka"] h2{font-size:42px;}
- body[data-page="kofemolka"] .footer-phone{font-size:22px;}
  .grinder-purchase,.grinder-intro .split{gap:48px;}
  .grinder-purchase-notes>div{gap:0 20px;}.grinder-purchase-notes p{font-size:16px;}
  body[data-page="kofemolka"] #specifications .data-layout,body[data-page="kofemolka"] .faq{gap:48px;}
@@ -148,9 +130,7 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  body[data-page="kofemolka"] .section-nav a+a::before{left:-40px;}
 }
 @media(max-width:1100px){
- body[data-page="kofemolka"]{--gutter:24px;--section:56px;}
- body[data-page="kofemolka"] .header-main{min-height:72px;gap:12px;}
- body[data-page="kofemolka"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ body[data-page="kofemolka"]{--section:56px;}
  body[data-page="kofemolka"] h2{font-size:38px;}
  body[data-page="kofemolka"] #purchase{padding-bottom:56px;}
  .grinder-hero{display:flex;flex-direction:column;min-height:0;padding:0;}
@@ -207,7 +187,6 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  body[data-page="kofemolka"] .faq>.section-heading{grid-column:auto;grid-row:auto;margin-bottom:30px;}
  body[data-page="kofemolka"] .faq h2 br{display:none;}
  body[data-page="kofemolka"] .faq details{grid-column:auto;}
- body[data-page="kofemolka"] .faq summary{min-height:68px;font-size:16px;padding-block:20px;}
  body[data-page="kofemolka"] #faq+.grinder-related{padding-top:56px;}
  .grinder-related .section-heading{margin-bottom:32px;}.grinder-related .cards{gap:20px;}
  .grinder-related .product-card{grid-template-columns:minmax(0,44fr) minmax(0,56fr);min-height:300px;}
@@ -217,10 +196,6 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  .grinder-contact .section-heading h2{font-size:38px;}.grinder-contact .section-heading p{font-size:17px;max-width:46ch;}
  .grinder-contact>.contact-photo{order:2;position:static;z-index:auto;width:100%;}
  .grinder-contact>.contact-photo img{height:auto;object-fit:contain;}
- body[data-page="kofemolka"] .site-footer{padding-top:40px;}
- body[data-page="kofemolka"] .footer-grid{grid-template-columns:1fr;gap:24px;}
- body[data-page="kofemolka"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
- body[data-page="kofemolka"] .footer-legal{margin-top:32px;}
 }
 @media(max-width:800px){
  .grinder-intro .split{grid-template-columns:1fr;gap:32px;}.grinder-intro .split-copy{grid-column:auto;grid-row:1;}.grinder-intro .split-media{grid-column:auto;grid-row:2;}
@@ -244,8 +219,5 @@ body[data-page="kofemolka"] .display-phone{font-size:40px;font-weight:700;margin
  body[data-page="kofemolka"] .display-phone{font-size:clamp(28px,8vw,40px);}
 }
 @media(max-width:374px){
- body[data-page="kofemolka"]{--gutter:20px;}
- body[data-page="kofemolka"] .header-main{gap:8px;}
- body[data-page="kofemolka"] .header-main>.button{padding-inline:12px;gap:8px;}
  body[data-page="kofemolka"] h2{font-size:34px;}
 }

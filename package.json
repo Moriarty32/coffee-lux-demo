@@ -7,7 +7,9 @@
     "build": "node scripts/generate-pages.mjs && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "generate": "node scripts/generate-pages.mjs",
-    "check": "node scripts/check-site.mjs"
+    "check": "node scripts/check-site.mjs",
+    "check:browser": "node scripts/browser-audit.mjs",
+    "check:performance": "python3 checks/performance.py"
   },
   "devDependencies": {
     "vite": "^6.4.1"

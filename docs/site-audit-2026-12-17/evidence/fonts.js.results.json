@@ -1,0 +1,230 @@
+[
+  {
+    "route": "home",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 32
+      }
+    ]
+  },
+  {
+    "route": "home",
+    "selector": ".price,.bundle-price,.choice-price",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 9
+      }
+    ]
+  },
+  {
+    "route": "partneram",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 37
+      }
+    ]
+  },
+  {
+    "route": "partneram",
+    "selector": ".data-table td",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 49
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 41
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "selector": ".price,.bundle-price,.choice-price",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 9
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "selector": ".data-table td",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 9
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 37
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "selector": ".price,.bundle-price,.choice-price",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 9
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 28
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "selector": ".data-table td",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 29
+      }
+    ]
+  },
+  {
+    "route": "kontakty",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 12
+      }
+    ]
+  },
+  {
+    "route": "kontakty",
+    "selector": ".data-table td",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 15
+      }
+    ]
+  },
+  {
+    "route": "kofemolka",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 28
+      }
+    ]
+  },
+  {
+    "route": "kofemolka",
+    "selector": ".price,.bundle-price,.choice-price",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 8
+      }
+    ]
+  },
+  {
+    "route": "kofemolka",
+    "selector": ".data-table td",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 22
+      }
+    ]
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "selector": "h1",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 25
+      }
+    ]
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "selector": ".price,.bundle-price,.choice-price",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 11
+      }
+    ]
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "selector": ".data-table td",
+    "fonts": [
+      {
+        "familyName": "Manrope ExtraLight",
+        "postScriptName": "Manrope-ExtraLight",
+        "isCustomFont": true,
+        "glyphCount": 27
+      }
+    ]
+  }
+]

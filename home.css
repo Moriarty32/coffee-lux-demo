@@ -1,11 +1,5 @@
 /* Approved MSK-Glavnaya.png. All rules are loaded only on the homepage. */
-body[data-page="home"] { --max:1280px; --gutter:clamp(20px,5.5556vw,80px); --section:100px; }
-body[data-page="home"] .site-header { border:0; }
-body[data-page="home"] .topline .frame { min-height:38px; }
-body[data-page="home"] .header-main { min-height:94px; }
-body[data-page="home"] .primary-nav { gap:39px; }
-body[data-page="home"] .primary-nav a { font-size:16px; }
-body[data-page="home"] .button { min-height:54px; padding:14px 25px; font-size:16px; font-weight:700; }
+body[data-page="home"] { --section:100px; }
 body[data-page="home"] h2 { font-size:52px; font-weight:700; }
 body[data-page="home"] h3 { font-weight:700; }
 body[data-page="home"] .section-heading p { font-size:18px; }
@@ -95,7 +89,6 @@ body[data-page="home"] #preparation { background:white; }
 body[data-page="home"] #faq { background:var(--soft); padding-block:80px; }
 body[data-page="home"] .faq { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:56px; }
 body[data-page="home"] .faq .section-heading h2 { max-width:14ch; }
-body[data-page="home"] .faq summary { font-size:18px; padding-block:22px; }
 body[data-page="home"] .home-contact { position:relative; isolation:isolate; min-height:528px; background:#000; padding-block:60px; }
 .home-contact-photo { position:absolute; inset:0; z-index:-1; }
 .home-contact-photo img { width:100%; height:100%; object-fit:cover; }
@@ -104,18 +97,9 @@ body[data-page="home"] .home-contact { position:relative; isolation:isolate; min
 .home-contact .section-heading p { color:#ddd; }
 body[data-page="home"] .home-contact h2 { font-size:54px; }
 body[data-page="home"] .display-phone { font-size:40px; font-weight:700; }
-body[data-page="home"] .site-footer { padding-top:68px; }
-body[data-page="home"] .footer-grid { grid-template-columns:1.38fr .85fr 1.1fr; gap:48px; }
-body[data-page="home"] .footer-grid .brand { margin-bottom:18px; }
-body[data-page="home"] .footer-grid nav { grid-template-columns:1fr; }
-body[data-page="home"] .footer-grid nav a { min-height:38px; font-size:16px; font-weight:400; }
-body[data-page="home"] .footer-phone { font-size:28px; letter-spacing:-.025em; white-space:nowrap; }
-body[data-page="home"] .footer-legal { margin-top:36px; font-size:13px; }
-body[data-page="home"] .footer-legal a { font-size:13px; }
 @media(min-width:1800px){body[data-page="home"] .slide.wide-hero{min-height:850px;} }
-@media(max-width:1200px){body[data-page="home"] .primary-nav{gap:20px;}body[data-page="home"] .slide .hero-copy :is(h1,h2){font-size:48px;}body[data-page="home"] .slide .hero-facts{white-space:normal;}body[data-page="home"] h2{font-size:42px;}.home-machine .split-copy{padding:40px;}body[data-page="home"] .home-machine h2{font-size:38px;}body[data-page="home"] .footer-phone{font-size:22px;} }
+@media(max-width:1200px){body[data-page="home"] .slide .hero-copy :is(h1,h2){font-size:48px;}body[data-page="home"] .slide .hero-facts{white-space:normal;}body[data-page="home"] h2{font-size:42px;}.home-machine .split-copy{padding:40px;}body[data-page="home"] .home-machine h2{font-size:38px;} }
 @media(max-width:1100px){
- body[data-page="home"] .slide .button{min-height:48px;font-size:14px;padding:12px 20px;}
  body[data-page="home"] .slide.wide-hero{display:flex;flex-direction:column;justify-content:start;padding:0 0 145px;min-height:0;}
  body[data-page="home"] .slide.wide-hero::before{display:none;}
  .slide > .home-photo,.slide > .hero-backdrop{position:static!important;height:auto!important;width:100%;order:1;z-index:auto;}
@@ -138,9 +122,7 @@ body[data-page="home"] .footer-legal a { font-size:13px; }
  body[data-page="home"] .slide-pause{height:36px;min-height:36px;margin-left:auto;}
 }
 @media(max-width:900px){
- body[data-page="home"]{--section:56px;--gutter:24px;}
- body[data-page="home"] .header-main{min-height:72px;gap:12px;}
- body[data-page="home"] .button{min-height:48px;font-size:14px;padding:12px 20px;}
+ body[data-page="home"]{--section:56px;}
  body[data-page="home"] h2,body[data-page="home"] .partner-opening h2{font-size:38px;}
  body[data-page="home"] .partner-opening{grid-template-columns:1fr;gap:38px;}
  body[data-page="home"] .partner-opening .eyebrow{margin-bottom:20px;}
@@ -165,18 +147,14 @@ body[data-page="home"] .footer-legal a { font-size:13px; }
  #preparation .steps picture{margin-bottom:20px;}
  body[data-page="home"] .faq{grid-template-columns:1fr;gap:30px;}
  body[data-page="home"] #faq{padding-block:52px;}
- body[data-page="home"] .faq summary{font-size:16px;}
  body[data-page="home"] .home-contact{display:flex;flex-direction:column;padding:44px 0 0;min-height:0;}
  .home-contact .contact-band{width:100%;}
  .home-contact-photo{position:static;order:1;width:100%;margin-top:28px;}
  .home-contact-photo img{height:auto;}
  body[data-page="home"] .home-contact h2{font-size:38px;}
  body[data-page="home"] .display-phone{font-size:clamp(25px,7.2vw,38px);}
- body[data-page="home"] .footer-grid{grid-template-columns:1fr;gap:24px;}
- body[data-page="home"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
- body[data-page="home"] .site-footer{padding-top:40px;}
 }
-@media(max-width:374px){body[data-page="home"]{--gutter:20px;}body[data-page="home"] .header-main{gap:8px;}body[data-page="home"] .header-main>.button{padding-inline:12px;gap:8px;}body[data-page="home"] .slide .hero-facts{display:block;}body[data-page="home"] .slide .hero-facts li{border:0;padding:3px 0;}body[data-page="home"] .slide-index{gap:6px;}}
+@media(max-width:374px){body[data-page="home"] .slide .hero-facts{display:block;}body[data-page="home"] .slide .hero-facts li{border:0;padding:3px 0;}body[data-page="home"] .slide-index{gap:6px;}}
 /* Refinements from the composition pass. */
 body[data-page="home"] .faq { gap:0 56px; }
 body[data-page="home"] .purchase-choices article { border-radius:0; }
@@ -210,6 +188,5 @@ body[data-page="home"] .home-machine h2 { font-size:46px; max-width:18ch; }
  body[data-page="home"] .home-machine h2 { font-size:36px; }
 }
 @media(max-width:900px){body[data-page="home"] .slide-index button { width:auto; min-width:0; padding-inline:2px; }body[data-page="home"] .slide-index { flex:1; justify-content:space-evenly; gap:4px; }}
-body[data-page="home"] .topline :is(a,span) { display:inline-flex; align-items:center; gap:12px; }
 body[data-page="home"] .purchase-choices article { background:#f3f3f3; }
 body[data-page="home"] .purchase-choices .home-photo--station img { width:100%;height:100%;object-fit:contain; }

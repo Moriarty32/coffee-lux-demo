@@ -1,0 +1,158 @@
+[
+  {
+    "route": "kofemashina",
+    "width": 320,
+    "links": [
+      {
+        "text": "Покупка",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Возможности",
+        "lines": 2,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Комплектация",
+        "lines": 2,
+        "width": 93.34375,
+        "height": 48
+      },
+      {
+        "text": "Параметры",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Установка",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Вопросы",
+        "lines": 1,
+        "width": 93.34375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "width": 320,
+    "links": [
+      {
+        "text": "Инструкция",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Гарантия",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Обращение",
+        "lines": 1,
+        "width": 93.34375,
+        "height": 48
+      },
+      {
+        "text": "Запчасти",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      },
+      {
+        "text": "Уход",
+        "lines": 1,
+        "width": 93.328125,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "width": 390,
+    "links": [
+      {
+        "text": "Покупка",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Возможности",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Комплектация",
+        "lines": 2,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Параметры",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Установка",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Вопросы",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "width": 390,
+    "links": [
+      {
+        "text": "Инструкция",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Гарантия",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Обращение",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Запчасти",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      },
+      {
+        "text": "Уход",
+        "lines": 1,
+        "width": 114,
+        "height": 48
+      }
+    ]
+  }
+]

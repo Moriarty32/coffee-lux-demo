@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "pass": true,
+      "label": "Manual slide 1"
+    },
+    {
+      "pass": true,
+      "label": "Manual slide 2"
+    },
+    {
+      "pass": true,
+      "label": "Manual slide 3"
+    },
+    {
+      "pass": true,
+      "label": "Last slide wraps to first"
+    },
+    {
+      "pass": true,
+      "label": "Hidden slides cannot receive focus"
+    },
+    {
+      "pass": true,
+      "label": "Reduced-motion starts paused"
+    },
+    {
+      "pass": true,
+      "label": "Auto advances after five seconds"
+    },
+    {
+      "pass": true,
+      "label": "Keyboard focus pauses reading"
+    },
+    {
+      "pass": true,
+      "label": "Explicit resume restarts rotation"
+    },
+    {
+      "pass": true,
+      "label": "Hover holds current slide"
+    }
+  ]
+}

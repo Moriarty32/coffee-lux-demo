@@ -1,0 +1,26 @@
+async page => {
+ const base='__MSK_ORIGIN__',output='__MSK_OUTPUT__',checks=[],results=[];const check=(pass,label,detail)=>checks.push({pass:!!pass,label,detail});
+ const routes=['','partneram','kofemashina','oborudovanie','servis','kontakty','kofemolka','filtr-dlya-vody','cookies','politika-konfidencialnosti','soglasie-na-obrabotku-personalnyh-dannyh','pravovaya-informatsiya','404.html'];
+ for(const mode of ['spacing','text200','copy130','landscape'])for(const route of routes){
+  await page.setViewportSize({width:mode==='landscape'?844:390,height:mode==='landscape'?390:844});await page.goto(new URL(route+(route&&!route.endsWith('.html')?'/':''),base).href);await page.evaluate(()=>document.fonts.ready);
+  if(mode==='spacing')await page.addStyleTag({content:'* {line-height:1.5 !important;letter-spacing:.12em !important;word-spacing:.16em !important} p {margin-bottom:2em !important}'});
+  if(mode==='text200')await page.evaluate(()=>{for(const e of document.querySelectorAll('body *'))e.dataset.auditSize=parseFloat(getComputedStyle(e).fontSize);for(const e of document.querySelectorAll('[data-audit-size]'))e.style.fontSize=Number(e.dataset.auditSize)*2+'px';});
+  if(mode==='copy130')await page.evaluate(()=>{for(const e of document.querySelectorAll('main :is(h1,h2,h3,p)')){const t=e.textContent;if(t)e.append(document.createTextNode(' '+t.slice(0,Math.ceil(t.length*.3))));}});
+  const data=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,clipped:[...document.querySelectorAll('h1,h2,h3,p,button,.button,summary')].filter(e=>(e.checkVisibility?e.checkVisibility():e.getBoundingClientRect().width>0)&&e.scrollWidth>e.clientWidth+2&&['hidden','clip'].includes(getComputedStyle(e).overflowX)).map(e=>({text:e.textContent.slice(0,60),class:e.className}))}));
+  check(!data.overflow&&!data.clipped.length,`${mode} ${route||'home'}`,data);results.push({mode,route:route||'home',...data});
+  if(route==='kofemolka'&&mode==='text200')await page.screenshot({path:`${output}/text200-grinder.png`,fullPage:true});
+ }
+ await page.setViewportSize({width:390,height:844});
+ for(const route of ['','kofemashina','kontakty']){
+  await page.goto(new URL(route+(route?'/':''),base).href);const small=await page.locator('a,button,summary').evaluateAll(es=>es.filter(e=>!e.matches('.skip:not(:focus)')&&(e.checkVisibility?e.checkVisibility():e.getBoundingClientRect().width>0)).filter(e=>{const r=e.getBoundingClientRect();return (r.width<24||r.height<24)&&!e.closest('p')}).map(e=>({text:e.textContent.slice(0,50),width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height})));
+  check(!small.length,'Non-inline targets at least 24px: '+(route||'home'),small);
+ }
+ await page.goto(new URL('kofemashina/',base).href);const href=await page.locator('[data-view]').nth(1).getAttribute('href'),url=new URL(href,page.url()).href;
+ await page.route(url,route=>route.abort());await page.locator('[data-view]').nth(1).click();await page.waitForFunction(()=>document.querySelector('.gallery-status').textContent.includes('Не удалось'));
+ check(await page.locator('[data-view]').first().getAttribute('aria-current')==='true'&&await page.locator('.gallery-main img').evaluate(e=>e.complete&&e.naturalWidth>0),'Failed gallery image preserves previous view');
+ await page.unroute(url);await page.locator('[data-view]').nth(1).click();await page.waitForFunction(()=>document.querySelectorAll('[data-view]')[1].getAttribute('aria-current')==='true');check(await page.locator('.gallery-status').first().evaluate(e=>e.hidden),'Gallery retry recovers');
+ const fallbackContext=await page.context().browser().newContext({viewport:{width:390,height:844}});const fallback=await fallbackContext.newPage();await fallback.route('**/*.woff2',route=>route.abort());await fallback.goto(new URL('partneram/',base).href);await fallback.evaluate(()=>document.fonts.ready);check(await fallback.evaluate(()=>!document.fonts.check('16px Manrope')&&document.documentElement.scrollWidth<=innerWidth)&&await fallback.locator('h1').isVisible(),'Web-font failure keeps readable layout');await fallbackContext.close();
+ const photoContext=await page.context().browser().newContext({viewport:{width:390,height:844}});const broken=await photoContext.newPage();await broken.route('**/images/**',route=>route.abort());await broken.goto(new URL('kofemashina/',base).href);await broken.evaluate(()=>document.fonts.ready);check(await broken.locator('h1').isVisible()&&await broken.locator('a[href^="tel:"]').count()>0&&await broken.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Photo outage preserves text and actions');await photoContext.close();
+ const retina=await page.context().browser().newContext({viewport:{width:390,height:844},deviceScaleFactor:2,reducedMotion:'reduce'});const phone=await retina.newPage();await phone.goto(new URL('kofemolka/',base).href);await phone.evaluate(()=>document.fonts.ready);await phone.locator('.grinder-hero img').evaluate(e=>e.decode());await phone.locator('.grinder-hero').screenshot({path:`${output}/retina-390.png`});check(await phone.evaluate(()=>devicePixelRatio===2&&document.documentElement.scrollWidth<=innerWidth),'DPR 2 responsive hero');await retina.close();
+ return {checks,results};
+}

@@ -1,0 +1,10 @@
+2a56390 Rebuild grinder page to match approved MSK reference
+cbe92d3 Rebuild OEM filters page to approved MSK reference
+c0c0f9a Correct wrench engagement in partner service photo
+fb78311 Fix full-width hero photography and responsive slide composition
+17e3137 Rebuild coffee machine page to approved MSK reference
+c1252c4 Rebuild service page to approved MSK reference
+9b0c5d6 Rebuild equipment page to approved MSK reference
+702d6f4 Rebuild partner page to approved MSK reference
+fc98474 Rebuild homepage to approved MSK reference
+1c236c6 Rebuild contacts page to approved visual reference

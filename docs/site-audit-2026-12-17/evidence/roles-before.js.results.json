@@ -1,0 +1,132 @@
+[
+  {
+    "route": "kofemashina",
+    "width": 1440,
+    "step": {
+      "size": "56px",
+      "line": "67.2px",
+      "gap": "34px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "oborudovanie",
+    "width": 1440,
+    "step": {
+      "size": "56px",
+      "line": "67.2px",
+      "gap": "36px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "partneram",
+    "width": 1440,
+    "step": {
+      "size": "56px",
+      "line": "67.2px",
+      "gap": "36px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "servis",
+    "width": 1440,
+    "step": {
+      "size": "56px",
+      "line": "67.2px",
+      "gap": "30px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "kontakty",
+    "width": 1440,
+    "step": null,
+    "link": {
+      "weight": "650",
+      "gap": "12px"
+    }
+  },
+  {
+    "route": "kofemashina",
+    "width": 390,
+    "step": {
+      "size": "44px",
+      "line": "52.8px",
+      "gap": "20px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "oborudovanie",
+    "width": 390,
+    "step": {
+      "size": "44px",
+      "line": "52.8px",
+      "gap": "20px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "partneram",
+    "width": 390,
+    "step": {
+      "size": "44px",
+      "line": "52.8px",
+      "gap": "20px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "servis",
+    "width": 390,
+    "step": {
+      "size": "44px",
+      "line": "52.8px",
+      "gap": "20px",
+      "weight": "400"
+    },
+    "link": {
+      "weight": "800",
+      "gap": "8px"
+    }
+  },
+  {
+    "route": "kontakty",
+    "width": 390,
+    "step": null,
+    "link": {
+      "weight": "650",
+      "gap": "12px"
+    }
+  }
+]

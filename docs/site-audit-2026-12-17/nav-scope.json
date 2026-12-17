@@ -1,0 +1,21 @@
+{
+  "changedBuildFiles": [
+    "assets/kofemashina-CMYMd7Is.css",
+    "assets/kofemashina-7o1sHxPv.css",
+    "kofemashina/index.html"
+  ],
+  "unaffectedRoutes": [
+    "index.html",
+    "partneram/index.html",
+    "oborudovanie/index.html",
+    "servis/index.html",
+    "kontakty/index.html",
+    "kofemolka/index.html",
+    "filtr-dlya-vody/index.html",
+    "cookies/index.html",
+    "politika-konfidencialnosti/index.html",
+    "soglasie-na-obrabotku-personalnyh-dannyh/index.html",
+    "pravovaya-informatsiya/index.html",
+    "404.html"
+  ]
+}

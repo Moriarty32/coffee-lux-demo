@@ -1,23 +1,8 @@
 /* MSK-Kofemashina.png — loaded exclusively for /kofemashina/. */
-body[data-page="kofemashina"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
-body[data-page="kofemashina"] .site-header{border:0;}
-body[data-page="kofemashina"] .topline .frame{min-height:38px;}
-body[data-page="kofemashina"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
-body[data-page="kofemashina"] .header-main{min-height:94px;}
-body[data-page="kofemashina"] .primary-nav{gap:39px;}
-body[data-page="kofemashina"] .primary-nav a{font-size:16px;}
-body[data-page="kofemashina"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="kofemashina"]{--section:96px;}
 body[data-page="kofemashina"] h2{font-size:52px;font-weight:700;}
 body[data-page="kofemashina"] h3{font-weight:700;}
 body[data-page="kofemashina"] .section-heading p{font-size:18px;}
-body[data-page="kofemashina"] .site-footer{padding-top:68px;}
-body[data-page="kofemashina"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
-body[data-page="kofemashina"] .footer-grid .brand{margin-bottom:18px;}
-body[data-page="kofemashina"] .footer-grid nav{grid-template-columns:1fr;}
-body[data-page="kofemashina"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
-body[data-page="kofemashina"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
-body[data-page="kofemashina"] .footer-legal{margin-top:36px;font-size:13px;}
-body[data-page="kofemashina"] .footer-legal a{font-size:13px;}
 /* Approved product page: existing content, native gallery and independent photographs. */
 .machine-photo,.equipment-photo{display:block;min-width:0;}
 .machine-photo img,.equipment-photo img{width:100%;height:auto;}
@@ -52,7 +37,7 @@ body[data-page="kofemashina"] #purchase h2{font-size:48px;max-width:none;}
 #purchase .steps{margin-top:52px;}
 body[data-page="kofemashina"] :is(#purchase,#preparation) .steps{gap:52px;}
 body[data-page="kofemashina"] #purchase .steps li{border:0;padding:0;}
-body[data-page="kofemashina"] #purchase .steps li::before{font-size:56px;font-weight:400;line-height:1.2;margin-bottom:34px;color:var(--ink);background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
+body[data-page="kofemashina"] #purchase .steps li::before{color:var(--ink);background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
 body[data-page="kofemashina"] .steps h3{font-size:28px;}
 body[data-page="kofemashina"] .steps p{font-size:18px;line-height:1.5;margin-top:20px;}
 body[data-page="kofemashina"] #technology{padding-block:96px 79px;}
@@ -195,7 +180,6 @@ body[data-page="kofemashina"] .faq>.section-heading{position:static;}
 body[data-page="kofemashina"] .faq h2{max-width:none;}
 #faq .machine-photo{margin-top:82px;}
 #faq .machine-photo img{aspect-ratio:1.45;object-fit:contain;}
-body[data-page="kofemashina"] .faq summary{font-size:18px;padding-block:18px;min-height:68px;}
 body[data-page="kofemashina"] #contacts{position:relative;isolation:isolate;min-height:522px;background:#000;padding-block:56px;}
 #contacts>.contact-photo{position:absolute;inset:0;z-index:-1;}
 #contacts>.contact-photo img{width:100%;height:100%;object-fit:cover;}
@@ -207,9 +191,7 @@ body[data-page="kofemashina"] #contacts .display-phone{font-size:38px;font-weigh
 @media(min-width:1800px){.machine-hero{min-height:800px;}}
 @media(min-width:1101px) and (max-width:1366px){.machine-hero h1{font-size:clamp(42px,3.8vw,52px);}.machine-hero .lead{font-size:18px;}.machine-hero .hero-copy{width:43%;}.machine-hero .button,.machine-hero .text-link{font-size:14px;}.machine-hero .actions{gap:18px;}}
 @media(max-width:1200px){
- body[data-page="kofemashina"] .primary-nav{gap:20px;}
  body[data-page="kofemashina"] h2{font-size:42px;}
- body[data-page="kofemashina"] .footer-phone{font-size:22px;}
  #purchase .purchase-glance,#technology .split,.machine-install-intro{gap:48px;}
  body[data-page="kofemashina"] #purchase h2,body[data-page="kofemashina"] #delivery h2,body[data-page="kofemashina"] #payment h2{font-size:42px;}
  #purchase .purchase-glance p{font-size:16px;}
@@ -224,9 +206,7 @@ body[data-page="kofemashina"] #contacts .display-phone{font-size:38px;font-weigh
  #accessories .card-copy .card-price{font-size:25px;}
 }
 @media(max-width:1100px){
- body[data-page="kofemashina"]{--gutter:24px;--section:56px;}
- body[data-page="kofemashina"] .header-main{min-height:72px;gap:12px;}
- body[data-page="kofemashina"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ body[data-page="kofemashina"]{--section:56px;}
  .machine-hero{display:flex;flex-direction:column;min-height:0;padding:0;}
  .machine-hero .breadcrumbs{position:static;order:0;padding-block:14px;font-size:12px;}
  .machine-hero .hero-grid{order:1;padding-block:24px 32px;}
@@ -253,7 +233,6 @@ body[data-page="kofemashina"] #contacts .display-phone{font-size:38px;font-weigh
  #purchase .purchase-glance>div:last-child>.text-link{margin-block:8px 0;}
  body[data-page="kofemashina"] #purchase .steps{grid-template-columns:1fr;gap:32px;margin-top:40px;}
  body[data-page="kofemashina"] #purchase .steps li{display:block;}
- body[data-page="kofemashina"] #purchase .steps li::before{font-size:44px;margin-bottom:20px;}
  body[data-page="kofemashina"] .steps h3{font-size:26px;}
  body[data-page="kofemashina"] .steps p{font-size:16px;margin-top:12px;}
  #technology .split{display:flex;flex-direction:column;gap:32px;}
@@ -319,16 +298,14 @@ body[data-page="kofemashina"] #contacts .display-phone{font-size:38px;font-weigh
  body[data-page="kofemashina"] .faq{display:block;}
  body[data-page="kofemashina"] .faq>.section-heading{margin-bottom:32px;}
  #faq .machine-photo{margin-top:32px;max-width:600px;}
- body[data-page="kofemashina"] .faq summary{font-size:16px;min-height:64px;padding-block:20px;}
  body[data-page="kofemashina"] #contacts{display:flex;flex-direction:column;padding:44px 0 0;min-height:0;}
  #contacts>.contact-photo{position:static;order:1;margin-top:28px;width:100%;}
  #contacts>.contact-photo img{height:auto;}
  body[data-page="kofemashina"] #contacts .contact-band{width:100%;}
  body[data-page="kofemashina"] #contacts h2{font-size:38px;}
  body[data-page="kofemashina"] #contacts .display-phone{font-size:clamp(25px,6.7vw,38px);}
- body[data-page="kofemashina"] .site-footer{padding-top:40px;}
- body[data-page="kofemashina"] .footer-grid{grid-template-columns:1fr;gap:24px;}
- body[data-page="kofemashina"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
 }
 @media(max-width:600px){#gallery .gallery-main img{height:300px;}#gallery .gallery-choices{grid-template-columns:repeat(2,minmax(0,1fr));}#specifications .data-table tr{padding-block:16px;gap:6px;}#specifications .data-table :is(th,td){width:auto;padding:0;font-size:15px;line-height:1.55;}#accessories .product-card{grid-template-columns:42% minmax(0,1fr);gap:18px;}#accessories .card-copy h3{font-size:21px;}#accessories .card-copy p{font-size:14px;}#accessories .oem-visual strong{font-size:38px;}#accessories .oem-visual>span:first-of-type{font-size:10px;}}
-@media(max-width:374px){body[data-page="kofemashina"]{--gutter:20px;}body[data-page="kofemashina"] .header-main{gap:8px;}body[data-page="kofemashina"] .header-main>.button{padding-inline:12px;gap:8px;}.machine-hero h1{font-size:30px;}body[data-page="kofemashina"] .section-nav a{gap:6px;font-size:12px;}}
+/* Two columns keep full section names beside their arrows on narrow phones. */
+@media(max-width:600px){body[data-page="kofemashina"] .section-nav .frame{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:374px){.machine-hero h1{font-size:30px;}body[data-page="kofemashina"] .section-nav a{gap:6px;font-size:12px;}}

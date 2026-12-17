@@ -1,0 +1,6449 @@
+[
+  {
+    "route": "home",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/partners-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          291.03125
+        ],
+        "natural": [
+          390,
+          291
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1939",
+        "heightAttribute": "811",
+        "filePixels": [
+          800,
+          597
+        ],
+        "densityRatio": 1.0256630516482337
+      },
+      {
+        "src": "/coffee-lux-demo/images/panoramas/machine-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          290.0625
+        ],
+        "natural": [
+          390,
+          290
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          800,
+          595
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/panoramas/bundle-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          270.5625
+        ],
+        "natural": [
+          390,
+          270
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          800,
+          555
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/groups-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          233.015625
+        ],
+        "natural": [
+          390,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1622",
+        "heightAttribute": "970",
+        "filePixels": [
+          800,
+          478
+        ],
+        "densityRatio": 1.0256822906189231
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          294,
+          240
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.2244897959183674
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/station-800.webp",
+        "loaded": true,
+        "box": [
+          294,
+          240
+        ],
+        "natural": [
+          390,
+          229
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1637",
+        "heightAttribute": "961",
+        "filePixels": [
+          800,
+          470
+        ],
+        "densityRatio": 1.3605442176870748
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/care-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          371.953125
+        ],
+        "natural": [
+          390,
+          371
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1284",
+        "heightAttribute": "1225",
+        "filePixels": [
+          800,
+          763
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          342,
+          198.828125
+        ],
+        "natural": [
+          390,
+          260
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 2.245614035087719
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/heat-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          198.828125
+        ],
+        "natural": [
+          390,
+          225
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1648",
+        "heightAttribute": "954",
+        "filePixels": [
+          800,
+          463
+        ],
+        "densityRatio": 1.1643222003929274
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/kit-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          198.828125
+        ],
+        "natural": [
+          390,
+          225
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1648",
+        "heightAttribute": "954",
+        "filePixels": [
+          800,
+          463
+        ],
+        "densityRatio": 1.1643222003929274
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          1036,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282051282051281
+      }
+    ]
+  },
+  {
+    "route": "partneram",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/partners-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          291.03125
+        ],
+        "natural": [
+          390,
+          291
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1939",
+        "heightAttribute": "811",
+        "filePixels": [
+          800,
+          597
+        ],
+        "densityRatio": 1.0256630516482337
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/dealers-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          285
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/roasters-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          285
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/rental-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          285
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/service-flats-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          285
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/product-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          228
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.0526315789473684
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-960.webp",
+        "loaded": true,
+        "box": [
+          106,
+          67.9375
+        ],
+        "natural": [
+          389,
+          259
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 4.528301886792453
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          106,
+          67.9375
+        ],
+        "natural": [
+          390,
+          260
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 7.245283018867924
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-960.webp",
+        "loaded": true,
+        "box": [
+          106,
+          67.9375
+        ],
+        "natural": [
+          389,
+          259
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 4.528301886792453
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/region-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          251.546875
+        ],
+        "natural": [
+          390,
+          251
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1983",
+        "heightAttribute": "793",
+        "filePixels": [
+          800,
+          516
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/sketch-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          213.75
+        ],
+        "natural": [
+          351,
+          219
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1586",
+        "heightAttribute": "992",
+        "filePixels": [
+          800,
+          500
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          1036,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282051282051281
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/machine-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          290.0625
+        ],
+        "natural": [
+          390,
+          290
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          800,
+          595
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/extraction-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          162.875
+        ],
+        "natural": [
+          351,
+          167
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1817",
+        "heightAttribute": "866",
+        "filePixels": [
+          800,
+          381
+        ],
+        "densityRatio": 1.1696085955487336
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/milk-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          152.1875
+        ],
+        "natural": [
+          351,
+          156
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1881",
+        "heightAttribute": "836",
+        "filePixels": [
+          800,
+          356
+        ],
+        "densityRatio": 1.1696098562628336
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          300
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.0526315789473684
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/product-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-side-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-rear-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/groups-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-720.webp",
+        "loaded": true,
+        "box": [
+          153,
+          102
+        ],
+        "natural": [
+          171,
+          114
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.3529411764705883
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/kit-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          256.5
+        ],
+        "natural": [
+          351,
+          263
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1448",
+        "heightAttribute": "1086",
+        "filePixels": [
+          800,
+          600
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          228
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.0526315789473684
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-side-720.webp",
+        "loaded": true,
+        "box": [
+          163,
+          108.65625
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.2088006902502157
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-rear-720.webp",
+        "loaded": true,
+        "box": [
+          163,
+          108.65625
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.2088006902502157
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/counter-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          213.75
+        ],
+        "natural": [
+          351,
+          218
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1588",
+        "heightAttribute": "990",
+        "filePixels": [
+          800,
+          499
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          201.171875
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.193009708737864
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/heating-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          201.171875
+        ],
+        "natural": [
+          351,
+          210
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1619",
+        "heightAttribute": "971",
+        "filePixels": [
+          800,
+          480
+        ],
+        "densityRatio": 1.193009708737864
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/packed-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          201.171875
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          800,
+          533
+        ],
+        "densityRatio": 1.32473786407767
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/installation-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          298.6875
+        ],
+        "natural": [
+          351,
+          307
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1341",
+        "heightAttribute": "1173",
+        "filePixels": [
+          800,
+          700
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          143.625,
+          297.15625
+        ],
+        "natural": [
+          175,
+          175
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 2.5065274151436028
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-dark-800.webp",
+        "loaded": true,
+        "box": [
+          143.625,
+          270
+        ],
+        "natural": [
+          351,
+          421
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1145",
+        "heightAttribute": "1374",
+        "filePixels": [
+          800,
+          960
+        ],
+        "densityRatio": 1.7777777777777777
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/care-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          390
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/faq-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          235.859375
+        ],
+        "natural": [
+          351,
+          224
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1568",
+        "heightAttribute": "1003",
+        "filePixels": [
+          800,
+          512
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          390,
+          285
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282051282051281
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/bundle-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          270.5625
+        ],
+        "natural": [
+          390,
+          270
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          800,
+          555
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/station-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          131.53125
+        ],
+        "natural": [
+          351,
+          134
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2025",
+        "heightAttribute": "776",
+        "filePixels": [
+          800,
+          307
+        ],
+        "densityRatio": 1.1670230458541222
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/shipping-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          131.53125
+        ],
+        "natural": [
+          351,
+          134
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2025",
+        "heightAttribute": "776",
+        "filePixels": [
+          800,
+          307
+        ],
+        "densityRatio": 1.1670230458541222
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          294,
+          240
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.2244897959183674
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/station-800.webp",
+        "loaded": true,
+        "box": [
+          294,
+          240
+        ],
+        "natural": [
+          351,
+          206
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1637",
+        "heightAttribute": "961",
+        "filePixels": [
+          800,
+          470
+        ],
+        "densityRatio": 1.3605442176870748
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          143.625,
+          298.796875
+        ],
+        "natural": [
+          175,
+          175
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 2.5065274151436028
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-dark-800.webp",
+        "loaded": true,
+        "box": [
+          143.625,
+          250
+        ],
+        "natural": [
+          351,
+          421
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1145",
+        "heightAttribute": "1374",
+        "filePixels": [
+          800,
+          960
+        ],
+        "densityRatio": 1.92
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          492.46875
+        ],
+        "natural": [
+          351,
+          505
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          800,
+          1152
+        ],
+        "densityRatio": 1.16961736150771
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/installation-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          285
+        ],
+        "natural": [
+          351,
+          307
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1341",
+        "heightAttribute": "1173",
+        "filePixels": [
+          800,
+          700
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          1036,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282051282051281
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/service-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          304.6875
+        ],
+        "natural": [
+          390,
+          304
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1913",
+        "heightAttribute": "822",
+        "filePixels": [
+          800,
+          625
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/manual-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          364.15625
+        ],
+        "natural": [
+          351,
+          327
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1298",
+        "heightAttribute": "1212",
+        "filePixels": [
+          800,
+          747
+        ],
+        "densityRatio": 1.0256586286793101
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          228
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.0526315789473684
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/moscow-960.webp",
+        "loaded": true,
+        "box": [
+          390,
+          584.953125
+        ],
+        "natural": [
+          389,
+          403
+        ],
+        "fit": "cover",
+        "position": "50% 55%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1233",
+        "heightAttribute": "1276",
+        "filePixels": [
+          960,
+          993
+        ],
+        "densityRatio": 0.8487859604134947
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/parts-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          146.765625
+        ],
+        "natural": [
+          351,
+          150
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1919",
+        "heightAttribute": "820",
+        "filePixels": [
+          800,
+          342
+        ],
+        "densityRatio": 1.1651229639092942
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/loan-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          146.765625
+        ],
+        "natural": [
+          351,
+          150
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1919",
+        "heightAttribute": "820",
+        "filePixels": [
+          800,
+          342
+        ],
+        "densityRatio": 1.1651229639092942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-720.webp",
+        "loaded": true,
+        "box": [
+          351,
+          234
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/care-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          342
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/technician-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          256.5
+        ],
+        "natural": [
+          351,
+          263
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1448",
+        "heightAttribute": "1086",
+        "filePixels": [
+          800,
+          600
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          390,
+          285
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282051282051281
+      }
+    ]
+  },
+  {
+    "route": "kontakty",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/contacts/hero-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          273
+        ],
+        "natural": [
+          390,
+          273
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "2120",
+        "heightAttribute": "742",
+        "filePixels": [
+          800,
+          560
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/moscow-960.webp",
+        "loaded": true,
+        "box": [
+          390,
+          403.40625
+        ],
+        "natural": [
+          389,
+          403
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1233",
+        "heightAttribute": "1276",
+        "filePixels": [
+          960,
+          993
+        ],
+        "densityRatio": 1.2307692307692308
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/gauge-736.webp",
+        "loaded": true,
+        "box": [
+          112,
+          155.8125
+        ],
+        "natural": [
+          390,
+          542
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "736",
+        "heightAttribute": "1024",
+        "filePixels": [
+          736,
+          1024
+        ],
+        "densityRatio": 3.2857142857142856
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          286.09375
+        ],
+        "natural": [
+          390,
+          285
+        ],
+        "fit": "contain",
+        "position": "100% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282051282051281
+      }
+    ]
+  },
+  {
+    "route": "kofemolka",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/grinder/hero-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          350.015625
+        ],
+        "natural": [
+          390,
+          350
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1860",
+        "heightAttribute": "845",
+        "filePixels": [
+          800,
+          718
+        ],
+        "densityRatio": 1.0256684969421008
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          285.734375
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 1.25991141247881
+      },
+      {
+        "src": "/coffee-lux-demo/images/grinder/grounds-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          348.0625
+        ],
+        "natural": [
+          351,
+          313
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1327",
+        "heightAttribute": "1185",
+        "filePixels": [
+          800,
+          714
+        ],
+        "densityRatio": 1.0256410256410258
+      },
+      {
+        "src": "/coffee-lux-demo/images/grinder/detail-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          322.546875
+        ],
+        "natural": [
+          351,
+          372
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1217",
+        "heightAttribute": "1293",
+        "filePixels": [
+          800,
+          850
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          342,
+          269.734375
+        ],
+        "natural": [
+          351,
+          351
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 1.3346463534727453
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-160.webp",
+        "loaded": true,
+        "box": [
+          72,
+          72
+        ],
+        "natural": [
+          160,
+          160
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "160",
+        "filePixels": [
+          160,
+          160
+        ],
+        "densityRatio": 1.1111111111111112
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-160.webp",
+        "loaded": true,
+        "box": [
+          72,
+          72
+        ],
+        "natural": [
+          160,
+          160
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "160",
+        "filePixels": [
+          160,
+          160
+        ],
+        "densityRatio": 1.1111111111111112
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/hero-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          281.765625
+        ],
+        "natural": [
+          390,
+          281
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1836",
+        "heightAttribute": "857",
+        "filePixels": [
+          800,
+          578
+        ],
+        "densityRatio": 1.0256751511118505
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          294,
+          202
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.2244897959183674
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          250
+        ],
+        "natural": [
+          351,
+          505
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          800,
+          1152
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          390,
+          285
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282292464180245
+      }
+    ]
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "width": 390,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/filters/hero-mobile-800.webp",
+        "loaded": true,
+        "box": [
+          390,
+          281.28125
+        ],
+        "natural": [
+          390,
+          281
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          800,
+          577
+        ],
+        "densityRatio": 1.0256638151316522
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          310.90625
+        ],
+        "natural": [
+          351,
+          505
+        ],
+        "fit": "cover",
+        "position": "50% 55%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          800,
+          1152
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/filters/hose-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          248.328125
+        ],
+        "natural": [
+          351,
+          254
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1472",
+        "heightAttribute": "1069",
+        "filePixels": [
+          800,
+          581
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/filters/cafe-800.webp",
+        "loaded": true,
+        "box": [
+          342,
+          319.5625
+        ],
+        "natural": [
+          351,
+          328
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1297",
+        "heightAttribute": "1212",
+        "filePixels": [
+          800,
+          748
+        ],
+        "densityRatio": 1.1695906432748537
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          294,
+          172
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.3953488372093024
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-card-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          294,
+          172
+        ],
+        "natural": [
+          351,
+          233
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.3953488372093024
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-mobile-1036.webp",
+        "loaded": true,
+        "box": [
+          390,
+          285.71875
+        ],
+        "natural": [
+          390,
+          285
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1036,
+          759
+        ],
+        "densityRatio": 1.3282292464180245
+      }
+    ]
+  },
+  {
+    "route": "home",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/partners-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          718
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1939",
+        "heightAttribute": "811",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/panoramas/machine-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          718
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/panoramas/bundle-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          718
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/groups-1200.webp",
+        "loaded": true,
+        "box": [
+          813.59375,
+          486.796875
+        ],
+        "natural": [
+          820,
+          491
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1622",
+        "heightAttribute": "970",
+        "filePixels": [
+          1200,
+          718
+        ],
+        "densityRatio": 1.4749375840215095
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          552,
+          290
+        ],
+        "natural": [
+          633,
+          422
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.6551724137931036
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/station-1200.webp",
+        "loaded": true,
+        "box": [
+          552,
+          290
+        ],
+        "natural": [
+          820,
+          481
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1637",
+        "heightAttribute": "961",
+        "filePixels": [
+          1200,
+          704
+        ],
+        "densityRatio": 2.4275862068965517
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/care-1200.webp",
+        "loaded": true,
+        "box": [
+          705.609375,
+          682.9375
+        ],
+        "natural": [
+          820,
+          783
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1284",
+        "heightAttribute": "1225",
+        "filePixels": [
+          1200,
+          1145
+        ],
+        "densityRatio": 1.6765809462798573
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          238.75
+        ],
+        "natural": [
+          936,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.740354615326079
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/heat-1200.webp",
+        "loaded": true,
+        "box": [
+          410.671875,
+          238.75
+        ],
+        "natural": [
+          820,
+          475
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1648",
+        "heightAttribute": "954",
+        "filePixels": [
+          1200,
+          695
+        ],
+        "densityRatio": 2.910994764397906
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/kit-1200.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          238.75
+        ],
+        "natural": [
+          820,
+          475
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1648",
+        "heightAttribute": "954",
+        "filePixels": [
+          1200,
+          695
+        ],
+        "densityRatio": 2.910994764397906
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          2071,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 1.4375
+      }
+    ]
+  },
+  {
+    "route": "partneram",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/partners-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          660
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1939",
+        "heightAttribute": "811",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/dealers-480.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          480,
+          480
+        ],
+        "densityRatio": 1.589403973509934
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/roasters-480.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          480,
+          480
+        ],
+        "densityRatio": 1.589403973509934
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/rental-480.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          480,
+          480
+        ],
+        "densityRatio": 1.589403973509934
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/service-flats-480.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          480,
+          480
+        ],
+        "densityRatio": 1.589403973509934
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/product-960.webp",
+        "loaded": true,
+        "box": [
+          669.75,
+          446.5
+        ],
+        "natural": [
+          748,
+          499
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 1.4333706606942889
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-960.webp",
+        "loaded": true,
+        "box": [
+          215.25,
+          137.96875
+        ],
+        "natural": [
+          935,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 4.45993031358885
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          215.25,
+          137.96875
+        ],
+        "natural": [
+          936,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 7.13588850174216
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-960.webp",
+        "loaded": true,
+        "box": [
+          215.25,
+          137.96875
+        ],
+        "natural": [
+          935,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 4.45993031358885
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/region-1600.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          570
+        ],
+        "natural": [
+          1440,
+          576
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1983",
+        "heightAttribute": "793",
+        "filePixels": [
+          1600,
+          640
+        ],
+        "densityRatio": 1.1111111111111112
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/sketch-800.webp",
+        "loaded": true,
+        "box": [
+          488.71875,
+          305.4375
+        ],
+        "natural": [
+          518,
+          324
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1586",
+        "heightAttribute": "992",
+        "filePixels": [
+          800,
+          500
+        ],
+        "densityRatio": 1.6369333077562505
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          2071,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 1.4375
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/machine-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          672
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/extraction-800.webp",
+        "loaded": true,
+        "box": [
+          688.5625,
+          327.921875
+        ],
+        "natural": [
+          691,
+          329
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1817",
+        "heightAttribute": "866",
+        "filePixels": [
+          800,
+          381
+        ],
+        "densityRatio": 1.1618621051126887
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/milk-800.webp",
+        "loaded": true,
+        "box": [
+          688.5625,
+          306.40625
+        ],
+        "natural": [
+          691,
+          307
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1881",
+        "heightAttribute": "836",
+        "filePixels": [
+          800,
+          356
+        ],
+        "densityRatio": 1.16185619581846
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light.webp",
+        "loaded": true,
+        "box": [
+          1280,
+          580
+        ],
+        "natural": [
+          900,
+          600
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 1.7655172413793103
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/product-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-side-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-rear-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/groups-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-160.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          139,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          160,
+          107
+        ],
+        "densityRatio": 1.1764705882352942
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/kit-800.webp",
+        "loaded": true,
+        "box": [
+          634.390625,
+          475.78125
+        ],
+        "natural": [
+          691,
+          518
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1448",
+        "heightAttribute": "1086",
+        "filePixels": [
+          800,
+          600
+        ],
+        "densityRatio": 1.2610837438423645
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-720.webp",
+        "loaded": true,
+        "box": [
+          448,
+          389.5625
+        ],
+        "natural": [
+          448,
+          298
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.232151451949302
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-side-720.webp",
+        "loaded": true,
+        "box": [
+          448,
+          320
+        ],
+        "natural": [
+          448,
+          298
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.6071428571428572
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-rear-720.webp",
+        "loaded": true,
+        "box": [
+          448,
+          320
+        ],
+        "natural": [
+          448,
+          298
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.6071428571428572
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/counter-800.webp",
+        "loaded": true,
+        "box": [
+          688.5625,
+          430.34375
+        ],
+        "natural": [
+          691,
+          431
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1588",
+        "heightAttribute": "990",
+        "filePixels": [
+          800,
+          499
+        ],
+        "densityRatio": 1.1618407915040392
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-720.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          240
+        ],
+        "natural": [
+          432,
+          288
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.7532912259340994
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/heating-480.webp",
+        "loaded": true,
+        "box": [
+          410.671875,
+          240
+        ],
+        "natural": [
+          432,
+          259
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1619",
+        "heightAttribute": "971",
+        "filePixels": [
+          480,
+          288
+        ],
+        "densityRatio": 1.168816345166077
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/packed-480.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          240
+        ],
+        "natural": [
+          432,
+          288
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          480,
+          320
+        ],
+        "densityRatio": 1.3333333333333333
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/installation-800.webp",
+        "loaded": true,
+        "box": [
+          562.109375,
+          490.921875
+        ],
+        "natural": [
+          691,
+          604
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1341",
+        "heightAttribute": "1173",
+        "filePixels": [
+          800,
+          700
+        ],
+        "densityRatio": 1.4232105628908964
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          259.125,
+          259.125
+        ],
+        "natural": [
+          288,
+          288
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 2.7785817655571634
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-dark-800.webp",
+        "loaded": true,
+        "box": [
+          239.390625,
+          320
+        ],
+        "natural": [
+          691,
+          829
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1145",
+        "heightAttribute": "1374",
+        "filePixels": [
+          800,
+          960
+        ],
+        "densityRatio": 3.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/care-800.webp",
+        "loaded": true,
+        "box": [
+          763.1875,
+          686
+        ],
+        "natural": [
+          691,
+          691
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.0482351977725002
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/faq-480.webp",
+        "loaded": true,
+        "box": [
+          476.796875,
+          328.8125
+        ],
+        "natural": [
+          480,
+          307
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1568",
+        "heightAttribute": "1003",
+        "filePixels": [
+          480,
+          307
+        ],
+        "densityRatio": 1.0067180075372768
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-1440.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          522.390625
+        ],
+        "natural": [
+          1440,
+          528
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1440,
+          528
+        ],
+        "densityRatio": 1.0
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/bundle-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          680.84375
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/station-800.webp",
+        "loaded": true,
+        "box": [
+          628,
+          241.53125
+        ],
+        "natural": [
+          691,
+          265
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2025",
+        "heightAttribute": "776",
+        "filePixels": [
+          800,
+          307
+        ],
+        "densityRatio": 1.2710570578341311
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/shipping-800.webp",
+        "loaded": true,
+        "box": [
+          628,
+          241.53125
+        ],
+        "natural": [
+          691,
+          265
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2025",
+        "heightAttribute": "776",
+        "filePixels": [
+          800,
+          307
+        ],
+        "densityRatio": 1.2710570578341311
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          552,
+          250
+        ],
+        "natural": [
+          633,
+          422
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.92
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/station-800.webp",
+        "loaded": true,
+        "box": [
+          552,
+          250
+        ],
+        "natural": [
+          633,
+          372
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1637",
+        "heightAttribute": "961",
+        "filePixels": [
+          800,
+          470
+        ],
+        "densityRatio": 1.8800000000000001
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          259.125,
+          259.125
+        ],
+        "natural": [
+          288,
+          288
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 2.7785817655571634
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-dark-800.webp",
+        "loaded": true,
+        "box": [
+          239.390625,
+          320
+        ],
+        "natural": [
+          691,
+          829
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1145",
+        "heightAttribute": "1374",
+        "filePixels": [
+          800,
+          960
+        ],
+        "densityRatio": 3.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-800.webp",
+        "loaded": true,
+        "box": [
+          434.296875,
+          631.296875
+        ],
+        "natural": [
+          691,
+          995
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          800,
+          1152
+        ],
+        "densityRatio": 1.8248149889859662
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/installation-800.webp",
+        "loaded": true,
+        "box": [
+          562.109375,
+          468.421875
+        ],
+        "natural": [
+          691,
+          604
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1341",
+        "heightAttribute": "1173",
+        "filePixels": [
+          800,
+          700
+        ],
+        "densityRatio": 1.4232105628908964
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          2071,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 1.4375
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/service-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          620
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1913",
+        "heightAttribute": "822",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 1.101388888888889
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/manual-800.webp",
+        "loaded": true,
+        "box": [
+          688.3125,
+          648
+        ],
+        "natural": [
+          691,
+          645
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1298",
+        "heightAttribute": "1212",
+        "filePixels": [
+          800,
+          747
+        ],
+        "densityRatio": 1.1527777777777777
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-720.webp",
+        "loaded": true,
+        "box": [
+          440,
+          293.328125
+        ],
+        "natural": [
+          440,
+          293
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 1.6363636363636362
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/moscow-1233.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          432
+        ],
+        "natural": [
+          1440,
+          1490
+        ],
+        "fit": "cover",
+        "position": "50% 55%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1233",
+        "heightAttribute": "1276",
+        "filePixels": [
+          1233,
+          1276
+        ],
+        "densityRatio": 0.8562500000000001
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/parts-800.webp",
+        "loaded": true,
+        "box": [
+          628,
+          269.515625
+        ],
+        "natural": [
+          691,
+          295
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1919",
+        "heightAttribute": "820",
+        "filePixels": [
+          800,
+          342
+        ],
+        "densityRatio": 1.268943127137805
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/loan-800.webp",
+        "loaded": true,
+        "box": [
+          628,
+          269.515625
+        ],
+        "natural": [
+          691,
+          295
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1919",
+        "heightAttribute": "820",
+        "filePixels": [
+          800,
+          342
+        ],
+        "densityRatio": 1.268943127137805
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-960.webp",
+        "loaded": true,
+        "box": [
+          684,
+          718
+        ],
+        "natural": [
+          748,
+          499
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 0.8913649025069639
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/care-800.webp",
+        "loaded": true,
+        "box": [
+          446,
+          446
+        ],
+        "natural": [
+          691,
+          691
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.7937219730941705
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/technician-800.webp",
+        "loaded": true,
+        "box": [
+          548,
+          411
+        ],
+        "natural": [
+          691,
+          518
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1448",
+        "heightAttribute": "1086",
+        "filePixels": [
+          800,
+          600
+        ],
+        "densityRatio": 1.4598540145985401
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-1440.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          522
+        ],
+        "natural": [
+          1440,
+          528
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1440,
+          528
+        ],
+        "densityRatio": 1.0
+      }
+    ]
+  },
+  {
+    "route": "kontakty",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/contacts/hero-1440.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          504
+        ],
+        "natural": [
+          1440,
+          504
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "2120",
+        "heightAttribute": "742",
+        "filePixels": [
+          1440,
+          504
+        ],
+        "densityRatio": 1.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/moscow-720.webp",
+        "loaded": true,
+        "box": [
+          720,
+          745.953125
+        ],
+        "natural": [
+          720,
+          745
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1233",
+        "heightAttribute": "1276",
+        "filePixels": [
+          720,
+          745
+        ],
+        "densityRatio": 0.9987222722607403
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/gauge-600.webp",
+        "loaded": true,
+        "box": [
+          392,
+          545.53125
+        ],
+        "natural": [
+          403,
+          561
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "736",
+        "heightAttribute": "1024",
+        "filePixels": [
+          600,
+          835
+        ],
+        "densityRatio": 1.530612244897959
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-1440.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528.046875
+        ],
+        "natural": [
+          1440,
+          528
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1440,
+          528
+        ],
+        "densityRatio": 0.9999112294718154
+      }
+    ]
+  },
+  {
+    "route": "kofemolka",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/grinder/hero-1600.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          658
+        ],
+        "natural": [
+          1440,
+          654
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1860",
+        "heightAttribute": "845",
+        "filePixels": [
+          1600,
+          727
+        ],
+        "densityRatio": 1.1048632218844985
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-1024.webp",
+        "loaded": true,
+        "box": [
+          620,
+          518
+        ],
+        "natural": [
+          748,
+          748
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          1024,
+          1024
+        ],
+        "densityRatio": 1.9768339768339769
+      },
+      {
+        "src": "/coffee-lux-demo/images/grinder/grounds-800.webp",
+        "loaded": true,
+        "box": [
+          696,
+          620
+        ],
+        "natural": [
+          699,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1327",
+        "heightAttribute": "1185",
+        "filePixels": [
+          800,
+          714
+        ],
+        "densityRatio": 1.1494252873563218
+      },
+      {
+        "src": "/coffee-lux-demo/images/grinder/detail-480.webp",
+        "loaded": true,
+        "box": [
+          475,
+          448
+        ],
+        "natural": [
+          475,
+          504
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1217",
+        "heightAttribute": "1293",
+        "filePixels": [
+          480,
+          510
+        ],
+        "densityRatio": 1.0105263157894737
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-1024.webp",
+        "loaded": true,
+        "box": [
+          710,
+          560
+        ],
+        "natural": [
+          900,
+          900
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          1024,
+          1024
+        ],
+        "densityRatio": 1.8285714285714285
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-160.webp",
+        "loaded": true,
+        "box": [
+          80,
+          80
+        ],
+        "natural": [
+          160,
+          160
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "160",
+        "filePixels": [
+          160,
+          160
+        ],
+        "densityRatio": 2.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-160.webp",
+        "loaded": true,
+        "box": [
+          80,
+          80
+        ],
+        "natural": [
+          160,
+          160
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "160",
+        "filePixels": [
+          160,
+          160
+        ],
+        "densityRatio": 2.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/hero-1600.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          576
+        ],
+        "natural": [
+          1440,
+          672
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1836",
+        "heightAttribute": "857",
+        "filePixels": [
+          1600,
+          747
+        ],
+        "densityRatio": 1.1111111111111112
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          253.4375,
+          225
+        ],
+        "natural": [
+          646,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.8409371146732427
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-480.webp",
+        "loaded": true,
+        "box": [
+          301.4375,
+          273
+        ],
+        "natural": [
+          300,
+          431
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          480,
+          691
+        ],
+        "densityRatio": 1.5923698942566866
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-1440.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          1440,
+          528
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1440,
+          528
+        ],
+        "densityRatio": 1.0
+      }
+    ]
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "width": 1440,
+    "dpr": 1,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/filters/hero-1600.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          606.578125
+        ],
+        "natural": [
+          1440,
+          600
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1600,
+          667
+        ],
+        "densityRatio": 1.0996110352644186
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-480.webp",
+        "loaded": true,
+        "box": [
+          435,
+          648
+        ],
+        "natural": [
+          435,
+          626
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          480,
+          691
+        ],
+        "densityRatio": 1.066358024691358
+      },
+      {
+        "src": "/coffee-lux-demo/images/filters/hose-480.webp",
+        "loaded": true,
+        "box": [
+          472,
+          342.71875
+        ],
+        "natural": [
+          471,
+          343
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1472",
+        "heightAttribute": "1069",
+        "filePixels": [
+          480,
+          349
+        ],
+        "densityRatio": 1.0169491525423728
+      },
+      {
+        "src": "/coffee-lux-demo/images/filters/cafe-800.webp",
+        "loaded": true,
+        "box": [
+          610,
+          570
+        ],
+        "natural": [
+          610,
+          570
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1297",
+        "heightAttribute": "1212",
+        "filePixels": [
+          800,
+          748
+        ],
+        "densityRatio": 1.3114754098360657
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          253.4375,
+          253.4375
+        ],
+        "natural": [
+          646,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.8409371146732427
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-card-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          253.4375,
+          253.4375
+        ],
+        "natural": [
+          646,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.8409371146732427
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-1440.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          1440,
+          528
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          1440,
+          528
+        ],
+        "densityRatio": 1.0
+      }
+    ]
+  },
+  {
+    "route": "home",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/partners-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          718
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1939",
+        "heightAttribute": "811",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/panoramas/machine-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          718
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/panoramas/bundle-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          718
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/groups-1622.webp",
+        "loaded": true,
+        "box": [
+          813.59375,
+          486.546875
+        ],
+        "natural": [
+          820,
+          490
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1622",
+        "heightAttribute": "970",
+        "filePixels": [
+          1622,
+          970
+        ],
+        "densityRatio": 0.9968119838678701
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light.webp",
+        "loaded": true,
+        "box": [
+          552,
+          290
+        ],
+        "natural": [
+          633,
+          422
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 1.7655172413793103
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/station-1637.webp",
+        "loaded": true,
+        "box": [
+          552,
+          290
+        ],
+        "natural": [
+          820,
+          481
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1637",
+        "heightAttribute": "961",
+        "filePixels": [
+          1637,
+          961
+        ],
+        "densityRatio": 1.6568965517241379
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/care-1284.webp",
+        "loaded": true,
+        "box": [
+          705.609375,
+          682.9375
+        ],
+        "natural": [
+          820,
+          783
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1284",
+        "heightAttribute": "1225",
+        "filePixels": [
+          1284,
+          1225
+        ],
+        "densityRatio": 0.8968609865470852
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          238.75
+        ],
+        "natural": [
+          936,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 1.8701773076630395
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/heat-1648.webp",
+        "loaded": true,
+        "box": [
+          410.671875,
+          238.75
+        ],
+        "natural": [
+          820,
+          475
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1648",
+        "heightAttribute": "954",
+        "filePixels": [
+          1648,
+          954
+        ],
+        "densityRatio": 1.9979057591623037
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/kit-1648.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          238.75
+        ],
+        "natural": [
+          820,
+          475
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1648",
+        "heightAttribute": "954",
+        "filePixels": [
+          1648,
+          954
+        ],
+        "densityRatio": 1.9979057591623037
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          2071,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.71875
+      }
+    ]
+  },
+  {
+    "route": "partneram",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/partners-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          660
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1939",
+        "heightAttribute": "811",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/dealers-800.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.3245033112582782
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/roasters-800.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.3245033112582782
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/rental-800.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.3245033112582782
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/service-flats-800.webp",
+        "loaded": true,
+        "box": [
+          302,
+          251.65625
+        ],
+        "natural": [
+          331,
+          331
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          800,
+          800
+        ],
+        "densityRatio": 1.3245033112582782
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/product.webp",
+        "loaded": true,
+        "box": [
+          669.75,
+          446.5
+        ],
+        "natural": [
+          748,
+          499
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 1.1466965285554311
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls.webp",
+        "loaded": true,
+        "box": [
+          215.25,
+          137.96875
+        ],
+        "natural": [
+          936,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.56794425087108
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          215.25,
+          137.96875
+        ],
+        "natural": [
+          936,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.56794425087108
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam.webp",
+        "loaded": true,
+        "box": [
+          215.25,
+          137.96875
+        ],
+        "natural": [
+          936,
+          624
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.56794425087108
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/region-1983.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          570
+        ],
+        "natural": [
+          1440,
+          575
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1983",
+        "heightAttribute": "793",
+        "filePixels": [
+          1983,
+          793
+        ],
+        "densityRatio": 0.6885416666666667
+      },
+      {
+        "src": "/coffee-lux-demo/images/partners/sketch-1200.webp",
+        "loaded": true,
+        "box": [
+          488.71875,
+          305.84375
+        ],
+        "natural": [
+          518,
+          324
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1586",
+        "heightAttribute": "992",
+        "filePixels": [
+          1200,
+          751
+        ],
+        "densityRatio": 1.2276999808171878
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          2071,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.71875
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/machine-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          672
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/extraction-1600.webp",
+        "loaded": true,
+        "box": [
+          688.5625,
+          328.34375
+        ],
+        "natural": [
+          691,
+          329
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1817",
+        "heightAttribute": "866",
+        "filePixels": [
+          1600,
+          763
+        ],
+        "densityRatio": 1.161892071952032
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/milk-1600.webp",
+        "loaded": true,
+        "box": [
+          688.5625,
+          305.96875
+        ],
+        "natural": [
+          691,
+          307
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1881",
+        "heightAttribute": "836",
+        "filePixels": [
+          1600,
+          711
+        ],
+        "densityRatio": 1.161883362271474
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light.webp",
+        "loaded": true,
+        "box": [
+          1280,
+          580
+        ],
+        "natural": [
+          900,
+          600
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 0.8827586206896552
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/product-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-side-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-rear-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/groups-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam-720.webp",
+        "loaded": true,
+        "box": [
+          136,
+          96
+        ],
+        "natural": [
+          140,
+          93
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "107",
+        "filePixels": [
+          720,
+          480
+        ],
+        "densityRatio": 2.6470588235294117
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/kit-1448.webp",
+        "loaded": true,
+        "box": [
+          634.390625,
+          475.78125
+        ],
+        "natural": [
+          691,
+          518
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1448",
+        "heightAttribute": "1086",
+        "filePixels": [
+          1448,
+          1086
+        ],
+        "densityRatio": 1.14128078817734
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/controls-960.webp",
+        "loaded": true,
+        "box": [
+          448,
+          389.5625
+        ],
+        "natural": [
+          448,
+          298
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 0.8214343012995348
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-side-960.webp",
+        "loaded": true,
+        "box": [
+          448,
+          320
+        ],
+        "natural": [
+          448,
+          298
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 1.0714285714285714
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-rear-960.webp",
+        "loaded": true,
+        "box": [
+          448,
+          320
+        ],
+        "natural": [
+          448,
+          298
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          960,
+          640
+        ],
+        "densityRatio": 1.0714285714285714
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/counter-1588.webp",
+        "loaded": true,
+        "box": [
+          688.5625,
+          430.34375
+        ],
+        "natural": [
+          691,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1588",
+        "heightAttribute": "990",
+        "filePixels": [
+          1588,
+          990
+        ],
+        "densityRatio": 1.1531269855677588
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          240
+        ],
+        "natural": [
+          432,
+          288
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 1.8701773076630395
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/heating-1200.webp",
+        "loaded": true,
+        "box": [
+          410.671875,
+          240
+        ],
+        "natural": [
+          432,
+          259
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1619",
+        "heightAttribute": "971",
+        "filePixels": [
+          1200,
+          720
+        ],
+        "densityRatio": 1.461020431457596
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/packed-1200.webp",
+        "loaded": true,
+        "box": [
+          410.65625,
+          240
+        ],
+        "natural": [
+          432,
+          288
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1200,
+          800
+        ],
+        "densityRatio": 1.6666666666666667
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/installation-1341.webp",
+        "loaded": true,
+        "box": [
+          562.109375,
+          490.921875
+        ],
+        "natural": [
+          691,
+          604
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1341",
+        "heightAttribute": "1173",
+        "filePixels": [
+          1341,
+          1173
+        ],
+        "densityRatio": 1.1928283530229327
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          259.125,
+          259.125
+        ],
+        "natural": [
+          288,
+          288
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 1.3892908827785817
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-dark-1145.webp",
+        "loaded": true,
+        "box": [
+          239.390625,
+          320
+        ],
+        "natural": [
+          691,
+          829
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1145",
+        "heightAttribute": "1374",
+        "filePixels": [
+          1145,
+          1374
+        ],
+        "densityRatio": 2.146875
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/care-1254.webp",
+        "loaded": true,
+        "box": [
+          763.1875,
+          686
+        ],
+        "natural": [
+          691,
+          691
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          1254,
+          1254
+        ],
+        "densityRatio": 0.821554336254197
+      },
+      {
+        "src": "/coffee-lux-demo/images/machine/faq-1200.webp",
+        "loaded": true,
+        "box": [
+          476.796875,
+          328.8125
+        ],
+        "natural": [
+          480,
+          307
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1568",
+        "heightAttribute": "1003",
+        "filePixels": [
+          1200,
+          768
+        ],
+        "densityRatio": 1.258397509421596
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          522.390625
+        ],
+        "natural": [
+          1440,
+          527
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.7190972222222223
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/bundle-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          680.84375
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/station-1600.webp",
+        "loaded": true,
+        "box": [
+          628,
+          241.53125
+        ],
+        "natural": [
+          691,
+          264
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2025",
+        "heightAttribute": "776",
+        "filePixels": [
+          1600,
+          613
+        ],
+        "densityRatio": 1.2689869323327727
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/shipping-1600.webp",
+        "loaded": true,
+        "box": [
+          628,
+          241.53125
+        ],
+        "natural": [
+          691,
+          264
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2025",
+        "heightAttribute": "776",
+        "filePixels": [
+          1600,
+          613
+        ],
+        "densityRatio": 1.2689869323327727
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light.webp",
+        "loaded": true,
+        "box": [
+          552,
+          250
+        ],
+        "natural": [
+          633,
+          422
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 2.048
+      },
+      {
+        "src": "/coffee-lux-demo/images/home/station-1637.webp",
+        "loaded": true,
+        "box": [
+          552,
+          250
+        ],
+        "natural": [
+          633,
+          371
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1637",
+        "heightAttribute": "961",
+        "filePixels": [
+          1637,
+          961
+        ],
+        "densityRatio": 1.9220000000000002
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-720.webp",
+        "loaded": true,
+        "box": [
+          259.125,
+          259.125
+        ],
+        "natural": [
+          288,
+          288
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          720,
+          720
+        ],
+        "densityRatio": 1.3892908827785817
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-dark-1145.webp",
+        "loaded": true,
+        "box": [
+          239.390625,
+          320
+        ],
+        "natural": [
+          691,
+          829
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1145",
+        "heightAttribute": "1374",
+        "filePixels": [
+          1145,
+          1374
+        ],
+        "densityRatio": 2.146875
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-1045.webp",
+        "loaded": true,
+        "box": [
+          434.296875,
+          631.296875
+        ],
+        "natural": [
+          691,
+          995
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          1045,
+          1505
+        ],
+        "densityRatio": 1.1919906937603644
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/installation-1341.webp",
+        "loaded": true,
+        "box": [
+          562.109375,
+          468.421875
+        ],
+        "natural": [
+          691,
+          604
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1341",
+        "heightAttribute": "1173",
+        "filePixels": [
+          1341,
+          1173
+        ],
+        "densityRatio": 1.1928283530229327
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          2071,
+          759
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.71875
+      }
+    ]
+  },
+  {
+    "route": "servis",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/panoramas/service-compact-1586.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          620
+        ],
+        "natural": [
+          1440,
+          900
+        ],
+        "fit": "cover",
+        "position": "50% 85%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1913",
+        "heightAttribute": "822",
+        "filePixels": [
+          1586,
+          992
+        ],
+        "densityRatio": 0.5506944444444445
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/manual-1298.webp",
+        "loaded": true,
+        "box": [
+          688.3125,
+          648
+        ],
+        "natural": [
+          691,
+          645
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1298",
+        "heightAttribute": "1212",
+        "filePixels": [
+          1298,
+          1212
+        ],
+        "densityRatio": 0.9351851851851851
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/gauge.webp",
+        "loaded": true,
+        "box": [
+          440,
+          293.328125
+        ],
+        "natural": [
+          440,
+          293
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 1.7454545454545456
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/moscow-1233.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          432
+        ],
+        "natural": [
+          1440,
+          1490
+        ],
+        "fit": "cover",
+        "position": "50% 55%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1233",
+        "heightAttribute": "1276",
+        "filePixels": [
+          1233,
+          1276
+        ],
+        "densityRatio": 0.42812500000000003
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/parts-1600.webp",
+        "loaded": true,
+        "box": [
+          628,
+          269.515625
+        ],
+        "natural": [
+          691,
+          295
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1919",
+        "heightAttribute": "820",
+        "filePixels": [
+          1600,
+          684
+        ],
+        "densityRatio": 1.268943127137805
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/loan-1600.webp",
+        "loaded": true,
+        "box": [
+          628,
+          269.515625
+        ],
+        "natural": [
+          691,
+          295
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1919",
+        "heightAttribute": "820",
+        "filePixels": [
+          1600,
+          684
+        ],
+        "densityRatio": 1.268943127137805
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/steam.webp",
+        "loaded": true,
+        "box": [
+          684,
+          718
+        ],
+        "natural": [
+          748,
+          499
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 0.713091922005571
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/care-1254.webp",
+        "loaded": true,
+        "box": [
+          446,
+          446
+        ],
+        "natural": [
+          691,
+          691
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          1254,
+          1254
+        ],
+        "densityRatio": 1.405829596412556
+      },
+      {
+        "src": "/coffee-lux-demo/images/service/technician-1448.webp",
+        "loaded": true,
+        "box": [
+          548,
+          411
+        ],
+        "natural": [
+          691,
+          518
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1448",
+        "heightAttribute": "1086",
+        "filePixels": [
+          1448,
+          1086
+        ],
+        "densityRatio": 1.3211678832116789
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          522
+        ],
+        "natural": [
+          1440,
+          527
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.7190972222222223
+      }
+    ]
+  },
+  {
+    "route": "kontakty",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/contacts/hero-2120.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          504
+        ],
+        "natural": [
+          1440,
+          504
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "2120",
+        "heightAttribute": "742",
+        "filePixels": [
+          2120,
+          742
+        ],
+        "densityRatio": 0.7361111111111112
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/moscow-1233.webp",
+        "loaded": true,
+        "box": [
+          720,
+          745.953125
+        ],
+        "natural": [
+          720,
+          745
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1233",
+        "heightAttribute": "1276",
+        "filePixels": [
+          1233,
+          1276
+        ],
+        "densityRatio": 0.8552816237615467
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/gauge-736.webp",
+        "loaded": true,
+        "box": [
+          392,
+          545.390625
+        ],
+        "natural": [
+          403,
+          560
+        ],
+        "fit": "fill",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "736",
+        "heightAttribute": "1024",
+        "filePixels": [
+          736,
+          1024
+        ],
+        "densityRatio": 0.9387755102040816
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528.046875
+        ],
+        "natural": [
+          1440,
+          527
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.7186861961828673
+      }
+    ]
+  },
+  {
+    "route": "kofemolka",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/grinder/hero-1860.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          658
+        ],
+        "natural": [
+          1440,
+          654
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1860",
+        "heightAttribute": "845",
+        "filePixels": [
+          1860,
+          845
+        ],
+        "densityRatio": 0.64209726443769
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650.webp",
+        "loaded": true,
+        "box": [
+          620,
+          518
+        ],
+        "natural": [
+          748,
+          748
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          1254,
+          1254
+        ],
+        "densityRatio": 1.2104247104247103
+      },
+      {
+        "src": "/coffee-lux-demo/images/grinder/grounds-1327.webp",
+        "loaded": true,
+        "box": [
+          696,
+          620
+        ],
+        "natural": [
+          700,
+          625
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1327",
+        "heightAttribute": "1185",
+        "filePixels": [
+          1327,
+          1185
+        ],
+        "densityRatio": 0.9533045977011494
+      },
+      {
+        "src": "/coffee-lux-demo/images/grinder/detail-1200.webp",
+        "loaded": true,
+        "box": [
+          475,
+          448
+        ],
+        "natural": [
+          475,
+          504
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1217",
+        "heightAttribute": "1293",
+        "filePixels": [
+          1200,
+          1275
+        ],
+        "densityRatio": 1.2631578947368423
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650.webp",
+        "loaded": true,
+        "box": [
+          710,
+          560
+        ],
+        "natural": [
+          900,
+          900
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1254",
+        "heightAttribute": "1254",
+        "filePixels": [
+          1254,
+          1254
+        ],
+        "densityRatio": 1.1196428571428572
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-jx650-160.webp",
+        "loaded": true,
+        "box": [
+          80,
+          80
+        ],
+        "natural": [
+          160,
+          160
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "160",
+        "filePixels": [
+          160,
+          160
+        ],
+        "densityRatio": 1.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-dark-jx650-160.webp",
+        "loaded": true,
+        "box": [
+          80,
+          80
+        ],
+        "natural": [
+          160,
+          160
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "160",
+        "heightAttribute": "160",
+        "filePixels": [
+          160,
+          160
+        ],
+        "densityRatio": 1.0
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/hero-1836.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          576
+        ],
+        "natural": [
+          1440,
+          672
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1836",
+        "heightAttribute": "857",
+        "filePixels": [
+          1836,
+          857
+        ],
+        "densityRatio": 0.6375
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light.webp",
+        "loaded": true,
+        "box": [
+          253.4375,
+          225
+        ],
+        "natural": [
+          646,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.0303329223181255
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-800.webp",
+        "loaded": true,
+        "box": [
+          301.4375,
+          273
+        ],
+        "natural": [
+          300,
+          432
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          800,
+          1152
+        ],
+        "densityRatio": 1.3269749118805723
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          1440,
+          527
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.71875
+      }
+    ]
+  },
+  {
+    "route": "filtr-dlya-vody",
+    "width": 1440,
+    "dpr": 2,
+    "images": [
+      {
+        "src": "/coffee-lux-demo/images/filters/hero-1942.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          606.578125
+        ],
+        "natural": [
+          1440,
+          599
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "high",
+        "widthAttribute": "1942",
+        "heightAttribute": "809",
+        "filePixels": [
+          1942,
+          809
+        ],
+        "densityRatio": 0.6668555678627547
+      },
+      {
+        "src": "/coffee-lux-demo/images/equipment/water-1045.webp",
+        "loaded": true,
+        "box": [
+          435,
+          648
+        ],
+        "natural": [
+          435,
+          626
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1045",
+        "heightAttribute": "1505",
+        "filePixels": [
+          1045,
+          1505
+        ],
+        "densityRatio": 1.1612654320987654
+      },
+      {
+        "src": "/coffee-lux-demo/images/filters/hose-1200.webp",
+        "loaded": true,
+        "box": [
+          472,
+          342.71875
+        ],
+        "natural": [
+          471,
+          342
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1472",
+        "heightAttribute": "1069",
+        "filePixels": [
+          1200,
+          871
+        ],
+        "densityRatio": 1.2707212546731101
+      },
+      {
+        "src": "/coffee-lux-demo/images/filters/cafe-1297.webp",
+        "loaded": true,
+        "box": [
+          610,
+          570
+        ],
+        "natural": [
+          610,
+          570
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "1297",
+        "heightAttribute": "1212",
+        "filePixels": [
+          1297,
+          1212
+        ],
+        "densityRatio": 1.0631147540983605
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/machine-light.webp",
+        "loaded": true,
+        "box": [
+          253.4375,
+          253.4375
+        ],
+        "natural": [
+          646,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.0303329223181255
+      },
+      {
+        "src": "/coffee-lux-demo/images/premium/grinder-card-jx650.webp",
+        "loaded": true,
+        "box": [
+          253.4375,
+          253.4375
+        ],
+        "natural": [
+          646,
+          430
+        ],
+        "fit": "contain",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "low",
+        "widthAttribute": "1536",
+        "heightAttribute": "1024",
+        "filePixels": [
+          1536,
+          1024
+        ],
+        "densityRatio": 3.0303329223181255
+      },
+      {
+        "src": "/coffee-lux-demo/images/contacts/espresso-2071.webp",
+        "loaded": true,
+        "box": [
+          1440,
+          528
+        ],
+        "natural": [
+          1440,
+          527
+        ],
+        "fit": "cover",
+        "position": "50% 50%",
+        "loading": "eager",
+        "priority": "auto",
+        "widthAttribute": "2071",
+        "heightAttribute": "759",
+        "filePixels": [
+          2071,
+          759
+        ],
+        "densityRatio": 0.71875
+      }
+    ]
+  }
+]

@@ -1,0 +1,1228 @@
+{
+  "checks": [
+    {
+      "pass": true,
+      "label": "FAQ  1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens "
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus "
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 7 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 7 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 8 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 8 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 9 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 9 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #conditions @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #equipment @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #support @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #start @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #faq @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens partneram"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus partneram"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 7 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 7 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 8 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 8 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 9 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 9 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 10 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 10 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 11 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 11 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 12 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 12 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 13 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 13 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #purchase @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #technology @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #complect @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #specifications @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #installation @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #faq @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens kofemashina"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus kofemashina"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 7 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 8 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox focus trap kofemashina @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox arrows kofemashina @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox Escape restores focus kofemashina @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens oborudovanie"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus oborudovanie"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 6 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #documents @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #warranty @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #process @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #parts @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #care @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens servis"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus servis"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens kontakty"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus kontakty"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #specifications @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #gallery @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #purchase @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #faq @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens kofemolka"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus kofemolka"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemolka view 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemolka view 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox focus trap kofemolka @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox arrows kofemolka @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox Escape restores focus kofemolka @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 1 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 2 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 3 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 4 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 5 @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #variants @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #specifications @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #capacity @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #purchase @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #faq @ 390"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens filtr-dlya-vody"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus filtr-dlya-vody"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens cookies"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus cookies"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens politika-konfidencialnosti"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus politika-konfidencialnosti"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens soglasie-na-obrabotku-personalnyh-dannyh"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus soglasie-na-obrabotku-personalnyh-dannyh"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens pravovaya-informatsiya"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus pravovaya-informatsiya"
+    },
+    {
+      "pass": true,
+      "label": "Menu opens 404.html"
+    },
+    {
+      "pass": true,
+      "label": "Menu Escape restores focus 404.html"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ  4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close  4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 7 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 7 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 8 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 8 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ partneram 9 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close partneram 9 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #conditions @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #equipment @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #support @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #start @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor partneram #faq @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 7 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 7 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 8 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 8 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 9 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 9 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 10 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 10 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 11 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 11 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 12 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 12 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemashina 13 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemashina 13 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #purchase @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #technology @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #complect @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #specifications @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #installation @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemashina #faq @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 7 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemashina view 8 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox focus trap kofemashina @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox arrows kofemashina @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox Escape restores focus kofemashina @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ oborudovanie 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close oborudovanie 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ servis 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close servis 6 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #documents @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #warranty @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #process @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #parts @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor servis #care @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ kofemolka 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close kofemolka 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #specifications @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #gallery @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #purchase @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor kofemolka #faq @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemolka view 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Gallery kofemolka view 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox focus trap kofemolka @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox arrows kofemolka @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Lightbox Escape restores focus kofemolka @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 1 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 2 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 3 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 4 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ filtr-dlya-vody 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "FAQ close filtr-dlya-vody 5 @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #variants @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #specifications @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #capacity @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #purchase @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Anchor filtr-dlya-vody #faq @ 1440"
+    },
+    {
+      "pass": true,
+      "label": "Clipboard exact text and leading zeros"
+    },
+    {
+      "pass": true,
+      "label": "Paste into a clean field"
+    },
+    {
+      "pass": true,
+      "label": "Clipboard denied displays failure"
+    },
+    {
+      "pass": true,
+      "label": "Document documents/msk-specifications.pdf",
+      "detail": {
+        "status": 200,
+        "type": "application/pdf"
+      }
+    },
+    {
+      "pass": true,
+      "label": "Document documents/kofe-lux-company-card.txt",
+      "detail": {
+        "status": 200,
+        "type": "text/plain"
+      }
+    },
+    {
+      "pass": true,
+      "label": "Service CTAs use service number"
+    },
+    {
+      "pass": true,
+      "label": "Map queries match office and warehouse"
+    },
+    {
+      "pass": true,
+      "label": "Nested 404 keeps project base"
+    },
+    {
+      "pass": true,
+      "label": "404 recovery uses current preview"
+    },
+    {
+      "pass": true,
+      "label": "Direct nested route and reload"
+    },
+    {
+      "pass": true,
+      "label": "Back returns to homepage"
+    },
+    {
+      "pass": true,
+      "label": "No-JS FAQ and gallery file links"
+    }
+  ]
+}

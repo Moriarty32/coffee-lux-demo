@@ -1,0 +1,9 @@
+﻿Браузер,Набор,Проверок,Пройдено,Статус,Команда,Доказательство
+chromium,site-browser,470,470,Пройдено,npm run check:browser,evidence/site-browser-chromium.json
+chromium,site-interactions,304,304,Пройдено,npm run check:browser,evidence/site-interactions-chromium.json
+chromium,site-carousel,10,10,Пройдено,npm run check:browser,evidence/site-carousel-chromium.json
+chromium,site-resilience,60,60,Пройдено,npm run check:browser,evidence/site-resilience-chromium.json
+firefox,site-browser,470,470,Пройдено,MSK_BROWSER=firefox npm run check:browser,evidence/site-browser-firefox.json
+firefox,site-interactions,304,304,Пройдено,MSK_BROWSER=firefox npm run check:browser,evidence/site-interactions-firefox.json
+firefox,site-carousel,10,10,Пройдено,MSK_BROWSER=firefox npm run check:browser,evidence/site-carousel-firefox.json
+firefox,site-resilience,60,60,Пройдено,MSK_BROWSER=firefox npm run check:browser,evidence/site-resilience-firefox.json

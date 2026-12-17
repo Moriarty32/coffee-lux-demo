@@ -1,23 +1,8 @@
 /* MSK-Oborudovanie.png — loaded exclusively for /oborudovanie/. */
-body[data-page="oborudovanie"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
-body[data-page="oborudovanie"] .site-header{border:0;}
-body[data-page="oborudovanie"] .topline .frame{min-height:38px;}
-body[data-page="oborudovanie"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
-body[data-page="oborudovanie"] .header-main{min-height:94px;}
-body[data-page="oborudovanie"] .primary-nav{gap:39px;}
-body[data-page="oborudovanie"] .primary-nav a{font-size:16px;}
-body[data-page="oborudovanie"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="oborudovanie"]{--section:96px;}
 body[data-page="oborudovanie"] h2{font-size:52px;font-weight:700;}
 body[data-page="oborudovanie"] h3{font-weight:700;}
 body[data-page="oborudovanie"] .section-heading p{font-size:18px;}
-body[data-page="oborudovanie"] .site-footer{padding-top:68px;}
-body[data-page="oborudovanie"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
-body[data-page="oborudovanie"] .footer-grid .brand{margin-bottom:18px;}
-body[data-page="oborudovanie"] .footer-grid nav{grid-template-columns:1fr;}
-body[data-page="oborudovanie"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
-body[data-page="oborudovanie"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
-body[data-page="oborudovanie"] .footer-legal{margin-top:36px;font-size:13px;}
-body[data-page="oborudovanie"] .footer-legal a{font-size:13px;}
 /* Only /oborudovanie/: approved MSK-Oborudovanie.png. */
 .equipment-photo{display:block;min-width:0;}
 .equipment-photo img{width:100%;height:auto;}
@@ -44,7 +29,7 @@ body[data-page="oborudovanie"] .bundle-items>div{padding-block:22px;border-botto
 body[data-page="oborudovanie"] .bundle-items>div:last-child{border-bottom:0;}
 body[data-page="oborudovanie"] .bundle-items dt{display:flex;align-items:center;gap:24px;font-size:18px;font-weight:400;}
 .bundle-item-icon{display:inline-flex;flex:none;}
-body[data-page="oborudovanie"] .bundle-items dd{font-size:23px;font-weight:700;white-space:nowrap;}
+body[data-page="oborudovanie"] .bundle-items dd{font-size:23px;font-weight:700;}
 body[data-page="oborudovanie"] .bundle-content>.note{margin-top:18px;}
 body[data-page="oborudovanie"] .bundle-terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:72px;}
 body[data-page="oborudovanie"] .bundle-terms>div{border:0;padding:0;}
@@ -109,7 +94,7 @@ body[data-page="oborudovanie"] #delivery h2{font-size:44px;max-width:18ch;}
 body[data-page="oborudovanie"] #order .section-heading{margin-bottom:64px;}
 #order .steps{gap:52px;}
 #order .steps li{border:0;padding:0;}
-#order .steps li::before{font-size:56px;font-weight:400;line-height:1.2;margin-bottom:36px;background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
+#order .steps li::before{background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
 #order .steps h3{font-size:28px;}
 #order .steps p{font-size:18px;line-height:1.5;margin-top:20px;}
 #order .note{border-top:1px solid var(--line);padding-top:28px;margin-top:48px;display:inline-block;max-width:70%;}
@@ -118,7 +103,6 @@ body[data-page="oborudovanie"] #faq{background:var(--soft);}
 body[data-page="oborudovanie"] .faq{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:0 72px;}
 body[data-page="oborudovanie"] .faq>.section-heading{position:static;}
 body[data-page="oborudovanie"] .faq h2{max-width:13ch;}
-body[data-page="oborudovanie"] .faq summary{font-size:18px;padding-block:22px;}
 body[data-page="oborudovanie"] #contacts{position:relative;isolation:isolate;min-height:528px;background:#000;padding-block:64px;}
 .equipment-contact-photo{position:absolute;inset:0;z-index:-1;}
 .equipment-contact-photo img{width:100%;height:100%;object-fit:cover;}
@@ -128,11 +112,9 @@ body[data-page="oborudovanie"] #contacts h2{font-size:52px;max-width:20ch;text-w
 body[data-page="oborudovanie"] #contacts .section-heading p{color:#ddd;}
 body[data-page="oborudovanie"] .display-phone{font-size:40px;font-weight:700;}
 @media(min-width:1800px){.equipment-hero{min-height:800px;}}
-@media(max-width:1200px){body[data-page="oborudovanie"] .primary-nav{gap:20px;}body[data-page="oborudovanie"] h2{font-size:42px;}.equipment-hero h1{font-size:46px;}.equipment-hero .hero-copy{width:43%;}.equipment-hero .lead{font-size:18px;}body[data-page="oborudovanie"] #variants>.frame{gap:36px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);}body[data-page="oborudovanie"] #delivery>.frame{gap:0 48px;}body[data-page="oborudovanie"] .footer-phone{font-size:22px;}}
+@media(max-width:1200px){body[data-page="oborudovanie"] h2{font-size:42px;}.equipment-hero h1{font-size:46px;}.equipment-hero .hero-copy{width:43%;}.equipment-hero .lead{font-size:18px;}body[data-page="oborudovanie"] #variants>.frame{gap:36px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);}body[data-page="oborudovanie"] #delivery>.frame{gap:0 48px;}}
 @media(max-width:1100px){
- body[data-page="oborudovanie"]{--gutter:24px;--section:56px;}
- body[data-page="oborudovanie"] .header-main{min-height:72px;gap:12px;}
- body[data-page="oborudovanie"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ body[data-page="oborudovanie"]{--section:56px;}
  .equipment-hero{display:flex;flex-direction:column;padding:0;min-height:0;}
  .equipment-hero .breadcrumbs{position:static;order:0;padding-block:14px;font-size:12px;}
  .equipment-hero .hero-grid{order:1;padding-block:24px 32px;}
@@ -179,25 +161,20 @@ body[data-page="oborudovanie"] .display-phone{font-size:40px;font-weight:700;}
  body[data-page="oborudovanie"] #order .section-heading{margin-bottom:36px;}
  #order .steps{grid-template-columns:1fr;gap:32px;}
  #order .steps li{display:block;}
- #order .steps li::before{font-size:44px;margin-bottom:20px;}
  #order .steps p{font-size:16px;margin-top:12px;}
  #order .note{max-width:none;display:block;margin-top:30px;}
  #order>.frame>.text-link{margin:18px 0 0;}
  body[data-page="oborudovanie"] .faq{display:block;}
  body[data-page="oborudovanie"] .faq>.section-heading{margin-bottom:32px;}
- body[data-page="oborudovanie"] .faq summary{font-size:16px;padding-block:20px;}
  body[data-page="oborudovanie"] #contacts{display:flex;flex-direction:column;padding:44px 0 0;min-height:0;}
  .equipment-contact-photo{position:static;order:1;width:100%;margin-top:28px;}
  .equipment-contact-photo img{height:auto;}
  body[data-page="oborudovanie"] #contacts .contact-band{width:100%;}
  body[data-page="oborudovanie"] #contacts h2{font-size:38px;}
  body[data-page="oborudovanie"] .display-phone{font-size:clamp(25px,7.2vw,38px);}
- body[data-page="oborudovanie"] .site-footer{padding-top:40px;}
- body[data-page="oborudovanie"] .footer-grid{grid-template-columns:1fr;gap:24px;}
- body[data-page="oborudovanie"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
 }
 @media(max-width:600px){body[data-page="oborudovanie"] .bundle-terms{grid-template-columns:1fr;gap:36px;}body[data-page="oborudovanie"] .oem-options{grid-template-columns:1fr;}body[data-page="oborudovanie"] .bundle-items dt{gap:10px;font-size:14px;}body[data-page="oborudovanie"] .bundle-items dd{font-size:18px;}#categories .product-card{grid-template-columns:42% minmax(0,1fr);gap:18px;}#categories .card-copy h3{font-size:21px;}#categories .card-copy p{font-size:14px;}#categories .oem-visual strong{font-size:38px;}#categories .oem-visual>span:first-of-type{font-size:10px;}}
-@media(max-width:374px){body[data-page="oborudovanie"]{--gutter:20px;}body[data-page="oborudovanie"] .header-main{gap:8px;}body[data-page="oborudovanie"] .header-main>.button{padding-inline:12px;gap:8px;}.bundle-item-icon{display:none;}}
+@media(max-width:374px){.bundle-item-icon{display:none;}}
 #delivery .delivery-rows>div{display:block;}
 #delivery .delivery-rows p{margin-top:16px;}
 #categories .card-media>picture>img{object-fit:contain;aspect-ratio:auto;}

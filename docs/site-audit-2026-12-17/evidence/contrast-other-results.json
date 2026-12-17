@@ -1,0 +1,142 @@
+[
+  {
+    "route": "kofemashina",
+    "viewport": 1440,
+    "width": 239.390625,
+    "height": 320,
+    "labels": [
+      {
+        "text": "Водоподготовка",
+        "x": 72.515625,
+        "y": 22,
+        "width": 94.34375,
+        "height": 19.796875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "OEM",
+        "x": 64,
+        "y": 41.796875,
+        "width": 111.375,
+        "height": 64.796875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "150 / 300",
+        "x": 79.921875,
+        "y": 265.953125,
+        "width": 79.53125,
+        "height": 28.046875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 1.2773472860254838
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "viewport": 1440,
+    "width": 239.390625,
+    "height": 320,
+    "labels": [
+      {
+        "text": "Водоподготовка",
+        "x": 72.515625,
+        "y": 22,
+        "width": 94.34375,
+        "height": 19.796875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "OEM",
+        "x": 64,
+        "y": 41.796875,
+        "width": 111.375,
+        "height": 64.796875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "150 / 300",
+        "x": 79.921875,
+        "y": 265.953125,
+        "width": 79.53125,
+        "height": 28.046875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 1.2773472860254838
+      }
+    ]
+  },
+  {
+    "route": "kofemashina",
+    "viewport": 390,
+    "width": 143.625,
+    "height": 270,
+    "labels": [
+      {
+        "text": "Водоподготовка",
+        "x": 32.5,
+        "y": 22,
+        "width": 78.625,
+        "height": 16.5,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "OEM",
+        "x": 32.609375,
+        "y": 38.5,
+        "width": 78.390625,
+        "height": 45.59375,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "150 / 300",
+        "x": 32.046875,
+        "y": 215.953125,
+        "width": 79.53125,
+        "height": 28.046875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 2.4777513695094853
+      }
+    ]
+  },
+  {
+    "route": "oborudovanie",
+    "viewport": 390,
+    "width": 143.625,
+    "height": 250,
+    "labels": [
+      {
+        "text": "Водоподготовка",
+        "x": 32.5,
+        "y": 22,
+        "width": 78.625,
+        "height": 16.5,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "OEM",
+        "x": 32.609375,
+        "y": 38.5,
+        "width": 78.390625,
+        "height": 45.59375,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 21.0
+      },
+      {
+        "text": "150 / 300",
+        "x": 32.046875,
+        "y": 195.953125,
+        "width": 79.53125,
+        "height": 28.046875,
+        "color": "rgb(255, 255, 255)",
+        "minContrastWhite": 1.992910752477107
+      }
+    ]
+  }
+]

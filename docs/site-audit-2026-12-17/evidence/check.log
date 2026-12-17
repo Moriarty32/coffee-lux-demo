@@ -1,0 +1,5 @@
+npm notice run coffee-lux@1.0.0 check
+npm notice run node scripts/check-site.mjs
+13 pages verified: links, assets, anchors, titles, canonical, Open Graph, Schema.org and demo constraints.
+Partner-first journeys, service routing, accessory offers and document release gates verified.
+404 runtime assets, 46 FAQ answers, gallery, specification groups, company card and document signatures verified.

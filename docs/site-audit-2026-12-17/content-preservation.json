@@ -1,0 +1,145 @@
+{
+  "404.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "cookies/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "filtr-dlya-vody/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "kofemashina/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "kofemolka/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "kontakty/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "oborudovanie/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "partneram/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "politika-konfidencialnosti/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "pravovaya-informatsiya/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "servis/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  },
+  "soglasie-na-obrabotku-personalnyh-dannyh/index.html": {
+    "headings": true,
+    "paragraphs": true,
+    "lists": true,
+    "tables": true,
+    "faq": true,
+    "meta": true,
+    "ids": true,
+    "files": true,
+    "resolvedLinks": true
+  }
+}

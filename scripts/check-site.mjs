@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import { access, readFile, readdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { labels, phone, site, purchase, money, serviceContact } from './premium-shell.mjs';
+import { labels, phone, site, purchase, money, serviceContact, company } from './premium-shell.mjs';
 
 const root = resolve(process.argv[2] || 'dist');
-const pages = Object.keys(labels).map(route => join(route, 'index.html'));
+const pages = [...Object.keys(labels).map(route => join(route, 'index.html')), '404.html'];
 const publicRoot = 'https://moriarty32.github.io/coffee-lux-demo/';
 const titles = new Set();
 const descriptions = new Set();
@@ -19,10 +19,12 @@ for (const page of pages) {
     assert.doesNotMatch(html, /Классика/iu, 'в названии оборудования используется только МСК');
     assert.match(html, /content="noindex, nofollow"/);
     assert.ok(html.includes('Приём звонков: 12:00–20:00 МСК'));
+    const topline = html.match(/<div class="topline">([\s\S]*?)<\/div><\/div>/)?.[1] || '';
+    assert.equal((topline.match(/<svg\b/g) || []).length, 2, 'единые иконки телефона и часов в шапке');
     assert.doesNotMatch(html, /дистриб|200(?:&nbsp;|\s)*000|proizvodstvo|<form\b|<input\b|feedback-modal|[Пп]одключение оборудования/iu);
     assert.ok(html.includes('aria-label="Правовые документы"'));
     const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
-    const expected = new URL(dirname(page) === '.' ? './' : dirname(page) + '/', publicRoot).href;
+    const expected = new URL(page === '404.html' ? page : dirname(page) === '.' ? './' : dirname(page) + '/', publicRoot).href;
     assert.equal(canonical, expected);
     assert.ok(html.includes('property="og:url" content="' + expected + '"'));
     const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
@@ -36,6 +38,10 @@ for (const page of pages) {
     titles.add(title);
     descriptions.add(description);
 
+    for (const [tag] of html.matchAll(/<(?:script|link)\b[^>]*>/g)) {
+      if (tag.includes('<script') || tag.includes('rel="stylesheet"')) assert.doesNotMatch(tag, /(?:src|href)="https?:/i, 'runtime assets must be built locally');
+    }
+    if (page === '404.html') assert.ok(html.includes('<base href="' + new URL(publicRoot).pathname + '">'), 'nested 404 needs the project base path');
     const resources = html.matchAll(/<(?:a|img|script|link|source)\b[^>]*>/g);
     const attributes = [...resources].flatMap(([tag]) => [...tag.matchAll(/\s(href|src|srcset)="([^"]+)"/g)]);
     for (const [, attribute, value] of attributes) {
@@ -113,3 +119,22 @@ assert.equal(grinderGraph['@graph'].find(item=>item['@type']==='Product').offers
 assert.ok((await readFile(join(root,'404.html'),'utf8')).includes('Страница не найдена'));
 assert.ok(!(await readdir(join(root,'documents'))).includes('b100k-coffee-master.pdf'), 'неподтверждённый паспорт фильтра не публикуется');
 console.log('Partner-first journeys, service routing, accessory offers and document release gates verified.');
+
+// Acceptance invariants for the published content and recovery path.
+const faqCounts = {'index.html':4,'partneram/index.html':9,'kofemashina/index.html':13,'oborudovanie/index.html':5,'servis/index.html':6,'kofemolka/index.html':4,'filtr-dlya-vody/index.html':5};
+for (const [file,count] of Object.entries(faqCounts)) {
+  const html = await readFile(join(root,file),'utf8');
+  assert.equal((html.match(/<details name="faq">/g)||[]).length,count,'FAQ count: '+file);
+}
+const specifications = machineHtml.match(/<section[^>]*id="specifications">([\s\S]*?)<\/section>/)[1];
+assert.equal((specifications.match(/<tr>/g)||[]).length,19,'all 19 machine specifications');
+assert.equal((specifications.match(/<h3>/g)||[]).length,4,'four machine specification groups');
+assert.equal((machineHtml.match(/ data-view /g)||[]).length,8,'all eight machine views');
+assert.equal(purchase.included.length,10,'ten included items');
+assert.equal(purchase.documents.length,5,'five handover documents');
+assert.notEqual(site.specifications.totalPowerWatts,site.specifications.heatingElementWatts,'total power and heating element have distinct fields');
+const companyCard = await readFile(join(root,'documents/kofe-lux-company-card.txt'),'utf8');
+for (const key of ['legalName','inn','kpp','ogrn','okpo','director','settlementAccount','correspondentAccount','bik']) assert.ok(companyCard.includes(company[key]),'company card '+key);
+assert.equal(company.bik,'044525411','leading zero of BIK retained');
+assert.ok((await readFile(join(root,'documents/msk-specifications.pdf'))).subarray(0,5).toString()==='%PDF-','specification download is an actual PDF');
+console.log('404 runtime assets, 46 FAQ answers, gallery, specification groups, company card and document signatures verified.');

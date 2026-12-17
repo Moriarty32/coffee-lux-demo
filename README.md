@@ -10,8 +10,35 @@ npm run check
 npm run preview
 ```
 
-Коммерческие страницы создаёт `scripts/generate-pages.mjs`. Общая оболочка и метаданные описаны в `scripts/premium-shell.mjs`, компоненты в `scripts/premium-components.mjs`, содержание в `scripts/premium-product.mjs` и `scripts/premium-business.mjs`. Правовые страницы описаны в `scripts/legal-pages.mjs`. Единая таблица стилей — `premium.css`. Слайдер, галереи, меню и копирование реквизитов реализованы в `premium.js`.
+Коммерческие страницы создаёт `scripts/generate-pages.mjs`. Общая оболочка и метаданные описаны в `scripts/premium-shell.mjs`, компоненты в `scripts/premium-components.mjs`, содержание в `scripts/premium-product.mjs` и `scripts/premium-business.mjs`. Правовые страницы описаны в `scripts/legal-pages.mjs`. Палитра и базовая типографика находятся в `premium.css`, повторяющиеся роли — в `shared.css`, композиции — в отдельных CSS страниц. Слайдер, галереи, меню и копирование реквизитов реализованы в `premium.js`.
 
 Данные о кофемашине и компании находятся в `data/site.json` и `data/contact-page.json`. Изображения собраны в `public/images/premium/`, источники, промпты, варианты и размеры — в `data/premium-media.json`. Реальные фотографии и характеристики кофемолки и фильтра можно подставить в прежние места после согласования. Доступны [карточка компании](public/documents/kofe-lux-company-card.txt) и [сводка характеристик](public/documents/msk-specifications.pdf).
 
 GitHub Pages публикует сборку из `main`. Для Pull Request проверяется сборка и доступен архив `coffee-lux-preview` в GitHub Actions. [Отчёт о редизайне](docs/samsung-premium-redesign.md).
+
+## Проверка и локальный предпросмотр
+
+Общие роли шапки, подвала, кнопок, FAQ, текстовых ссылок и этапов находятся в `shared.css`. Страничные стили отвечают за композицию разделов. Статические HTML нужно менять через генераторы в `scripts/`.
+
+```sh
+npm run build -- --base=./
+npm run check
+npm run preview -- --port 4174
+```
+
+Собранный сайт доступен по `http://localhost:4174/coffee-lux-demo/` и в корне этого сервера. Предпросмотр повторяет путь GitHub Pages; вложенный ошибочный адрес получает оформленную страницу 404 с правильными ссылками и ресурсами.
+
+```sh
+npm run check:browser
+MSK_BROWSER=firefox npm run check:browser
+```
+
+Браузерная проверка использует закреплённый `@playwright/cli@0.1.26` через `npx`, без изменения зависимостей сайта. Требуется установленный Playwright Chromium или Firefox. Скрипт ищет исполняемый файл в стандартном кеше Playwright; иной путь можно указать в `MSK_BROWSER_PATH`. Переменная `MSK_AUDIT_ORIGIN` меняет адрес проверяемого сервера, `MSK_AUDIT_OUTPUT` — папку результатов. По умолчанию используются адрес выше и `output/playwright/regression/`.
+
+Проверки охватывают 13 адресов на 9 ширинах, общие размеры, FAQ, галереи, клавиатуру, слайдер с интервалом 5 секунд и остановкой чтения, реквизиты, файлы и 404. Дополнительно проверяются увеличение текста, пользовательские интервалы, длинный текст, горизонтальная ориентация, отказ изображения и шрифта, повторная загрузка галереи и DPR 2. Звонки и заявки не отправляются. Буфер обмена проверяется непосредственно в Chromium; в Firefox API изолирован тестовой подстановкой. В `output/playwright/` сохраняются JSON, журналы и полноразмерные снимки; папка исключена из Git.
+
+```sh
+npm run check:performance
+```
+
+Замер выполняет три холодных мобильных запуска Lighthouse 13.9.0 для каждого из 13 маршрутов. Требуются Python 3 и Chromium; путь можно задать в `MSK_BROWSER_PATH` или `CHROME_PATH`. `MSK_PERFORMANCE_OUTPUT` меняет папку отчётов. Проверяются медианы LCP ≤ 2,5 с и CLS ≤ 0,1, а также отсутствие обнаруженных Lighthouse ошибок доступности. TBT сохраняется отдельно и не заменяет полевой INP. Отчёт текущего аудита и ограничения: [аудит 17.12.2026](docs/site-audit-2026-12-17.md).

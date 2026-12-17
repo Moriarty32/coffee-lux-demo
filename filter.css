@@ -1,23 +1,8 @@
 /* MSK-Filtry.png — loaded exclusively for /filtr-dlya-vody/. */
-body[data-page="filtr-dlya-vody"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
-body[data-page="filtr-dlya-vody"] .site-header{border:0;}
-body[data-page="filtr-dlya-vody"] .topline .frame{min-height:38px;}
-body[data-page="filtr-dlya-vody"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
-body[data-page="filtr-dlya-vody"] .header-main{min-height:94px;}
-body[data-page="filtr-dlya-vody"] .primary-nav{gap:39px;}
-body[data-page="filtr-dlya-vody"] .primary-nav a{font-size:16px;}
-body[data-page="filtr-dlya-vody"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="filtr-dlya-vody"]{--section:96px;}
 body[data-page="filtr-dlya-vody"] h2{font-size:52px;font-weight:700;}
 body[data-page="filtr-dlya-vody"] h3{font-weight:700;}
 body[data-page="filtr-dlya-vody"] .section-heading p{font-size:18px;}
-body[data-page="filtr-dlya-vody"] .site-footer{padding-top:68px;}
-body[data-page="filtr-dlya-vody"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
-body[data-page="filtr-dlya-vody"] .footer-grid .brand{margin-bottom:18px;}
-body[data-page="filtr-dlya-vody"] .footer-grid nav{grid-template-columns:1fr;}
-body[data-page="filtr-dlya-vody"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
-body[data-page="filtr-dlya-vody"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
-body[data-page="filtr-dlya-vody"] .footer-legal{margin-top:36px;font-size:13px;}
-body[data-page="filtr-dlya-vody"] .footer-legal a{font-size:13px;}
 /* Local photographic layer; the original content, identifiers and links stay intact. */
 .filter-photo{display:block;min-width:0;}
 .filter-photo img{width:100%;height:auto;}
@@ -89,8 +74,6 @@ body[data-page="filtr-dlya-vody"] #faq{padding-block:96px 0;}
 body[data-page="filtr-dlya-vody"] .faq{grid-template-columns:minmax(0,472fr) minmax(0,736fr);gap:0 72px;}
 body[data-page="filtr-dlya-vody"] .faq>.section-heading{position:static;}
 body[data-page="filtr-dlya-vody"] .faq h2{max-width:14ch;}
-body[data-page="filtr-dlya-vody"] .faq .section-heading p{font-size:18px;margin-top:24px;}
-body[data-page="filtr-dlya-vody"] .faq summary{min-height:74px;font-size:16px;padding-block:22px;}
 body[data-page="filtr-dlya-vody"] .faq details p{font-size:16px;}
 .filter-related{padding-block:96px;}
 body[data-page="filtr-dlya-vody"] #faq+.filter-related{padding-top:96px;}
@@ -120,9 +103,7 @@ body[data-page="filtr-dlya-vody"] .display-phone{font-size:40px;font-weight:700;
 @media(min-width:1800px){.filter-hero{min-height:850px;}}
 @media(min-width:1101px) and (max-width:1366px){.filter-hero .hero-copy h1{font-size:50px;}.filter-hero .lead{font-size:18px;}}
 @media(max-width:1200px){
- body[data-page="filtr-dlya-vody"] .primary-nav{gap:20px;}
  body[data-page="filtr-dlya-vody"] h2{font-size:42px;}
- body[data-page="filtr-dlya-vody"] .footer-phone{font-size:22px;}
  .filter-options-layout{gap:40px;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);}
  body[data-page="filtr-dlya-vody"] .oem-options{gap:28px;}
  body[data-page="filtr-dlya-vody"] .oem-option dl>div{font-size:13px;}
@@ -135,9 +116,7 @@ body[data-page="filtr-dlya-vody"] .display-phone{font-size:40px;font-weight:700;
  .filter-related .card-media{padding:16px;}.filter-related .card-copy .card-price{font-size:20px;}
 }
 @media(max-width:1100px){
- body[data-page="filtr-dlya-vody"]{--gutter:24px;--section:56px;}
- body[data-page="filtr-dlya-vody"] .header-main{min-height:72px;gap:12px;}
- body[data-page="filtr-dlya-vody"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ body[data-page="filtr-dlya-vody"]{--section:56px;}
  .filter-hero{display:flex;flex-direction:column;min-height:0;padding:0;}
  .filter-hero .breadcrumbs{position:static;order:0;padding-block:14px;font-size:12px;}
  .filter-hero .hero-grid{order:1;padding-block:24px 32px;}
@@ -177,7 +156,6 @@ body[data-page="filtr-dlya-vody"] .display-phone{font-size:40px;font-weight:700;
  body[data-page="filtr-dlya-vody"] .faq>.section-heading{grid-column:auto;grid-row:auto;margin-bottom:30px;}
  body[data-page="filtr-dlya-vody"] .faq h2{max-width:none;}
  body[data-page="filtr-dlya-vody"] .faq details{grid-column:auto;}
- body[data-page="filtr-dlya-vody"] .faq summary{min-height:68px;font-size:16px;padding-block:20px;}
  .filter-related{padding-block:56px;}.filter-related .section-heading{margin-bottom:32px;}
  body[data-page="filtr-dlya-vody"] #faq+.filter-related{padding-top:56px;}
  .filter-related .cards{gap:20px;}.filter-related .product-card{grid-template-columns:minmax(0,44fr) minmax(0,56fr);min-height:300px;}
@@ -189,10 +167,6 @@ body[data-page="filtr-dlya-vody"] .display-phone{font-size:40px;font-weight:700;
  .filter-contact .section-heading p{font-size:17px;max-width:46ch;}
  .filter-contact>.contact-photo{order:2;position:static;z-index:auto;width:100%;}
  .filter-contact>.contact-photo img{height:auto;object-fit:contain;}
- body[data-page="filtr-dlya-vody"] .site-footer{padding-top:40px;}
- body[data-page="filtr-dlya-vody"] .footer-grid{grid-template-columns:1fr;gap:24px;}
- body[data-page="filtr-dlya-vody"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
- body[data-page="filtr-dlya-vody"] .footer-legal{margin-top:32px;}
 }
 @media(max-width:800px){
  .filter-related .cards{grid-template-columns:1fr;}
@@ -231,9 +205,6 @@ body[data-page="filtr-dlya-vody"] .display-phone{font-size:40px;font-weight:700;
  body[data-page="filtr-dlya-vody"] .display-phone{font-size:clamp(28px,8vw,40px);}
 }
 @media(max-width:374px){
- body[data-page="filtr-dlya-vody"]{--gutter:20px;}
- body[data-page="filtr-dlya-vody"] .header-main{gap:8px;}
- body[data-page="filtr-dlya-vody"] .header-main>.button{padding-inline:12px;gap:8px;}
  body[data-page="filtr-dlya-vody"] h2{font-size:34px;}
  .filter-related .product-card{grid-template-columns:minmax(0,1fr);}
  .filter-related .card-media{height:220px;padding:24px;}

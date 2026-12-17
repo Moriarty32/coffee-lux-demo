@@ -1,12 +1,5 @@
 /* MSK-Partneram.png — loaded exclusively for /partneram/. */
-body[data-page="partneram"]{--max:1280px;--gutter:clamp(20px,5.5556vw,80px);--section:96px;}
-body[data-page="partneram"] .site-header{border:0;}
-body[data-page="partneram"] .topline .frame{min-height:38px;}
-body[data-page="partneram"] .topline :is(a,span){display:inline-flex;align-items:center;gap:12px;}
-body[data-page="partneram"] .header-main{min-height:94px;}
-body[data-page="partneram"] .primary-nav{gap:39px;}
-body[data-page="partneram"] .primary-nav a{font-size:16px;}
-body[data-page="partneram"] .button{min-height:54px;padding:14px 25px;font-size:16px;font-weight:700;}
+body[data-page="partneram"]{--section:96px;}
 body[data-page="partneram"] h2{font-size:52px;font-weight:700;}
 body[data-page="partneram"] h3{font-weight:700;}
 body[data-page="partneram"] .section-heading p{font-size:18px;}
@@ -81,16 +74,14 @@ body[data-page="partneram"] #start{background:white;}
 body[data-page="partneram"] #start .section-heading{margin-bottom:64px;}
 body[data-page="partneram"] #start .steps{gap:52px;}
 body[data-page="partneram"] #start .steps li{border:0;padding:0;}
-body[data-page="partneram"] #start .steps li::before{font-size:56px;font-weight:400;line-height:1.2;margin-bottom:36px;background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
+body[data-page="partneram"] #start .steps li::before{background:linear-gradient(#bcbcc2,#bcbcc2) right center/calc(100% - 95px) 1px no-repeat;}
 body[data-page="partneram"] #start .steps h3{font-size:28px;}
 body[data-page="partneram"] #start .steps p{font-size:18px;line-height:1.5;margin-top:20px;}
 body[data-page="partneram"] #faq{background:var(--soft);}
 body[data-page="partneram"] .faq{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:0 88px;}
 body[data-page="partneram"] .faq>.section-heading{position:static;}
 body[data-page="partneram"] .faq h2{max-width:13ch;}
-body[data-page="partneram"] .faq .section-heading p{font-size:16px;}
 .faq .partner-photo--sketch{margin-top:120px;}
-body[data-page="partneram"] .faq summary{font-size:18px;padding-block:22px;}
 body[data-page="partneram"] #contacts{position:relative;isolation:isolate;min-height:528px;background:#000;padding-block:64px;}
 .partner-contact-photo{position:absolute;inset:0;z-index:-1;}
 .partner-contact-photo img{width:100%;height:100%;object-fit:cover;}
@@ -99,30 +90,18 @@ body[data-page="partneram"] #contacts .contact-band>div:last-child{border:0;padd
 body[data-page="partneram"] #contacts h2{font-size:52px;max-width:20ch;text-wrap:initial;}
 body[data-page="partneram"] #contacts .section-heading p{color:#ddd;}
 body[data-page="partneram"] .display-phone{font-size:40px;font-weight:700;}
-body[data-page="partneram"] .site-footer{padding-top:68px;}
-body[data-page="partneram"] .footer-grid{grid-template-columns:1.38fr .85fr 1.1fr;gap:48px;}
-body[data-page="partneram"] .footer-grid .brand{margin-bottom:18px;}
-body[data-page="partneram"] .footer-grid nav{grid-template-columns:1fr;}
-body[data-page="partneram"] .footer-grid nav a{min-height:38px;font-size:16px;font-weight:400;}
-body[data-page="partneram"] .footer-phone{font-size:28px;letter-spacing:-.025em;white-space:nowrap;}
-body[data-page="partneram"] .footer-legal{margin-top:36px;font-size:13px;}
-body[data-page="partneram"] .footer-legal a{font-size:13px;}
 @media(min-width:1800px){.partner-hero{min-height:780px;}}
 @media(max-width:1200px){
- body[data-page="partneram"] .primary-nav{gap:20px;}
  .partner-hero h1{font-size:46px;}.partner-hero .lead{font-size:19px;}
  body[data-page="partneram"] h2{font-size:42px;}
  body[data-page="partneram"] .audience-list h3{font-size:21px;}
  body[data-page="partneram"] .audience-list p{font-size:16px;}
  body[data-page="partneram"] #equipment .split{gap:48px;}
  body[data-page="partneram"] #equipment .split-copy h2{font-size:42px;}
- body[data-page="partneram"] .footer-phone{font-size:22px;}
  body[data-page="partneram"] #service-partners .data-layout{width:46%;}
 }
 @media(max-width:1100px){
- body[data-page="partneram"]{--gutter:24px;--section:56px;}
- body[data-page="partneram"] .header-main{min-height:72px;gap:12px;}
- body[data-page="partneram"] .button{min-height:48px;padding:12px 20px;font-size:14px;}
+ body[data-page="partneram"]{--section:56px;}
  .partner-hero{display:flex;flex-direction:column;padding:0;min-height:0;}
  .partner-hero .breadcrumbs{position:static;order:0;padding-block:14px;font-size:12px;}
  .partner-hero .hero-grid{order:1;padding-block:24px 32px;}
@@ -166,24 +145,18 @@ body[data-page="partneram"] .footer-legal a{font-size:13px;}
  body[data-page="partneram"] #start .section-heading{margin-bottom:36px;}
  body[data-page="partneram"] #start .steps{grid-template-columns:1fr;gap:32px;}
  body[data-page="partneram"] #start .steps li{display:block;}
- body[data-page="partneram"] #start .steps li::before{font-size:44px;margin-bottom:20px;}
  body[data-page="partneram"] #start .steps p{font-size:16px;margin-top:12px;}
  body[data-page="partneram"] .faq{display:block;}
  body[data-page="partneram"] .faq>.section-heading{margin-bottom:32px;}
  .faq .partner-photo--sketch{margin-top:28px;max-width:480px;}
- body[data-page="partneram"] .faq summary{font-size:16px;padding-block:20px;}
  body[data-page="partneram"] #contacts{display:flex;flex-direction:column;padding:44px 0 0;min-height:0;}
  .partner-contact-photo{position:static;order:1;width:100%;margin-top:28px;}
  .partner-contact-photo img{height:auto;}
  body[data-page="partneram"] #contacts .contact-band{width:100%;}
  body[data-page="partneram"] #contacts h2{font-size:38px;}
  body[data-page="partneram"] .display-phone{font-size:clamp(25px,7.2vw,38px);}
- body[data-page="partneram"] .site-footer{padding-top:40px;}
- body[data-page="partneram"] .footer-grid{grid-template-columns:1fr;gap:24px;}
- body[data-page="partneram"] .footer-grid nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;}
 }
 @media(max-width:600px){body[data-page="partneram"] .audience-list{grid-template-columns:1fr;}body[data-page="partneram"] .audience-list p{max-width:36ch;}.audience-list .partner-photo img{aspect-ratio:1.2;object-fit:cover;}body[data-page="partneram"] .partner-terms .data-table tr{display:block;padding:14px 0;}body[data-page="partneram"] .partner-terms .data-table :is(th,td){display:block;width:auto;padding:0;}body[data-page="partneram"] .partner-terms .data-table td{margin-top:8px;}}
-@media(max-width:374px){body[data-page="partneram"]{--gutter:20px;}body[data-page="partneram"] .header-main{gap:8px;}body[data-page="partneram"] .header-main>.button{padding-inline:12px;gap:8px;}}
 /* Composition pass: the regional image belongs to the section, outside its frame. */
 body[data-page="partneram"] #service-partners>.partner-photo{position:absolute;inset:0;z-index:-1;}
 body[data-page="partneram"] #audiences{padding-bottom:32px;}
@@ -199,7 +172,6 @@ body[data-page="partneram"] #support .note{max-width:none;}
  body[data-page="partneram"] #audiences{padding-bottom:16px;}
  body[data-page="partneram"] #conditions{padding-block:109px;}
  body[data-page="partneram"] #support{padding-block:80px;}
- body[data-page="partneram"] .faq summary{padding-block:19px;}
 }
 
 @media(min-width:1101px){.partner-hero>.partner-photo{left:6%;}.partner-hero h1{font-size:52px;}}
