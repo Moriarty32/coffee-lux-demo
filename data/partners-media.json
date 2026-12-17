@@ -130,33 +130,33 @@
     ]
   },
   "service": {
-    "master": "assets/partners-2026-12-17/service.png",
+    "master": "assets/partners-2026-12-17/service-flats.png",
     "width": 1254,
     "height": 1254,
     "variants": [
       {
-        "file": "service-480.webp",
+        "file": "service-flats-480.webp",
         "width": 480,
         "height": 480,
-        "bytes": 24982
+        "bytes": 31446
       },
       {
-        "file": "service-800.webp",
+        "file": "service-flats-800.webp",
         "width": 800,
         "height": 800,
-        "bytes": 54262
+        "bytes": 72360
       },
       {
-        "file": "service-1200.webp",
+        "file": "service-flats-1200.webp",
         "width": 1200,
         "height": 1200,
-        "bytes": 96682
+        "bytes": 134844
       },
       {
-        "file": "service-1254.webp",
+        "file": "service-flats-1254.webp",
         "width": 1254,
         "height": 1254,
-        "bytes": 103790
+        "bytes": 145756
       }
     ]
   },
