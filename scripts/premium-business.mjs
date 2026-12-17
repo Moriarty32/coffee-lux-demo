@@ -1,3 +1,4 @@
+import { decoratePartners } from './partners-reference.mjs';
 import { partner, responsibility } from './marketing-components.mjs';
 import { contactPicture } from './contact-media.mjs';
 import { button, call, company, contacts, escape, heroPicture, money, hours, phone, purchase, serviceCall, serviceContact, svg } from './premium-shell.mjs';
@@ -6,7 +7,7 @@ import { cards, contact, dataSection, groupedTable, faq, heading, hero, list, se
 const p = '../';
 export const partners = {
  title:'Кофемашины МСК для дилеров — условия партнёрства',description:'Старт с одной машины, оптовая скидка, запчасти и консультации.',art:'showroom',
- content: hero(p,{art:'showroom',title:'Кофемашины МСК для дилеров и партнёров',kicker:'Партнёрство по России',intro:'Добавьте МСК в свой ассортимент. Начните с одной машины с оптовой скидкой. Запчасти и консультации — с нашей стороны.',note:'Для дилеров, обжарщиков, сервисных и арендных компаний с опытом обслуживания кофемашин.',action:call('Обсудить партнёрство')+textLink('Условия закупки','#conditions')}) +
+ content: decoratePartners(hero(p,{art:'showroom',title:'Кофемашины МСК для дилеров и партнёров',kicker:'Партнёрство по России',intro:'Добавьте МСК в свой ассортимент. Начните с одной машины с оптовой скидкой. Запчасти и консультации — с нашей стороны.',note:'Для дилеров, обжарщиков, сервисных и арендных компаний с опытом обслуживания кофемашин.',action:call('Обсудить партнёрство')+textLink('Условия закупки','#conditions')}) +
  sectionNav([['conditions','Условия'],['equipment','Кофемашина'],['support','Поддержка'],['start','Начало работы'],['faq','Вопросы']]) +
  section(`${heading('Ваш формат сотрудничества')}<ol class="audience-list">${partner.audiences.map(([label,copy])=>`<li><h3>${label}</h3><p>${copy}</p></li>`).join('')}</ol>`,{id:'audiences'}) +
  section(`<div class="partner-terms"><div><p class="eyebrow">Первая закупка</p><p class="starting-number">От <strong>${partner.minimumInitialUnits}</strong> машины</p>${heading('Дальше — ваши условия','Без жёсткого плана продаж. Коммерческие условия определяем вместе с вами.')}<div class="actions">${call('Обсудить партнёрскую цену')}</div></div><div>${table([
@@ -20,7 +21,7 @@ export const partners = {
  section(`${heading('Вы работаете с клиентом. Мы помогаем с техникой','Для сотрудничества нужен опыт обслуживания кофемашин.')}${responsibility()}`,{id:'support',tone:'soft'}) +
  dataSection('Регион работы — по договорённости','<p>Территорию и возможную эксклюзивность обсуждаем индивидуально. Мы можем передавать обращения из вашего региона; порядок взаимодействия согласуем отдельно.</p><p>Количество обращений и исключительное право на регион не гарантируются автоматически.</p>'+textLink('Обсудить сервисное партнёрство',phone.uri),{id:'service-partners'}) +
  section(`${heading('От первого разговора до поставки')}<ol class="steps"><li><h3>Познакомимся</h3><p>Расскажите о городе, компании и опыте обслуживания техники.</p></li><li><h3>Согласуем условия</h3><p>Закупка, территория, поставка и сервисная ответственность.</p></li><li><h3>Начнём работу</h3><p>Зафиксируем договорённости и организуем поставку.</p></li></ol>`,{id:'start',tone:'soft'}) +
- faq(partner.faq,'Вопросы о партнёрстве') + contact(p,'Обсудим партнёрство в вашем регионе','Для начала достаточно звонка. Расскажите, где работаете и чем занимается ваша компания.'),
+ faq(partner.faq,'Вопросы о партнёрстве') + contact(p,'Обсудим партнёрство в вашем регионе','Для начала достаточно звонка. Расскажите, где работаете и чем занимается ваша компания.')),
 };
 
 const serviceFaq = [

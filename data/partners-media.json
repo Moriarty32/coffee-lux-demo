@@ -1,0 +1,287 @@
+{
+  "hero": {
+    "master": "assets/partners-2026-12-17/hero.png",
+    "width": 1852,
+    "height": 849,
+    "variants": [
+      {
+        "file": "hero-480.webp",
+        "width": 480,
+        "height": 220,
+        "bytes": 8864
+      },
+      {
+        "file": "hero-800.webp",
+        "width": 800,
+        "height": 367,
+        "bytes": 19588
+      },
+      {
+        "file": "hero-1200.webp",
+        "width": 1200,
+        "height": 550,
+        "bytes": 37646
+      },
+      {
+        "file": "hero-1600.webp",
+        "width": 1600,
+        "height": 733,
+        "bytes": 59308
+      },
+      {
+        "file": "hero-1852.webp",
+        "width": 1852,
+        "height": 849,
+        "bytes": 74638
+      }
+    ]
+  },
+  "dealers": {
+    "master": "assets/partners-2026-12-17/dealers.png",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "file": "dealers-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 22080
+      },
+      {
+        "file": "dealers-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 44036
+      },
+      {
+        "file": "dealers-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 75530
+      },
+      {
+        "file": "dealers-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 81738
+      }
+    ]
+  },
+  "roasters": {
+    "master": "assets/partners-2026-12-17/roasters.png",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "file": "roasters-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 39028
+      },
+      {
+        "file": "roasters-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 86434
+      },
+      {
+        "file": "roasters-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 150248
+      },
+      {
+        "file": "roasters-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 162668
+      }
+    ]
+  },
+  "rental": {
+    "master": "assets/partners-2026-12-17/rental.png",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "file": "rental-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 27624
+      },
+      {
+        "file": "rental-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 63070
+      },
+      {
+        "file": "rental-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 122850
+      },
+      {
+        "file": "rental-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 134408
+      }
+    ]
+  },
+  "service": {
+    "master": "assets/partners-2026-12-17/service.png",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "file": "service-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 24982
+      },
+      {
+        "file": "service-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 54262
+      },
+      {
+        "file": "service-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 96682
+      },
+      {
+        "file": "service-1254.webp",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 103790
+      }
+    ]
+  },
+  "region": {
+    "master": "assets/partners-2026-12-17/region.png",
+    "width": 1983,
+    "height": 793,
+    "variants": [
+      {
+        "file": "region-480.webp",
+        "width": 480,
+        "height": 192,
+        "bytes": 9546
+      },
+      {
+        "file": "region-800.webp",
+        "width": 800,
+        "height": 320,
+        "bytes": 24518
+      },
+      {
+        "file": "region-1200.webp",
+        "width": 1200,
+        "height": 480,
+        "bytes": 52186
+      },
+      {
+        "file": "region-1600.webp",
+        "width": 1600,
+        "height": 640,
+        "bytes": 87230
+      },
+      {
+        "file": "region-1983.webp",
+        "width": 1983,
+        "height": 793,
+        "bytes": 121710
+      }
+    ]
+  },
+  "sketch": {
+    "master": "assets/partners-2026-12-17/sketch.png",
+    "width": 1586,
+    "height": 992,
+    "variants": [
+      {
+        "file": "sketch-480.webp",
+        "width": 480,
+        "height": 300,
+        "bytes": 15832
+      },
+      {
+        "file": "sketch-800.webp",
+        "width": 800,
+        "height": 500,
+        "bytes": 43490
+      },
+      {
+        "file": "sketch-1200.webp",
+        "width": 1200,
+        "height": 751,
+        "bytes": 106276
+      },
+      {
+        "file": "sketch-1586.webp",
+        "width": 1586,
+        "height": 992,
+        "bytes": 176510
+      }
+    ]
+  },
+  "hero-mobile": {
+    "master": "assets/partners-2026-12-17/hero.png",
+    "width": 1052,
+    "height": 849,
+    "variants": [
+      {
+        "file": "hero-mobile-480.webp",
+        "width": 480,
+        "height": 387,
+        "bytes": 20816
+      },
+      {
+        "file": "hero-mobile-800.webp",
+        "width": 800,
+        "height": 646,
+        "bytes": 47410
+      },
+      {
+        "file": "hero-mobile-1052.webp",
+        "width": 1052,
+        "height": 849,
+        "bytes": 72082
+      }
+    ]
+  },
+  "region-mobile": {
+    "master": "assets/partners-2026-12-17/region.png",
+    "width": 1229,
+    "height": 793,
+    "variants": [
+      {
+        "file": "region-mobile-480.webp",
+        "width": 480,
+        "height": 310,
+        "bytes": 23462
+      },
+      {
+        "file": "region-mobile-800.webp",
+        "width": 800,
+        "height": 516,
+        "bytes": 60810
+      },
+      {
+        "file": "region-mobile-1200.webp",
+        "width": 1200,
+        "height": 774,
+        "bytes": 116138
+      },
+      {
+        "file": "region-mobile-1229.webp",
+        "width": 1229,
+        "height": 793,
+        "bytes": 122986
+      }
+    ]
+  }
+}

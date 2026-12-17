@@ -1,0 +1,1004 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "height": 10692,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 909
+        },
+        {
+          "id": "audiences",
+          "y": 1134,
+          "height": 1904
+        },
+        {
+          "id": "conditions",
+          "y": 3038,
+          "height": 1101
+        },
+        {
+          "id": "equipment",
+          "y": 4139,
+          "height": 987
+        },
+        {
+          "id": "support",
+          "y": 5126,
+          "height": 1059
+        },
+        {
+          "id": "service-partners",
+          "y": 6185,
+          "height": 850
+        },
+        {
+          "id": "start",
+          "y": 7034,
+          "height": 844
+        },
+        {
+          "id": "faq",
+          "y": 7879,
+          "height": 1317
+        },
+        {
+          "id": "contacts",
+          "y": 9196,
+          "height": 770
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 10514,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 875
+        },
+        {
+          "id": "audiences",
+          "y": 1100,
+          "height": 1972
+        },
+        {
+          "id": "conditions",
+          "y": 3073,
+          "height": 1078
+        },
+        {
+          "id": "equipment",
+          "y": 4151,
+          "height": 979
+        },
+        {
+          "id": "support",
+          "y": 5130,
+          "height": 1059
+        },
+        {
+          "id": "service-partners",
+          "y": 6189,
+          "height": 774
+        },
+        {
+          "id": "start",
+          "y": 6964,
+          "height": 844
+        },
+        {
+          "id": "faq",
+          "y": 7808,
+          "height": 1263
+        },
+        {
+          "id": "contacts",
+          "y": 9071,
+          "height": 741
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 10530,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 888
+        },
+        {
+          "id": "audiences",
+          "y": 1113,
+          "height": 1996
+        },
+        {
+          "id": "conditions",
+          "y": 3108,
+          "height": 1078
+        },
+        {
+          "id": "equipment",
+          "y": 4186,
+          "height": 958
+        },
+        {
+          "id": "support",
+          "y": 5145,
+          "height": 1059
+        },
+        {
+          "id": "service-partners",
+          "y": 6204,
+          "height": 758
+        },
+        {
+          "id": "start",
+          "y": 6962,
+          "height": 844
+        },
+        {
+          "id": "faq",
+          "y": 7807,
+          "height": 1267
+        },
+        {
+          "id": "contacts",
+          "y": 9074,
+          "height": 753
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 10521,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 879
+        },
+        {
+          "id": "audiences",
+          "y": 1104,
+          "height": 2022
+        },
+        {
+          "id": "conditions",
+          "y": 3125,
+          "height": 1078
+        },
+        {
+          "id": "equipment",
+          "y": 4203,
+          "height": 972
+        },
+        {
+          "id": "support",
+          "y": 5175,
+          "height": 1059
+        },
+        {
+          "id": "service-partners",
+          "y": 6234,
+          "height": 768
+        },
+        {
+          "id": "start",
+          "y": 7002,
+          "height": 844
+        },
+        {
+          "id": "faq",
+          "y": 7847,
+          "height": 1250
+        },
+        {
+          "id": "contacts",
+          "y": 9097,
+          "height": 765
+        }
+      ]
+    },
+    {
+      "width": 414,
+      "height": 10553,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 898
+        },
+        {
+          "id": "audiences",
+          "y": 1079,
+          "height": 2102
+        },
+        {
+          "id": "conditions",
+          "y": 3181,
+          "height": 1078
+        },
+        {
+          "id": "equipment",
+          "y": 4259,
+          "height": 993
+        },
+        {
+          "id": "support",
+          "y": 5252,
+          "height": 1059
+        },
+        {
+          "id": "service-partners",
+          "y": 6311,
+          "height": 742
+        },
+        {
+          "id": "start",
+          "y": 7053,
+          "height": 844
+        },
+        {
+          "id": "faq",
+          "y": 7897,
+          "height": 1213
+        },
+        {
+          "id": "contacts",
+          "y": 9110,
+          "height": 785
+        }
+      ]
+    },
+    {
+      "width": 480,
+      "height": 10394,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 834
+        },
+        {
+          "id": "audiences",
+          "y": 1015,
+          "height": 2322
+        },
+        {
+          "id": "conditions",
+          "y": 3336,
+          "height": 944
+        },
+        {
+          "id": "equipment",
+          "y": 4280,
+          "height": 997
+        },
+        {
+          "id": "support",
+          "y": 5277,
+          "height": 995
+        },
+        {
+          "id": "service-partners",
+          "y": 6271,
+          "height": 734
+        },
+        {
+          "id": "start",
+          "y": 7005,
+          "height": 779
+        },
+        {
+          "id": "faq",
+          "y": 7784,
+          "height": 1228
+        },
+        {
+          "id": "contacts",
+          "y": 9012,
+          "height": 768
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 9754,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1105
+        },
+        {
+          "id": "audiences",
+          "y": 1242,
+          "height": 1250
+        },
+        {
+          "id": "conditions",
+          "y": 2491,
+          "height": 811
+        },
+        {
+          "id": "equipment",
+          "y": 3302,
+          "height": 1155
+        },
+        {
+          "id": "support",
+          "y": 4457,
+          "height": 953
+        },
+        {
+          "id": "service-partners",
+          "y": 5410,
+          "height": 852
+        },
+        {
+          "id": "start",
+          "y": 6262,
+          "height": 690
+        },
+        {
+          "id": "faq",
+          "y": 6952,
+          "height": 1205
+        },
+        {
+          "id": "contacts",
+          "y": 8157,
+          "height": 983
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 10745,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 110,
+          "height": 1314
+        },
+        {
+          "id": "audiences",
+          "y": 1489,
+          "height": 1506
+        },
+        {
+          "id": "conditions",
+          "y": 2995,
+          "height": 792
+        },
+        {
+          "id": "equipment",
+          "y": 3787,
+          "height": 1380
+        },
+        {
+          "id": "support",
+          "y": 5167,
+          "height": 930
+        },
+        {
+          "id": "service-partners",
+          "y": 6097,
+          "height": 1059
+        },
+        {
+          "id": "start",
+          "y": 7156,
+          "height": 681
+        },
+        {
+          "id": "faq",
+          "y": 7836,
+          "height": 1205
+        },
+        {
+          "id": "contacts",
+          "y": 9041,
+          "height": 1170
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 6601,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 679
+        },
+        {
+          "id": "audiences",
+          "y": 896,
+          "height": 685
+        },
+        {
+          "id": "conditions",
+          "y": 1581,
+          "height": 660
+        },
+        {
+          "id": "equipment",
+          "y": 2241,
+          "height": 745
+        },
+        {
+          "id": "support",
+          "y": 2985,
+          "height": 755
+        },
+        {
+          "id": "service-partners",
+          "y": 3740,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4310,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4834,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5645,
+          "height": 572
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 6539,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 660
+        },
+        {
+          "id": "audiences",
+          "y": 877,
+          "height": 704
+        },
+        {
+          "id": "conditions",
+          "y": 1581,
+          "height": 634
+        },
+        {
+          "id": "equipment",
+          "y": 2215,
+          "height": 752
+        },
+        {
+          "id": "support",
+          "y": 2967,
+          "height": 755
+        },
+        {
+          "id": "service-partners",
+          "y": 3722,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4292,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4816,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5627,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 6531,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 660
+        },
+        {
+          "id": "audiences",
+          "y": 877,
+          "height": 720
+        },
+        {
+          "id": "conditions",
+          "y": 1597,
+          "height": 634
+        },
+        {
+          "id": "equipment",
+          "y": 2232,
+          "height": 784
+        },
+        {
+          "id": "support",
+          "y": 3016,
+          "height": 698
+        },
+        {
+          "id": "service-partners",
+          "y": 3714,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4284,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4808,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5619,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1536,
+      "height": 6531,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 660
+        },
+        {
+          "id": "audiences",
+          "y": 877,
+          "height": 720
+        },
+        {
+          "id": "conditions",
+          "y": 1597,
+          "height": 634
+        },
+        {
+          "id": "equipment",
+          "y": 2232,
+          "height": 784
+        },
+        {
+          "id": "support",
+          "y": 3016,
+          "height": 698
+        },
+        {
+          "id": "service-partners",
+          "y": 3714,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4284,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4808,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5619,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 6651,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 780
+        },
+        {
+          "id": "audiences",
+          "y": 997,
+          "height": 720
+        },
+        {
+          "id": "conditions",
+          "y": 1717,
+          "height": 634
+        },
+        {
+          "id": "equipment",
+          "y": 2352,
+          "height": 784
+        },
+        {
+          "id": "support",
+          "y": 3136,
+          "height": 698
+        },
+        {
+          "id": "service-partners",
+          "y": 3834,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4404,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4928,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5739,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 6651,
+      "overflow": false,
+      "collisions": [],
+      "broken": [],
+      "h1": 1,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 780
+        },
+        {
+          "id": "audiences",
+          "y": 997,
+          "height": 720
+        },
+        {
+          "id": "conditions",
+          "y": 1717,
+          "height": 634
+        },
+        {
+          "id": "equipment",
+          "y": 2352,
+          "height": 784
+        },
+        {
+          "id": "support",
+          "y": 3136,
+          "height": 698
+        },
+        {
+          "id": "service-partners",
+          "y": 3834,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4404,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4928,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5739,
+          "height": 528
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "menuOpened": true,
+  "menuClosed": true,
+  "faqs": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "focus": {
+    "class": "skip",
+    "outline": "solid"
+  },
+  "skip": true,
+  "regression": [
+    {
+      "route": "",
+      "partnersCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kontakty",
+      "partnersCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "kofemashina",
+      "partnersCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "oborudovanie",
+      "partnersCssAbsent": true,
+      "overflow": false
+    },
+    {
+      "route": "servis",
+      "partnersCssAbsent": true,
+      "overflow": false
+    }
+  ],
+  "preservation": {
+    "seoUnchanged": true,
+    "missingTexts": [],
+    "removedLinks": [],
+    "h1Unchanged": true,
+    "faqCount": 9
+  },
+  "lighthouse": {
+    "performance": 0.98,
+    "accessibility": 1,
+    "best-practices": 1,
+    "seo": 0.66
+  },
+  "labMetrics": {
+    "largest-contentful-paint": "1.8 s",
+    "cumulative-layout-shift": "0.001",
+    "total-blocking-time": "150 ms"
+  },
+  "finalScreens": [
+    {
+      "width": 1440,
+      "height": 6511,
+      "overflow": false,
+      "sections": [
+        {
+          "id": "",
+          "y": 132,
+          "height": 660
+        },
+        {
+          "id": "audiences",
+          "y": 877,
+          "height": 700
+        },
+        {
+          "id": "conditions",
+          "y": 1577,
+          "height": 634
+        },
+        {
+          "id": "equipment",
+          "y": 2211,
+          "height": 784
+        },
+        {
+          "id": "support",
+          "y": 2996,
+          "height": 698
+        },
+        {
+          "id": "service-partners",
+          "y": 3694,
+          "height": 570
+        },
+        {
+          "id": "start",
+          "y": 4264,
+          "height": 523
+        },
+        {
+          "id": "faq",
+          "y": 4787,
+          "height": 811
+        },
+        {
+          "id": "contacts",
+          "y": 5599,
+          "height": 528
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 10521,
+      "overflow": false,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 879
+        },
+        {
+          "id": "audiences",
+          "y": 1104,
+          "height": 2022
+        },
+        {
+          "id": "conditions",
+          "y": 3125,
+          "height": 1078
+        },
+        {
+          "id": "equipment",
+          "y": 4203,
+          "height": 972
+        },
+        {
+          "id": "support",
+          "y": 5175,
+          "height": 1059
+        },
+        {
+          "id": "service-partners",
+          "y": 6234,
+          "height": 768
+        },
+        {
+          "id": "start",
+          "y": 7002,
+          "height": 844
+        },
+        {
+          "id": "faq",
+          "y": 7847,
+          "height": 1250
+        },
+        {
+          "id": "contacts",
+          "y": 9097,
+          "height": 765
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 9638,
+      "overflow": false,
+      "sections": [
+        {
+          "id": "",
+          "y": 72,
+          "height": 1105
+        },
+        {
+          "id": "audiences",
+          "y": 1242,
+          "height": 1134
+        },
+        {
+          "id": "conditions",
+          "y": 2375,
+          "height": 811
+        },
+        {
+          "id": "equipment",
+          "y": 3186,
+          "height": 1155
+        },
+        {
+          "id": "support",
+          "y": 4341,
+          "height": 953
+        },
+        {
+          "id": "service-partners",
+          "y": 5294,
+          "height": 852
+        },
+        {
+          "id": "start",
+          "y": 6146,
+          "height": 690
+        },
+        {
+          "id": "faq",
+          "y": 6836,
+          "height": 1205
+        },
+        {
+          "id": "contacts",
+          "y": 8041,
+          "height": 983
+        }
+      ]
+    }
+  ]
+}

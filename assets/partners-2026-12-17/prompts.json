@@ -1,0 +1,37 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "references": [
+    "MSK-Partneram.png",
+    "public/images/premium/product.webp"
+  ],
+  "prompts": [
+    [
+      "hero",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. MSK identity from input2: rectangular brushed stainless steel body, black sides, black glossy fascia, THREE ivory square switches, two big black rotary end knobs, central blue timer, two recessed groups, left circular manometer, two complete metal steam wands with ribbed black grips, perforated tray, short round feet. Preserve exact hardware. Recreate top hero scene, wide landscape target 2880x1320. Entire machine at right x53%-96%,y20%-87%, on charcoal counter, left50% dark nearly black empty negative space for white HTML text. No cups on top. Warm late-afternoon light on dark vertical wood slats and tall window at far right, subtle reflections, same near-frontal front-right camera as reference. No clipped corners or feet."
+    ],
+    [
+      "dealers",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. Recreate first audience photo: square1600x1600. Candid conversation in a coffee equipment showroom, woman seen from back-left foreground in pale taupe jacket speaking with relaxed bearded man in charcoal overshirt and white tshirt at right. He makes a natural conversational hand gesture, anatomically correct fingers. Coffee machines on counter behind, tall bright windows, candid friendly professional expressions, no looking into camera, natural hands, no text."
+    ],
+    [
+      "roasters",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. Recreate second audience photograph square1600x1600: richly detailed roasted coffee beans cascading from outlet of a commercial steel coffee roaster into a circular cooling tray with metal stirring arm. No people, natural brown beans, slight steam, dark background, warm restrained cinematic coffee photography, no labels."
+    ],
+    [
+      "rental",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. MSK identity from input2: rectangular brushed stainless steel body, black sides, black glossy fascia, THREE ivory square switches, two big black rotary end knobs, central blue timer, two recessed groups, left circular manometer, two complete metal steam wands with ribbed black grips, perforated tray, short round feet. Preserve exact hardware. Recreate third audience photo square1600x1600: whole MSK machine, front three-quarter view on a low black professional wheeled flight case; open padded transport case behind, coffee equipment rental workshop, neutral daylight, precisely built steel and black equipment, complete machine in frame with safety margins, no text, no people."
+    ],
+    [
+      "service",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. Recreate fourth audience photograph square1600x1600: close view into open professional espresso machine at large copper boiler, brass fittings and copper pipes; a single black nitrile gloved hand entering from right uses a real wrench on a brass fitting. Accurate continuous pipes, coherent mechanical geometry, natural glove fingers, workshop soft light, no sparks, no text or labels."
+    ],
+    [
+      "region",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. Recreate wide regional partnership background landscape2880x1152 (2.5:1). Photorealistic Russian metropolitan riverfront at dusk, viewed from elevated vantage point. Modern dark glass towers with warm office lights at right, diagonal bridge across river at bottom right, reflections in water, softly lit embankment. LEFT40% nearly black empty low-contrast dark sky and river for HTML copy. Blue-grey dusk and restrained amber lights, no fantasy buildings, no map pins, no lettering. Match approved city banner composition."
+    ],
+    [
+      "sketch",
+      "Use case: photorealistic-natural. Generate ONE premium editorial photographic asset, no collage. First input is an approved webpage: use ONLY specified photograph as composition reference, never UI, captions, text, watermarks or logos overlaid. Natural skin, realistic materials, correct physical geometry, restrained warm-neutral graphite and steel palette, high native detail. MSK identity from input2: rectangular brushed stainless steel body, black sides, black glossy fascia, THREE ivory square switches, two big black rotary end knobs, central blue timer, two recessed groups, left circular manometer, two complete metal steam wands with ribbed black grips, perforated tray, short round feet. Preserve exact hardware. Recreate FAQ illustration landscape1600x1000: open cream sketchbook on charcoal desk in warm window light with soft diagonal shadows. On left page a precise realistic graphite pencil drawing of this exact MSK espresso machine, slightly threequarter right; small espresso cup at top-right and simple dark pen diagonally on right page. Drawing is art not technical certificate, no words or dimensions. All machine parts credible, pleasant natural paper texture, no printed text."
+    ]
+  ]
+}
